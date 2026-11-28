@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://i.ytimg.com">
 <link rel="preconnect" href="https://www.youtube-nocookie.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Public+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=60">
+<link rel="stylesheet" href="style.css?v=61">
 </head>
 <body>
 <header class="top" id="topbar">
@@ -40,6 +40,13 @@
     <button type="button" class="tool sq" id="contato" aria-haspopup="menu" aria-label="Contato" title="Contato">
       <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13"/><path d="m3.5 6.5 8.5 7 8.5-7"/></svg>
     </button>
+    <button type="button" class="tool sq" id="busca" aria-label="Buscar campanhas" title="Buscar campanhas" aria-controls="busca-form" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.75"/><path d="m15 15 5 5"/></svg>
+    </button>
+    <form class="busca-form" id="busca-form" role="search" aria-label="Buscar campanhas" hidden>
+      <input type="search" id="busca-in" autocomplete="off" aria-label="Buscar campanhas" placeholder="Marca, agência ou campanha">
+      <button type="button" class="tool sq" id="busca-fechar" aria-label="Fechar busca">✕</button>
+    </form>
     <div class="cal" id="cal">
       <label class="tool cal-btn" title="Escolher uma data">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
@@ -59,6 +66,6 @@
   <p class="status" id="status" role="status">Carregando campanhas…</p>
   <div id="feed"></div>
 </main>
-<script src="app.js?v=76" defer></script>
+<script src="app.js?v=77" defer></script>
 </body>
 </html>

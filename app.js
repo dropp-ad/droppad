@@ -191,7 +191,7 @@
   }
 
   /* ---------- Estado ---------- */
-  var state = { items: [], list: [], shown: 0, region: "", perDay: {}, home: { cc: "BR", label: "Brasil" } };
+  var state = { items: [], list: [], shown: 0, query: "", region: "", perDay: {}, home: { cc: "BR", label: "Brasil" } };
 
   /* ---------- Língua: a do país de quem entra (o mesmo mapa do Contato) ---------- */
   // ordem das traduções: en, es, fr, de, it, nl, ja, ko, zh (o português é a própria chave)
@@ -255,6 +255,9 @@
     "Comentários chegando em breve.": ["Comments coming soon.", "Comentarios muy pronto.", "Les commentaires arrivent bientôt.", "Kommentare kommen bald.", "Commenti in arrivo.", "Reacties komen binnenkort.", "コメント機能は近日公開。", "댓글 기능이 곧 열려요.", "评论功能即将上线。"],
     "Carregando comentários…": ["Loading comments…", "Cargando comentarios…", "Chargement des commentaires…", "Kommentare werden geladen…", "Caricamento commenti…", "Reacties laden…", "コメントを読み込み中…", "댓글을 불러오는 중…", "正在加载评论…"],
     "↺ Ver de novo": ["↺ Watch again", "↺ Ver de nuevo", "↺ Revoir", "↺ Noch mal ansehen", "↺ Rivedi", "↺ Opnieuw kijken", "↺ もう一度見る", "↺ 다시 보기", "↺ 再看一遍"],
+    "Buscar campanhas": ["Search campaigns", "Buscar campañas", "Rechercher des campagnes", "Kampagnen suchen", "Cerca campagne", "Campagnes zoeken", "キャンペーンを検索", "캠페인 검색", "搜索广告活动"],
+    "Marca, agência ou campanha": ["Brand, agency or campaign", "Marca, agencia o campaña", "Marque, agence ou campagne", "Marke, Agentur oder Kampagne", "Marchio, agenzia o campagna", "Merk, bureau of campagne", "ブランド・代理店・キャンペーン", "브랜드, 대행사 또는 캠페인", "品牌、代理机构或广告活动"],
+    "Fechar busca": ["Close search", "Cerrar búsqueda", "Fermer la recherche", "Suche schließen", "Chiudi ricerca", "Zoeken sluiten", "検索を閉じる", "검색 닫기", "关闭搜索"],
     "Próxima imagem": ["Next image", "Siguiente imagen", "Image suivante", "Nächstes Bild", "Immagine successiva", "Volgende afbeelding", "次の画像", "다음 이미지", "下一张图片"],
     "Próxima ↓": ["Next ↓", "Siguiente ↓", "Suivante ↓", "Nächste ↓", "Successiva ↓", "Volgende ↓", "次へ ↓", "다음 ↓", "下一个 ↓"],
     "↑ Ver as campanhas mais recentes": ["↑ See the latest campaigns", "↑ Ver las campañas más recientes", "↑ Voir les campagnes les plus récentes", "↑ Neueste Kampagnen ansehen", "↑ Vedi le campagne più recenti", "↑ Bekijk de nieuwste campagnes", "↑ 最新のキャンペーンを見る", "↑ 최신 캠페인 보기", "↑ 查看最新广告"],
@@ -328,6 +331,12 @@
     attr("#cal-in", "aria-label", "Ver campanhas a partir de uma data");
     attr("#cal-x", "aria-label", "Voltar para hoje");
     attr("#sound", "aria-label", "Som dos filmes");
+    attr("#busca", "aria-label", "Buscar campanhas");
+    attr("#busca", "title", "Buscar campanhas");
+    attr("#busca-form", "aria-label", "Buscar campanhas");
+    attr("#busca-in", "aria-label", "Buscar campanhas");
+    attr("#busca-in", "placeholder", "Marca, agência ou campanha");
+    attr("#busca-fechar", "aria-label", "Fechar busca");
     txt("reg-txt", "Mundo");
     if (!state.upTo) txt("cal-txt", "Hoje");
     var st = $("status");
@@ -1827,10 +1836,13 @@
       var w = el("div", "more");
       w.id = "more";
       feed.appendChild(w);
-      carregarProximoAno().then(function () { filtrarLista(); renderCal(); renderMore(); });
+      carregarProximoAno().then(function () {
+        if ($("more") !== w) return;
+        filtrarLista(); renderCal(); renderMore();
+      });
     } else {
       feed.appendChild(el("p", "end", state.list.length ? tr("Você chegou ao início do arquivo.") :
-        state.region === "home" ? tr("Ainda não há campanhas de {s} no arquivo. Veja o Mundo.", { s: state.home.label }) : tr("Nenhuma campanha com esse filtro.")));
+        !state.query && state.region === "home" ? tr("Ainda não há campanhas de {s} no arquivo. Veja o Mundo.", { s: state.home.label }) : tr("Nenhuma campanha com esse filtro.")));
     }
   }
   // o país do visitante; se o arquivo não tiver nada de lá, vale a região (ex.: Ásia-Pacífico)
@@ -1842,7 +1854,7 @@
     state.home = { cc: cc, label: countryName(cc), reg: reg };
   }
   /* ---------- Arquivo antigo: anos anteriores ao feed.json, baixados sob demanda ---------- */
-  var antigo = { anos: [], min: "" }; // anos que ainda não foram baixados, do mais novo ao mais velho
+  var antigo = { anos: [], min: "", corte: "" }; // anos que ainda não foram baixados, do mais novo ao mais velho
   var baixandoAno = null;
   function carregarIndice() {
     return fetch("/antigo/indice.json", { cache: "no-cache" })
@@ -1851,6 +1863,7 @@
         if (j && Array.isArray(j.anos)) {
           antigo.anos = j.anos.map(str).filter(function (a) { return /^\d{4}$/.test(a); }).sort().reverse();
           antigo.min = isDay(str(j.min)) ? str(j.min) : "";
+          antigo.corte = isDay(str(j.corte)) ? str(j.corte) : "";
         }
       })
       .catch(function () { /* sem arquivo antigo */ });
@@ -1884,8 +1897,16 @@
     if (m && dia >= m) return Promise.resolve();
     return carregarProximoAno().then(function (ok) { if (ok || antigo.anos.length) return carregarAte(dia); });
   }
+  function textoBusca(text) {
+    return text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  }
   function filtrarLista() {
+    var termos = state.query ? state.query.split(/\s+/) : [];
     state.list = state.items.filter(function (c) {
+      if (termos.length) {
+        var texto = textoBusca([c.brand, c.agency, c.title, c.summary, c.frase].join(" "));
+        return termos.every(function (termo) { return texto.indexOf(termo) !== -1; });
+      }
       if (state.upTo && c.date > state.upTo) return false;
       // Mundo = tudo; a outra aba é o país de quem entra
       return state.region !== "home" || homeMatch(c);
@@ -1999,7 +2020,8 @@
     function frame() {
       ticking = false;
       var y = window.scrollY, vh = window.innerHeight;
-      if (y > 10 && y - lastY > 2) topbar.classList.add("hide");
+      if ($("busca-form") && !$("busca-form").hidden) topbar.classList.remove("hide");
+      else if (y > 10 && y - lastY > 2) topbar.classList.add("hide");
       else if (lastY - y > 2 || y <= 10) topbar.classList.remove("hide");
       lastY = y;
       if (REDUCE) return;
@@ -2040,9 +2062,43 @@
     $("cal-x").addEventListener("click", function () { state.upTo = ""; window.scrollTo(0, 0); renderAll(); });
   })();
 
+  /* ---------- Busca no feed e no arquivo ---------- */
+  (function () {
+    var btn = $("busca"), form = $("busca-form"), input = $("busca-in"), timer;
+    if (!btn || !form || !input) return;
+    function buscar() {
+      clearTimeout(timer);
+      var query = textoBusca(input.value.trim());
+      if (query === state.query) return;
+      state.query = query;
+      window.scrollTo(0, 0);
+      renderAll();
+    }
+    function fechar() {
+      form.hidden = true;
+      btn.setAttribute("aria-expanded", "false");
+      input.value = "";
+      buscar();
+      btn.focus();
+    }
+    btn.addEventListener("click", function () {
+      if (!form.hidden) { fechar(); return; }
+      closeMenu();
+      form.hidden = false;
+      btn.setAttribute("aria-expanded", "true");
+      input.focus();
+    });
+    $("busca-fechar").addEventListener("click", fechar);
+    form.addEventListener("submit", function (e) { e.preventDefault(); buscar(); });
+    form.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { e.preventDefault(); fechar(); }
+    });
+    input.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(buscar, 200); });
+  })();
+
   /* ---------- Teclado: setas pulam de campanha em campanha ---------- */
   document.addEventListener("keydown", function (e) {
-    if (e.target && /INPUT|TEXTAREA/.test(e.target.tagName)) return;
+    if (e.target && /^(INPUT|TEXTAREA|BUTTON|SELECT|A)$/.test(e.target.tagName)) return;
     var posts = Array.prototype.slice.call(document.querySelectorAll(".post"));
     if (!posts.length) return;
     var cur = active ? posts.indexOf(active.art) : 0;
@@ -2080,7 +2136,9 @@
           pill = el("button", "newpill"); pill.id = "newpill"; pill.type = "button";
           pill.addEventListener("click", function () {
             if (!pending) return;
-            state.items = pending; pending = null; pill.remove();
+            var recentes = pending;
+            state.items = recentes.concat(state.items.filter(function (c) { return antigo.corte && c.date < antigo.corte; }));
+            pending = null; pill.remove();
             try { history.replaceState(null, "", location.pathname); } catch (e) { /* nada */ }
             window.scrollTo(0, 0); renderAll();
           });

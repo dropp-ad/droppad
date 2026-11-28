@@ -54,6 +54,9 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; }
 .tool:hover { border-color: #555; }
 .tool.sq { width: 34px; padding: 0; justify-content: center; }
 .tool svg { width: 15px; height: 15px; flex: none; }
+.busca-form { position: absolute; top: 100%; right: clamp(10px, 3vw, 32px); width: min(360px, calc(100vw - 20px)); padding: 8px; display: flex; gap: 8px; background: #111; border: 1px solid var(--line); }
+.busca-form input { min-width: 0; flex: 1; padding: 0 9px; border: 1px solid var(--line); background: #000; color: var(--ink); color-scheme: dark; font: inherit; font-size: 16px; }
+.busca-form button { flex: none; }
 .cal.on .cal-btn { background: #fff; color: #000; border-color: #fff; }
 .cal-btn input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; border: 0; padding: 0; color-scheme: dark; }
 .cal-btn input::-webkit-calendar-picker-indicator { position: absolute; inset: 0; width: 100%; height: 100%; cursor: pointer; }
@@ -87,6 +90,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; }
 
 /* ---------- feed ---------- */
 .timeline { width: 100%; padding: calc(var(--top-h) + 18px + env(safe-area-inset-top)) 0 0; }
+.top:has(.busca-form:not([hidden])) ~ .timeline { padding-top: calc(var(--top-h) + 66px + env(safe-area-inset-top)); }
 #feed { display: flex; flex-direction: column; align-items: center; gap: var(--gap); }
 .status { color: var(--muted); padding: 24px; margin: 0; text-align: center; font-size: 13px; }
 .post { scroll-snap-align: center; scroll-snap-stop: always; width: min(var(--post-w), calc(100vw - 2 * 240px), calc((100svh - 320px) * 16 / 9)); min-width: min(640px, calc(100vw - 2 * 24px)); background: var(--post); border: 1px solid var(--line);
@@ -295,6 +299,7 @@ html.digitando .more-cue, html.digitando .to-top, html.digitando .newpill { disp
   .cal-btn span { display: none; }
   .contatomenu { left: 8px !important; right: 8px; width: auto; top: calc(var(--top-h) + 8px + env(safe-area-inset-top)); }
   .ct-in { font-size: 16px; }
+  .tools { gap: 4px; }
   .tools .sound-btn { display: none; }
   .timeline { padding-top: calc(var(--top-h) + 10px + env(safe-area-inset-top)); }
   .post { width: calc(100vw - 20px); min-width: 0; }
