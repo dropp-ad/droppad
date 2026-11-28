@@ -79,7 +79,8 @@
         igm: Array.isArray(x.igm) && x.igm.length === 2 && +x.igm[1] > 100 ? [+x.igm[0], +x.igm[1]] : null
       };
       c.igPreview = x.igPreview && (socialOf(c.video) || {}).kind === "ig" ? c.video : "";
-      c.fl = films(c);
+      c.images = arr(x.images, function (url) { return !!safeUrl(url); });
+      c.fl = x.somente_imagens ? [] : films(c);
       return c;
     }).filter(function (c) { return isDay(c.date) && c.title && !c.hidden && !foraDaRede(c) && !institucional(c); })
       .sort(function (a, b) {
@@ -254,6 +255,7 @@
     "Comentários chegando em breve.": ["Comments coming soon.", "Comentarios muy pronto.", "Les commentaires arrivent bientôt.", "Kommentare kommen bald.", "Commenti in arrivo.", "Reacties komen binnenkort.", "コメント機能は近日公開。", "댓글 기능이 곧 열려요.", "评论功能即将上线。"],
     "Carregando comentários…": ["Loading comments…", "Cargando comentarios…", "Chargement des commentaires…", "Kommentare werden geladen…", "Caricamento commenti…", "Reacties laden…", "コメントを読み込み中…", "댓글을 불러오는 중…", "正在加载评论…"],
     "↺ Ver de novo": ["↺ Watch again", "↺ Ver de nuevo", "↺ Revoir", "↺ Noch mal ansehen", "↺ Rivedi", "↺ Opnieuw kijken", "↺ もう一度見る", "↺ 다시 보기", "↺ 再看一遍"],
+    "Próxima imagem": ["Next image", "Siguiente imagen", "Image suivante", "Nächstes Bild", "Immagine successiva", "Volgende afbeelding", "次の画像", "다음 이미지", "下一张图片"],
     "Próxima ↓": ["Next ↓", "Siguiente ↓", "Suivante ↓", "Nächste ↓", "Successiva ↓", "Volgende ↓", "次へ ↓", "다음 ↓", "下一个 ↓"],
     "↑ Ver as campanhas mais recentes": ["↑ See the latest campaigns", "↑ Ver las campañas más recientes", "↑ Voir les campagnes les plus récentes", "↑ Neueste Kampagnen ansehen", "↑ Vedi le campagne più recenti", "↑ Bekijk de nieuwste campagnes", "↑ 最新のキャンペーンを見る", "↑ 최신 캠페인 보기", "↑ 查看最新广告"],
     "Você chegou ao início do arquivo.": ["You've reached the start of the archive.", "Llegaste al inicio del archivo.", "Vous êtes arrivé au début des archives.", "Du bist am Anfang des Archivs angekommen.", "Sei arrivato all'inizio dell'archivio.", "Je bent bij het begin van het archief.", "アーカイブの最初に到達しました。", "아카이브의 처음까지 왔어요.", "已经到档案的开头了。"],
@@ -773,6 +775,21 @@
           watch(news);
         }));
         media.appendChild(cv);
+        if (c.images.length > 1) {
+          var photoIndex = 0;
+          var nextPhoto = el("button", "fnext", "→");
+          nextPhoto.type = "button";
+          nextPhoto.setAttribute("aria-label", tr("Próxima imagem"));
+          nextPhoto.addEventListener("click", function (e) {
+            e.stopPropagation();
+            photoIndex = (photoIndex + 1) % c.images.length;
+            var next = img(c.images[photoIndex]);
+            next.addEventListener("load", function () {
+              if (next.getAttribute("src") === c.images[photoIndex]) cv.replaceChildren(next);
+            });
+          });
+          media.appendChild(nextPhoto);
+        }
         if (c.igPreview) {
           media.classList.add("ig-preview");
           media.appendChild(link("igopen", tr("Abrir no Instagram ↗"), c.igPreview));

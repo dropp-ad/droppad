@@ -163,7 +163,8 @@ def mesma_campanha(a, b):
 
 
 def _qualidade(c):
-    return (bool(c.get("yt") or c.get("video")), bool(c.get("image") or c.get("images")), bool(c.get("agency")),
+    return (bool(c.get("somente_imagens")), bool(c.get("yt") or c.get("video")),
+            bool(c.get("image") or c.get("images")), bool(c.get("agency")),
             not str(c.get("source", "")).startswith("LinkedIn"))
 
 
@@ -190,7 +191,7 @@ def deduplicar(camp, dias=14):
                 boa["agency"] = ruim["agency"]
             # filmes diferentes da mesma campanha (ex.: série de filmes) ficam juntos no post que fica
             extra = [y for y in (ruim.get("yt") or []) if y not in (boa.get("yt") or [])]
-            if extra and (boa.get("yt") or not boa.get("video")):
+            if extra and not boa.get("somente_imagens") and (boa.get("yt") or not boa.get("video")):
                 boa["yt"] = ((boa.get("yt") or []) + extra)[:4]
             fora.add(ruim["id"])
             if ruim is a:
@@ -272,7 +273,7 @@ CONTEUDO = re.compile(r"\b(your\s+(?:linkedin\s+|google\s+|meta\s+|facebook\s+|t
                       r"we(?:'re|\s+are)\s+hiring|now\s+hiring|join\s+(?:our|the)\s+team|estamos\s+contratando|vagas?\s+(?:aberta|para)|buscamos\s+(?:un|una|talento|perfiles)|procuramos\s+(?:um|uma|talentos|profissionais|pessoas)|"
                       r"podcast|the\s+pod|(?:new|latest|this\s+week'?s|full)\s+episode|novo\s+epis[oó]dio|nuevo\s+episodio|q\s*&\s*a|"
                       r"project\s+spotlight|case\s+study|caso\s+de\s+[eé]xito|c[oó]mo\s+pasar|como\s+passar|nosotros\s+encontramos|n[oó]s\s+encontramos|"
-                      r"ad\s+budget|or[çc]amento\s+de\s+(?:m[ií]dia|publicidade)|presupuesto\s+publicitario|"
+                      r"(?:fresh\s+)?data\s+from\s+our\s+(?:new\s+)?study|ad\s+budget|or[çc]amento\s+de\s+(?:m[ií]dia|publicidade)|presupuesto\s+publicitario|"
                       r"was\s+never\s+meant\s+to|the\s+real\s+story\s+of|"
                       # agência comentando campanha dos outros
                       r"ditched|after\s+(?:two|three|\d+)\s+years\s+of|here'?s\s+why|what\s+(?:we|brands|marketers)\s+can\s+learn|lessons?\s+from|"

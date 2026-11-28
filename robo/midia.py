@@ -157,7 +157,8 @@ def buscar_youtube(c):
         log("  youtube:", q[:60], "| vídeos", len(achados), "|", " / ".join(t[:40] for _, t, _ in achados[:4]))
         for vid, titulo, resto in achados[:10]:
             canal = resto.split("  ")[0][:60]
-            if NAO_E_FILME.search(titulo) or len(re.findall(r"#\w", titulo)) >= 2:
+            if (NAO_E_FILME.search(titulo) or re.search(r"\bvlogs?\b", canal, re.I)
+                    or len(re.findall(r"#\w", titulo)) >= 2):
                 continue  # short de produto, resenha, tutorial, influenciador
             if re.search(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]", titulo) and c.get("region") not in ("Ásia", "Asia", "APAC"):
                 continue  # filme da mesma marca em outro país (Coreia, Japão, China)
@@ -262,7 +263,7 @@ def main():
     # toda campanha recente sem filme, mesmo com imagem: o filme vem antes da imagem, e pode estar em
     # outra matéria ou no YouTube da marca/agência
     alvo = [c for c in camp if c.get("date", "") >= limite and not c.get("yt") and not c.get("video")
-            and not c.get("hidden") and tent.get(c["id"], 0) < MAX_TENTATIVAS]
+            and not c.get("hidden") and not c.get("somente_imagens") and tent.get(c["id"], 0) < MAX_TENTATIVAS]
     alvo.sort(key=lambda c: (tent.get(c["id"], 0), c.get("date", "")), reverse=False)
     alvo = sorted(alvo[:POR_RODADA], key=lambda c: c.get("date", ""), reverse=True)
     log("Campanhas recentes sem filme nem imagem:", len(alvo))
@@ -293,7 +294,7 @@ def aplicar():
     n = 0
     for c in camp:
         a = achados.get(c.get("id"))
-        if a and not c.get("yt") and not c.get("video"):
+        if a and not c.get("hidden") and not c.get("somente_imagens") and not c.get("yt") and not c.get("video"):
             c.update({k: v for k, v in a.items() if not (k == "image" and (c.get("image") or c.get("images")))})
             n += 1
     if n:

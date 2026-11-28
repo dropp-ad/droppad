@@ -30,6 +30,11 @@ def tem_filme(x):
 
 def enxuta(x):
     out = {k: x[k] for k in CAMPOS if x.get(k) not in (None, "", [], {})}
+    if x.get("somente_imagens"):
+        out["somente_imagens"] = True
+        out["images"] = x.get("images") or []
+        out.pop("yt", None)
+        out.pop("video", None)
     if "image" not in out and isinstance(x.get("images"), list) and x["images"]:
         out["image"] = x["images"][0]
     return out
