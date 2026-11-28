@@ -31,7 +31,7 @@
     if (!out.length) {
       var v = vimeoOf(c.video);
       if (v) out.push({ kind: "vimeo", id: v.id, hash: v.hash });
-      else { var so = socialOf(c.video); if (so) out.push(so); }
+      else { var so = socialOf(c.video); if (so && !c.igPreview) out.push(so); }
     }
     return out;
   }
@@ -78,6 +78,7 @@
         idea: str(x.idea), frase: str(x.frase), credits: creditsOf(x), tl: !!x.tl,
         igm: Array.isArray(x.igm) && x.igm.length === 2 && +x.igm[1] > 100 ? [+x.igm[0], +x.igm[1]] : null
       };
+      c.igPreview = x.igPreview && (socialOf(c.video) || {}).kind === "ig" ? c.video : "";
       c.fl = films(c);
       return c;
     }).filter(function (c) { return isDay(c.date) && c.title && !c.hidden && !foraDaRede(c) && !institucional(c); })
@@ -772,7 +773,10 @@
           watch(news);
         }));
         media.appendChild(cv);
-        if (c.url) {
+        if (c.igPreview) {
+          media.classList.add("ig-preview");
+          media.appendChild(link("igopen", tr("Abrir no Instagram ↗"), c.igPreview));
+        } else if (c.url) {
           media.classList.add("abre");
           media.setAttribute("role", "link");
           media.setAttribute("aria-label", tr("Ler a matéria em {s}", { s: c.source || tr("fonte") }));

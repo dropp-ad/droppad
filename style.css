@@ -153,6 +153,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; }
 .fnext:hover, .fnext:focus-visible { color: var(--hot); }
 .is-card .media { cursor: default; }
 .is-card .media.abre { cursor: pointer; }
+.ig-preview .cover img { top: 0; height: 100%; object-fit: contain; }
 /* a notícia, quando a campanha não tem filme */
 .news { padding: 14px 18px 4px; }
 .is-card .media + .news { padding-top: 16px; }
