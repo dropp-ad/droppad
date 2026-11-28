@@ -292,8 +292,7 @@ html.digitando .more-cue, html.digitando .to-top, html.digitando .newpill { disp
   .is-ig .media { aspect-ratio: auto; height: min(72svh, calc(100svh - 300px)); min-height: 320px; max-height: none; background: #000; }
   .is-ig .media > .stamp { display: none; } /* no celular o selo cobria o topo do post do Instagram */
   .cal-btn { width: 34px; padding: 0; justify-content: center; }
-  .cal-btn span, .contato-btn span { display: none; }
-  .contato-btn { width: 34px; padding: 0; justify-content: center; }
+  .cal-btn span { display: none; }
   .contatomenu { left: 8px !important; right: 8px; width: auto; top: calc(var(--top-h) + 8px + env(safe-area-inset-top)); }
   .ct-in { font-size: 16px; }
   .tools .sound-btn { display: none; }

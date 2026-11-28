@@ -989,7 +989,6 @@
   function pintarContato() {
     if (!$("contato")) return; // página antiga em cache, sem o botão
     var t = CONTATO_TXT[linguaContato()];
-    $("contato-txt").textContent = t[0];
     $("contato").setAttribute("aria-label", t[0]);
     $("contato").title = t[0];
   }
