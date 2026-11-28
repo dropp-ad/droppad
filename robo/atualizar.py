@@ -250,6 +250,9 @@ EXCLUI = re.compile(r"""\b(award|awards|winners?|shortlist|jury|júri|jurado|pr�
     tendências|tendencias|trends?|estratégias|estrategias|desafi\w+|mercado\s+de|setor|sector|investimento|inversión|guide|guia|guía|
     conversa|charla|habla\s+de|habla\s+sobre|explica|explains|talks|shares\s+how|on\s+how|insights?|
     panel|painel|keynote|palestra|awlatam|masterclass|depoimento|testimonial|
+    campaign\s+(?:analysis|analytics|measurement)|
+    (?:an[aá]lise|mensura[çc][aã]o)\s+de\s+campanhas?|
+    (?:an[aá]lisis|medici[oó]n)\s+de\s+campa[ñn]as?|
     afiliada|fidelidade|equipe\s+comercial|equipo\s+comercial|reforça\s+equipe|screens?|telas?|pantallas?|
     agent|agente|agentes|retail\s+media|media\s+bill|calls\s+for|crece|cresce|grows|growth|reúne\s+membros|studio|
     associação|asociación|association|sindicato|regulação|regulación|regulation|lei|ley|law|loyalty\s+program|app\s+update|tutorial|dicas|tips|curso|course|vagas|jobs)\b""", re.I | re.X)
