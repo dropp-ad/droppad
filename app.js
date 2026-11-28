@@ -784,9 +784,12 @@
             e.stopPropagation();
             photoIndex = (photoIndex + 1) % c.images.length;
             var next = img(c.images[photoIndex]);
-            next.addEventListener("load", function () {
+            function showPhoto() {
               if (next.getAttribute("src") === c.images[photoIndex]) cv.replaceChildren(next);
-            });
+            }
+            next.addEventListener("load", showPhoto, { once: true });
+            next.loading = "eager";
+            if (next.complete && next.naturalWidth) showPhoto();
           });
           media.appendChild(nextPhoto);
         }
