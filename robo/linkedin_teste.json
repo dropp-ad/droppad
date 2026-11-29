@@ -1025,9 +1025,9 @@
    "Liquorice": 1
   },
   "pos": {
-   "apify_empresas": 58,
-   "apify_buscas": 840,
-   "coresignal": 58
+   "apify_empresas": 208,
+   "apify_buscas": 900,
+   "coresignal": 208
   },
   "cs_filtro": {
    "company_post": "company_name",
@@ -5409,56 +5409,6 @@
     "campanhas": 0,
     "atraso_mediano_h": null
    },
-   "lidos": [
-    {
-     "fonte": "coresignal",
-     "tipo": "empresa",
-     "agencia": "Emplifi",
-     "data": "2026-11-26",
-     "url": "https://www.linkedin.com/posts/gtmanz_unqualified-unqualified-is-the-gtmanz-weekly-activity-7530153010488975360-mdDi",
-     "texto": ""
-    },
-    {
-     "fonte": "coresignal",
-     "tipo": "empresa",
-     "agencia": "Emplifi",
-     "data": "2026-11-26",
-     "url": "https://pt.linkedin.com/posts/the-developer-s-conference_o-fim-da-ia-fragmentada-como-escalar-ia-activity-7530717947464593408-BITY",
-     "texto": ""
-    },
-    {
-     "fonte": "coresignal",
-     "tipo": "empresa",
-     "agencia": "Emplifi",
-     "data": "2026-11-26",
-     "url": "https://es.linkedin.com/posts/itauchile_te-invitamos-a-nuestro-webinar-hipotecario-activity-7531080996272730114-NATg",
-     "texto": ""
-    },
-    {
-     "fonte": "coresignal",
-     "tipo": "funcionario",
-     "agencia": "Emplifi",
-     "data": "2026-11-27",
-     "url": "https://es.linkedin.com/posts/angel-guido-espinoza-balvin_%F0%9D%97%97%F0%9D%97%B2-%F0%9D%98%82%F0%9D%97%BB%F0%9D%97%AE-%F0%9D%97%B0%F0%9D%97%B9%F0%9D%97%AE%F0%9D%98%80%F0%9D%97%B2-%F0%9D%97%B1%F0%9D%97%B2-%F0%9D%98%82%F0%9D%97%BB%F0%9D%97%AE-%F0%9D%97%B5%F0%9D%97%BC%F0%9D%97%BF-activity-7531510719595450368-uywh",
-     "texto": ""
-    },
-    {
-     "fonte": "coresignal",
-     "tipo": "funcionario",
-     "agencia": "Emplifi",
-     "data": "2026-11-27",
-     "url": "https://www.linkedin.com/posts/amy-trace-24281480_murgonrealestate-happyseller-sold-activity-7531869490960084992-PXpa",
-     "texto": ""
-    },
-    {
-     "fonte": "coresignal",
-     "tipo": "funcionario",
-     "agencia": "Emplifi",
-     "data": "2026-11-27",
-     "url": "https://www.linkedin.com/posts/innakuts_glencore-has-reportedly-appointed-colin-glasenberg-activity-7531869708086853632-G2-M",
-     "texto": ""
-    }
-   ],
    "so_apify": 0,
    "so_coresignal": 0,
    "nas_duas": 0,
@@ -6043,6 +5993,401 @@
      "fonte": "coresignal",
      "tipo": "funcionario",
      "agencia": "R/GA México",
+     "data": "2026-11-28",
+     "url": "https://www.linkedin.com/posts/sheilaarchitect_sheilamoneyarchitect-blackfridayspecial-activity-7532232423795818496-V8rs",
+     "texto": ""
+    }
+   ],
+   "so_apify": 0,
+   "so_coresignal": 0,
+   "nas_duas": 0,
+   "paginas_linkedin_achadas": 299
+  },
+  {
+   "quando": "2026-11-29T19:10:59Z",
+   "agencias_na_lista": 1021,
+   "apify": {
+    "empresas": {
+     "http": 403,
+     "paginas": 89,
+     "erro": "{'error': {'type': 'platform-feature-disabled', 'message': \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). T"
+    },
+    "citacoes_erro": "{'error': {'type': 'platform-feature-disabled', 'message': \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). T",
+    "citacoes": {
+     "http": 403,
+     "buscas": 60,
+     "posts": 0
+    },
+    "perfis_erro": "{'error': {'type': 'platform-feature-disabled', 'message': \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). T",
+    "perfis": {
+     "http": 403,
+     "posts": 0
+    },
+    "publicacoes_erro": "{'error': {'type': 'platform-feature-disabled', 'message': \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). T",
+    "publicacoes": {
+     "http": 403,
+     "paginas": 9,
+     "com_post": [],
+     "posts": 0
+    },
+    "status": "ok",
+    "custo_usd": 0.0,
+    "campanhas": 0,
+    "atraso_mediano_h": null
+   },
+   "coresignal": {
+    "ids": 6,
+    "agencias": 150,
+    "amostra": [
+     {
+      "id": 7530680148954742784,
+      "url": "https://es.linkedin.com/posts/unitec-business-school_d%C3%ADa3-activity-7530680148954742784-K3rf",
+      "company_id": 98382407,
+      "company_source_id": 105651316,
+      "company_name": "UNITEC Business School",
+      "company_url": "https://www.linkedin.com/company/unitec-business-school",
+      "company_headline": null,
+      "company_logo_url": "https://media.licdn.com/dms/image/v2/D4E0BAQFiRhmgcyB65w/company-logo_100_100/B4EZeDu1WIGwAQ-/0/1750261782413/unitec_business_school_logo?e=2147483647&v=beta&t=A5yaMQELrULBtRVSdyq6zU9D4AQZQjs9S4noRjBPcwg",
+      "company_posts_count": 0,
+      "follower_count": 1612,
+      "date_published": "2026-11-27",
+      "created_at": "2026-11-28 01:29:12",
+      "deleted": 0,
+      "updated_at": "2026-11-28 01:29:12",
+      "processed_at": "2026-11-29 00:45:34",
+      "received_at": "2026-11-28 01:29:12",
+      "article_body": "#Día3 En el marco de la organización de la Séptima Edición de la Semana del Mercado de Valores 2026, les invitamos a un espacio de formación, intercambio de conocimientos y diálogo sobre el mercado bursátil hondureño.\n\nUna iniciativa conjunto de la Bolsa Centroamericana de Valores, la CNBS Honduras y UNITEC Business School.",
+      "image_url": null,
+      "hashtags": [
+       "#Día3"
+      ],
+      "mentions": [
+       {
+        "full_name": "Bolsa Centroamericana de Valores",
+        "url": "https://hn.linkedin.com/company/bcvhn"
+       },
+       {
+        "full_name": "CNBS Honduras",
+        "url": "https://hn.linkedin.com/company/cnbs-honduras"
+       }
+      ],
+      "reaction_count": 17,
+      "comment_count": 27,
+      "comments": [
+       {
+        "full_name": "Dulce Karicia G.",
+        "headline": null,
+        "profile_url": "https://hn.linkedin.com/in/dulce-karicia-g-b22b8b198",
+        "body": "Excelente participación MsC Malberth Cerdas",
+        "reaction_count": 0,
+        "date_published": "2026-11-27",
+        "created_at": "2026-11-28 01:29:12",
+        "updated_at": "2026-11-28 01:29:12",
+        "deleted": 0
+       },
+       {
+        "full_name": "Alcides Aguilar",
+        "headline": null,
+        "profile_url": "https://hn.linkedin.com/in/alcides-aguilar-a29ba3186",
+        "body": "En otras palabras encarecerían los productos para poder cubrir la demanda existente",
+        "reaction_count": 0,
+        "date_published": "2026-11-27",
+        "created_at": "2026-11-28 01:29:12",
+        "updated_at": "2026-11-28 01:29:12",
+        "deleted": 0
+       },
+       {
+        "full_name": "Hector Galileo Gamez Avila",
+        "headline": null,
+        "profile_url": "https://hn.linkedin.com/in/hector-galileo-gamez-avila-023688113",
+        "body": "Hector Galileo Gamez Avila - Maestría en Finanzas",
+        "reaction_count": 0,
+        "date_published": "2026-11-27",
+        "created_at": "2026-11-28 01:29:12",
+        "updated_at": "2026-11-28 01:29:12",
+        "deleted": 0
+       },
+       {
+        "full_name": "Alcides Aguilar",
+        "headline": null,
+        "profile_url": "https://hn.linkedin.com/in/alcides-aguilar-a29ba3186",
+        "body": "t todos tendrían capacidad para comprar pero al no tener producción generaríamos una deficiencia en la oferta",
+        "reaction_count": 0,
+        "date_published": "2026-11-27",
+        "created_at": "2026-11-28 01:29:12",
+        "updated_at": "2026-11-28 01:29:12",
+        "deleted": 0
+       },
+       {
+        "full_name": "Servicios profesionales de capacitación y consultoría",
+        "headline": null,
+        "profile_url": "https://hn.linkedin.com/in/servicios-profesionales-de-capacitaci%C3%B3n-y-consultor%C3%ADa-496946159",
+        "body": "Mercados Financieros!",
+        "reaction_count": 0,
+        "date_published": "2026-11-27",
+        "created_at": "2026-11-28 01:29:12",
+        "updated_at": "2026-11-28 01:29:12",
+        "deleted": 0
+       },
+       {
+        "full_name": "Fernanda Sierra",
+        "headline": null,
+        "profile_url": "https://hn.linkedin.com/in/fernanda-sierra-83a87542a",
+        "body": "Buenas noches, les saluda Maria Fernanda Sierra Cerrato, de la maestria em Finanzas.",
+        "reaction_count": 1,
+        "date_published": "2026-11-27",
+        "created_at": "2026-11-28 01:29:12",
+        "updated_at": "2026-11-28 01:29:12",
+        "deleted": 0
+       },
+       {
+        "full_name": "Oscar Omar Ramos Galo",
+        "headline": null,
+        "profile_url": "https://hn.linkedin.com/in/oscar-omar-ramos-galo-685b50174",
+        "body": "¿Cuál fue el impacto del incremento de la TPM, del 5.75% al 6%, sobre el comportamiento del mercado de valores hondureño?",
+        "reaction_count": 0,
+        "date_published": "2026-11-27",
+        "created_at": "2026-11-28 01:29:12",
+        "updated_at": "2026-11-28 01:29:12",
+        "deleted": 0
+       },
+       {
+        "full_name": "Walter Martinez",
+        "headline": null,
+        "profile_url": "https://hn.linkedin.com/in/walter-martinez-986099369",
+        "body": "Buenas noches a todos",
+        "reaction_count": 0,
+        "date_published": "2026-11-27",
+        "created_at": "2026-11-28 01:29:12",
+        "updated_at": "2026-11-28 01:29:12",
+        "deleted": 0
+       },
+       {
+        "full_name": "Alcides Aguilar",
+        "headline": null,
+        "profile_url": "https://hn.linkedin.com/in/alcides-aguilar-a29ba3186",
+        "body": "Qué implicaría para la economia de  nuestro pais, si el banco central de Honduras aprobara colocar una moneda con un valor mayor por ejemplo de  L 1,000.00 sin el respaldo suficiente de las reservas",
+        "reaction_count": 0,
+        "date_published": "2026-11-27",
+        "created_at": "2026-11-28 01:29:12",
+        "updated_at": "2026-11-28 01:29:12",
+        "deleted": 0
+       },
+       {
+        "full_name": "Sammy Castro-Emme  PhD.",
+        "headline": null,
+        "profile_url": "https://hn.linkedin.com/in/sammy-castro-emme-phd-055b29b8",
+        "body": "Sammy De Jesús Castro Mejía. Profesor Facultad de Postgrado.",
+        "reaction_count": 0,
+        "date_published": "2026-11-27",
+        "created_at": "2026-11-28 01:29:12",
+        "updated_at": "2026-11-28 01:29:12",
+        "deleted": 0
+       }
+      ],
+      "reshared_post": null
+     },
+     {
+      "id": 7530871276660211713,
+      "url": "https://ro.linkedin.com/posts/iaf-romania_vineri-27-noiembrie-de-la-1030-petrea-activity-7530871276660211713-PnS9",
+      "company_id": 98094529,
+      "company_source_id": 83531295,
+      "company_name": "IAF Romania",
+      "company_url": "https://ro.linkedin.com/company/iaf-romania",
+      "company_headline": null,
+      "company_logo_url": "https://media.licdn.com/dms/image/v2/C4D0BAQHqQnS1BAtt0A/company-logo_100_100/company-logo_100_100/0/1662113227239?e=2147483647&v=beta&t=VVfBDfthbRRh_9-jU7PULpkRjsxOslBWViHYQCAiOhk",
+      "company_posts_count": 0,
+      "follower_count": 2228,
+      "date_published": "2026-11-27",
+      "created_at": "2026-11-28 01:29:23",
+      "deleted": 0,
+      "updated_at": "2026-11-28 01:29:23",
+      "processed_at": "2026-11-29 00:45:34",
+      "received_at": "2026-11-28 01:29:23",
+      "article_body": "Vineri, 27 noiembrie, de la 10:30, Petrea C. Andrei 🧱 The LEGO® Guy îi are invitați la IAF Live pe Laura Dascalu, Team Lead la BCR, care a ajuns la facilitare din întâmplare și a rămas din pasiune, și pe Sorin Cenusa, HSE Manager la Somaco (Holcim Group), care a ajuns la facilitare din frustrare, după prea multe instruiri încheiate cu o hârtie semnată.\n\n🙋♂️ Vorbim despre facilitarea în organizații și despre granița, uneori subțire, dintre facilitare și training.\n\nDacă ești facilitator, lider de echipă sau ții instruiri, pune-l în calendar și hai cu noi, live pe LinkedIn!\nConectăm. Inspirăm. Facilităm.",
+      "image_url": null,
+      "hashtags": [],
+      "mentions": [
+       {
+        "full_name": "Petrea C. Andrei 🧱 The LEGO® Guy",
+        "url": "https://ro.linkedin.com/in/petrea-constantin-andrei"
+       },
+       {
+        "full_name": "Laura Dascalu",
+        "url": "https://ro.linkedin.com/in/laura-dascalu"
+       },
+       {
+        "full_name": "Sorin Cenusa",
+        "url": "https://ro.linkedin.com/in/sorincenusa/en"
+       }
+      ],
+      "reaction_count": 21,
+      "comment_count": 22,
+      "comments": [
+       {
+        "full_name": "Ana-Maria Doicaru",
+        "headline": "Team Coach & Business Facilitator | Digital Wellness",
+        "profile_url": "https://ro.linkedin.com/in/ana-maria-doicaru",
+        "body": "Chiar valoroasa discutie. Ma bucur ca v-am urmarit. 🩷",
+        "reaction_count": 4,
+        "date_published": "2026-11-27",
+        "created_at": "2026-11-28 01:29:23",
+        "updated_at": "2026-11-28 01:29:23",
+        "deleted": 0
+       },
+       {
+        "full_name": "Alex Mănescu",
+        "headline": "Helping teams find and implement better ways of working together 🔹 Discovery | Change Management | Data & BI | Process Automation | AI Adoption",
+        "profile_url": "https://ro.linkedin.com/in/alexmanescu",
+        "body": "Si eu uit ce am facut ieri, dar prostiile de acum 15 ani - NICIODATA",
+        "reaction_count": 2,
+        "date_published": "2026-11-27",
+        "created_at": "2026-11-28 01:29:23",
+        "updated_at": "2026-11-28 01:29:23",
+        "deleted": 0
+       },
+       {
+        "full_name": "Cosmin Constantin Bunea",
+        "headline": "Industrial Director - SC SOMACO GRUP PREFABRICATE SRL o companie Holcim",
+        "profile_url": "https://ro.linkedin.com/in/cosmin-constantin-bunea-4b58568b",
+        "body": "Am aflat despre valoarea facilitării prin intermediul lui Sorin, cu care impart multe procupari legat de procese si constientizare. In operatiuni e foarte important sa stii sa deschizi perspective, sa creezi conexiuni si sa ii aduci pe oameni impreuna in dialoguri autentice. Multumesc, Sorin, pentru inspiratie!",
+        "reaction_count": 6,
+        "date_published": "2026-11-27",
+        "created_at": "2026-11-28 01:29:23",
+        "updated_at": "2026-11-28 01:29:23",
+        "deleted": 0
+       },
+       {
+        "full_name": "Roberta Ioachim",
+        "headline": "Learning & Development expert; Active member & Community Volunteer at International Association of Facilitators (IAF), Associate CIPD, Fellow at Offbeat, EMCC Team Coaching Foundation",
+        "profile_url": "https://ro.linkedin.com/in/roberta-ioachim",
+        "body": "Și pentru alți organizatori de conferințe IAF a ridicat nivelul, e cert",
+        "reaction_count": 3,
+        "date_published": "2026-11-27",
+        "created_at": "2026-11-28 01:29:23",
+        "updated_at": "2026-11-28 01:29:23",
+        "deleted": 0
+       },
+       {
+        "full_name": "Ruxandra Oprică",
+        "headline": "Founder @SurfEmotional • Facilitator for Social Emotional Learning • Programs for (pre)schools, families & companies focused on children’s emotional wellbeing",
+        "profile_url": "https://ro.linkedin.com/in/ruxandra-oprica",
+        "body": "Mulțumim. Chiar era o dilemă pentru mine, unde e granița dintre facilitare - training.",
+        "reaction_count": 0,
+        "date_published": "2026-11-27",
+        "created_at": "2026-11-28 01:29:23",
+        "updated_at": "2026-11-28 01:29:23",
+        "deleted": 0
+       },
+       {
+        "full_name": "Alex Mănescu",
+        "headline": "Helping teams find and implement better ways of working together 🔹 Discovery | Change Management | Data & BI | Process Automation | AI Adoption",
+        "profile_url": "https://ro.linkedin.com/in/alexmanescu",
+        "body": "As provoca aici: trebuie sa fim atenti cand cerem \"pareri\" de la un grup. In lipsa unor informatii si intelegerii unui subiect, parerile pot duce grupul in directia gresita 😅\n\nAruncatul cu parerea e sport national 🤓",
+        "reaction_count": 2,
+        "date_published": "2026-11-27",
+        "created_at": "2026-11-28 01:29:23",
+        "updated_at": "2026-11-28 01:29:23",
+        "deleted": 0
+       },
+       {
+        "full_name": "Roberta Ioachim",
+        "headline": "Learning & Development expert; Active member & Community Volunteer at International Association of Facilitators (IAF), Associate CIPD, Fellow at Offbeat, EMCC Team Coaching Foundation",
+        "profile_url": "https://ro.linkedin.com/in/roberta-ioachim",
+        "body": "Am pus comentariul la timpul corect din interviu, Andrei. Constat însă ca fie ajung, fie sunt observate cu delay.",
+        "reaction_count": 1,
+        "date_published": "2026-11-27",
+        "created_at": "2026-11-28 01:29:23",
+        "updated_at": "2026-11-28 01:29:23",
+        "deleted": 0
+       },
+       {
+        "full_name": "Roberta Ioachim",
+        "headline": "Learning & Development expert; Active member & Community Volunteer at International Association of Facilitators (IAF), Associate CIPD, Fellow at Offbeat, EMCC Team Coaching Foundation",
+        "profile_url": "https://ro.linkedin.com/in/roberta-ioachim",
+        "body": "Trainingul poate fi o excursie cu ghid uneori meseriaș sau nu. Știe traseul, explică destinațiile, arată reperele și se asigură ca se ating. Facilitarea este o expediție în care grupul își descoperă singur drumul iar facilitatorul ține harta, pune întrebări, ajută la orientare și creează condițiile pentru ca echipa să găsească cele mai bune răspunsuri.",
+        "reaction_count": 2,
+        "date_published": "2026-11-27",
+        "created_at": "2026-11-28 01:29:23",
+        "updated_at": "2026-11-28 01:29:23",
+        "deleted": 0
+       },
+       {
+        "full_name": "Roberta Ioachim",
+        "headline": "Learning & Development expert; Active member & Community Volunteer at International Association of Facilitators (IAF), Associate CIPD, Fellow at Offbeat, EMCC Team Coaching Foundation",
+        "profile_url": "https://ro.linkedin.com/in/roberta-ioachim",
+        "body": "Unii traineri sunt super mega pricepuți și valoroși și pe moderare, a nu se înțelege ca trainingul e cah.",
+        "reaction_count": 4,
+        "date_published": "2026-11-27",
+        "created_at": "2026-11-28 01:29:23",
+        "updated_at": "2026-11-28 01:29:23",
+        "deleted": 0
+       },
+       {
+        "full_name": "Alina Marin",
+        "headline": "Psychotherapist, certified Process Communication Model trainer, certified Emotional Assertiveness trainer",
+        "profile_url": "https://ro.linkedin.com/in/alina-marin-135015282",
+        "body": "ce frumooos, vitez si eu pentru conexiune umana ❤️",
+        "reaction_count": 4,
+        "date_published": "2026-11-27",
+        "created_at": "2026-11-28 01:29:23",
+        "updated_at": "2026-11-28 01:29:23",
+        "deleted": 0
+       }
+      ],
+      "reshared_post": null
+     }
+    ],
+    "status": "ok",
+    "creditos": 6,
+    "campanhas": 0,
+    "atraso_mediano_h": null
+   },
+   "lidos": [
+    {
+     "fonte": "coresignal",
+     "tipo": "empresa",
+     "agencia": "Giant Spoon",
+     "data": "2026-11-27",
+     "url": "https://es.linkedin.com/posts/unitec-business-school_d%C3%ADa3-activity-7530680148954742784-K3rf",
+     "texto": ""
+    },
+    {
+     "fonte": "coresignal",
+     "tipo": "empresa",
+     "agencia": "Giant Spoon",
+     "data": "2026-11-27",
+     "url": "https://ro.linkedin.com/posts/iaf-romania_vineri-27-noiembrie-de-la-1030-petrea-activity-7530871276660211713-PnS9",
+     "texto": ""
+    },
+    {
+     "fonte": "coresignal",
+     "tipo": "empresa",
+     "agencia": "Giant Spoon",
+     "data": "2026-11-27",
+     "url": "https://www.linkedin.com/posts/spjainschoolofglobalmanagement_in-a-world-of-supply-chain-shocks-geopolitical-activity-7531326160958476289-mANK",
+     "texto": ""
+    },
+    {
+     "fonte": "coresignal",
+     "tipo": "funcionario",
+     "agencia": "Giant Spoon",
+     "data": "2026-11-28",
+     "url": "https://www.linkedin.com/posts/tamara-adams-b3b90441_3-books-150-cases-puzzles-one-big-activity-7532232057486499840-hmDP",
+     "texto": ""
+    },
+    {
+     "fonte": "coresignal",
+     "tipo": "funcionario",
+     "agencia": "Giant Spoon",
+     "data": "2026-11-28",
+     "url": "https://www.linkedin.com/posts/sheyenne-moore-686946254_httpslnkdingb3r-npe-activity-7532232287967494144-CIAi",
+     "texto": ""
+    },
+    {
+     "fonte": "coresignal",
+     "tipo": "funcionario",
+     "agencia": "Giant Spoon",
      "data": "2026-11-28",
      "url": "https://www.linkedin.com/posts/sheilaarchitect_sheilamoneyarchitect-blackfridayspecial-activity-7532232423795818496-V8rs",
      "texto": ""
