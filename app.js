@@ -228,6 +228,7 @@
     "Ler mais": ["Read more", "Leer más", "Lire plus", "Mehr lesen", "Leggi di più", "Lees meer", "続きを読む", "더 읽기", "阅读更多"],
     "Ler a matéria em {s}": ["Read the story on {s}", "Leer la nota en {s}", "Lire l'article sur {s}", "Artikel auf {s} lesen", "Leggi l'articolo su {s}", "Lees het artikel op {s}", "{s}で記事を読む", "{s}에서 기사 보기", "在 {s} 阅读"],
     "Ler em {s} ↗": ["Read on {s} ↗", "Leer en {s} ↗", "Lire sur {s} ↗", "Auf {s} lesen ↗", "Leggi su {s} ↗", "Lees op {s} ↗", "{s}で読む ↗", "{s}에서 보기 ↗", "在 {s} 阅读 ↗"],
+    "Reproduzir vídeo": ["Play video", "Reproducir vídeo", "Lire la vidéo", "Video abspielen", "Riproduci video", "Video afspelen", "動画を再生", "동영상 재생", "播放视频"],
     "Tela cheia": ["Full screen", "Pantalla completa", "Plein écran", "Vollbild", "Schermo intero", "Volledig scherm", "全画面", "전체 화면", "全屏"],
     "Abrir no Instagram ↗": ["Open on Instagram ↗", "Abrir en Instagram ↗", "Ouvrir sur Instagram ↗", "Auf Instagram öffnen ↗", "Apri su Instagram ↗", "Openen op Instagram ↗", "Instagramで開く ↗", "인스타그램에서 열기 ↗", "在 Instagram 打开 ↗"],
     "Ver matéria ↗": ["Read story ↗", "Ver nota ↗", "Voir l'article ↗", "Zum Artikel ↗", "Vedi articolo ↗", "Bekijk artikel ↗", "記事を見る ↗", "기사 보기 ↗", "查看报道 ↗"],
@@ -394,6 +395,7 @@
     attr("#cal-in", "aria-label", "Ver campanhas a partir de uma data");
     attr("#cal-x", "aria-label", "Voltar para hoje");
     attr("#sound", "aria-label", "Som dos filmes");
+    document.querySelectorAll(".video-play").forEach(function (btn) { btn.setAttribute("aria-label", tr("Reproduzir vídeo")); });
     attr("#busca", "aria-label", "Buscar campanhas");
     attr("#busca", "title", "Buscar campanhas");
     attr("#busca-form", "aria-label", "Buscar campanhas");
@@ -763,6 +765,7 @@
         if (!active || active.art !== art) activate(art, true);
       });
       media.appendChild(nativeVideo);
+      playCentral(nativeVideo);
       art.classList.add("is-direct-video");
     } else if (c.fl.length) {
       art.classList.add("is-film");
@@ -1495,6 +1498,22 @@
     clearTimeout(pickTimer);
     pickTimer = setTimeout(pick, 550);
   }
+  function playCentral(video) {
+    var btn = el("button", "bigplay video-play");
+    btn.type = "button";
+    btn.setAttribute("aria-label", tr("Reproduzir vídeo"));
+    btn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      video.play().catch(function () { btn.hidden = false; });
+    });
+    video.addEventListener("playing", function () { btn.hidden = true; });
+    video.addEventListener("pause", function () { btn.hidden = false; });
+    video.addEventListener("ended", function () { btn.hidden = false; });
+    video.after(btn);
+  }
+  function playCentralDetalhe() {
+    $("detalhe-conteudo").querySelectorAll(".video-direto").forEach(playCentral);
+  }
   function abrirPagina(caminho, empurrar) {
     if (!caminho) return;
     var cont = (caixa(), $("detalhe-conteudo"));
@@ -1511,6 +1530,7 @@
       if (!m) throw new Error("sem conteúdo");
       if (!detAberto || location.pathname !== new URL(caminho, location.href).pathname) return;
       cont.innerHTML = m.innerHTML; // página do próprio site
+      playCentralDetalhe();
       localizarDetalhe(cont);
       if (doc.title) document.title = doc.title;
       det.querySelector(".detalhe-box").scrollTop = 0;
@@ -1542,6 +1562,7 @@
     var d = $("detalhe");
     if (!d || !d.classList.contains("aberto")) return "";
     caixa();
+    playCentralDetalhe();
     det.querySelector(".detalhe-fechar").textContent = tr("← Voltar ao feed");
     detAberto = true;
     document.documentElement.classList.add("com-detalhe");

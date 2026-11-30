@@ -139,6 +139,8 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; }
 .ptime:empty { display: none; }
 .bigplay { position: absolute; left: 50%; top: 50%; z-index: 3; width: 64px; height: 64px; margin: -32px 0 0 -32px; background: rgba(0, 0, 0, .55);
   transition: opacity .3s, transform .3s; pointer-events: none; }
+.bigplay.video-play { pointer-events: auto; border-radius: 50% !important; }
+.bigplay.video-play:hover { background: rgba(0, 0, 0, .78); }
 .bigplay::after { content: ""; position: absolute; left: 25px; top: 20px; border-style: solid; border-width: 12px 0 12px 18px; border-color: transparent transparent transparent #fff; }
 .playing .bigplay { opacity: 0; transform: scale(.85); }
 .playing.paused .bigplay { opacity: 1; transform: none; }
