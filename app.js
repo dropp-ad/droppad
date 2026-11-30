@@ -303,6 +303,63 @@
     if (v) for (var k in v) out = out.split("{" + k + "}").join(v[k]);
     return out;
   }
+  /* Conteúdo editorial no idioma do visitante, inclusive antes de o robô gravar a tradução. */
+  var traducoesVistas = new Map(), filaTraducao = [], traducaoEmCurso = 0;
+  function rodarTraducao() {
+    if (traducaoEmCurso >= 5 || !filaTraducao.length) return;
+    traducaoEmCurso++;
+    filaTraducao.shift()().finally(function () {
+      traducaoEmCurso--;
+      rodarTraducao();
+    });
+  }
+  function localizarTexto(texto, lingua) {
+    if (!texto || !/\p{L}/u.test(texto)) return Promise.resolve(texto);
+    var key = lingua + "\n" + texto;
+    if (traducoesVistas.has(key)) return traducoesVistas.get(key);
+    var tarefa = new Promise(function (resolve) {
+      filaTraducao.push(function () {
+        var args = new URLSearchParams({ client: "gtx", sl: "auto", tl: lingua, dt: "t", q: texto });
+        var ctrl = new AbortController();
+        var timeout = setTimeout(function () { ctrl.abort(); }, 6000);
+        return fetch("https://translate.googleapis.com/translate_a/single?" + args, { signal: ctrl.signal, credentials: "omit" })
+          .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+          .then(function (data) {
+            if (String(data[2] || "").split("-")[0] === lingua) { resolve(texto); return; }
+            var traducao = data[0].map(function (part) { return part[0] || ""; }).join("").trim();
+            if (!traducao) throw new Error("empty translation");
+            resolve(traducao);
+          })
+          .catch(function () { traducoesVistas.delete(key); resolve(texto); })
+          .finally(function () { clearTimeout(timeout); });
+      });
+    });
+    if (traducoesVistas.size >= 600) traducoesVistas.delete(traducoesVistas.keys().next().value);
+    traducoesVistas.set(key, tarefa);
+    rodarTraducao();
+    return tarefa;
+  }
+  function localizarNo(no, lingua) {
+    var texto = no.data || no.textContent;
+    if (!texto || !texto.trim()) return;
+    if (no._linguaTexto === lingua) return;
+    no._linguaTexto = lingua;
+    localizarTexto(texto.trim(), lingua).then(function (traduzido) {
+      if (no._linguaTexto !== lingua || LANG !== lingua || (no.data || no.textContent) !== texto) return;
+      no.textContent = texto.replace(texto.trim(), traduzido);
+    });
+  }
+  function localizarDetalhe(cont) {
+    if (!cont) return;
+    var lingua = LANG;
+    cont.querySelectorAll(":scope > h1, :scope > h2, :scope > p, dt, li > a, li > small").forEach(function (e) {
+      Array.prototype.forEach.call(e.childNodes, function (n) {
+        if (n.nodeType === 3) localizarNo(n, lingua);
+        else if (n.tagName === "A" && !n.children.length) localizarNo(n, lingua);
+      });
+    });
+  }
+
   function mesesDe(lang) {
     if (lang === "pt") return ["JAN", "FEV", "MAR", "ABR", "MAI", "JUN", "JUL", "AGO", "SET", "OUT", "NOV", "DEZ"];
     try {
@@ -539,7 +596,9 @@
   function newsBlock(c) {
     var box = el("div", "news rv");
     box.style.setProperty("--i", 3);
-    box.appendChild(el("h3", null, c.title));
+    var tituloNoticia = el("h3", null, c.title);
+    box.appendChild(tituloNoticia);
+    localizarNo(tituloNoticia, LANG);
     var body = el("div", "news-body");
     box.appendChild(body);
     // começa mostrando pouco (umas 3 linhas); "Ver mais" abre o resto
@@ -564,7 +623,9 @@
       (story || []).some(function (t) {
         t = str(t);
         if (!t || t.slice(0, 60) === shown || LIXO.test(t)) return false;
-        body.appendChild(el("p", null, t));
+        var paragrafo = el("p", null, t);
+        body.appendChild(paragrafo);
+        localizarNo(paragrafo, LANG);
         total += t.length;
         return body.children.length >= 6 || total > 1600;
       });
@@ -597,9 +658,11 @@
   function textoDoPost(c) {
     var p = el("p", "txt"), t = fraseDe(c);
     p.title = c.title;
-    if (!CORTE.test(t)) { p.textContent = t; return p; }
+    if (!CORTE.test(t)) { p.textContent = t; localizarNo(p, LANG); return p; }
     var inicio = t.replace(CORTE, "");
-    p.appendChild(document.createTextNode(inicio));
+    var trecho = document.createTextNode(inicio);
+    p.appendChild(trecho);
+    localizarNo(trecho, LANG);
     var more = el("button", "txt-more", "…");
     more.type = "button";
     more.setAttribute("aria-label", tr("Ler o resto do texto"));
@@ -621,7 +684,12 @@
         if (!c.fl.length) mostrar = mostrar.slice(0, 1);
         p.textContent = "";
         p.classList.add("open");
-        mostrar.forEach(function (s, k) { if (k) p.appendChild(el("br")), p.appendChild(el("br")); p.appendChild(document.createTextNode(s)); });
+        mostrar.forEach(function (s, k) {
+          if (k) { p.appendChild(el("br")); p.appendChild(el("br")); }
+          var paragrafo = document.createTextNode(s);
+          p.appendChild(paragrafo);
+          localizarNo(paragrafo, LANG);
+        });
         if (c.url) { p.appendChild(document.createTextNode(" ")); p.appendChild(link("news-more", tr("Ler a matéria completa ↗"), c.url)); }
       });
     });
@@ -997,6 +1065,7 @@
   };
   var LINGUA_DO_PAIS = {
     pt: "BR PT AO MZ CV GW ST TL", es: "ES MX AR CO CL PE VE EC GT CU BO DO HN PY SV NI CR PA UY PR GQ",
+    en: "US GB AU NZ IE CA ZA SG NG GH KE UG TZ ZM ZW JM TT BS BB",
     fr: "FR BE LU MC SN CI CM ML BF NE TG BJ GA CG CD MG HT", de: "DE AT CH LI", it: "IT SM VA", nl: "NL SR",
     ja: "JP", ko: "KR", zh: "CN TW HK MO"
   };
@@ -1434,7 +1503,9 @@
       var doc = new DOMParser().parseFromString(h, "text/html");
       var m = doc.getElementById("detalhe-conteudo");
       if (!m) throw new Error("sem conteúdo");
+      if (!detAberto || location.pathname !== new URL(caminho, location.href).pathname) return;
       cont.innerHTML = m.innerHTML; // página do próprio site
+      localizarDetalhe(cont);
       if (doc.title) document.title = doc.title;
       det.querySelector(".detalhe-box").scrollTop = 0;
     }).catch(function () {
@@ -2208,7 +2279,7 @@
   })();
   // feed.json é a versão enxuta (gerada na publicação); campaigns.json fica de reserva.
   // "no-cache" revalida com o servidor: se nada mudou, o navegador usa a cópia que já tem.
-  // título e resumo vêm na língua de quem lê: feed-en.json (inglês, também para as outras línguas) e
+  // título e resumo pré-traduzidos vêm de feed-en.json (base para outras línguas) e
   // feed-es.json; em português, feed.json. Os anos antigos seguem o mesmo padrão (antigo/2024-en.json).
   // texto longo da campanha (o que abre em "Ver mais"), na língua de quem lê quando já foi traduzido
   function buscarHistoria(c) {
@@ -2243,6 +2314,7 @@
       state.items = normalize(res[0]);
       setHome(res[1]);
       pintarContato();
+      if (idChegada) localizarDetalhe($("detalhe-conteudo"));
       $("status").hidden = true;
       renderAll();
       goTo(sharedId() || idChegada);
