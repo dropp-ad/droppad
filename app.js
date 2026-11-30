@@ -162,9 +162,12 @@
     return "BR";
   }
   function detectCountry() {
-    var saved = "";
-    try { saved = localStorage.getItem("ddrop-cc") || ""; } catch (e) { /* sem storage */ }
-    if (/^[A-Z]{2}$/.test(saved)) return Promise.resolve(saved);
+    var saved = "", atual = "";
+    try {
+      saved = localStorage.getItem("ddrop-cc") || "";
+      atual = sessionStorage.getItem("ddrop-cc") || "";
+    } catch (e) { /* sem storage */ }
+    if (/^[A-Z]{2}$/.test(atual)) return Promise.resolve(atual);
     var ctl = window.AbortController ? new AbortController() : null;
     var to = setTimeout(function () { if (ctl) ctl.abort(); }, 2500);
     return fetch("https://api.country.is/", ctl ? { signal: ctl.signal } : {})
@@ -173,10 +176,13 @@
         clearTimeout(to);
         var cc = String(j && j.country || "").toUpperCase();
         if (!/^[A-Z]{2}$/.test(cc)) throw new Error("cc");
-        try { localStorage.setItem("ddrop-cc", cc); } catch (e) { /* sem storage */ }
+        try {
+          localStorage.setItem("ddrop-cc", cc);
+          sessionStorage.setItem("ddrop-cc", cc);
+        } catch (e) { /* sem storage */ }
         return cc;
       })
-      .catch(function () { clearTimeout(to); return guessCountry(); });
+      .catch(function () { clearTimeout(to); return /^[A-Z]{2}$/.test(saved) ? saved : guessCountry(); });
   }
   function regiaoDoPais(cc) {
     for (var i = 0; i < REGIOES.length - 1; i++) if (REGIOES[i].cc.indexOf(cc) >= 0) return REGIOES[i].nome;

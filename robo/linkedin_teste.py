@@ -652,8 +652,16 @@ def publicar(caminho):
         novas = json.load(open(caminho, encoding="utf-8"))
     except (OSError, ValueError):
         novas = []
+    def chave_url(url):
+        u = url.split("?")[0].rstrip("/")
+        if urllib.parse.urlparse(u).hostname in ("linkedin.com", "www.linkedin.com", "uk.linkedin.com", "fr.linkedin.com", "es.linkedin.com"):
+            atividade = re.search(r"(?:activity:|activity-)(\d+)", u)
+            if atividade:
+                return "linkedin:" + atividade[1]
+        return u
+
     camp = A.ler_json(A.CAMP, [])
-    urls = {c.get("url", "").split("?")[0].rstrip("/") for c in camp}
+    urls = {chave_url(c.get("url", "")) for c in camp}
     ids = {c.get("id") for c in camp}
     chaves = {(A.chave(c.get("brand", "")), A.chave(c.get("title", ""))) for c in camp}
     marca_dia = {(A.chave(c.get("brand", "")), c.get("date")) for c in camp}
@@ -667,7 +675,7 @@ def publicar(caminho):
     mexeu = False
     entraram = []
     for c in novas:
-        u = c["url"].split("?")[0].rstrip("/")
+        u = chave_url(c["url"])
         k = (A.chave(c["brand"]), A.chave(c["title"]))
         if u in urls or k in chaves or (k[0], c["date"]) in marca_dia:
             continue
