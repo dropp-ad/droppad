@@ -776,7 +776,11 @@
       art.classList.add("is-film");
       var cover = el("div", "cover");
       var f0 = c.fl[0];
-      var csrc = f0.kind === "yt" ? ytThumb(f0.id) : f0.kind === "vimeo" ? c.image || "https://vumbnail.com/" + f0.id + "_large.jpg" : c.image;
+      var csrc = c.image;
+      if (f0.kind === "yt") csrc = ytThumb(f0.id);
+      if (f0.kind === "vimeo" && !c.image.startsWith(location.origin + "/campaign-media/")) {
+        csrc = "https://vumbnail.com/" + f0.id + "_large.jpg";
+      }
       if (csrc) cover.appendChild(img(csrc, function () { cover.appendChild(poster(c)); }));
       else cover.appendChild(poster(c));
       if (f0.kind === "ig" || f0.kind === "tt") art.classList.add("is-vert", f0.kind === "ig" ? "is-ig" : "is-tt");

@@ -120,7 +120,7 @@ Para desligar qualquer um: Actions → nome do workflow → ⋯ → Disable work
 
 **Como tratar post errado:** barrar o **tipo** de post no robô, **nunca bloquear a conta da agência**. A exceção é quando o @ não é da agência (vai para `ig_bloqueadas`).
 
-**Mídia:** sempre preferir o **filme**. Procurar o filme antes de publicar só com imagem, mesmo que esteja em outra matéria ou no YouTube da marca/agência. O vídeo tem que ser a peça, não entrevista sobre ela.
+**Mídia:** sempre preferir o **filme**. Procurar o filme antes de publicar só com imagem, mesmo que esteja em outra matéria ou no YouTube da marca/agência. O vídeo tem que ser a peça, não entrevista sobre ela. Em todo post com vídeo, usar como capa um frame da própria peça, com o play central ativo. Nos posts manuais, extrair um frame representativo, salvar em `campaign-media/` e conferir a capa e o play no feed.
 
 **Sem repetição:** a mesma campanha não aparece duas vezes (ex.: Elo/Sandy & Junior pelo Instagram da Almap e pelo Clube; Suzuki Jimny por dois veículos).
 
