@@ -73,14 +73,14 @@
         agency: str(x.agency), source: str(x.source), url: safeUrl(str(x.url)),
         region: str(x.region), cc: str(x.cc).toUpperCase(), summary: str(x.summary),
         yt: arr(x.yt, function (s) { return /^[\w-]{11}$/.test(s); }),
-        video: safeUrl(str(x.video)), image: safeUrl(str(x.image) || (Array.isArray(x.images) ? str(x.images[0]) : "")),
+        mediaVideo: safeUrl(str(x.mediaVideo)), video: safeUrl(str(x.video)), image: safeUrl(str(x.image) || (Array.isArray(x.images) ? str(x.images[0]) : "")),
         addedAt: str(x.addedAt), story: arr(x.story, Boolean), st: !!x.st, hidden: !!x.hidden,
         idea: str(x.idea), frase: str(x.frase), credits: creditsOf(x), tl: !!x.tl,
         igm: Array.isArray(x.igm) && x.igm.length === 2 && +x.igm[1] > 100 ? [+x.igm[0], +x.igm[1]] : null
       };
       c.igPreview = x.igPreview && (socialOf(c.video) || {}).kind === "ig" ? c.video : "";
       c.images = arr(x.images, function (url) { return !!safeUrl(url); });
-      c.fl = x.somente_imagens ? [] : films(c);
+      c.fl = x.somente_imagens || c.mediaVideo ? [] : films(c);
       return c;
     }).filter(function (c) { return isDay(c.date) && c.title && !c.hidden && !foraDaRede(c) && !institucional(c); })
       .sort(function (a, b) {
@@ -677,7 +677,20 @@
 
     // o filme
     var media = el("div", "media"), news = null;
-    if (c.fl.length) {
+    if (c.mediaVideo) {
+      var nativeVideo = el("video", "video-direto");
+      nativeVideo.src = c.mediaVideo;
+      nativeVideo.poster = c.image;
+      nativeVideo.preload = "none";
+      nativeVideo.controls = true;
+      nativeVideo.playsInline = true;
+      nativeVideo.setAttribute("aria-label", c.title);
+      nativeVideo.addEventListener("play", function () {
+        if (!active || active.art !== art) activate(art, true);
+      });
+      media.appendChild(nativeVideo);
+      art.classList.add("is-direct-video");
+    } else if (c.fl.length) {
       art.classList.add("is-film");
       var cover = el("div", "cover");
       var f0 = c.fl[0];
@@ -1672,6 +1685,8 @@
     var a = active;
     active = null;
     clearInterval(a.timer);
+    var nativeVideo = a.art.querySelector(".video-direto");
+    if (nativeVideo) nativeVideo.pause();
     try { if (a.player) a.player.destroy(); } catch (e) { /* já destruído */ }
     a.art.classList.remove("playing", "paused", "loading", "live", "ended");
     var host = a.art.querySelector(".host");

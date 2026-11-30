@@ -137,9 +137,12 @@ def agencias(estado):
         a = por.setdefault(A.chave(nome), {"nome": nome, "site": "", "usuario": "",
                                            "regiao": c.get("regiao", "Global"), "cc": c.get("cc", "")})
         a["usuario"] = a["usuario"] or c["usuario"]
+        if c.get("linkedin"):
+            a["linkedin"] = c["linkedin"]
     out = []
     for a in por.values():
-        a["slugs"] = [corr[a["nome"]]] if corr.get(a["nome"]) else slugs_de(a["nome"], a["site"], a["usuario"])
+        slug = a.get("linkedin") or corr.get(a["nome"])
+        a["slugs"] = [slug] if slug else slugs_de(a["nome"], a["site"], a["usuario"])
         if a["slugs"] and len(A.chave(a["nome"])) >= 2:
             out.append(a)
     return out
@@ -159,7 +162,7 @@ def casar(item, ags, nome_autor=""):
     """Qual agência da fatia é esta (pelo nome no texto, no autor ou na página)."""
     alvo = A.chave(nome_autor)
     for a in ags:
-        if alvo and (alvo == A.chave(a["nome"]) or alvo in [s.replace("-", "") for s in a["slugs"]]):
+        if alvo and (alvo == A.chave(a["nome"]) or alvo == A.chave(a.get("usuario") or "") or alvo in [s.replace("-", "") for s in a["slugs"]]):
             return a
     return None
 
@@ -265,7 +268,7 @@ def ler_apify(todas, estado, placar):
     urls = []
     for a in ags:
         i = st_li.get(a["nome"], 0)
-        if i == "ok":
+        if i == "ok" or a.get("linkedin"):
             i = 0
         if isinstance(i, int) and i < len(a["slugs"]):
             urls.append(("https://www.linkedin.com/company/%s/" % a["slugs"][i], a))
