@@ -1025,9 +1025,9 @@
    "Liquorice": 1
   },
   "pos": {
-   "apify_empresas": 208,
-   "apify_buscas": 900,
-   "coresignal": 208
+   "apify_empresas": 358,
+   "apify_buscas": 960,
+   "coresignal": 358
   },
   "cs_filtro": {
    "company_post": "company_name",
@@ -5553,56 +5553,6 @@
     "campanhas": 0,
     "atraso_mediano_h": null
    },
-   "lidos": [
-    {
-     "fonte": "coresignal",
-     "tipo": "empresa",
-     "agencia": "Digitella Marketing",
-     "data": "2026-11-26",
-     "url": "https://www.linkedin.com/posts/gtmanz_unqualified-unqualified-is-the-gtmanz-weekly-activity-7530153010488975360-mdDi",
-     "texto": ""
-    },
-    {
-     "fonte": "coresignal",
-     "tipo": "empresa",
-     "agencia": "Digitella Marketing",
-     "data": "2026-11-26",
-     "url": "https://pt.linkedin.com/posts/the-developer-s-conference_o-fim-da-ia-fragmentada-como-escalar-ia-activity-7530717947464593408-BITY",
-     "texto": ""
-    },
-    {
-     "fonte": "coresignal",
-     "tipo": "empresa",
-     "agencia": "Digitella Marketing",
-     "data": "2026-11-26",
-     "url": "https://es.linkedin.com/posts/itauchile_te-invitamos-a-nuestro-webinar-hipotecario-activity-7531080996272730114-NATg",
-     "texto": ""
-    },
-    {
-     "fonte": "coresignal",
-     "tipo": "funcionario",
-     "agencia": "Digitella Marketing",
-     "data": "2026-11-27",
-     "url": "https://es.linkedin.com/posts/angel-guido-espinoza-balvin_%F0%9D%97%97%F0%9D%97%B2-%F0%9D%98%82%F0%9D%97%BB%F0%9D%97%AE-%F0%9D%97%B0%F0%9D%97%B9%F0%9D%97%AE%F0%9D%98%80%F0%9D%97%B2-%F0%9D%97%B1%F0%9D%97%B2-%F0%9D%98%82%F0%9D%97%BB%F0%9D%97%AE-%F0%9D%97%B5%F0%9D%97%BC%F0%9D%97%BF-activity-7531510719595450368-uywh",
-     "texto": ""
-    },
-    {
-     "fonte": "coresignal",
-     "tipo": "funcionario",
-     "agencia": "Digitella Marketing",
-     "data": "2026-11-27",
-     "url": "https://www.linkedin.com/posts/amy-trace-24281480_murgonrealestate-happyseller-sold-activity-7531869490960084992-PXpa",
-     "texto": ""
-    },
-    {
-     "fonte": "coresignal",
-     "tipo": "funcionario",
-     "agencia": "Digitella Marketing",
-     "data": "2026-11-27",
-     "url": "https://www.linkedin.com/posts/innakuts_glencore-has-reportedly-appointed-colin-glasenberg-activity-7531869708086853632-G2-M",
-     "texto": ""
-    }
-   ],
    "so_apify": 0,
    "so_coresignal": 0,
    "nas_duas": 0,
@@ -6390,6 +6340,305 @@
      "agencia": "Giant Spoon",
      "data": "2026-11-28",
      "url": "https://www.linkedin.com/posts/sheilaarchitect_sheilamoneyarchitect-blackfridayspecial-activity-7532232423795818496-V8rs",
+     "texto": ""
+    }
+   ],
+   "so_apify": 0,
+   "so_coresignal": 0,
+   "nas_duas": 0,
+   "paginas_linkedin_achadas": 299
+  },
+  {
+   "quando": "2026-11-30T04:08:45Z",
+   "agencias_na_lista": 1021,
+   "apify": {
+    "empresas": {
+     "http": 403,
+     "paginas": 90,
+     "erro": "{'error': {'type': 'platform-feature-disabled', 'message': \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). T"
+    },
+    "citacoes_erro": "{'error': {'type': 'platform-feature-disabled', 'message': \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). T",
+    "citacoes": {
+     "http": 403,
+     "buscas": 60,
+     "posts": 0
+    },
+    "perfis_erro": "{'error': {'type': 'platform-feature-disabled', 'message': \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). T",
+    "perfis": {
+     "http": 403,
+     "posts": 0
+    },
+    "publicacoes_erro": "{'error': {'type': 'platform-feature-disabled', 'message': \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). T",
+    "publicacoes": {
+     "http": 403,
+     "paginas": 9,
+     "com_post": [],
+     "posts": 0
+    },
+    "status": "ok",
+    "custo_usd": 0.0,
+    "campanhas": 0,
+    "atraso_mediano_h": null
+   },
+   "coresignal": {
+    "ids": 6,
+    "agencias": 150,
+    "amostra": [
+     {
+      "id": 7532231800392445952,
+      "url": "https://es.linkedin.com/posts/valora-analitik_el-vicepresidente-jos%C3%A9-manuel-restrepo-activity-7532231800392445952-7fyl",
+      "company_id": 25343062,
+      "company_source_id": 64274319,
+      "company_name": "Valora Analitik",
+      "company_url": "https://co.linkedin.com/company/valora-analitik",
+      "company_headline": null,
+      "company_logo_url": "https://media.licdn.com/dms/image/v2/D4E0BAQGnRJsMlC0-_w/company-logo_100_100/B4EZUZZ64xH0AU-/0/1739887980512/valora_analitik_logo?e=2147483647&v=beta&t=CgvAdl2vgFOJOib3RuMxDcQ0WAqOTLKgtudzKhwwlL4",
+      "company_posts_count": 0,
+      "follower_count": 142307,
+      "date_published": "2026-11-28",
+      "created_at": "2026-11-29 01:25:29",
+      "deleted": 0,
+      "updated_at": "2026-11-29 01:25:29",
+      "processed_at": "2026-11-30 00:54:23",
+      "received_at": "2026-11-29 01:25:29",
+      "article_body": "📄 El vicepresidente José Manuel Restrepo se refirió a la expedición del decreto que busca agilizar los trámites de consulta previa y licencia ambiental en Colombia.\n\n➡️Lo que dijo: https://valtk.co/d89d1",
+      "image_url": "https://media.licdn.com/dms/image/v2/D4E22AQGLcVm4KC1a3Q/feedshare-shrink_1280/B4EaIe3A_DK0AI-/0/1795814068479?e=2147483647&v=beta&t=HlOYbOXI3LwLpBqcJhrlwKm5Zk1586DibEHtznbOOQI",
+      "hashtags": [],
+      "mentions": [
+       {
+        "full_name": "José Manuel Restrepo",
+        "url": "https://co.linkedin.com/in/jos%C3%A9-manuel-restrepo-6659511"
+       }
+      ],
+      "reaction_count": 110,
+      "comment_count": 4,
+      "comments": [
+       {
+        "full_name": "Joselin Castañeda T",
+        "headline": null,
+        "profile_url": "https://co.linkedin.com/in/joselin-casta%C3%B1eda/en",
+        "body": "HAY QUE DEJAR EXPEDITO EL CAMINO, PARA METERLE MANO A LAS COMUNIDADES.",
+        "reaction_count": 1,
+        "date_published": "2026-11-28",
+        "created_at": "2026-11-29 01:25:29",
+        "updated_at": "2026-11-29 01:25:29",
+        "deleted": 0
+       },
+       {
+        "full_name": "Patricia Tovar",
+        "headline": null,
+        "profile_url": "https://pa.linkedin.com/in/patricia-tovar-82718134",
+        "body": "Esto es una pelicula para retrasados mentales. Que horror. Las mentiras, las inconsistencias y contradicciones y la cantidad de gente que lo cree y lo promueve. O tal vez no lo creen, pero lo promueven porque les parece que les beneficia. Lamentable ver el derrumbe de la coherencia y la dignidad.",
+        "reaction_count": 0,
+        "date_published": "2026-11-29",
+        "created_at": "2026-11-29 01:25:29",
+        "updated_at": "2026-11-29 01:25:29",
+        "deleted": 0
+       },
+       {
+        "full_name": "MALACHIE RICARDO SÁENZ MORALES",
+        "headline": null,
+        "profile_url": "https://co.linkedin.com/in/malachiesaenz",
+        "body": "INCONSTITUCIONAL.\nMás allá de aplaudir, me surgen varias dudas. Una organización con impacto global estará dispuesta a ver como su reputación se pone en entre dicho afrontando procesos legales en cortes de los EE. UU.? Ahí les dejo el dato.",
+        "reaction_count": 0,
+        "date_published": "2026-11-28",
+        "created_at": "2026-11-29 01:25:29",
+        "updated_at": "2026-11-29 01:25:29",
+        "deleted": 0
+       }
+      ],
+      "reshared_post": null
+     },
+     {
+      "id": 7532231821498159104,
+      "url": "https://www.linkedin.com/posts/cristointerior_activity-7532231821498159104-DqPh",
+      "company_id": 88349911,
+      "company_source_id": 2945498,
+      "company_name": "Cristo Interior",
+      "company_url": "https://br.linkedin.com/company/cristointerior",
+      "company_headline": null,
+      "company_logo_url": "https://media.licdn.com/dms/image/v2/C4D0BAQHx_Y0jiKSdZQ/company-logo_100_100/company-logo_100_100/0/1651062375114/rede_desempregados_logo?e=2147483647&v=beta&t=D7T7jt8eWsf_-ncgX5XZ3dtqGq9NOFAuQcBVqIH0bvc",
+      "company_posts_count": 0,
+      "follower_count": 175224,
+      "date_published": "2026-11-28",
+      "created_at": "2026-11-29 01:25:24",
+      "deleted": 0,
+      "updated_at": "2026-11-29 01:25:24",
+      "processed_at": "2026-11-30 00:54:23",
+      "received_at": "2026-11-29 01:25:24",
+      "article_body": "🙏🏻🙏🏻🙏🏻",
+      "image_url": "https://media.licdn.com/dms/image/v2/D4D22AQFdP_Gzpmg9tQ/feedshare-image-high-res/B4DaIfc7goJ8AQ-/0/1795824007608?e=2147483647&v=beta&t=EqeVuHzv_q3L22cxgw11ffzS_fPNt6a_RFFvYC2uMcY",
+      "hashtags": null,
+      "mentions": [],
+      "reaction_count": 5185,
+      "comment_count": 166,
+      "comments": [
+       {
+        "full_name": "Hanz W. Damazio",
+        "headline": null,
+        "profile_url": "https://br.linkedin.com/in/hanz-w-damazio-baa5b1440",
+        "body": "Amém",
+        "reaction_count": 0,
+        "date_published": "2026-11-28",
+        "created_at": "2026-11-29 01:25:24",
+        "updated_at": "2026-11-29 01:25:24",
+        "deleted": 0
+       },
+       {
+        "full_name": "Anderson Vasconcelos, MBA, ITIL",
+        "headline": null,
+        "profile_url": "https://br.linkedin.com/in/anderson-vasconcelos-mba-itil-49507b16",
+        "body": "Amém, em nome de Jesus!",
+        "reaction_count": 0,
+        "date_published": "2026-11-28",
+        "created_at": "2026-11-29 01:25:24",
+        "updated_at": "2026-11-29 01:25:24",
+        "deleted": 0
+       },
+       {
+        "full_name": "Anderson Cunha",
+        "headline": null,
+        "profile_url": "https://br.linkedin.com/in/anderson-cunha-953b984a",
+        "body": "Amém!🙏🏻",
+        "reaction_count": 0,
+        "date_published": "2026-11-28",
+        "created_at": "2026-11-29 01:25:24",
+        "updated_at": "2026-11-29 01:25:24",
+        "deleted": 0
+       },
+       {
+        "full_name": "Eunice Antunes",
+        "headline": null,
+        "profile_url": "https://br.linkedin.com/in/eunice-antunes-907aa2313",
+        "body": "Amém 🙏🙏",
+        "reaction_count": 0,
+        "date_published": "2026-11-28",
+        "created_at": "2026-11-29 01:25:24",
+        "updated_at": "2026-11-29 01:25:24",
+        "deleted": 0
+       },
+       {
+        "full_name": "Heraldo Ribeiro Silva",
+        "headline": null,
+        "profile_url": "https://br.linkedin.com/in/hera1964",
+        "body": "Que assim seja, hoje e sempre, Amém🙏",
+        "reaction_count": 0,
+        "date_published": "2026-11-28",
+        "created_at": "2026-11-29 01:25:24",
+        "updated_at": "2026-11-29 01:25:24",
+        "deleted": 0
+       },
+       {
+        "full_name": "Carlos Evandro Pinho de Holanda",
+        "headline": null,
+        "profile_url": "https://br.linkedin.com/in/carlos-evandro-pinho-de-holanda-a5576857",
+        "body": "Amém!",
+        "reaction_count": 0,
+        "date_published": "2026-11-28",
+        "created_at": "2026-11-29 01:25:24",
+        "updated_at": "2026-11-29 01:25:24",
+        "deleted": 0
+       },
+       {
+        "full_name": "Eduardo Jorge",
+        "headline": null,
+        "profile_url": "https://br.linkedin.com/in/eduardo-jorge-b75b281a",
+        "body": "Amém 🙏 Para a honra e para a glória do Senhor Jesus Cristo de Nazaré 🙏🏼",
+        "reaction_count": 0,
+        "date_published": "2026-11-28",
+        "created_at": "2026-11-29 01:25:24",
+        "updated_at": "2026-11-29 01:25:24",
+        "deleted": 0
+       },
+       {
+        "full_name": "Ana Lucia Assis",
+        "headline": null,
+        "profile_url": "https://br.linkedin.com/in/ana-lucia-assis-51066b361",
+        "body": "Amém",
+        "reaction_count": 0,
+        "date_published": "2026-11-28",
+        "created_at": "2026-11-29 01:25:24",
+        "updated_at": "2026-11-29 01:25:24",
+        "deleted": 0
+       },
+       {
+        "full_name": "Oscar Gomes Oliveira Neto",
+        "headline": null,
+        "profile_url": "https://br.linkedin.com/in/oscar-gomes-oliveira-neto-ab18b3281",
+        "body": "Amém,  orar sem cessar, Amém meu Senhor Jesus Cristo Amém.",
+        "reaction_count": 0,
+        "date_published": "2026-11-28",
+        "created_at": "2026-11-29 01:25:24",
+        "updated_at": "2026-11-29 01:25:24",
+        "deleted": 0
+       },
+       {
+        "full_name": "Cleiton Luiz da silva Silva",
+        "headline": null,
+        "profile_url": "https://br.linkedin.com/in/cleiton-luiz-da-silva-silva-0aa3b4396",
+        "body": "Amém obrigado senhor por tudo .",
+        "reaction_count": 0,
+        "date_published": "2026-11-28",
+        "created_at": "2026-11-29 01:25:24",
+        "updated_at": "2026-11-29 01:25:24",
+        "deleted": 0
+       }
+      ],
+      "reshared_post": null
+     }
+    ],
+    "status": "ok",
+    "creditos": 6,
+    "campanhas": 0,
+    "atraso_mediano_h": null
+   },
+   "lidos": [
+    {
+     "fonte": "coresignal",
+     "tipo": "empresa",
+     "agencia": "Highdive",
+     "data": "2026-11-28",
+     "url": "https://es.linkedin.com/posts/valora-analitik_el-vicepresidente-jos%C3%A9-manuel-restrepo-activity-7532231800392445952-7fyl",
+     "texto": ""
+    },
+    {
+     "fonte": "coresignal",
+     "tipo": "empresa",
+     "agencia": "Highdive",
+     "data": "2026-11-28",
+     "url": "https://www.linkedin.com/posts/cristointerior_activity-7532231821498159104-DqPh",
+     "texto": ""
+    },
+    {
+     "fonte": "coresignal",
+     "tipo": "empresa",
+     "agencia": "Highdive",
+     "data": "2026-11-28",
+     "url": "https://www.linkedin.com/posts/the-ghana-chamber-of-mines_gmia2026-womeninmining-activity-7532232252848635905-ZHET",
+     "texto": ""
+    },
+    {
+     "fonte": "coresignal",
+     "tipo": "funcionario",
+     "agencia": "Highdive",
+     "data": "2026-11-29",
+     "url": "https://pt.linkedin.com/posts/giovanni-pinheiro-2a3202117_se-algu%C3%A9m-tiver-interesse-em-desenvolver-activity-7532595865287286786-9dwz",
+     "texto": ""
+    },
+    {
+     "fonte": "coresignal",
+     "tipo": "funcionario",
+     "agencia": "Highdive",
+     "data": "2026-11-29",
+     "url": "https://pt.linkedin.com/posts/alexander-rodrigues-grubert-884401243_celulose-cerrado-activity-7532600599956058112-LrLX",
+     "texto": ""
+    },
+    {
+     "fonte": "coresignal",
+     "tipo": "funcionario",
+     "agencia": "Highdive",
+     "data": "2026-11-29",
+     "url": "https://www.linkedin.com/posts/carlo-kristian-carredo-13869a26a_artificialmechanoreceptors-robotics-artificialintelligence-activity-7532602928226910208-SO4B",
      "texto": ""
     }
    ],
