@@ -60,6 +60,7 @@
   var app = document.getElementById("app");
   var sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, { auth: { flowType: "pkce", persistSession: true, detectSessionInUrl: true } });
   var dias = 30, titulos = {};
+  var visitasExcluidas = false;
   var fmt = new Intl.NumberFormat("pt-BR");
 
   function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
@@ -108,7 +109,9 @@
     var t = el("div"); t.appendChild(el("h1", null, "Acessos · droppad"));
     var sub = el("div", "mut small"); sub.textContent = "Só você vê esta página. "; var sair = el("a", null, "sair"); sair.href = "#";
     sair.addEventListener("click", function (e) { e.preventDefault(); sb.auth.signOut().then(entrar); });
-    sub.appendChild(sair); t.appendChild(sub); h.appendChild(t);
+    sub.appendChild(sair); t.appendChild(sub);
+    t.appendChild(el("div", "mut small", visitasExcluidas ? "As próximas visitas deste navegador ficam fora do contador." : "Permita o armazenamento local para excluir as visitas deste navegador."));
+    h.appendChild(t);
     var seg = el("div", "seg");
     [[7, "7 dias"], [30, "30 dias"], [90, "90 dias"]].forEach(function (o) {
       var b = el("button", null, o[1]); b.setAttribute("aria-pressed", o[0] === dias ? "true" : "false");
@@ -245,6 +248,10 @@
         } else msg("Não deu para carregar agora: " + r.error.message);
         return;
       }
+      try {
+        localStorage.setItem("ddrop-ignorar-visitas", "1");
+        visitasExcluidas = true;
+      } catch (e) { visitasExcluidas = false; }
       desenhar(r.data);
     });
   }

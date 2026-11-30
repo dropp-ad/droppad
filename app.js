@@ -1180,6 +1180,9 @@
   function registrarVisita() {
     if (!SUPABASE_URL || !SUPABASE_KEY || /[?&]code=/.test(location.search)) return;
     try {
+      if (localStorage.getItem("ddrop-ignorar-visitas") === "1") return;
+    } catch (e) { /* sem armazenamento local */ }
+    try {
       if (sessionStorage.getItem("ddrop-visita")) return; // uma por sessão do navegador
       sessionStorage.setItem("ddrop-visita", "1");
     } catch (e) { /* sem storage: conta mesmo assim */ }
@@ -1200,6 +1203,9 @@
     };
     // país, cidade e rede (empresa ou provedor) de quem entra; o IP em si não é guardado
     geoVisita().then(function (g) {
+      try {
+        if (localStorage.getItem("ddrop-ignorar-visitas") === "1") return;
+      } catch (e) { /* sem armazenamento local */ }
       corpo.country = g.cc || null; corpo.country_name = g.pais || null;
       corpo.city = g.cidade || null; corpo.region = g.estado || null; corpo.org = g.org || null;
       return fetch(SUPABASE_URL + "/rest/v1/visits", {
