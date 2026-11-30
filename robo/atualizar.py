@@ -909,8 +909,9 @@ def ler_canais(fontes, estado, dias=45, vigia=None):
     limite = (HOJE - dt.timedelta(days=dias)).isoformat()
     # agências e também os canais oficiais das marcas (onde o comercial muitas vezes sai antes da imprensa)
     ags = [a for a in fontes.get("agencias", []) + fontes.get("marcas", []) if a.get("youtube")]
+    ags += fontes.get("canais_editoriais", [])
     if vigia is not None:
-        ags = [a for a in ags if (estado.get("canais") or {}).get(a["nome"])]
+        ags = [a for a in ags if a.get("canal_id") or (estado.get("canais") or {}).get(a["nome"])]
         if ags:
             k = vigia.get("yt_pos", 0) % len(ags)
             vigia["yt_pos"] = k + CANAIS_POR_MINUTO
@@ -918,7 +919,7 @@ def ler_canais(fontes, estado, dias=45, vigia=None):
     cond = vigia.setdefault("cond", {}) if vigia is not None else None
 
     def baixar_canal(ag):
-        cid = canal_id(ag, estado)
+        cid = {"id": ag["canal_id"], "canal": ag["nome"]} if ag.get("canal_id") else canal_id(ag, estado)
         if not cid:
             return ag, cid, ""
         try:
@@ -960,14 +961,24 @@ def ler_canais(fontes, estado, dias=45, vigia=None):
                 if c:
                     out.append(c)
                 continue
-            partes = [x.strip() for x in re.split(r"\s+[|–—]\s+|\s+-\s+|:\s+", titulo) if x.strip()]
-            marca = marca_ok(partes[0]) if len(partes) > 1 else ""
-            marca = marca or marca_de(titulo)
-            if not marca or chave(marca) == chave(ag["nome"]):
-                continue  # vídeo institucional da agência, não campanha
-            nome_t = " — ".join(partes[1:]) if len(partes) > 1 and marca == marca_ok(partes[0]) else titulo
+            agencia = ag["nome"]
+            if ag.get("canal_id"):
+                # O veículo publica comerciais no formato «Peça», de agência para marca.
+                credito = re.fullmatch(r"(.+?)[,;]?\s+(?:de|by)\s+(.+?)\s+(?:para|for)\s+(.+)", titulo, re.I)
+                if not credito:
+                    continue
+                nome_t, agencia, marca = (v.strip(" \"'“”‘’«»") for v in credito.groups())
+                if not marca_ok(marca) or chave(agencia) == chave(ag["nome"]):
+                    continue
+            else:
+                partes = [x.strip() for x in re.split(r"\s+[|–—]\s+|\s+-\s+|:\s+", titulo) if x.strip()]
+                marca = marca_ok(partes[0]) if len(partes) > 1 else ""
+                marca = marca or marca_de(titulo)
+                if not marca or chave(marca) == chave(ag["nome"]):
+                    continue  # vídeo institucional da agência, não campanha
+                nome_t = " — ".join(partes[1:]) if len(partes) > 1 and marca == marca_ok(partes[0]) else titulo
             out.append({"id": "%s-%s-%s" % (data, slug(marca, 20), slug(nome_t, 36)), "date": data, "brand": marca,
-                        "title": nome_t, "agency": ag["nome"], "source": "YouTube · " + cid["canal"],
+                        "title": nome_t, "agency": agencia, "source": "YouTube · " + cid["canal"],
                         "url": "https://www.youtube.com/watch?v=" + vid, "region": ag.get("regiao", "Global"),
                         "cc": ag.get("cc", ""), "yt": [vid],
                         "summary": (primeira_frase(desc) if vigia is not None else traduzir(primeira_frase(desc)))
