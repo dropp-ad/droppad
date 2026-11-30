@@ -17,7 +17,7 @@ CORTE = re.compile(r"(\.\.\.|…|\[…\]|\[\.\.\.\])\s*$")
 LIXO = re.compile(r"apareceu primeiro em|appeared first on|se publicó primero en|Gostou do conteúdo\?|Leia também|Read more:", re.I)
 
 CAMPOS = ("id", "date", "brand", "title", "agency", "source", "url", "region", "cc", "summary",
-          "frase", "yt", "video", "image", "addedAt", "idea", "credits", "creatives", "production", "director", "igm", "igPreview", "mediaVideo", "ficha")
+          "frase", "yt", "vimeo", "video", "image", "addedAt", "idea", "credits", "creatives", "production", "director", "igm", "igPreview", "mediaVideo", "ficha")
 
 PRINCIPAL = re.compile(r"cco|chief creative|creative director|ecd|dire[çc][ãa]o (geral |executiva )?de cria|diretor(a|es)? (geral |executiv[oa]s? )?de cria|"
                        r"vp de cria|^dire[çc][ãa]o$|^diretor(a)?$|^director$|realiza|produtora|production compan|productora", re.I)
@@ -25,7 +25,7 @@ CORTE_DIAS = 400  # o que fica no feed.json; o resto vai para antigo/
 
 
 def tem_filme(x):
-    return bool(x.get("yt")) or bool(x.get("video") and not x.get("igPreview"))
+    return bool(x.get("yt") or x.get("vimeo")) or bool(x.get("video") and not x.get("igPreview"))
 
 
 def enxuta(x):
@@ -35,6 +35,7 @@ def enxuta(x):
         out["images"] = x.get("images") or []
         out.pop("yt", None)
         out.pop("video", None)
+        out.pop("vimeo", None)
     if "image" not in out and isinstance(x.get("images"), list) and x["images"]:
         out["image"] = x["images"][0]
     return out

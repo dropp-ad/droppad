@@ -68,6 +68,7 @@ header a{text-decoration:none;font-weight:800;letter-spacing:-.02em;font-size:20
 main{max-width:860px;margin:0 auto;padding:24px 20px 60px}.kick{color:#f15a3a;font-weight:800;text-transform:uppercase;letter-spacing:.04em;font-size:13px;margin:0 0 8px}
 h1{font-size:clamp(26px,4.4vw,40px);line-height:1.12;margin:0 0 10px;color:#fff}.by{color:#aaa;margin:0 0 20px}.by b{color:#fff}
 .media{position:relative;width:100%;aspect-ratio:16/9;background:#111;margin:0 0 22px;overflow:hidden}.media iframe,.media img{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.media.vimeo-vertical{aspect-ratio:9/16;max-width:400px;margin-left:auto;margin-right:auto}
 .media.v{aspect-ratio:4/5;max-width:400px;margin-left:auto;margin-right:auto}
 .cta{display:inline-block;margin:6px 0 26px;padding:12px 18px;background:#fff;color:#000;font-weight:800;text-decoration:none}
 dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:22px 0;padding:16px 0;border-top:1px solid #222;border-bottom:1px solid #222}dt{color:#888}dd{margin:0}
@@ -117,11 +118,19 @@ def url_de(c, lg):
     return SITE + PREFIXO[lg] + "/c/" + urllib.parse.quote(c["id"]) + "/"
 
 
+def ids_vimeo(c):
+    ids = c.get("vimeo")
+    return [item for item in ids if isinstance(item, str) and re.fullmatch(r"[0-9]+", item)] if isinstance(ids, list) else []
+
+
 def filme(c):
     """(tipo, id/src, capa) do primeiro filme da campanha."""
     yt = c.get("yt") if isinstance(c.get("yt"), list) else []
     if yt:
         return "yt", yt[0], "https://i.ytimg.com/vi/%s/hqdefault.jpg" % yt[0]
+    ids = ids_vimeo(c)
+    if ids:
+        return "vimeo", ids[0], c.get("image") or ""
     v = c.get("video") or ""
     m = re.search(r"vimeo\.com/(?:video/)?(\d+)", v)
     if m:
@@ -165,6 +174,12 @@ def regiao(c, lg):
     return REGIOES[r][0 if lg == "en" else 1]
 
 
+def bloco_vimeo(ref, nome, vertical=False):
+    classe = ' class="media vimeo-vertical"' if vertical else ' class="media"'
+    return ('<div%s><iframe src="https://player.vimeo.com/video/%s" title="%s" loading="lazy" '
+            'allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>' % (classe, esc(ref), nome))
+
+
 def bloco_midia(c):
     tipo, ref, _ = filme(c)
     nome = esc(c.get("brand") or "")
@@ -176,8 +191,10 @@ def bloco_midia(c):
         return ('<div class="media"><iframe src="https://www.youtube-nocookie.com/embed/%s?rel=0" title="%s" loading="lazy" '
                 'allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>' % (esc(ref), nome))
     if tipo == "vimeo":
-        return ('<div class="media"><iframe src="https://player.vimeo.com/video/%s" title="%s" loading="lazy" '
-                'allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>' % (esc(ref), nome))
+        ids = ids_vimeo(c) or [ref]
+        verticais = c.get("verticalVideos") or []
+        return "".join(bloco_vimeo(item, "%s · %d/%d" % (nome, i, len(ids)) if len(ids) > 1 else nome,
+                                   item in verticais) for i, item in enumerate(ids, 1))
     if tipo == "ig":
         # só a mídia do post: o robô mede onde ela fica no embed ("igm" = [topo, altura] a 400 px de largura)
         m = c.get("igm") if isinstance(c.get("igm"), list) and len(c.get("igm")) == 2 else [54, 500]

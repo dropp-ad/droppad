@@ -48,6 +48,7 @@ PUBLICACOES = [
     {"nome": "Contagious", "slugs": ["contagious-communications"]},
     {"nome": "Ads of the World", "slugs": ["ads-of-the-world", "adsoftheworld"]},
     {"nome": "Clube de Criação", "slugs": ["clube-de-criacao", "clubedecriacao"]},
+    {"nome": "B&T", "slugs": ["bandtaustralia"]},
     {"nome": "Mumbrella", "slugs": ["mumbrella"]},
     {"nome": "Adweek", "slugs": ["adweek"]},
     {"nome": "The Drum", "slugs": ["the-drum", "thedrum"]},
@@ -133,6 +134,8 @@ def agencias(estado):
         por.setdefault(A.chave(a["nome"]), {"nome": a["nome"], "site": a.get("site", ""), "usuario": "",
                                             "regiao": a.get("regiao", "Global"), "cc": a.get("cc", "")})
     for c in fontes.get("instagram", []):
+        if c.get("publicacao"):
+            continue
         nome = c.get("agencia") or c.get("nome") or c["usuario"]
         a = por.setdefault(A.chave(nome), {"nome": nome, "site": "", "usuario": "",
                                            "regiao": c.get("regiao", "Global"), "cc": c.get("cc", "")})

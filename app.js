@@ -29,6 +29,9 @@
   function films(c) {
     var out = c.yt.map(function (id) { return { kind: "yt", id: id }; });
     if (!out.length) {
+      out = c.vimeo.map(function (id) { return { kind: "vimeo", id: id }; });
+    }
+    if (!out.length) {
       var v = vimeoOf(c.video);
       if (v) out.push({ kind: "vimeo", id: v.id, hash: v.hash });
       else { var so = socialOf(c.video); if (so && !c.igPreview) out.push(so); }
@@ -73,6 +76,7 @@
         agency: str(x.agency), source: str(x.source), url: safeUrl(str(x.url)),
         region: str(x.region), cc: str(x.cc).toUpperCase(), summary: str(x.summary),
         yt: arr(x.yt, function (s) { return /^[\w-]{11}$/.test(s); }),
+        vimeo: arr(x.vimeo, function (s) { return /^\d+$/.test(s); }),
         mediaVideo: safeUrl(str(x.mediaVideo)), video: safeUrl(str(x.video)), image: safeUrl(str(x.image) || (Array.isArray(x.images) ? str(x.images[0]) : "")),
         addedAt: str(x.addedAt), story: arr(x.story, Boolean), st: !!x.st, hidden: !!x.hidden,
         idea: str(x.idea), frase: str(x.frase), credits: creditsOf(x), tl: !!x.tl,
@@ -240,6 +244,7 @@
     "Copiar link": ["Copy link", "Copiar enlace", "Copier le lien", "Link kopieren", "Copia link", "Link kopiëren", "リンクをコピー", "링크 복사", "复制链接"],
     "Link copiado": ["Link copied", "Enlace copiado", "Lien copié", "Link kopiert", "Link copiato", "Link gekopieerd", "リンクをコピーしました", "링크를 복사했어요", "链接已复制"],
     "Selecione e copie o link": ["Select and copy the link", "Selecciona y copia el enlace", "Sélectionnez et copiez le lien", "Link markieren und kopieren", "Seleziona e copia il link", "Selecteer en kopieer de link", "リンクを選択してコピーしてください", "링크를 선택해 복사하세요", "请选择并复制链接"],
+    "Assistir no Vimeo ↗": ["Watch on Vimeo ↗", "Ver en Vimeo ↗", "Voir sur Vimeo ↗", "Auf Vimeo ansehen ↗", "Guarda su Vimeo ↗", "Bekijk op Vimeo ↗", "Vimeoで見る ↗", "Vimeo에서 보기 ↗", "在 Vimeo 上观看 ↗"],
     "Este filme só toca no YouTube ↗": ["This film only plays on YouTube ↗", "Este video solo se ve en YouTube ↗", "Ce film ne se lit que sur YouTube ↗", "Dieser Film läuft nur auf YouTube ↗", "Questo video si vede solo su YouTube ↗", "Deze film speelt alleen op YouTube ↗", "この動画はYouTubeでのみ再生できます ↗", "이 영상은 YouTube에서만 재생돼요 ↗", "此视频仅能在 YouTube 播放 ↗"],
     "Ligar ou desligar o som": ["Sound on or off", "Activar o desactivar el sonido", "Activer ou couper le son", "Ton an oder aus", "Attiva o disattiva l'audio", "Geluid aan of uit", "音声のオン・オフ", "소리 켜기/끄기", "打开或关闭声音"],
     "Filme {i} de {n}": ["Film {i} of {n}", "Video {i} de {n}", "Film {i} sur {n}", "Film {i} von {n}", "Video {i} di {n}", "Film {i} van {n}", "動画 {i}/{n}", "영상 {i}/{n}", "视频 {i}/{n}"],
@@ -771,7 +776,7 @@
       art.classList.add("is-film");
       var cover = el("div", "cover");
       var f0 = c.fl[0];
-      var csrc = f0.kind === "yt" ? ytThumb(f0.id) : f0.kind === "vimeo" ? "https://vumbnail.com/" + f0.id + "_large.jpg" : c.image;
+      var csrc = f0.kind === "yt" ? ytThumb(f0.id) : f0.kind === "vimeo" ? c.image || "https://vumbnail.com/" + f0.id + "_large.jpg" : c.image;
       if (csrc) cover.appendChild(img(csrc, function () { cover.appendChild(poster(c)); }));
       else cover.appendChild(poster(c));
       if (f0.kind === "ig" || f0.kind === "tt") art.classList.add("is-vert", f0.kind === "ig" ? "is-ig" : "is-tt");
@@ -808,7 +813,7 @@
       media.appendChild(host0);
       media.appendChild(el("span", "bigplay"));
       media.appendChild(el("span", "ptime"));
-      media.appendChild(el("span", "fail", tr("Este filme só toca no YouTube ↗")));
+      media.appendChild(el("span", "fail", tr(f0.kind === "vimeo" ? "Assistir no Vimeo ↗" : "Este filme só toca no YouTube ↗")));
       media.appendChild(endCard(art, c));
       var mute = el("button", "mute");
       mute.type = "button";
@@ -855,7 +860,12 @@
         if (mute.contains(e.target)) { mute.blur(); setSound(Date.now() - unblockedAt < 1000 ? true : !sound); if (!(active && active.art === art)) activate(art, true); return; }
         if (art.classList.contains("is-vert") && active && active.art === art) return;
         if (art.classList.contains("ended")) return;
-        if (art.classList.contains("failed")) { window.open("https://www.youtube.com/watch?v=" + c.fl[+art.dataset.part || 0].id, "_blank", "noopener"); return; }
+        if (art.classList.contains("failed")) {
+          var film = c.fl[+art.dataset.part || 0];
+          var url = film.kind === "vimeo" ? "https://vimeo.com/" + film.id + (film.hash ? "/" + film.hash : "") : "https://www.youtube.com/watch?v=" + film.id;
+          window.open(url, "_blank", "noopener");
+          return;
+        }
         if (active && active.art === art) { if (!sound || Date.now() - unblockedAt < 1000) setSound(true); else togglePause(); }
         else activate(art, true);
       });
