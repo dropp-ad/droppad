@@ -77,6 +77,7 @@
         region: str(x.region), cc: str(x.cc).toUpperCase(), summary: str(x.summary),
         yt: arr(x.yt, function (s) { return /^[\w-]{11}$/.test(s); }),
         vimeo: arr(x.vimeo, function (s) { return /^\d+$/.test(s); }),
+        captionsEn: safeUrl(str(x.captionsEn)),
         mediaVideo: safeUrl(str(x.mediaVideo)), video: safeUrl(str(x.video)), image: safeUrl(str(x.image) || (Array.isArray(x.images) ? str(x.images[0]) : "")),
         addedAt: str(x.addedAt), story: arr(x.story, Boolean), st: !!x.st, hidden: !!x.hidden,
         idea: str(x.idea), frase: str(x.frase), credits: creditsOf(x), tl: !!x.tl,
@@ -786,6 +787,14 @@
       nativeVideo.controls = true;
       nativeVideo.playsInline = true;
       nativeVideo.setAttribute("aria-label", c.title);
+      if (c.captionsEn) {
+        var track = el("track");
+        track.kind = "captions";
+        track.srclang = "en";
+        track.label = "English";
+        track.src = c.captionsEn;
+        nativeVideo.appendChild(track);
+      }
       nativeVideo.addEventListener("play", function () {
         if (!active || active.art !== art) activate(art, true);
       });

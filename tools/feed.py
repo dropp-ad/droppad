@@ -17,7 +17,7 @@ CORTE = re.compile(r"(\.\.\.|…|\[…\]|\[\.\.\.\])\s*$")
 LIXO = re.compile(r"apareceu primeiro em|appeared first on|se publicó primero en|Gostou do conteúdo\?|Leia também|Read more:", re.I)
 
 CAMPOS = ("id", "date", "brand", "title", "agency", "source", "url", "region", "cc", "summary",
-          "frase", "yt", "vimeo", "video", "image", "addedAt", "idea", "credits", "creatives", "production", "director", "igm", "igPreview", "mediaVideo", "ficha")
+          "frase", "yt", "vimeo", "video", "image", "addedAt", "idea", "credits", "creatives", "production", "director", "igm", "igPreview", "mediaVideo", "captionsEn", "ficha")
 
 PRINCIPAL = re.compile(r"cco|chief creative|creative director|ecd|dire[çc][ãa]o (geral |executiva )?de cria|diretor(a|es)? (geral |executiv[oa]s? )?de cria|"
                        r"vp de cria|^dire[çc][ãa]o$|^diretor(a)?$|^director$|realiza|produtora|production compan|productora", re.I)
