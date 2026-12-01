@@ -14,6 +14,12 @@
 
 Publicado pelo GitHub Pages a partir da branch `main`, pasta raiz.
 
+## Critérios editoriais
+
+- A pauta é o trabalho criativo de uma campanha. Cobertura de eventos de arrecadação do setor fica de fora quando a notícia se limita ao evento e ao valor arrecadado.
+- Reescreva o título, o resumo e o corpo para quem lê em cada idioma. Abra com a ideia da campanha, explique referências culturais e trocadilhos quando ajudam a entender a peça e mantenha os fatos e créditos da fonte.
+- Ao revisar uma campanha, atualize também as versões em inglês e espanhol em `tr`. A tradução automática é um rascunho para essa revisão.
+
 ## Fontes monitoradas pelo robô (`robo/fontes.json`)
 
 - `feeds`: veículos com feed RSS conhecido.

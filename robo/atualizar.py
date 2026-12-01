@@ -308,10 +308,18 @@ NEGOCIO_TIT = re.compile(r"\b(industry\s+leaders|official\s+(?:\w+\s+)?(?:partne
                          r"brings\s+.{3,40}\s+together|patrocinador\s+oficial|parceria\s+com|alian[çz]a\s+con|patrocinador\s+oficial)\b", re.I)
 
 
+EVENTO_ARRECADACAO = re.compile(
+    r"\b(?:charity (?:climb|walk|run|ride|trek|hike|gala|event)|fundraising (?:climb|walk|run|ride|trek|hike|gala|event)|"
+    r"(?:corrida|caminhada|escalada|jantar|evento) beneficente|"
+    r"(?:carrera|caminata|escalada|cena|evento) (?:ben[eé]fic[oa]|solidari[oa]))\b",
+    re.I,
+)
+
+
 def parece_campanha(titulo, resumo="", so_campanhas=False):
     if EXCLUI.search(titulo) or PERGUNTA.search(titulo.strip()) or CONTEUDO_TIT.search(titulo) or PROMO.search(titulo):
         return False
-    if NEGOCIO_TIT.search(titulo) and not TEM_PECA.search(titulo):
+    if (NEGOCIO_TIT.search(titulo) or EVENTO_ARRECADACAO.search(titulo)) and not TEM_PECA.search(titulo):
         return False
     if so_campanhas:
         return True
