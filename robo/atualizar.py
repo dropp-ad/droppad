@@ -316,8 +316,20 @@ EVENTO_ARRECADACAO = re.compile(
 )
 
 
+FORMATO_PUBLICITARIO = re.compile(
+    r"\b(?:new (?:advertising|ad) formats?|new suite of interactive ads|novo formato (?:publicit[aá]rio|de an[uú]ncios?)|"
+    r"nuevo formato (?:publicitario|de anuncios?)|nouveau format publicitaire)\b", re.I,
+)
+CONTRATACAO_AGENCIA = re.compile(
+    r"\b(?:taps?|hires?|appoints?|enlists?|contrata|nomeia|elige|nomme|recrute)\s+"
+    r"(?:(?:\w+|\d+)\s+){0,3}(?:agency|agencies|ag[eê]ncias?|agencias?|agences?)\b", re.I,
+)
+
+
 def parece_campanha(titulo, resumo="", so_campanhas=False):
     if EXCLUI.search(titulo) or PERGUNTA.search(titulo.strip()) or CONTEUDO_TIT.search(titulo) or PROMO.search(titulo):
+        return False
+    if FORMATO_PUBLICITARIO.search(titulo) or CONTRATACAO_AGENCIA.search(titulo):
         return False
     if (NEGOCIO_TIT.search(titulo) or EVENTO_ARRECADACAO.search(titulo)) and not TEM_PECA.search(titulo):
         return False
