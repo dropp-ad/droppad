@@ -205,6 +205,10 @@ def bloco_midia(c):
     if tipo == "tt":
         return ('<div class="media v" style="aspect-ratio:9/16"><iframe src="https://www.tiktok.com/player/v1/%s" title="%s" '
                 'loading="lazy" allowfullscreen style="top:0;height:100%%"></iframe></div>' % (esc(ref), nome))
+    fotos = c.get("images")
+    if isinstance(fotos, list) and len(fotos) > 1 and fotos[0] == c.get("image"):
+        return ('<div class="media" data-photos="%s"><div class="cover"><img src="%s" alt="%s" loading="eager"></div></div>'
+                % (esc(json.dumps(fotos)), esc(fotos[0]), esc(texto(c, "title", "pt"))))
     if c.get("image"):
         return '<div class="media"><img src="%s" alt="%s" loading="eager"></div>' % (esc(c["image"]), esc(texto(c, "title", "pt")))
     return ""

@@ -424,3 +424,6 @@ html.com-detalhe, html.com-detalhe body { overflow: hidden; }
 .fs-on .estreia, .fs-on .stamp { display: none !important; }
 html.fs-trava, html.fs-trava body { overflow: hidden !important; overscroll-behavior: none; }
 .media:fullscreen { width: 100vw; height: 100vh; aspect-ratio: auto; }
+
+.media.photo-carousel .cover img { top: 0; height: 100%; object-fit: contain; transform: none !important; }
+.media.photo-carousel:hover .cover { transform: none; }

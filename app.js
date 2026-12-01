@@ -130,6 +130,26 @@
     i.addEventListener("error", function () { i.remove(); if (onfail) onfail(); });
     return i;
   }
+  function photoCarousel(media, frame, photos) {
+    media.classList.add("photo-carousel");
+    var photoIndex = 0;
+    var nextPhoto = el("button", "fnext", "→");
+    nextPhoto.type = "button";
+    nextPhoto.setAttribute("aria-label", tr("Próxima imagem"));
+    nextPhoto.addEventListener("click", function (e) {
+      e.stopPropagation();
+      photoIndex = (photoIndex + 1) % photos.length;
+      var index = photoIndex;
+      var next = img(photos[index]);
+      function showPhoto() {
+        if (index === photoIndex) frame.replaceChildren(next);
+      }
+      next.addEventListener("load", showPhoto, { once: true });
+      next.loading = "eager";
+      if (next.complete && next.naturalWidth) showPhoto();
+    });
+    media.appendChild(nextPhoto);
+  }
   function poster(c) {
     var p = el("div", "poster");
     var h = hue(c.brand || c.title);
@@ -888,24 +908,7 @@
           watch(news);
         }));
         media.appendChild(cv);
-        if (c.images.length > 1) {
-          var photoIndex = 0;
-          var nextPhoto = el("button", "fnext", "→");
-          nextPhoto.type = "button";
-          nextPhoto.setAttribute("aria-label", tr("Próxima imagem"));
-          nextPhoto.addEventListener("click", function (e) {
-            e.stopPropagation();
-            photoIndex = (photoIndex + 1) % c.images.length;
-            var next = img(c.images[photoIndex]);
-            function showPhoto() {
-              if (next.getAttribute("src") === c.images[photoIndex]) cv.replaceChildren(next);
-            }
-            next.addEventListener("load", showPhoto, { once: true });
-            next.loading = "eager";
-            if (next.complete && next.naturalWidth) showPhoto();
-          });
-          media.appendChild(nextPhoto);
-        }
+        if (c.images.length > 1) photoCarousel(media, cv, c.images);
         if (c.igPreview) {
           media.classList.add("ig-preview");
           media.appendChild(link("igopen", tr("Abrir no Instagram ↗"), c.igPreview));
@@ -1533,6 +1536,9 @@
   }
   function playCentralDetalhe() {
     $("detalhe-conteudo").querySelectorAll(".video-direto").forEach(playCentral);
+    $("detalhe-conteudo").querySelectorAll("[data-photos]").forEach(function (media) {
+      photoCarousel(media, media.querySelector(".cover"), JSON.parse(media.dataset.photos));
+    });
   }
   function abrirPagina(caminho, empurrar) {
     if (!caminho) return;
