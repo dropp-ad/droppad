@@ -153,6 +153,16 @@ def mesma_campanha(a, b):
     marca = ka == kb or (len(min(ka, kb, key=len)) >= 4 and (ka in kb or kb in ka)) or pelo_texto
     if not marca:
         return False
+    if dias <= 3:
+        # O nome da peça pode só aparecer no corpo quando a manchete cita outro parceiro.
+        def titulos_de_peca(c):
+            campos = [c.get("title") or "", c.get("summary") or ""]
+            campos += (c.get("story") or [])[:4]
+            return {chave(nome) for texto in campos
+                    for nome in re.findall(r'[“"«]([^”"»\n]{12,90})[”"»]', texto)
+                    if len(nome.split()) >= 3}
+        if titulos_de_peca(a) & titulos_de_peca(b):
+            return True
     comum = len(_palavras(a) & _palavras(b))
     # a agência de um aparece no texto do outro ("…campanha da 72andSunny" x post da 72andSunny), em até 3 dias
     if dias <= 3 and ((len(ga) >= 4 and ga in tb) or (len(gb) >= 4 and gb in ta)):
@@ -278,7 +288,7 @@ CONTEUDO_TIT = re.compile(r"\b((?:linkedin|google|meta|facebook|instagram|tiktok
                           r"(?:abap|abracom|fenapro|sinapro|cenp)\b(?!\s+(?:lan[çc]a|estreia)\s+campanha)|contrata\s+(?:diretor|gerente|vp|head))\b", re.I)
 
 
-PLATAFORMAS = {"meta", "google", "facebook", "instagram", "tiktok", "linkedin", "youtube", "chatgpt", "openai", "x", "twitter",
+PLATAFORMAS = {"microsoft", "meta", "google", "facebook", "instagram", "tiktok", "linkedin", "youtube", "chatgpt", "openai", "x", "twitter",
                "pinterest", "snapchat", "amazon ads", "google ads", "meta ads", "threads", "reddit", "ai", "ia"}
 
 
@@ -1279,7 +1289,10 @@ def ler_portfolios(fontes, estado, camp, max_por_site=10, dias=60):
 
 
 # ---------------------------------------------------------------- tradução (opcional)
-def traduzir(s):
+IDIOMA_PAIS = {"IT": "it", "FR": "fr", "DE": "de", "ES": "es",
+                "NL": "nl", "GB": "en", "US": "en", "AU": "en"}
+
+def traduzir(s, origem=""):
     if not s or os.environ.get("SEM_TRADUCAO"):
         return s
     try:
@@ -1290,6 +1303,15 @@ def traduzir(s):
         out = "".join(p[0] for p in dados[0] if p and p[0])
         return out.strip() or s
     except Exception:  # noqa: BLE001
+        if origem and len(s.encode("utf-8")) <= 500:
+            try:
+                url = "https://api.mymemory.translated.net/get?" + urllib.parse.urlencode(
+                    {"q": s, "langpair": origem + "|pt-BR"})
+                dados = json.loads(baixar(url, timeout=5))
+                if dados.get("responseStatus") == 200:
+                    return limpar(dados["responseData"]["translatedText"]) or s
+            except Exception:  # noqa: BLE001
+                pass
         return s
 
 
@@ -1583,8 +1605,16 @@ def main():
             continue
         if c.get("yt") and all(y in yts_usados for y in c["yt"]):
             continue
-        if RAPIDO and c.get("summary"):
-            c["summary"] = traduzir(c["summary"])
+        if RAPIDO:
+            origem = IDIOMA_PAIS.get(c.get("cc"), "")
+            if c.get("source", "").startswith("Instagram") and c.get("cc") not in {"BR", "PT"}:
+                original = c["title"]
+                c["title"] = traduzir(original, origem)
+                if c.get("summary"):
+                    c["summary"] = (c["title"] if c["summary"].rstrip(".") == original.rstrip(".")
+                                    else traduzir(c["summary"], origem))
+            elif c.get("summary"):
+                c["summary"] = traduzir(c["summary"], origem)
         novas.append(c)
         ids.add(c["id"])
         marca_dia.add((chave(c["brand"]), c["date"]))
