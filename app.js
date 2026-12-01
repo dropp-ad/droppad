@@ -250,6 +250,7 @@
     "Produtora": ["Production", "Productora", "Production", "Produktion", "Casa di produzione", "Productie", "制作会社", "제작사", "制作公司"],
     "Direção": ["Director", "Dirección", "Réalisation", "Regie", "Regia", "Regie", "監督", "감독", "导演"],
     "Agência": ["Agency", "Agencia", "Agence", "Agentur", "Agenzia", "Bureau", "エージェンシー", "대행사", "代理商"],
+    "← Voltar ao Especial de Natal": ["← Back to the Christmas Special", "← Volver al especial de Navidad", "← Retour au spécial de Noël", "← Zurück zum Weihnachtsspecial", "← Torna allo speciale di Natale", "← Terug naar de kerstspecial", "← クリスマス特集に戻る", "← 크리스마스 특집으로 돌아가기", "← 返回圣诞特辑"],
     "← Voltar ao feed": ["← Back to feed", "← Volver al feed", "← Retour au fil", "← Zurück zum Feed", "← Torna al feed", "← Terug naar de feed", "← フィードに戻る", "← 피드로 돌아가기", "← 返回信息流"],
     "Ver a página da campanha": ["Open the campaign page", "Ver la página de la campaña", "Voir la page de la campagne", "Kampagnenseite öffnen", "Apri la pagina della campagna", "Campagnepagina openen", "キャンペーンページを開く", "캠페인 페이지 열기", "打开广告页面"],
     "Abrir a página ↗": ["Open the page ↗", "Abrir la página ↗", "Ouvrir la page ↗", "Seite öffnen ↗", "Apri la pagina ↗", "Pagina openen ↗", "ページを開く ↗", "페이지 열기 ↗", "打开页面 ↗"],
@@ -428,7 +429,7 @@
     var tit = tr("droppad · as campanhas que estrearam hoje no mundo");
     if (detAberto) tituloFeed = tit; else document.title = tit; // com a página de uma campanha aberta, o título é o dela
     var fch = document.querySelector(".detalhe-fechar");
-    if (fch) fch.textContent = tr("← Voltar ao feed");
+    if (fch) fch.textContent = rotuloVoltar();
     function attr(sel, nome, pt) { var e = document.querySelector(sel); if (e) e.setAttribute(nome, tr(pt)); }
     function txt(id, pt) { var e = $(id); if (e) e.textContent = tr(pt); }
     attr("#chips", "aria-label", "Região");
@@ -1510,6 +1511,10 @@
      site elas abrem por cima do feed; quem chega direto por um link já vê a caixa aberta, com o feed
      atrás, e "Voltar ao feed" fecha a caixa. */
   var det = null, detAberto = false, detEmpurrou = false, tituloFeed = document.title;
+  var veioDoNatal = new URLSearchParams(location.search).get("from") === "christmas";
+  function rotuloVoltar() {
+    return tr(veioDoNatal ? "← Voltar ao Especial de Natal" : "← Voltar ao feed");
+  }
   function paginaDe(c) {
     var pre = c.tl && LANG !== "pt" ? (LANG === "es" ? "/es" : "/en") : "";
     return pre + "/c/" + encodeURIComponent(c.id) + "/";
@@ -1537,7 +1542,7 @@
     return det;
   }
   function abrirCaixa() {
-    caixa().querySelector(".detalhe-fechar").textContent = tr("← Voltar ao feed");
+    caixa().querySelector(".detalhe-fechar").textContent = rotuloVoltar();
     det.classList.add("aberto");
     document.documentElement.classList.add("com-detalhe");
     detAberto = true;
@@ -1545,6 +1550,15 @@
   }
   function fecharCaixa(peloHistorico) {
     if (!detAberto) return;
+    if (veioDoNatal && !peloHistorico) {
+      if (!detEmpurrou && document.referrer && new URL(document.referrer).origin === location.origin &&
+          new URL(document.referrer).pathname.replace(/\/$/, "") === "/christmas") {
+        history.back();
+      } else {
+        location.assign("/christmas/");
+      }
+      return;
+    }
     detAberto = false;
     det.classList.remove("aberto");
     document.documentElement.classList.remove("com-detalhe");
@@ -1647,7 +1661,7 @@
     caixa();
     detAberto = true;
     playCentralDetalhe();
-    det.querySelector(".detalhe-fechar").textContent = tr("← Voltar ao feed");
+    det.querySelector(".detalhe-fechar").textContent = rotuloVoltar();
     document.documentElement.classList.add("com-detalhe");
     tituloFeed = tr("droppad · as campanhas que estrearam hoje no mundo");
     var m = location.pathname.match(/\/c\/([^/]+)\/?$/);

@@ -46,3 +46,13 @@ footer { border-top: 1px solid var(--line); }
   .collection { grid-template-columns: 1fr; }
   .campaign { min-height: 0; }
 }
+
+.campaign-thumb {
+  display: block;
+  width: calc(100% + 32px);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin: -16px -16px 5px;
+  background: #211716;
+}

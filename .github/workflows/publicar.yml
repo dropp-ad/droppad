@@ -39,6 +39,7 @@ jobs:
           python3 tools/feed.py campaigns.json _site
           # uma página por campanha (Google e prévia de link) + sitemap.xml e robots.txt
           python3 tools/paginas.py campaigns.json _site
+          python3 tools/especial_natal.py campaigns.json _site/christmas
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
