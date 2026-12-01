@@ -213,7 +213,65 @@
           "Inspirándose en la marca Island Direct, Crave desarrolló una campaña de titulares contundente y humorística que, en lugar de rehuir a la competencia, va directo al grano."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Director",
+        "name": "Tanya Todd"
+      },
+      {
+        "role": "Director",
+        "name": "Stu Thomas"
+      },
+      {
+        "role": "Director",
+        "name": "Simon Buxton"
+      },
+      {
+        "role": "Sales & Marketing",
+        "name": "Amy Fitzjames"
+      },
+      {
+        "role": "Creative Agency",
+        "name": "Crave"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "Veronica Copestake"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "Adam Barnes"
+      },
+      {
+        "role": "Creative",
+        "name": "Lane Pilkington"
+      },
+      {
+        "role": "CCO",
+        "name": "James Blackwood"
+      },
+      {
+        "role": "CEO",
+        "name": "Daniel Hopkirk"
+      },
+      {
+        "role": "Managing Director",
+        "name": "Kate Lines"
+      },
+      {
+        "role": "Senior Business Director",
+        "name": "Deb Cashmore"
+      },
+      {
+        "role": "Senior Designer",
+        "name": "Jacob Howard"
+      },
+      {
+        "role": "Senior Designer",
+        "name": "Solène Constant"
+      }
+    ]
   },
   {
     "id": "2026-11-30-v-energy-v-energy-goes-back-to-its-irreverent",
@@ -273,14 +331,72 @@
           "Dice Bríd Drohan-Stewart, director de marketing de Suntory Beverage & Food Oceania: “V no sólo ha sido parte del crecimiento de la categoría de bebidas energéticas, sino que ha ayudado a darle forma."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Studio Director",
+        "name": "Gavin Le Claire"
+      },
+      {
+        "role": "Senior Production Designer",
+        "name": "Chad Kukahiko"
+      },
+      {
+        "role": "Head of Business Management",
+        "name": "Zoe Alden"
+      },
+      {
+        "role": "Group Business Director",
+        "name": "Michael Doolan"
+      },
+      {
+        "role": "Business Manager",
+        "name": "Milly Johnston"
+      },
+      {
+        "role": "Group PR Director",
+        "name": "Harry Willis"
+      },
+      {
+        "role": "Content Director",
+        "name": "Sophie Harsent"
+      },
+      {
+        "role": "Production Company",
+        "name": "Good Oil"
+      },
+      {
+        "role": "Director",
+        "name": "Connor Pritchard"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Andrew McLean"
+      },
+      {
+        "role": "Managing Director",
+        "name": "George Mackenzie"
+      },
+      {
+        "role": "Producer",
+        "name": "Yolande Dewey"
+      },
+      {
+        "role": "Post Producer",
+        "name": "Josephine Mackenzie"
+      },
+      {
+        "role": "Editor",
+        "name": "Dan Kircher"
+      }
+    ]
   },
   {
     "id": "2026-11-30-brasil-cacau-brasil-cacau-lanca-campanha-de-natal",
     "date": "2026-11-30",
     "brand": "Brasil Cacau",
     "title": "Brasil Cacau lança campanha de Natal com Christina Rocha e Tio do Bebê",
-    "agency": "",
+    "agency": "VML Brasil",
     "source": "Creativosbr",
     "url": "https://creativosbr.com.br/brasil-cacau-lanca-campanha-de-natal-com-christina-rocha-e-tio-do-bebe/?utm_source=rss&utm_medium=rss&utm_campaign=brasil-cacau-lanca-campanha-de-natal-com-christina-rocha-e-tio-do-bebe",
     "region": "Brasil",
@@ -308,7 +424,7 @@
     "date": "2026-11-30",
     "brand": "Chocottone",
     "title": "Bauducco escala Mariah Carey para campanha de Chocottone nos EUA",
-    "agency": "",
+    "agency": "Galeria.ag",
     "source": "Creativosbr",
     "url": "https://creativosbr.com.br/bauducco-escala-mariah-carey-para-campanha-de-chocottone-nos-eua/?utm_source=rss&utm_medium=rss&utm_campaign=bauducco-escala-mariah-carey-para-campanha-de-chocottone-nos-eua",
     "region": "Brasil",
@@ -108272,7 +108388,37 @@
           "La campaña no trata sólo de destinos, hoteles o restaurantes, sino también de estados de ánimo: de lo que cada persona puede llegar a ser al adentrarse en el universo de Paradores. En esta segunda imagen, el verano se interpreta a través de una escena con un fuerte carácter onírico y teatral."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Agencia",
+        "name": "Darwin & Verne"
+      },
+      {
+        "role": "CEO",
+        "name": "Nacho Huidobro"
+      },
+      {
+        "role": "Presidente Creativo",
+        "name": "Carlos Sanz de Andino"
+      },
+      {
+        "role": "Direcció n creativa",
+        "name": "Pablo Mendoza y Alicia Vilches"
+      },
+      {
+        "role": "Supervisora de Cuentas",
+        "name": "Eva Sastre"
+      },
+      {
+        "role": "Ejecutiva de Cuentas",
+        "name": "Natalia Gutiérrez"
+      },
+      {
+        "role": "Directora de producción agencia",
+        "name": "Lara Pombo"
+      }
+    ]
   },
   {
     "id": "2026-06-03-la-apf-la-apf-lanza-la-campana-hilos-de-ilu",
@@ -108325,7 +108471,29 @@
           "Desde su taller, RS Poncho de 60 Listas, mantiene vivo un legado cultural que le valió el reconocimiento del Tesoro Vivo Nacional, el organismo y la APF informan en una nota que publicamos hoy miércoles 3 de junio de 2026."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Director General Creativo",
+        "name": "Marcelo Rodríguez"
+      },
+      {
+        "role": "Directora Creativa",
+        "name": "Toti Lovato"
+      },
+      {
+        "role": "Equipo creativo",
+        "name": "Lezlie Jolly, Gabriel Silva"
+      },
+      {
+        "role": "Ejecutiva de cuentas",
+        "name": "Cielo Franco"
+      },
+      {
+        "role": "Directora de cuentas",
+        "name": "Giovanna Benítez"
+      }
+    ]
   },
   {
     "id": "2026-06-03-7-eleven-7-eleven-launches-in-house-agency-th",
@@ -154364,7 +154532,37 @@
           "Lanzada con una película de 60 segundos y tres comerciales de 30 segundos, la campaña cuenta con el apoyo de actividades externas y sociales y se lanzó el 18 de enero, durante el 25º año de Kia como patrocinador principal del Abierto de Australia."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Client",
+        "name": "Kia Australia"
+      },
+      {
+        "role": "Creative Agency",
+        "name": "Innocean Australia"
+      },
+      {
+        "role": "Media",
+        "name": "Advertising Associates"
+      },
+      {
+        "role": "Production Company",
+        "name": "FINCH"
+      },
+      {
+        "role": "Director",
+        "name": "Freddy Mandy"
+      },
+      {
+        "role": "Post Production/VFX",
+        "name": "The Editors, Alt.VFX"
+      },
+      {
+        "role": "Music and Sound",
+        "name": "MassiveMusic"
+      }
+    ]
   },
   {
     "id": "2026-01-21-croser-vinarchy-redefines-australian-luxury",
@@ -154420,7 +154618,33 @@
           "Equilibrando estas escenas con alta costura, paletas de colores etéreos y una pista post-punk australiana, creando algo crudo, onírico y profundamente identificable”. La campaña presenta tres películas de héroes, dirigidas por Hugh Barton con música de Sex Mask."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Group Account Director",
+        "name": "Stephanie Grant"
+      },
+      {
+        "role": "Head of Strategy",
+        "name": "Josh Taylor-Dadds"
+      },
+      {
+        "role": "Producer",
+        "name": "Vanessa Hawke"
+      },
+      {
+        "role": "Director & Photographer",
+        "name": "Hugh Barton"
+      },
+      {
+        "role": "Post Production",
+        "name": "Bolt"
+      },
+      {
+        "role": "Production Company",
+        "name": "Port Of Call Studios"
+      }
+    ]
   },
   {
     "id": "2026-01-21-o-boticario-malbec-black-legend",
@@ -155024,7 +155248,61 @@
         "summary": "Fitness First Australia ha lanzado su primera campaña de marca importante desde que nombró a Leo Australia el año pasado, revelando...",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Sound",
+        "name": "Sonar"
+      },
+      {
+        "role": "Original Music and Sound Post-Production",
+        "name": "Sonar Music"
+      },
+      {
+        "role": "Media",
+        "name": "Spark Foundry"
+      },
+      {
+        "role": "General Manager",
+        "name": "Kimberly LeQuire"
+      },
+      {
+        "role": "Client Partner",
+        "name": "Nora Nasser"
+      },
+      {
+        "role": "Strategy Director",
+        "name": "Charlotte Parker"
+      },
+      {
+        "role": "Associate Client Director",
+        "name": "Sarah Simpson"
+      },
+      {
+        "role": "Digital Account Manager",
+        "name": "Matthew Mallia"
+      },
+      {
+        "role": "Activation Manager",
+        "name": "Chelsea McLean"
+      },
+      {
+        "role": "Activation Manager",
+        "name": "Amber Thorpe"
+      },
+      {
+        "role": "PR",
+        "name": "Ogilvy"
+      },
+      {
+        "role": "Senior Client Partner",
+        "name": "Suzie Bird"
+      },
+      {
+        "role": "Client Partner",
+        "name": "Rachel Levin"
+      }
+    ]
   },
   {
     "id": "2026-01-19-australian-bananas-australian-bananas-launches-the-bana",
@@ -157357,7 +157635,45 @@
           "Esta vez, queríamos prestar más atención al producto en sí (míranos como clientes) y como esta es una marca que no hace nada a medias, pensamos en hacer un buen infomercial australiano. Sólo con el sol asando a un hombre en un asador. ¿Cómo lo haces?"
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Agency",
+        "name": "SICKDOGWOLFMAN"
+      },
+      {
+        "role": "Production Company",
+        "name": "Haven’t You Done Well"
+      },
+      {
+        "role": "Director",
+        "name": "Will Suen & Sejon Im"
+      },
+      {
+        "role": "Producer",
+        "name": "Louise Todd-Smith"
+      },
+      {
+        "role": "Producer",
+        "name": "Bea Barbeau-Scurla"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Georgia Mappin"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Tom Rickard"
+      },
+      {
+        "role": "Post Producer",
+        "name": "Louise Todd-Smith"
+      },
+      {
+        "role": "DOP",
+        "name": "Nyssa Mitchell"
+      }
+    ]
   },
   {
     "id": "2026-01-11-naked-pools-naked-pools-makes-a-splash-in-new-ca",
@@ -157418,7 +157734,41 @@
           "El cofundador y copropietario de Naked Pools, Darren Milne, dijo que la fotografía de Dean expresa perfectamente la calidad de la marca de una manera atractiva y visualmente impactante: “Dicen que una imagen vale más que mil palabras, y no podría ser más cierto con esta campaña."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Client",
+        "name": "Naked Freshwater Systems"
+      },
+      {
+        "role": "Marketing Director",
+        "name": "Darren Milne"
+      },
+      {
+        "role": "Brand Manager",
+        "name": "Fletcher Milne"
+      },
+      {
+        "role": "Creative Agency",
+        "name": "Bellwether Agency"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Andrew Crook"
+      },
+      {
+        "role": "Head of Strategy",
+        "name": "Miles Mainwaring"
+      },
+      {
+        "role": "PR Agency",
+        "name": "Soda Communications"
+      },
+      {
+        "role": "Art Director",
+        "name": "Trevor Darby"
+      }
+    ]
   },
   {
     "id": "2026-01-11-nab-nab-launches-enterprise-wide-campaig",
@@ -157476,7 +157826,85 @@
           "Sin embargo, el verdadero punto de diferencia es la asociación que ofrecen los banqueros de NAB: trabajar junto a los clientes, brindándoles orientación, apoyo y experiencia durante todo su recorrido. Esta combinación de innovación digital y conexión humana garantiza que NAB esté presente donde y como los clientes lo necesiten."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Creative Agency",
+        "name": "TBWA"
+      },
+      {
+        "role": "Chief Creative Officer",
+        "name": "Paul Reardon"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "Matt Stoddart"
+      },
+      {
+        "role": "Creative",
+        "name": "Ben Ryding"
+      },
+      {
+        "role": "Creative",
+        "name": "Claudia Sarosiek"
+      },
+      {
+        "role": "Managing Director",
+        "name": "Ricci Meldrum"
+      },
+      {
+        "role": "Senior Client Partner",
+        "name": "Sarah Tukua"
+      },
+      {
+        "role": "Senior Business Director",
+        "name": "Jade Mittermair"
+      },
+      {
+        "role": "Senior Business Director",
+        "name": "Sarah Cox"
+      },
+      {
+        "role": "Business Director",
+        "name": "Nicola Draschl"
+      },
+      {
+        "role": "Senior Business Manager",
+        "name": "Sophie Ford"
+      },
+      {
+        "role": "Business Manager",
+        "name": "Primrose Laurie"
+      },
+      {
+        "role": "Business Manager",
+        "name": "Anita Condello"
+      },
+      {
+        "role": "Chief Strategy Officer",
+        "name": "Elly Liley"
+      },
+      {
+        "role": "Planning Director",
+        "name": "Zac Martin"
+      },
+      {
+        "role": "Head Content Producer",
+        "name": "Joel Morgan"
+      },
+      {
+        "role": "Senior Producer",
+        "name": "Melina Flood"
+      },
+      {
+        "role": "Producer",
+        "name": "Alana Taylor"
+      },
+      {
+        "role": "Design Lead",
+        "name": "Caitlin Gmehling"
+      }
+    ]
   },
   {
     "id": "2026-01-11-recess-moderation-manifesto",
@@ -197216,7 +197644,57 @@
         "summary": "Según la agencia, “La campaña hace una declaración segura e irónica: Bundys es el pan OG, icónico desde el primer día.",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Client",
+        "name": "Claire Doyle, Marketing Manager of Johnston Mooney & O’Brien"
+      },
+      {
+        "role": "Agency",
+        "name": "Bloom Advertising"
+      },
+      {
+        "role": "Account Executive",
+        "name": "Lauren Ffrench"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Michael Walsh"
+      },
+      {
+        "role": "Art Director",
+        "name": "Wilke Hamman"
+      },
+      {
+        "role": "Copywriter",
+        "name": "Niamh Clohosey"
+      },
+      {
+        "role": "Head of Digital",
+        "name": "Kevin Toher"
+      },
+      {
+        "role": "Head of Video Production",
+        "name": "Tobiasz Lawniczak"
+      },
+      {
+        "role": "Director",
+        "name": "Francois Gray"
+      },
+      {
+        "role": "Director of Photography",
+        "name": "Stephen Reynolds"
+      },
+      {
+        "role": "Producer",
+        "name": "Louise McCabe"
+      },
+      {
+        "role": "Online/Offline Editor",
+        "name": "Herman du Toit"
+      }
+    ]
   },
   {
     "id": "2025-06-05-stella-artois-shortl-a-seat-at-the-table",
@@ -199076,7 +199554,45 @@
         "summary": "Javelin creó su primera campaña nacional para Apache Pizza desde que ganó la cuenta a principios de año.",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Client",
+        "name": "Apache Pizza"
+      },
+      {
+        "role": "FDB Director",
+        "name": "Arturo Ávila Salazar"
+      },
+      {
+        "role": "Marketing Manager",
+        "name": "Matias Gonzalez Diez"
+      },
+      {
+        "role": "Brand Manager",
+        "name": "Pamela Cuevas Alvarado"
+      },
+      {
+        "role": "Trade Marketing",
+        "name": "Thais Araujo"
+      },
+      {
+        "role": "Agency",
+        "name": "Javelin"
+      },
+      {
+        "role": "Creative Directors",
+        "name": "Cathal O’Flaherty/Adrian Cosgrove"
+      },
+      {
+        "role": "Art Director",
+        "name": "Darren McDonnell"
+      },
+      {
+        "role": "Senior Account Manager",
+        "name": "John Mahon"
+      }
+    ]
   },
   {
     "id": "2025-05-23-radio-nova-bloom-cracks-open-new-campaign-for-r",
@@ -202936,7 +203452,89 @@
         "summary": "Saatchi & Saatchi India ha creado una nueva película para Federal Express Corporation (“FedEx”), la mayor empresa del mundo...",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Agency",
+        "name": "Saatchi & Saatchi India"
+      },
+      {
+        "role": "Group Strategy Officer",
+        "name": "Snehasis Bose"
+      },
+      {
+        "role": "Chief Strategy Officer",
+        "name": "Ekta Relan"
+      },
+      {
+        "role": "Chief Creative Officer",
+        "name": "Rohit Malkani"
+      },
+      {
+        "role": "Branch Head (EVP North & East)",
+        "name": "Hindol Purkayastha"
+      },
+      {
+        "role": "EVP & Head of SSP",
+        "name": "Prachi Bali"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "Debanjan Basak"
+      },
+      {
+        "role": "Executive Creative Director (Digital)",
+        "name": "Sudarshan Sudevan"
+      },
+      {
+        "role": "Creative Director (Copy)",
+        "name": "Vikas Gaur (Scriptwriter)"
+      },
+      {
+        "role": "Creative Director (Art)",
+        "name": "Sumit Sond"
+      },
+      {
+        "role": "Sr. Brand Services Associate",
+        "name": "Mushkan Deora"
+      },
+      {
+        "role": "Brand Partner (Digital)",
+        "name": "Shakti Tokas"
+      },
+      {
+        "role": "Associate Brand Director",
+        "name": "Kriti Rawat"
+      },
+      {
+        "role": "Sr. Brand Associate (Digital)",
+        "name": "Avni Chadha"
+      },
+      {
+        "role": "Associate Strategy Director",
+        "name": "Harsh Vikram"
+      },
+      {
+        "role": "National Films Head (Publicis)",
+        "name": "Jignesh Maru"
+      },
+      {
+        "role": "Executive Producer (Agency)",
+        "name": "Rahebar Sonawalla"
+      },
+      {
+        "role": "Production",
+        "name": "Thirdfloor Films"
+      },
+      {
+        "role": "Director",
+        "name": "Jigar Fernandes"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Ankul Singh"
+      }
+    ]
   },
   {
     "id": "2025-04-24-greenpeace-brasil-que-planeta-e-esse",
@@ -203600,7 +204198,65 @@
           "Postproducción: ALT VFX Supervisor de efectos visuales: Dave Edwards Productor senior de efectos visuales: Celeste Fairlie Productor ejecutivo: Tyrone Estephan"
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Client",
+        "name": "Telstra"
+      },
+      {
+        "role": "Chief Marketing Officer",
+        "name": "Brent Smart"
+      },
+      {
+        "role": "Head of Brand and Sponsorship",
+        "name": "Alita McMenamin"
+      },
+      {
+        "role": "Head of Creative Excellence",
+        "name": "Anna Jackson"
+      },
+      {
+        "role": "Senior Brand Manager",
+        "name": "Dene Mackenzie"
+      },
+      {
+        "role": "Media & Marketing Operations Lead",
+        "name": "Paula Marreiros"
+      },
+      {
+        "role": "Product Management, Senior Specialist",
+        "name": "Olivia Cortes"
+      },
+      {
+        "role": "Creative Agency",
+        "name": "Bear Meets Eagle On Fire with +61"
+      },
+      {
+        "role": "Production Company",
+        "name": "FINCH"
+      },
+      {
+        "role": "Director",
+        "name": "Dougal Wilson"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Nick Simkins"
+      },
+      {
+        "role": "Producer",
+        "name": "Cath Anderson"
+      },
+      {
+        "role": "Director of Photography",
+        "name": "Jeremy Rouse"
+      },
+      {
+        "role": "Production Designer",
+        "name": "Neville Stevenson"
+      }
+    ]
   },
   {
     "id": "2025-04-16-mumbai-mumbai-gets-more-stylish-with-the-op",
@@ -204056,7 +204712,69 @@
           "Regístrese gratis y reciba el boletín informativo diario de resumen de la campaña. Ingrese su dirección de correo electrónico en el espacio a continuación."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Client",
+        "name": "Viagra"
+      },
+      {
+        "role": "Title",
+        "name": "Make Love Last – The Bedroom, The Hotel Room, The Lounge Room"
+      },
+      {
+        "role": "Agency",
+        "name": "Ogilvy Shanghai"
+      },
+      {
+        "role": "Production Company",
+        "name": "Shooting Gallery Asia, Boxcutter Limited, Auckland"
+      },
+      {
+        "role": "Chief Creative Officer",
+        "name": "Reed Collins"
+      },
+      {
+        "role": "Chief Creative Officer",
+        "name": "Liz Taylor"
+      },
+      {
+        "role": "Group Executive Creative Director",
+        "name": "Wei Fei"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Jimmy Wang"
+      },
+      {
+        "role": "Creative Group Head",
+        "name": "Eve Liu"
+      },
+      {
+        "role": "Senior Art Director",
+        "name": "Jaye Wu"
+      },
+      {
+        "role": "Associate Creative Director",
+        "name": "Tongfei Li"
+      },
+      {
+        "role": "Chief Strategy Officer",
+        "name": "Cynthia Zhu"
+      },
+      {
+        "role": "Print Producer",
+        "name": "Kelly Yang"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Star Hu"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Mia Fang"
+      }
+    ]
   },
   {
     "id": "2025-04-12-one-new-zealand-actor-cliff-curtis-fights-off-zombie",
@@ -205040,7 +205758,89 @@
           "\"Cada pequeña empresa es un viaje\", dijo Micah Walker, director creativo de BMEOF. \"Esta es una historia sobre lo que es posible cuando se cuenta con el apoyo y la colaboración adecuados\". “Los dueños de negocios son personas intrínsecamente imaginativas, tienen una visión de hacia dónde quieren llegar."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Creative Agency",
+        "name": "Bear Meets Eagle On Fire with +61"
+      },
+      {
+        "role": "Media Agency",
+        "name": "OMD Australia"
+      },
+      {
+        "role": "Client",
+        "name": "Telstra"
+      },
+      {
+        "role": "Chief Marketing Officer",
+        "name": "Brent Smart"
+      },
+      {
+        "role": "Head of Brand and Sponsorship",
+        "name": "Alita Mcmenamin"
+      },
+      {
+        "role": "Head of Creative Excellence",
+        "name": "Anna Jackson"
+      },
+      {
+        "role": "Head of Business Marketing",
+        "name": "Kirt Daunt"
+      },
+      {
+        "role": "Senior Business Marketing Lead, Business",
+        "name": "Robyn Magill"
+      },
+      {
+        "role": "Senior Marketing Specialist",
+        "name": "Sanja Coundrelis"
+      },
+      {
+        "role": "Senior Marketing Specialist",
+        "name": "Janelle Lee-Jones"
+      },
+      {
+        "role": "Media & Marketing Operations Lead",
+        "name": "Paula Marreiros"
+      },
+      {
+        "role": "Senior Media Specialist",
+        "name": "Lucy Surace"
+      },
+      {
+        "role": "Production Company",
+        "name": "Revolver"
+      },
+      {
+        "role": "Director",
+        "name": "Steve Rogers"
+      },
+      {
+        "role": "Managing Director / Co-Owner",
+        "name": "Michael Ritchie"
+      },
+      {
+        "role": "Executive Producer / Partner",
+        "name": "Pip Smart"
+      },
+      {
+        "role": "Producer",
+        "name": "Caroline Kruck"
+      },
+      {
+        "role": "Director of Photography",
+        "name": "Nicolas Karakatsanis"
+      },
+      {
+        "role": "Production Designer",
+        "name": "Alex Holmes"
+      },
+      {
+        "role": "Costume Designer",
+        "name": "Eliza Godwin"
+      }
+    ]
   },
   {
     "id": "2025-04-04-coke-zero-ogilvy-india-takes-minimalist-approa",
@@ -205068,7 +205868,49 @@
         "summary": "Ogilvy India, como parte de WPP Open X, creó la nueva campaña 'Coke Zero Auditions', compitiendo por un universo...",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Chief Creative Officer, Ogilvy APAC",
+        "name": "Reed Collins"
+      },
+      {
+        "role": "Chief Creative Officer, Ogilvy India",
+        "name": "Sukesh Nayak, Harshad Rajadhyaksha, Kainaz Karmakar"
+      },
+      {
+        "role": "Creative Team",
+        "name": "Karunasagar Sridharan, Darshan Dhonde, Nishigandh Dhende"
+      },
+      {
+        "role": "Account Management Team",
+        "name": "Nikhil Mohan, Anas Dalvi, Tasneem Loharchalwala, Nikunj Bhanushali"
+      },
+      {
+        "role": "Production House",
+        "name": "Good Morning Films"
+      },
+      {
+        "role": "Editor",
+        "name": "Boxcutter"
+      },
+      {
+        "role": "Vice President Marketing, INSWA OU",
+        "name": "Greishma Singh"
+      },
+      {
+        "role": "Senior Manager, Creative Strategy, Coca-Cola INSWA",
+        "name": "Aabir Chatterjee"
+      },
+      {
+        "role": "Senior Manager, Social Engagement INSWA",
+        "name": "Pavan Nagpal"
+      },
+      {
+        "role": "Senior Manager, Marketing, Coca-Cola Choices",
+        "name": "Shrey Vig"
+      }
+    ]
   },
   {
     "id": "2025-04-03-april-fool-monks-china-riot-games-unveil-april",
@@ -209092,7 +209934,21 @@
         "summary": "Creada por GUT para el mercado brasileño, la campaña 'Better Breaks' de KitKat presenta el hit 'I Want to Break Free', de Queen, para recordar la importancia de desconectar.",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Agência",
+        "name": "GUT São Paulo"
+      },
+      {
+        "role": "Anunciante",
+        "name": "Nestlé Brasil"
+      },
+      {
+        "role": "Produto",
+        "name": "Kitkat"
+      }
+    ]
   },
   {
     "id": "2025-01-30-we-ooh-we-super-ooh-evolui-para-we-ooh",
@@ -223000,7 +223856,29 @@
           "Fue una refrescante aventura creativa que resultó en algo alegre y original, como Arvida”."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Media",
+        "name": "Together"
+      },
+      {
+        "role": "Managing Partner",
+        "name": "Rufus Chuter"
+      },
+      {
+        "role": "Planning Director",
+        "name": "Beccy Meares"
+      },
+      {
+        "role": "Music Supervision",
+        "name": "Music Mill"
+      },
+      {
+        "role": "Audio",
+        "name": "Liquid Studios – Craig Matuschka – Senior Sound Designer"
+      }
+    ]
   },
   {
     "id": "2024-07-05-habib-s-narcisa-araisou",
@@ -223259,7 +224137,33 @@
         "summary": "...",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Chief Creative Officer",
+        "name": "Rich Maddocks"
+      },
+      {
+        "role": "Copy Writer",
+        "name": "Rachel Jamieson"
+      },
+      {
+        "role": "Art Director",
+        "name": "Hamish Cullen"
+      },
+      {
+        "role": "Creative Technologist",
+        "name": "Matt Ellwood"
+      },
+      {
+        "role": "Business Director",
+        "name": "Jax Kenrick"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Pip Mayne"
+      }
+    ]
   },
   {
     "id": "2024-07-02-karangahape-road-eat-it-karangahape-road-celebrates-h",
@@ -223313,7 +224217,61 @@
           "Agencia creativa: Motion Sickness Director creativo ejecutivo: Sam Stuchbury Escritor creativo: Freddy Riddiford Diseñador sénior: Hamish Steptoe Creativo sénior: Melina Fiolitakis Planificador/comprador de medios digitales: Ella Liddell Planificador/comprador sénior de medios: Shannon O’Connell"
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Client",
+        "name": "Karangahape Road Business Association"
+      },
+      {
+        "role": "General Manager",
+        "name": "Jamey Holloway"
+      },
+      {
+        "role": "Marketing Manager",
+        "name": "Lisa McMillan"
+      },
+      {
+        "role": "Creative Agency",
+        "name": "Motion Sickness"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "Sam Stuchbury"
+      },
+      {
+        "role": "Creative Copywriter",
+        "name": "Freddy Riddiford"
+      },
+      {
+        "role": "Senior Designer",
+        "name": "Hamish Steptoe"
+      },
+      {
+        "role": "Senior Creative",
+        "name": "Melina Fiolitakis"
+      },
+      {
+        "role": "Digital Media Planner/Buyer",
+        "name": "Ella Liddell"
+      },
+      {
+        "role": "Senior Media Planner/Buyer",
+        "name": "Shannon O’Connell"
+      },
+      {
+        "role": "PR Agency",
+        "name": "DIG PR"
+      },
+      {
+        "role": "Director",
+        "name": "Leni Ma’ia’i"
+      },
+      {
+        "role": "Account Manager",
+        "name": "Daniel Smith"
+      }
+    ]
   },
   {
     "id": "2024-07-01-grupo-boticario-cada-cuidado-conecta",
@@ -223609,7 +224567,29 @@
           "La plataforma creativa en sí tiene una codificación visual audaz y reconocible al instante que está diseñada para resonar en todas nuestras audiencias, incluidas aquellas en áreas geográficas donde es más fácil abordar el transporte público y los segmentos principales de usuarios, como los estudiantes de educación superior”."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "CEO",
+        "name": "Sharon Henderson"
+      },
+      {
+        "role": "Managing Director",
+        "name": "Olly Walker-Boden"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Tim Huse"
+      },
+      {
+        "role": "Creative",
+        "name": "Gal Stern"
+      },
+      {
+        "role": "Group Business Partner",
+        "name": "Liz Adams"
+      }
+    ]
   },
   {
     "id": "2024-06-21-cannes-2024-reviews",
