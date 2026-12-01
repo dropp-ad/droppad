@@ -322,23 +322,8 @@ def mesma_campanha(a, b):
     return d <= 3 and bool((_palavras(a.get("title")) - marca) & (_palavras(b.get("title")) - marca))
 
 
-def enriquecer(velha, nova):
-    """A campanha que já estava no site ganha o que o Clube tem a mais (filme, imagem, ficha técnica)."""
-    if not velha.get("yt") and not velha.get("video"):
-        if nova.get("yt"):
-            velha["yt"] = nova["yt"]
-        elif nova.get("video"):
-            velha["video"] = nova["video"]
-    for k in ("image", "ficha"):
-        if nova.get(k) and not velha.get(k):
-            velha[k] = nova[k]
-    if nova.get("agency") and not velha.get("agency"):
-        velha["agency"] = nova["agency"]
-
-
 def aplicar():
-    """Junta em campaigns.json sem repetir (mesmo link, mesma marca+título, ou mesmo filme). Campanhas que
-    já vieram do Clube pelo feed antigo trocam o texto do Clube pelo texto próprio."""
+    """Acrescenta as campanhas novas do Clube e preserva as já cadastradas."""
     try:
         novas = json.load(open(ACHADOS, encoding="utf-8"))
     except (OSError, ValueError):
@@ -354,27 +339,20 @@ def aplicar():
     entrou, trocou = 0, 0
     for c in novas:
         u = c["url"].split("?")[0].rstrip("/")
-        velha = por_url.get(u)
-        if velha:
-            if "clubedecriacao" in u and velha.get("summary") != c["summary"]:
-                velha["summary"] = c["summary"]
-                velha.pop("story", None)
-                velha.pop("frase", None)
-                for k in ("yt", "video", "image", "ficha"):
-                    if c.get(k) and not velha.get(k):
-                        velha[k] = c[k]
-                trocou += 1
+        if u in por_url:
             continue
         if (A.chave(c["brand"]), A.chave(c["title"])) in chaves or any(y in yts for y in c.get("yt") or []):
             continue
         igual = next((x for x in por_marca.get(A.chave(c["brand"]), []) if mesma_campanha(c, x)), None)
         if igual:
-            enriquecer(igual, c)
-            trocou += 1
+            continue
+        if not A.deduplicar([c], camp):
             continue
         while c["id"] in ids:
             c["id"] += "-2"
         camp.append(c)
+        por_url[u] = c
+        por_marca.setdefault(A.chave(c["brand"]), []).append(c)
         ids.add(c["id"])
         chaves.add((A.chave(c["brand"]), A.chave(c["title"])))
         yts.update(c.get("yt") or [])

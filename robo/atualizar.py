@@ -162,46 +162,25 @@ def mesma_campanha(a, b):
     return comum >= 2
 
 
-def _qualidade(c):
-    return (bool(c.get("somente_imagens")), bool(c.get("yt") or c.get("video")),
-            bool(c.get("image") or c.get("images")), bool(c.get("agency")),
-            not str(c.get("source", "")).startswith("LinkedIn"))
-
-
-def deduplicar(camp, dias=14):
-    """Tira campanhas repetidas das últimas semanas; fica a melhor, com a data de estreia mais antiga."""
-    if not camp:
-        return camp
+def deduplicar(novas, publicadas, dias=14):
+    """Descarta duplicatas só da leva nova, sem alterar os posts publicados."""
     limite = (dt.date.today() - dt.timedelta(days=dias)).isoformat()
-    # Filmes de uma série publicados separadamente por decisão editorial mantêm seus posts.
     recentes = [
-        c for c in camp
+        c for c in publicadas
         if c.get("date", "") >= limite and not c.get("hidden") and not c.get("manter_separado")
     ]
-    fora = set()
-    for i, a in enumerate(recentes):
-        if a["id"] in fora:
+    aceitas = []
+    for c in novas:
+        comparar = c.get("date", "") >= limite and not c.get("hidden") and not c.get("manter_separado")
+        if comparar and any(mesma_campanha(c, anterior) for anterior in recentes):
             continue
-        for b in recentes[i + 1:]:
-            if b["id"] in fora or not mesma_campanha(a, b):
-                continue
-            boa, ruim = (a, b) if _qualidade(a) >= _qualidade(b) else (b, a)
-            boa["date"] = min(a["date"], b["date"])
-            if not boa.get("agency") and ruim.get("agency"):
-                boa["agency"] = ruim["agency"]
-            # filmes diferentes da mesma campanha (ex.: série de filmes) ficam juntos no post que fica
-            extra = [y for y in (ruim.get("yt") or []) if y not in (boa.get("yt") or [])]
-            if extra and not boa.get("somente_imagens") and (boa.get("yt") or not boa.get("video")):
-                boa["yt"] = ((boa.get("yt") or []) + extra)[:4]
-            fora.add(ruim["id"])
-            if ruim is a:
-                break
-    return [c for c in camp if c.get("id") not in fora]
+        aceitas.append(c)
+        if comparar:
+            recentes.append(c)
+    return aceitas
 
 
 def salvar_json(p, obj):
-    if p == CAMP and isinstance(obj, list):
-        obj[:] = deduplicar(obj)
     with open(p, "w", encoding="utf-8") as f:
         json.dump(obj, f, ensure_ascii=False, indent=2)
         f.write("\n")
@@ -1638,6 +1617,7 @@ def main():
                 log("  busca de filme falhou:", c["id"], e)
 
     # 8) salva
+    novas = deduplicar(novas, camp)
     if SIMULAR:
         log("SIMULAÇÃO: %d novas (nada foi salvo)" % len(novas))
         for c in novas:

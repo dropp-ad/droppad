@@ -62,9 +62,7 @@ def main():
         print("%s | %-24s | %-55s | %s" % (c["date"], (c.get("source") or "")[:24], c["title"][:55], m))
     ids = {c["id"] for c, _ in fora}
     novo = [c for c in camp if c["id"] not in ids]
-    antes = len(novo)
-    novo = A.deduplicar(novo)
-    print("%d de %d saem pelos filtros; %d repetidas juntadas" % (len(fora), len(camp), antes - len(novo)))
+    print("%d de %d saem pelos filtros" % (len(fora), len(camp)))
     if teste or len(novo) == len(camp):
         return
     with open(caminho, "w", encoding="utf-8") as f:
