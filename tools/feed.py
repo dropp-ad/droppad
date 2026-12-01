@@ -36,6 +36,8 @@ def enxuta(x):
         out.pop("yt", None)
         out.pop("video", None)
         out.pop("vimeo", None)
+    if x.get("mediaVideo") and isinstance(x.get("images"), list) and x["images"]:
+        out["images"] = x["images"]
     if "image" not in out and isinstance(x.get("images"), list) and x["images"]:
         out["image"] = x["images"][0]
     return out

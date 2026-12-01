@@ -131,19 +131,36 @@
     i.addEventListener("error", function () { i.remove(); if (onfail) onfail(); });
     return i;
   }
-  function photoCarousel(media, frame, photos) {
+  function photoCarousel(media, frame, photos, video) {
     media.classList.add("photo-carousel");
-    var photoIndex = 0;
+    var photoIndex = video ? -1 : 0;
+    var play = video && video.nextElementSibling;
+    if (video) {
+      frame = el("div", "cover");
+      frame.hidden = true;
+      media.appendChild(frame);
+    }
+    function showVideo(show) {
+      if (!video) return;
+      video.style.display = show ? "" : "none";
+      play.style.display = show ? "" : "none";
+      frame.hidden = show;
+    }
     var nextPhoto = el("button", "fnext", "→");
     nextPhoto.type = "button";
     nextPhoto.setAttribute("aria-label", tr("Próxima imagem"));
     nextPhoto.addEventListener("click", function (e) {
       e.stopPropagation();
-      photoIndex = (photoIndex + 1) % photos.length;
+      if (video) video.pause();
+      photoIndex++;
+      if (photoIndex === photos.length) photoIndex = video ? -1 : 0;
+      if (photoIndex === -1) { showVideo(true); return; }
       var index = photoIndex;
       var next = img(photos[index]);
       function showPhoto() {
-        if (index === photoIndex) frame.replaceChildren(next);
+        if (index !== photoIndex) return;
+        frame.replaceChildren(next);
+        showVideo(false);
       }
       next.addEventListener("load", showPhoto, { once: true });
       next.loading = "eager";
@@ -801,6 +818,11 @@
       media.appendChild(nativeVideo);
       playCentral(nativeVideo);
       art.classList.add("is-direct-video");
+      if (c.images.length) {
+        photoCarousel(media, null, c.images, nativeVideo);
+        art.classList.add("is-card");
+        news = newsBlock(c);
+      }
     } else if (c.fl.length) {
       art.classList.add("is-film");
       var cover = el("div", "cover");
@@ -1546,7 +1568,7 @@
   function playCentralDetalhe() {
     $("detalhe-conteudo").querySelectorAll(".video-direto").forEach(playCentral);
     $("detalhe-conteudo").querySelectorAll("[data-photos]").forEach(function (media) {
-      photoCarousel(media, media.querySelector(".cover"), JSON.parse(media.dataset.photos));
+      photoCarousel(media, media.querySelector(".cover"), JSON.parse(media.dataset.photos), media.querySelector(".video-direto"));
     });
   }
   function abrirPagina(caminho, empurrar) {

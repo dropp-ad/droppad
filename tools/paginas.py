@@ -188,9 +188,11 @@ def bloco_midia(c):
         if c.get("captionsEn"):
             legenda = ('<track kind="captions" srclang="en" label="English" src="%s">'
                        % esc(c["captionsEn"]))
-        return ('<div class="media"><video class="video-direto" controls playsinline preload="none" '
+        fotos = c.get("images")
+        galeria = ' data-photos="%s"' % esc(json.dumps(fotos)) if isinstance(fotos, list) and fotos else ""
+        return ('<div class="media"%s><video class="video-direto" controls playsinline preload="none" '
                 'src="%s" poster="%s" aria-label="%s">%s</video></div>'
-                % (esc(c["mediaVideo"]), esc(c.get("image") or ""), nome, legenda))
+                % (galeria, esc(c["mediaVideo"]), esc(c.get("image") or ""), nome, legenda))
     if tipo == "yt":
         return ('<div class="media"><iframe src="https://www.youtube-nocookie.com/embed/%s?rel=0" title="%s" loading="lazy" '
                 'allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>' % (esc(ref), nome))
