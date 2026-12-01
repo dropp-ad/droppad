@@ -2,10 +2,8 @@ name: Clube de Criação (acervo e campanhas)
 
 # Campanhas do Clube de Criação (Acervo + Últimas do assunto Campanhas) pela API pública do site, com o
 # filme, a imagem e a ficha técnica. O texto é escrito pelo robô a partir dos dados (não usa o do Clube).
-# De hora em hora: confere as novas e desce algumas páginas do acervo antigo (até nov/2020).
+# Importador manual do acervo. As últimas campanhas são acompanhadas pela rotina editorial do CCSP.
 on:
-  schedule:
-    - cron: "37 * * * *"
   workflow_dispatch:
 
 permissions:
