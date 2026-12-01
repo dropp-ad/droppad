@@ -1567,6 +1567,23 @@
   }
   function playCentralDetalhe() {
     $("detalhe-conteudo").querySelectorAll(".video-direto").forEach(playCentral);
+    $("detalhe-conteudo").querySelectorAll("[data-youtube]").forEach(function (media) {
+      var ids = JSON.parse(media.dataset.youtube);
+      var player = media.querySelector("iframe");
+      var part = 0;
+      var next = el("button", "fnext", "→");
+      next.type = "button";
+      function labelNext() {
+        next.setAttribute("aria-label", tr("Filme {i} de {n}", { i: (part + 1) % ids.length + 1, n: ids.length }));
+      }
+      next.addEventListener("click", function () {
+        part = (part + 1) % ids.length;
+        player.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(ids[part]) + "?rel=0";
+        labelNext();
+      });
+      labelNext();
+      media.appendChild(next);
+    });
     $("detalhe-conteudo").querySelectorAll("[data-photos]").forEach(function (media) {
       photoCarousel(media, media.querySelector(".cover"), JSON.parse(media.dataset.photos), media.querySelector(".video-direto"));
     });

@@ -194,8 +194,10 @@ def bloco_midia(c):
                 'src="%s" poster="%s" aria-label="%s">%s</video></div>'
                 % (galeria, esc(c["mediaVideo"]), esc(c.get("image") or ""), nome, legenda))
     if tipo == "yt":
-        return ('<div class="media"><iframe src="https://www.youtube-nocookie.com/embed/%s?rel=0" title="%s" loading="lazy" '
-                'allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>' % (esc(ref), nome))
+        ids = c["yt"]
+        galeria = ' data-youtube="%s"' % esc(json.dumps(ids)) if len(ids) > 1 else ""
+        return ('<div class="media"%s><iframe src="https://www.youtube-nocookie.com/embed/%s?rel=0" title="%s" loading="lazy" '
+                'allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>' % (galeria, esc(ref), nome))
     if tipo == "vimeo":
         ids = ids_vimeo(c) or [ref]
         verticais = c.get("verticalVideos") or []
@@ -294,6 +296,12 @@ def pagina(c, lg, relacionadas):
         feed = SITE + "/?c=" + urllib.parse.quote(c["id"])
     ler = ('<p><a href="%s" rel="nofollow noopener" target="_blank">%s</a></p>' % (esc(c["url"]), esc(T["ler"][lg].format(s=c.get("source") or "")))
            if str(c.get("url") or "").startswith("http") else "")
+    if str(c.get("url", "")).startswith("https://www.youtube.com/shorts/") and len(c.get("yt") or []) > 1:
+        ler = "<p>" + " · ".join(
+            '<a href="https://www.youtube.com/shorts/%s" rel="nofollow noopener" target="_blank">YouTube %d ↗</a>'
+            % (esc(ref), i)
+            for i, ref in enumerate(c["yt"], 1)
+        ) + "</p>"
     by = ""
     if c.get("agency"):
         by = '<p class="by"><b>%s</b> · %s · %s</p>' % (esc(c.get("brand") or ""), esc(T["por"][lg].format(a=c["agency"])),
