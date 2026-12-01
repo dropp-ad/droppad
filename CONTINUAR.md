@@ -124,7 +124,7 @@ Para desligar qualquer um: Actions → nome do workflow → ⋯ → Disable work
 
 **Sem repetição:** a mesma campanha não aparece duas vezes (ex.: Elo/Sandy & Junior pelo Instagram da Almap e pelo Clube; Suzuki Jimny por dois veículos).
 
-**Texto:** nunca copiar o texto da fonte, sempre reescrever. Créditos clicáveis em cada campanha (pendente).
+**Texto:** todos os posts seguem o mesmo padrão jornalístico. Apure a fonte original, confira a peça e os créditos e escreva em palavras próprias. Faça um título, um resumo e um texto que explique a ideia criativa com detalhes concretos de como ela aparece na peça. Reescreva para o público de cada idioma. Legendas de redes sociais e releases servem como fontes para a apuração. Créditos clicáveis em cada campanha (pendente).
 
 **Fontes desejadas:** imprensa do mundo todo, sites/YouTube/Instagram das agências, canais das marcas, Clube de Criação, LinkedIn (agências e o curador Rian Swart). Paywall (ex.: Adweek): achar a mesma campanha em outro lugar.
 
