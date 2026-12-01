@@ -427,3 +427,12 @@ html.fs-trava, html.fs-trava body { overflow: hidden !important; overscroll-beha
 
 .media.photo-carousel .cover img { top: 0; height: 100%; object-fit: contain; transform: none !important; }
 .media.photo-carousel:hover .cover { transform: none; }
+
+.christmas-feed-banner {
+  display: block;
+  width: min(var(--post-w), calc(100% - 32px), calc((100svh - var(--top-h) - 32px) * 1672 / 942));
+  scroll-snap-align: center;
+  scroll-snap-stop: always;
+}
+.christmas-feed-banner img { display: block; width: 100%; height: auto; }
+.christmas-feed-banner:focus-visible { outline: 2px solid var(--hot); outline-offset: 4px; }

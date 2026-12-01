@@ -2051,11 +2051,28 @@
 
   /* ---------- Timeline (uma tela por campanha, rolagem infinita) ---------- */
   var moreIO = null;
+  var postsExibidos = 0;
+  function inserirEspecialDeNatal(feed) {
+    var etapa = ++postsExibidos % 15;
+    if (etapa !== 3 && etapa !== 8 && etapa !== 0) return;
+    var banner = el("a", "christmas-feed-banner");
+    banner.href = "/christmas/";
+    var arte = el("img");
+    arte.src = "/christmas/feed-banner.webp";
+    arte.width = 1672;
+    arte.height = 942;
+    arte.loading = "lazy";
+    arte.decoding = "async";
+    arte.alt = "Dropp.ad Christmas Special 2026 — Explore 100+ Christmas campaigns";
+    banner.appendChild(arte);
+    feed.appendChild(banner);
+  }
   function renderMore() {
     var feed = $("feed");
     var slice = state.list.slice(state.shown, state.shown + LOTE);
     slice.forEach(function (c) {
       feed.appendChild(post(c, c._k || 0));
+      inserirEspecialDeNatal(feed);
     });
     state.shown += slice.length;
     loadCounts(slice);
@@ -2163,6 +2180,7 @@
     fd.textContent = "";
     if (!REDUCE) { fd.classList.add("swap"); requestAnimationFrame(function () { requestAnimationFrame(function () { fd.classList.remove("swap"); }); }); }
     state.shown = 0;
+    postsExibidos = 0;
     filtrarLista();
     renderChips();
     renderCal();
