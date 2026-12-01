@@ -2062,8 +2062,7 @@
     });
   }) : null;
   function inserirEspecialDeNatal(feed, campanha) {
-    var etapa = ++postsExibidos % 15;
-    if (etapa !== 3 && etapa !== 8 && etapa !== 0) return;
+    if (++postsExibidos % 7 !== 3) return;
     var banner = el("a", "christmas-feed-banner");
     banner.href = "/christmas/";
     var arte = el("img");
