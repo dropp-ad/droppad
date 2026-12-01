@@ -1,5 +1,47 @@
 [
   {
+    "id": "2026-12-01-volkswagen-golf-gti-1976",
+    "date": "2026-12-01",
+    "brand": "Volkswagen",
+    "agency": "Bernbach.",
+    "source": "LinkedIn · Bernbach.",
+    "url": "https://www.linkedin.com/posts/bernbachsyd_volkswagen-gti-christmas-activity-7533560728138457088-xAMk/",
+    "region": "Alemanha",
+    "cc": "DE",
+    "director": "Benjamin Brettschneider",
+    "production": "Markenfilm",
+    "mediaVideo": "https://dropp.ad/campaign-media/volkswagen-golf-gti-1976.mp4",
+    "image": "https://dropp.ad/campaign-media/volkswagen-golf-gti-1976.jpg",
+    "captionsEn": "https://dropp.ad/campaign-media/volkswagen-golf-gti-1976-en.vtt",
+    "title": "Volkswagen faz da última troca de marcha do GTI um presente de Natal",
+    "summary": "Um homem repete pela casa o movimento de trocar de marcha. A piada só se resolve quando a Volkswagen revela o Golf GTI 1976, a edição de despedida do câmbio manual.",
+    "story": [
+      "Na cozinha, junto ao cachorro e à mesa da ceia, a mão do personagem volta ao mesmo gesto. O filme da Bernbach. deixa a repetição parecer uma mania doméstica até mostrar de onde ela vem: da alavanca de câmbio do Golf GTI.",
+      "A campanha aposta na memória de quem já dirigiu um GTI manual. O gesto que o motorista aprende sem pensar vira a piada que organiza o filme. A Volkswagen fará 1.976 unidades da edição, uma referência ao ano em que o primeiro Golf GTI chegou ao mercado."
+    ],
+    "addedAt": "2026-12-01T16:41:27Z",
+    "tr": {
+      "en": {
+        "ok": 2,
+        "title": "Volkswagen gives the manual GTI one last Christmas shift",
+        "summary": "A man keeps making the motion of changing gear around the house. The joke clicks when Volkswagen reveals the Golf GTI 1976, its farewell to the manual gearbox.",
+        "story": [
+          "In the kitchen, with the dog and at Christmas dinner, the man’s hand keeps returning to the same motion. Bernbach. plays it as a household quirk until the film shows where it came from: the gearstick of a Golf GTI.",
+          "For anyone who has driven a manual GTI, the motion is muscle memory. Here it also sets up the punchline. Volkswagen will make 1,976 cars, a nod to the year the original Golf GTI went on sale."
+        ]
+      },
+      "es": {
+        "ok": 2,
+        "title": "Volkswagen despide al GTI manual con un regalo de Navidad",
+        "summary": "Un hombre repite por toda la casa el gesto de cambiar de marcha. La broma se entiende cuando Volkswagen muestra el Golf GTI 1976, la edición que despide al cambio manual.",
+        "story": [
+          "En la cocina, junto al perro y en la cena de Navidad, la mano del protagonista repite el mismo gesto. La agencia Bernbach. juega con lo que parece una manía hasta revelar su origen: la palanca de cambios del Golf GTI.",
+          "Quien ha conducido un GTI manual conoce ese movimiento de memoria. La campaña convierte ese reflejo en el hilo de la historia. Volkswagen fabricará 1.976 unidades, en alusión al año en el que salió a la venta el primer Golf GTI."
+        ]
+      }
+    }
+  },
+  {
     "id": "2026-12-01-aib-natal-vale-tempo",
     "date": "2026-12-01",
     "brand": "AIB",
@@ -307,6 +349,7 @@
     "cc": "",
     "video": "https://www.instagram.com/reel/DgaM40RlnBb/",
     "mediaVideo": "https://dropp.ad/campaign-media/ogilvy-for-everyone.mp4",
+    "captionsEn": "https://dropp.ad/campaign-media/ogilvy-for-everyone-en.vtt",
     "image": "https://dropp.ad/campaign-media/ogilvy-for-everyone.jpg",
     "summary": "O mundo não foi construído para todos. Mas pode ser.",
     "addedAt": "2026-12-01T15:16:13Z"

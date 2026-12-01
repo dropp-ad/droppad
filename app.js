@@ -467,9 +467,14 @@
   // só toque/clique de verdade libera o som (rolar a tela não conta para o navegador): o primeiro
   // toque em qualquer lugar da página liga o som do filme que já está tocando, e os próximos já vêm com som
   ["pointerup", "click", "keydown"].forEach(function (t) { document.addEventListener(t, onFirstGesture, true); });
-  function somLiberado() {
-    if (navigator.userActivation) return navigator.userActivation.hasBeenActive;
-    return !!gestureAt;
+  function playNative(video) {
+    video.muted = !sound || blocked;
+    video.play().catch(function (error) {
+      var current = active && active.player === video;
+      var detail = detAberto && video.isConnected && video.closest("#detalhe-conteudo");
+      if ((!current && !detail) || error.name !== "NotAllowedError" || video.muted) return;
+      fallbackMuted(function () { video.muted = true; }, function () { video.play().catch(function () {}); });
+    });
   }
   function fallbackMuted(mute, play) {
     blocked = true;
@@ -809,6 +814,7 @@
         track.kind = "captions";
         track.srclang = "en";
         track.label = "English";
+        track.default = true;
         track.src = c.captionsEn;
         nativeVideo.appendChild(track);
       }
@@ -1566,7 +1572,10 @@
     video.after(btn);
   }
   function playCentralDetalhe() {
-    $("detalhe-conteudo").querySelectorAll(".video-direto").forEach(playCentral);
+    $("detalhe-conteudo").querySelectorAll(".video-direto").forEach(function (video) {
+      playCentral(video);
+      playNative(video);
+    });
     $("detalhe-conteudo").querySelectorAll("[data-youtube]").forEach(function (media) {
       var ids = JSON.parse(media.dataset.youtube);
       var player = media.querySelector("iframe");
@@ -1578,7 +1587,7 @@
       }
       next.addEventListener("click", function () {
         part = (part + 1) % ids.length;
-        player.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(ids[part]) + "?rel=0";
+        player.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(ids[part]) + "?rel=0&autoplay=1&playsinline=1&cc_load_policy=1&cc_lang_pref=en";
         labelNext();
       });
       labelNext();
@@ -1636,9 +1645,9 @@
     var d = $("detalhe");
     if (!d || !d.classList.contains("aberto")) return "";
     caixa();
+    detAberto = true;
     playCentralDetalhe();
     det.querySelector(".detalhe-fechar").textContent = tr("← Voltar ao feed");
-    detAberto = true;
     document.documentElement.classList.add("com-detalhe");
     tituloFeed = tr("droppad · as campanhas que estrearam hoje no mundo");
     var m = location.pathname.match(/\/c\/([^/]+)\/?$/);
@@ -1865,12 +1874,24 @@
     if (host && a.art.classList.contains("is-vert")) {
       // Instagram/TikTok não aceitam pausa de fora: recarregar o post faz o vídeo parar
       var fr = host.querySelector("iframe");
-      if (fr) { var src = fr.src; fr.src = "about:blank"; fr.src = src; }
+      if (fr) {
+        var src = new URL(fr.src);
+        if (a.kind === "tt") src.searchParams.set("autoplay", "0");
+        fr.src = "about:blank";
+        fr.src = src.href;
+      }
     } else if (host) host.textContent = "";
     var bar = a.art.querySelector(".bar i");
     if (bar) bar.style.width = "0";
     var tg = a.art.querySelector(".ptime");
     if (tg) tg.textContent = "";
+  }
+
+  function tiktokPlayback(src) {
+    var url = new URL(src);
+    url.searchParams.set("autoplay", "1");
+    url.searchParams.set("muted", sound && !blocked ? "0" : "1");
+    return url.href;
   }
 
   function activate(art, byUser) {
@@ -1883,6 +1904,13 @@
     function alive() { return active === me; }
 
     paintChrome(art);
+    var video = art.querySelector(".video-direto");
+    if (video) {
+      me.kind = "native";
+      me.player = video;
+      playNative(video);
+      return;
+    }
     if (!c.fl.length) { me.kind = "card"; return; } // sem filme: só a imagem
 
     var part = Math.min(+art.dataset.part || 0, c.fl.length - 1);
@@ -1904,7 +1932,9 @@
     function paused() { if (alive()) art.classList.add("paused"); }
     function failed() { if (alive()) { art.classList.remove("loading", "playing"); art.classList.add("failed"); } }
 
-    if ((f.kind === "ig" || f.kind === "tt") && art.querySelector(".host iframe")) {
+    var socialFrame = art.querySelector(".host iframe");
+    if ((f.kind === "ig" || f.kind === "tt") && socialFrame) {
+      if (f.kind === "tt") socialFrame.src = tiktokPlayback(f.src);
       slot.remove();
       playing();
       return;
@@ -1912,7 +1942,7 @@
     if (f.kind === "ig" || f.kind === "tt") {
       // player do Instagram/TikTok: aparece no centro do quadro, em pé
       var fr = el("iframe");
-      fr.src = f.src;
+      fr.src = f.kind === "tt" ? tiktokPlayback(f.src) : f.src;
       fr.allow = "autoplay; encrypted-media; picture-in-picture; clipboard-write";
       fr.setAttribute("allowfullscreen", "");
       fr.setAttribute("scrolling", "no");
@@ -1929,17 +1959,18 @@
         me.player = new YT.Player(slot, {
           videoId: f.id,
           host: "https://www.youtube-nocookie.com",
-          playerVars: { autoplay: 1, mute: 1, controls: 1, rel: 0, playsinline: 1, modestbranding: 1, iv_load_policy: 3, fs: 1, cc_lang_pref: "pt", hl: "pt-BR" },
+          playerVars: { autoplay: 1, mute: sound && !blocked ? 0 : 1, controls: 1, rel: 0, playsinline: 1, modestbranding: 1, iv_load_policy: 3, fs: 1, cc_load_policy: 1, cc_lang_pref: "en", hl: "pt-BR" },
           events: {
             onReady: function (e) {
               if (!alive()) return;
               var pl = e.target;
-              pl.mute(); pl.playVideo();
+              if (sound && !blocked) pl.unMute();
+              else pl.mute();
+              pl.playVideo();
               if (!sound || blocked) return;
-              pl.unMute(); pl.playVideo();
               // tenta com som sempre; se o navegador barrar (parou ou ficou mudo), segue tocando sem som
               setTimeout(function () {
-                if (!alive()) return;
+                if (!alive() || !sound || blocked) return;
                 try { if (pl.getPlayerState() !== 1 || pl.isMuted()) fallbackMuted(function () { pl.mute(); }, function () { pl.playVideo(); }); } catch (err) { /* nada */ }
               }, 1200);
             },
@@ -1961,7 +1992,7 @@
         if (!alive()) return;
         var p = new Vimeo.Player(slot, {
           url: "https://vimeo.com/" + f.id + (f.hash ? "/" + f.hash : ""),
-          autoplay: true, muted: !(sound && !blocked && somLiberado()), loop: false, playsinline: true, controls: true, dnt: true, texttrack: "pt",
+          autoplay: true, muted: !sound || blocked, loop: false, playsinline: true, controls: true, dnt: true, texttrack: "en",
           width: 1280, title: false, byline: false, portrait: false
         });
         me.player = p;
@@ -1985,16 +2016,22 @@
     if (!active || !active.player) return;
     var p = active.player;
     if (active.kind === "yt") { if (p.getPlayerState && p.getPlayerState() === 1) p.pauseVideo(); else p.playVideo(); }
+    else if (active.kind === "native") { if (p.paused) playNative(p); else p.pause(); }
     else p.getPaused().then(function (x) { if (x) p.play(); else p.pause(); });
   }
   function setSound(on) {
     sound = on;
     blocked = false;
     paintSound();
+    var detailVideo = detAberto && document.querySelector("#detalhe-conteudo .video-direto");
+    if (detailVideo) playNative(detailVideo);
     if (!active || !active.player) return;
     try {
       if (active.kind === "yt") { if (on) active.player.unMute(); else active.player.mute(); active.player.playVideo(); }
-      else if (active.kind === "vimeo") active.player.setMuted(!on).catch(function () {});
+      else if (active.kind === "vimeo") {
+        var player = active.player;
+        player.setMuted(!on).then(function () { if (on) return player.play(); }).catch(function () {});
+      } else if (active.kind === "native") playNative(active.player);
     } catch (e) { /* carregando */ }
   }
 
@@ -2361,6 +2398,8 @@
   paintSound();
   $("top").addEventListener("click", function (e) { e.preventDefault(); irAoTopo(); });
   document.addEventListener("visibilitychange", function () {
+    var detailVideo = detAberto && document.querySelector("#detalhe-conteudo .video-direto");
+    if (detailVideo) playNative(detailVideo);
     if (!active || !active.player) return;
     try {
       if (document.hidden) { if (active.kind === "yt") active.player.pauseVideo(); else active.player.pause(); }

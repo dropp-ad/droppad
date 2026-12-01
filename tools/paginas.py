@@ -174,10 +174,10 @@ def regiao(c, lg):
     return REGIOES[r][0 if lg == "en" else 1]
 
 
-def bloco_vimeo(ref, nome, vertical=False):
+def bloco_vimeo(ref, nome, vertical=False, autoplay=False):
     classe = ' class="media vimeo-vertical"' if vertical else ' class="media"'
-    return ('<div%s><iframe src="https://player.vimeo.com/video/%s" title="%s" loading="lazy" '
-            'allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>' % (classe, esc(ref), nome))
+    return ('<div%s><iframe src="https://player.vimeo.com/video/%s%stexttrack=en&amp;autoplay=%d" title="%s" loading="lazy" '
+            'allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>' % (classe, esc(ref), "&amp;" if "?" in ref else "?", autoplay, nome))
 
 
 def bloco_midia(c):
@@ -186,7 +186,7 @@ def bloco_midia(c):
     if c.get("mediaVideo"):
         legenda = ""
         if c.get("captionsEn"):
-            legenda = ('<track kind="captions" srclang="en" label="English" src="%s">'
+            legenda = ('<track kind="captions" srclang="en" label="English" default src="%s">'
                        % esc(c["captionsEn"]))
         fotos = c.get("images")
         galeria = ' data-photos="%s"' % esc(json.dumps(fotos)) if isinstance(fotos, list) and fotos else ""
@@ -196,13 +196,13 @@ def bloco_midia(c):
     if tipo == "yt":
         ids = c["yt"]
         galeria = ' data-youtube="%s"' % esc(json.dumps(ids)) if len(ids) > 1 else ""
-        return ('<div class="media"%s><iframe src="https://www.youtube-nocookie.com/embed/%s?rel=0" title="%s" loading="lazy" '
+        return ('<div class="media"%s><iframe src="https://www.youtube-nocookie.com/embed/%s?rel=0&amp;autoplay=1&amp;playsinline=1&amp;cc_load_policy=1&amp;cc_lang_pref=en" title="%s" loading="lazy" '
                 'allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>' % (galeria, esc(ref), nome))
     if tipo == "vimeo":
         ids = ids_vimeo(c) or [ref]
         verticais = c.get("verticalVideos") or []
         return "".join(bloco_vimeo(item, "%s · %d/%d" % (nome, i, len(ids)) if len(ids) > 1 else nome,
-                                   item in verticais) for i, item in enumerate(ids, 1))
+                                   item in verticais, autoplay=i == 1) for i, item in enumerate(ids, 1))
     if tipo == "ig":
         # só a mídia do post: o robô mede onde ela fica no embed ("igm" = [topo, altura] a 400 px de largura)
         m = c.get("igm") if isinstance(c.get("igm"), list) and len(c.get("igm")) == 2 else [54, 500]
@@ -211,8 +211,8 @@ def bloco_midia(c):
                 'style="top:-%dpx;left:-2px;width:calc(100%% + 4px);height:1100px" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>'
                 % (alt, esc(ref), nome, topo))
     if tipo == "tt":
-        return ('<div class="media v" style="aspect-ratio:9/16"><iframe src="https://www.tiktok.com/player/v1/%s" title="%s" '
-                'loading="lazy" allowfullscreen style="top:0;height:100%%"></iframe></div>' % (esc(ref), nome))
+        return ('<div class="media v" style="aspect-ratio:9/16"><iframe src="https://www.tiktok.com/player/v1/%s?autoplay=1" title="%s" '
+                'loading="lazy" allow="autoplay; fullscreen" allowfullscreen style="top:0;height:100%%"></iframe></div>' % (esc(ref), nome))
     fotos = c.get("images")
     if isinstance(fotos, list) and len(fotos) > 1 and fotos[0] == c.get("image"):
         return ('<div class="media" data-photos="%s"><div class="cover"><img src="%s" alt="%s" loading="eager"></div></div>'
