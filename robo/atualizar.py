@@ -1170,6 +1170,13 @@ def limpar_marca_ig(m):
     return marca_ok(m)
 
 
+BOLETIM_AGENCIA = re.compile(r"\b(?:social media digest|(?:monthly|weekly) (?:marketing|social media|trend) (?:digest|roundup))\b", re.I)
+CONVITE_AGENCIA = re.compile(
+    r"\b(?:our (?:very )?own|join us|come see us|see you)\b.{0,150}\b"
+    r"(?:takeover|art week|festival|conference|summit|event)\b", re.I,
+)
+
+
 def post_para_campanha(p, conta, limite):
     """Um post de Instagram vira campanha, ou None se não tiver cara de campanha."""
     legenda = p.get("caption") or ""
@@ -1184,6 +1191,8 @@ def post_para_campanha(p, conta, limite):
         titulo = titulo[:139].rsplit(" ", 1)[0] + "…"
     texto = limpar(HASHTAG.sub(" ", legenda))
     if not titulo or EXCLUI.search(titulo) or PERGUNTA.search(titulo) or ENTREVISTA.search(texto[:400]):
+        return None
+    if BOLETIM_AGENCIA.search(texto[:400]) or (CONVITE_AGENCIA.search(texto[:400]) and not TEM_PECA.search(titulo)):
         return None
     if not FORTE.search(texto[:600]) and p.get("media_type") != "VIDEO":
         return None  # foto sem cara de campanha (bastidores, vagas, cultura da agência...)
