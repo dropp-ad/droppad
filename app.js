@@ -2052,7 +2052,16 @@
   /* ---------- Timeline (uma tela por campanha, rolagem infinita) ---------- */
   var moreIO = null;
   var postsExibidos = 0;
-  function inserirEspecialDeNatal(feed) {
+  function ajustarAlturaDoBanner(campanha, banner) {
+    banner.style.height = campanha.getBoundingClientRect().height + "px";
+  }
+  var tamanhoBanner = window.ResizeObserver ? new ResizeObserver(function (entries) {
+    entries.forEach(function (entry) {
+      var banner = entry.target.nextElementSibling;
+      if (banner && banner.classList.contains("christmas-feed-banner")) ajustarAlturaDoBanner(entry.target, banner);
+    });
+  }) : null;
+  function inserirEspecialDeNatal(feed, campanha) {
     var etapa = ++postsExibidos % 15;
     if (etapa !== 3 && etapa !== 8 && etapa !== 0) return;
     var banner = el("a", "christmas-feed-banner");
@@ -2065,14 +2074,17 @@
     arte.decoding = "async";
     arte.alt = "Dropp.ad Christmas Special 2026 — Explore 100+ Christmas campaigns";
     banner.appendChild(arte);
+    ajustarAlturaDoBanner(campanha, banner);
     feed.appendChild(banner);
+    if (tamanhoBanner) tamanhoBanner.observe(campanha, { box: "border-box" });
   }
   function renderMore() {
     var feed = $("feed");
     var slice = state.list.slice(state.shown, state.shown + LOTE);
     slice.forEach(function (c) {
-      feed.appendChild(post(c, c._k || 0));
-      inserirEspecialDeNatal(feed);
+      var campanha = post(c, c._k || 0);
+      feed.appendChild(campanha);
+      inserirEspecialDeNatal(feed, campanha);
     });
     state.shown += slice.length;
     loadCounts(slice);
@@ -2181,6 +2193,7 @@
     if (!REDUCE) { fd.classList.add("swap"); requestAnimationFrame(function () { requestAnimationFrame(function () { fd.classList.remove("swap"); }); }); }
     state.shown = 0;
     postsExibidos = 0;
+    if (tamanhoBanner) tamanhoBanner.disconnect();
     filtrarLista();
     renderChips();
     renderCal();

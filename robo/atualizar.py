@@ -1160,6 +1160,11 @@ def limpar_marca_ig(m):
 
 
 BOLETIM_AGENCIA = re.compile(r"\b(?:social media digest|(?:monthly|weekly) (?:marketing|social media|trend) (?:digest|roundup))\b", re.I)
+DICA_CRM = re.compile(
+    r"\b(?:your crm|seu crm)\b.{0,100}\b(?:strategy|estrat[eé]gia|spreadsheet|planilha)\b"
+    r"|\b(?:crm|lead generation|gera[çc][ãa]o de leads)\b.{0,75}\b(?:tips|tutorial|checklist|dicas|best practices)\b",
+    re.I,
+)
 CONVITE_AGENCIA = re.compile(
     r"\b(?:our (?:very )?own|join us|come see us|see you)\b.{0,150}\b"
     r"(?:takeover|art week|festival|conference|summit|event)\b", re.I,
@@ -1180,6 +1185,8 @@ def post_para_campanha(p, conta, limite):
         titulo = titulo[:139].rsplit(" ", 1)[0] + "…"
     texto = limpar(HASHTAG.sub(" ", legenda))
     if not titulo or EXCLUI.search(titulo) or PERGUNTA.search(titulo) or ENTREVISTA.search(texto[:400]):
+        return None
+    if DICA_CRM.search(titulo):
         return None
     if BOLETIM_AGENCIA.search(texto[:400]) or (CONVITE_AGENCIA.search(texto[:400]) and not TEM_PECA.search(titulo)):
         return None

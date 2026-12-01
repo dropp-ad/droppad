@@ -93,7 +93,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; }
 .top:has(.busca-form:not([hidden])) ~ .timeline { padding-top: calc(var(--top-h) + 66px + env(safe-area-inset-top)); }
 #feed { display: flex; flex-direction: column; align-items: center; gap: var(--gap); }
 .status { color: var(--muted); padding: 24px; margin: 0; text-align: center; font-size: 13px; }
-.post { scroll-snap-align: center; scroll-snap-stop: always; width: min(var(--post-w), calc(100vw - 2 * 240px), calc((100svh - 320px) * 16 / 9)); min-width: min(640px, calc(100vw - 2 * 24px)); background: var(--post); border: 1px solid var(--line);
+.post, .christmas-feed-banner { scroll-snap-align: center; scroll-snap-stop: always; width: min(var(--post-w), calc(100vw - 2 * 240px), calc((100svh - 320px) * 16 / 9)); min-width: min(640px, calc(100vw - 2 * 24px)); background: var(--post); border: 1px solid var(--line);
   }
 /* entrada: as partes do post aparecem em cascata (70ms), uma vez só */
 .rv { opacity: 0; transform: translateY(20px); transition: opacity var(--t-slow) var(--ease), transform var(--t-slow) var(--ease); transition-delay: calc(var(--i, 0) * 70ms); }
@@ -305,7 +305,7 @@ html.digitando .more-cue, html.digitando .to-top, html.digitando .newpill { disp
   .tools { gap: 4px; }
   .tools .sound-btn { display: none; }
   .timeline { padding-top: calc(var(--top-h) + 10px + env(safe-area-inset-top)); }
-  .post { width: calc(100vw - 20px); min-width: 0; }
+  .post, .christmas-feed-banner { width: calc(100vw - 20px); min-width: 0; }
   .head { gap: 10px; padding: 12px 4px 10px 12px; }
   .av { width: 36px; height: 36px; }
   .who b { font-size: 14.5px; }
@@ -430,9 +430,7 @@ html.fs-trava, html.fs-trava body { overflow: hidden !important; overscroll-beha
 
 .christmas-feed-banner {
   display: block;
-  width: min(var(--post-w), calc(100% - 32px), calc((100svh - var(--top-h) - 32px) * 1672 / 942));
-  scroll-snap-align: center;
-  scroll-snap-stop: always;
+  background: #030303;
 }
-.christmas-feed-banner img { display: block; width: 100%; height: auto; }
+.christmas-feed-banner img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .christmas-feed-banner:focus-visible { outline: 2px solid var(--hot); outline-offset: 4px; }
