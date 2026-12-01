@@ -2065,6 +2065,8 @@
     if (++postsExibidos % 10 !== 3) return;
     var banner = el("a", "christmas-feed-banner");
     banner.href = "/christmas/";
+    banner.target = "_blank";
+    banner.rel = "noopener";
     var arte = el("img");
     arte.src = "/christmas/feed-banner.webp";
     arte.width = 1672;
