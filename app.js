@@ -2062,7 +2062,7 @@
     });
   }) : null;
   function inserirEspecialDeNatal(feed, campanha) {
-    if (++postsExibidos % 7 !== 3) return;
+    if (++postsExibidos % 10 !== 3) return;
     var banner = el("a", "christmas-feed-banner");
     banner.href = "/christmas/";
     var arte = el("img");
