@@ -56,3 +56,19 @@ footer { border-top: 1px solid var(--line); }
   margin: -16px -16px 5px;
   background: #211716;
 }
+
+.campaign { position: relative; }
+.visited-check {
+  position: absolute;
+  z-index: 1;
+  top: 8px;
+  right: 8px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #090909dc;
+  font-size: 19px;
+  line-height: 1;
+}

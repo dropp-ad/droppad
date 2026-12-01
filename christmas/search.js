@@ -16,3 +16,29 @@ search.addEventListener('input', () => {
   });
   result.textContent = visible === 1 ? '1 campaign' : `${visible} campaigns`;
 });
+
+const visited = [...document.querySelectorAll('.featured a, .campaign')].map(link => {
+  const id = new URL(link.href).pathname.split('/').filter(Boolean).pop();
+  const label = document.createElement('span');
+  label.className = 'visited-check';
+  label.setAttribute('role', 'img');
+  label.setAttribute('aria-label', 'Opened');
+  label.textContent = '✅';
+  label.hidden = true;
+  link.append(label);
+  return { key: 'ddrop-natal-visto:' + id, label };
+});
+
+function showVisited() {
+  try {
+    for (const { key, label } of visited) {
+      label.hidden = localStorage.getItem(key) !== '1';
+    }
+  } catch (error) {
+    // The collection still works when storage is unavailable.
+  }
+}
+
+window.addEventListener('pageshow', showVisited);
+window.addEventListener('storage', showVisited);
+showVisited();

@@ -2455,6 +2455,9 @@
   }
   // dados e país de quem entra chegam ao mesmo tempo
   var idChegada = caixaDaChegada(); // chegou por um link /c/<id>/: a campanha aberta por cima do feed
+  if (veioDoNatal && idChegada) {
+    try { localStorage.setItem("ddrop-natal-visto:" + idChegada, "1"); } catch (e) { /* sem armazenamento local */ }
+  }
   aplicarLingua(linguaContato()); // primeiro palpite (país salvo ou língua do navegador)
   Promise.all([loadData("no-cache"), detectCountry(), carregarIndice()])
     .then(function (res) {
