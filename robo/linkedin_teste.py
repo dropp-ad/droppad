@@ -132,6 +132,7 @@ def agencias(estado):
     por = collections.OrderedDict()
     for a in fontes.get("agencias", []):
         por.setdefault(A.chave(a["nome"]), {"nome": a["nome"], "site": a.get("site", ""), "usuario": "",
+                                            "linkedin": a.get("linkedin", ""),
                                             "regiao": a.get("regiao", "Global"), "cc": a.get("cc", "")})
     for c in fontes.get("instagram", []):
         if c.get("publicacao"):

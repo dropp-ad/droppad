@@ -750,6 +750,126 @@
   ],
   "agencias": [
     {
+      "nome": "Burns The Agency",
+      "youtube": [],
+      "regiao": "Espanha",
+      "cc": "ES",
+      "estrito": true,
+      "auto": true,
+      "site": "https://www.burnstheagency.com/",
+      "linkedin": "burnstheagency"
+    },
+    {
+      "nome": "Cadence Media",
+      "youtube": [],
+      "regiao": "Austrália",
+      "cc": "AU",
+      "estrito": true,
+      "auto": true,
+      "site": "https://cadencemedia.au/",
+      "linkedin": "cadence-media---australia"
+    },
+    {
+      "nome": "Crave",
+      "youtube": [],
+      "regiao": "Nova Zelândia",
+      "cc": "NZ",
+      "estrito": true,
+      "auto": true,
+      "site": "https://craveglobal.co.nz/",
+      "linkedin": "cravegroup"
+    },
+    {
+      "nome": "Hook Creative Studio",
+      "youtube": [],
+      "regiao": "Austrália",
+      "cc": "AU",
+      "estrito": true,
+      "auto": true
+    },
+    {
+      "nome": "Jota",
+      "youtube": [],
+      "regiao": "Brasil",
+      "cc": "BR",
+      "estrito": true,
+      "auto": true
+    },
+    {
+      "nome": "Keep Left",
+      "youtube": [],
+      "regiao": "Austrália",
+      "cc": "AU",
+      "estrito": true,
+      "auto": true,
+      "site": "https://keepleft.com.au/",
+      "linkedin": "keepleftau"
+    },
+    {
+      "nome": "LePub Amsterdam",
+      "youtube": [],
+      "regiao": "Países Baixos",
+      "cc": "NL",
+      "estrito": true,
+      "auto": true,
+      "site": "https://www.le.pub/contacts/"
+    },
+    {
+      "nome": "MOO",
+      "youtube": [],
+      "regiao": "Austrália",
+      "cc": "AU",
+      "estrito": true,
+      "auto": true
+    },
+    {
+      "nome": "N.ideias",
+      "youtube": [],
+      "regiao": "Brasil",
+      "cc": "BR",
+      "estrito": true,
+      "auto": true
+    },
+    {
+      "nome": "Outreach Nepal",
+      "youtube": [
+        "OutreachNepal"
+      ],
+      "regiao": "Nepal",
+      "cc": "NP",
+      "estrito": true,
+      "auto": true,
+      "site": "https://outreachnepal.com/",
+      "linkedin": "outreach-nepal"
+    },
+    {
+      "nome": "Provoke Art Studio",
+      "youtube": [],
+      "regiao": "Brasil",
+      "cc": "BR",
+      "estrito": true,
+      "auto": true
+    },
+    {
+      "nome": "Quantum Jump",
+      "youtube": [],
+      "regiao": "Nova Zelândia",
+      "cc": "NZ",
+      "estrito": true,
+      "auto": true,
+      "site": "https://quantumjump.co.nz/",
+      "linkedin": "quantum-jump-ltd"
+    },
+    {
+      "nome": "Special NZ",
+      "youtube": [],
+      "regiao": "Nova Zelândia",
+      "cc": "NZ",
+      "estrito": true,
+      "auto": true,
+      "site": "https://nz.specialgroup.com/"
+    },
+    {
       "nome": "INNOCEAN Australia",
       "site": "https://www.innocean.com.au/",
       "youtube": [],
@@ -1197,7 +1317,8 @@
       ],
       "regiao": "EUA",
       "cc": "US",
-      "lista": "Cannes Lions / Adweek 2022–2026"
+      "lista": "Cannes Lions / Adweek 2022–2026",
+      "linkedin": "lc-nyc"
     },
     {
       "nome": "Dentsu Creative",
@@ -7756,6 +7877,54 @@
     }
   ],
   "instagram": [
+    {
+      "usuario": "burnstheagency",
+      "nome": "Burns The Agency",
+      "agencia": "Burns The Agency",
+      "regiao": "Espanha",
+      "cc": "ES",
+      "linkedin": "burnstheagency"
+    },
+    {
+      "usuario": "cadence.media",
+      "nome": "Cadence Media",
+      "agencia": "Cadence Media",
+      "regiao": "Austrália",
+      "cc": "AU",
+      "linkedin": "cadence-media---australia"
+    },
+    {
+      "usuario": "crave_group_",
+      "nome": "Crave",
+      "agencia": "Crave",
+      "regiao": "Nova Zelândia",
+      "cc": "NZ",
+      "linkedin": "cravegroup"
+    },
+    {
+      "usuario": "keepleftau",
+      "nome": "Keep Left",
+      "agencia": "Keep Left",
+      "regiao": "Austrália",
+      "cc": "AU",
+      "linkedin": "keepleftau"
+    },
+    {
+      "usuario": "outreachnepal2022",
+      "nome": "Outreach Nepal",
+      "agencia": "Outreach Nepal",
+      "regiao": "Nepal",
+      "cc": "NP",
+      "linkedin": "outreach-nepal"
+    },
+    {
+      "usuario": "quantumjumpnz",
+      "nome": "Quantum Jump",
+      "agencia": "Quantum Jump",
+      "regiao": "Nova Zelândia",
+      "cc": "NZ",
+      "linkedin": "quantum-jump-ltd"
+    },
     {
       "usuario": "innoceanaustralia",
       "nome": "INNOCEAN Australia",
