@@ -29,7 +29,7 @@
       "falhas": 0
     },
     "Janela Publicitária": {
-      "falhas": 34
+      "falhas": 35
     },
     "Creativosbr": {
       "url": "https://creativosbr.com.br/feed/",
@@ -52,34 +52,34 @@
       "falhas": 0
     },
     "Adlatina": {
-      "falhas": 34
+      "falhas": 35
     },
     "Merca2.0": {
       "url": "https://www.merca20.com/feed/",
       "falhas": 0
     },
     "Revista Mercado": {
-      "falhas": 34
+      "falhas": 35
     },
     "Latinspots": {
-      "falhas": 34
+      "falhas": 35
     },
     "InformaBTL": {
       "url": "https://www.informabtl.com/feed/",
       "falhas": 0
     },
     "Reason Why": {
-      "falhas": 34
+      "falhas": 35
     },
     "Marketing Directo": {
       "url": "https://www.marketingdirecto.com/feed/",
       "falhas": 0
     },
     "PuroMarketing": {
-      "falhas": 34
+      "falhas": 35
     },
     "Control Publicidad": {
-      "falhas": 34
+      "falhas": 35
     },
     "El Publicista": {
       "url": "https://www.elpublicista.es/rss",
@@ -94,49 +94,49 @@
       "falhas": 0
     },
     "Ads of the World": {
-      "falhas": 34
+      "falhas": 35
     },
     "DesignRush News": {
-      "falhas": 34
+      "falhas": 35
     },
     "Ads of Brands": {
-      "falhas": 34
+      "falhas": 35
     },
     "ContentGrip": {
       "url": "https://www.contentgrip.com/feed/",
       "falhas": 0
     },
     "LBB Online": {
-      "falhas": 34
+      "falhas": 35
     },
     "Adworld.ie": {
       "url": "https://www.adworld.ie/feed/",
       "falhas": 0
     },
     "Creative Salon": {
-      "falhas": 34
+      "falhas": 35
     },
     "Creative Review": {
-      "falhas": 34
+      "falhas": 35
     },
     "Decision Marketing": {
       "url": "https://www.decisionmarketing.co.uk/feed/",
       "falhas": 0
     },
     "Retail Gazette": {
-      "falhas": 1,
+      "falhas": 0,
       "url": "https://www.retailgazette.co.uk/feed/"
     },
     "Marketing Beat": {
       "url": "https://www.marketing-beat.co.uk/feed/",
-      "falhas": 1
+      "falhas": 0
     },
     "Creative Boom": {
       "url": "https://www.creativeboom.com/feed/",
       "falhas": 0
     },
     "The Drum": {
-      "falhas": 34
+      "falhas": 35
     },
     "J'ai un pote dans la com": {
       "url": "https://www.jai-un-pote-dans-la.com/feed/",
@@ -175,17 +175,17 @@
       "falhas": 0
     },
     "Marketech APAC": {
-      "falhas": 34
+      "falhas": 35
     },
     "Marketing-Interactive": {
-      "falhas": 34
+      "falhas": 35
     },
     "MediaNews4U": {
       "url": "https://www.medianews4u.com/feed/",
       "falhas": 0
     },
     "Manifest Media": {
-      "falhas": 34
+      "falhas": 35
     },
     "afaqs": {
       "url": "https://www.afaqs.com/rss",
@@ -420,7 +420,7 @@
       "falhas": 0
     },
     "The Inspiration Room": {
-      "falhas": 10
+      "falhas": 11
     },
     "Campaign Middle East": {
       "url": "https://campaignme.com/feed/",
@@ -431,19 +431,19 @@
       "falhas": 0
     },
     "Ad Age": {
-      "falhas": 10
+      "falhas": 11
     },
     "Campaign UK": {
-      "falhas": 10
+      "falhas": 11
     },
     "AdNews": {
-      "falhas": 10
+      "falhas": 11
     },
     "W&V": {
-      "falhas": 10
+      "falhas": 11
     },
     "Stratégies": {
-      "falhas": 10
+      "falhas": 11
     }
   },
   "testados": {
@@ -711,14 +711,14 @@
     "gov.br": "sem-feed",
     "qsrmedia.asia": "sem-feed",
     "sports.yahoo.com": "sem-feed",
-    "cheatsheet.com": "pendente",
-    "agcc.co.uk": "pendente",
-    "jetss.com": "pendente",
-    "netmums.com": "pendente",
-    "em.com.br": "pendente",
-    "diariodorio.com": "pendente",
-    "lisboasecreta.co": "pendente",
-    "ufla.br": "pendente",
+    "cheatsheet.com": "sem-feed",
+    "agcc.co.uk": "sem-feed",
+    "jetss.com": "sem-feed",
+    "netmums.com": "sem-feed",
+    "em.com.br": "sem-feed",
+    "diariodorio.com": "sem-feed",
+    "lisboasecreta.co": "sem-feed",
+    "ufla.br": "sem-feed",
     "regards.fr": "pendente",
     "ilgiornaleditalia.it": "pendente",
     "fattitaliani.it": "pendente",
@@ -965,7 +965,16 @@
     "wausaupilotandreview.com": "pendente",
     "aol.com": "pendente",
     "detroitsportsnation.com": "pendente",
-    "bastillepost.com": "pendente"
+    "bastillepost.com": "pendente",
+    "pinalcentral.com": "pendente",
+    "couriermail.com.au": "pendente",
+    "tsf.pt": "pendente",
+    "vaticannews.va": "pendente",
+    "aloalobahia.com": "pendente",
+    "sescma.com.br": "pendente",
+    "agencialupa.org": "pendente",
+    "vanguardia.com": "pendente",
+    "sikafinance.com": "pendente"
   },
   "bloqueados_yt": [
     "9RZktO7r5VY",
@@ -981,7 +990,7 @@
       "fim": true
     },
     "Propmark": {
-      "pagina": 101,
+      "pagina": 105,
       "fim": false
     },
     "Grandes Nomes da Propaganda": {
@@ -997,11 +1006,11 @@
       "fim": true
     },
     "Nosso Meio": {
-      "pagina": 101,
+      "pagina": 105,
       "fim": false
     },
     "ABC da Comunicação": {
-      "pagina": 101,
+      "pagina": 105,
       "fim": false
     },
     "Janela Publicitária": {
@@ -1009,15 +1018,15 @@
       "fim": false
     },
     "Creativosbr": {
-      "pagina": 101,
+      "pagina": 105,
       "fim": false
     },
     "B9": {
-      "pagina": 101,
+      "pagina": 105,
       "fim": false
     },
     "Exame": {
-      "pagina": 101,
+      "pagina": 105,
       "fim": false
     },
     "Roastbrief": {
@@ -1045,7 +1054,7 @@
       "fim": false
     },
     "InformaBTL": {
-      "pagina": 101,
+      "pagina": 105,
       "fim": false
     },
     "Reason Why": {
@@ -1065,11 +1074,11 @@
       "fim": false
     },
     "El Publicista": {
-      "pagina": 101,
+      "pagina": 105,
       "fim": false
     },
     "Marketing Dive": {
-      "pagina": 101,
+      "pagina": 105,
       "fim": false
     },
     "Muse by Clios": {
@@ -1089,7 +1098,7 @@
       "fim": false
     },
     "ContentGrip": {
-      "pagina": 101,
+      "pagina": 105,
       "fim": false
     },
     "LBB Online": {
@@ -1097,7 +1106,7 @@
       "fim": false
     },
     "Adworld.ie": {
-      "pagina": 101,
+      "pagina": 105,
       "fim": false
     },
     "Creative Salon": {
@@ -1121,7 +1130,7 @@
       "fim": true
     },
     "Creative Boom": {
-      "pagina": 101,
+      "pagina": 105,
       "fim": false
     },
     "The Drum": {
@@ -1129,11 +1138,11 @@
       "fim": false
     },
     "J'ai un pote dans la com": {
-      "pagina": 101,
+      "pagina": 105,
       "fim": false
     },
     "CB News": {
-      "pagina": 101,
+      "pagina": 105,
       "fim": false
     },
     "B&T": {
@@ -1141,7 +1150,7 @@
       "fim": true
     },
     "Mediaweek": {
-      "pagina": 101,
+      "pagina": 105,
       "fim": false
     },
     "Mumbrella": {
@@ -1153,15 +1162,15 @@
       "fim": true
     },
     "Campaign Brief": {
-      "pagina": 101,
+      "pagina": 105,
       "fim": false
     },
     "Campaign Brief NZ": {
-      "pagina": 101,
+      "pagina": 105,
       "fim": false
     },
     "Campaign Brief Asia": {
-      "pagina": 101,
+      "pagina": 105,
       "fim": false
     },
     "Marketech APAC": {
@@ -1173,7 +1182,7 @@
       "fim": false
     },
     "MediaNews4U": {
-      "pagina": 101,
+      "pagina": 105,
       "fim": false
     },
     "Manifest Media": {
@@ -1181,15 +1190,15 @@
       "fim": false
     },
     "afaqs": {
-      "pagina": 101,
+      "pagina": 105,
       "fim": false
     },
     "marketinginsiderreview.com": {
-      "pagina": 89,
+      "pagina": 93,
       "fim": false
     },
     "Adweek": {
-      "pagina": 102,
+      "pagina": 107,
       "fim": false
     },
     "Muse by Clio": {
@@ -1197,11 +1206,11 @@
       "fim": true
     },
     "Clio Awards": {
-      "pagina": 79,
+      "pagina": 83,
       "fim": false
     },
     "Horizont": {
-      "pagina": 77,
+      "pagina": 82,
       "fim": false
     },
     "BBDO": {
@@ -1237,7 +1246,7 @@
       "fim": true
     },
     "JAM": {
-      "pagina": 70,
+      "pagina": 74,
       "fim": false
     },
     "Forsman & Bodenfors": {
@@ -1245,11 +1254,11 @@
       "fim": true
     },
     "thjnk Zürich": {
-      "pagina": 77,
+      "pagina": 81,
       "fim": false
     },
     "Mito": {
-      "pagina": 70,
+      "pagina": 74,
       "fim": false
     },
     "Cohn & Jansen": {
@@ -1357,7 +1366,7 @@
       "fim": true
     },
     "Vault Communications": {
-      "pagina": 71,
+      "pagina": 75,
       "fim": false
     },
     "Luquire": {
@@ -1397,7 +1406,7 @@
       "fim": true
     },
     "Bigeye": {
-      "pagina": 69,
+      "pagina": 73,
       "fim": false
     },
     "The Firm Public Relations": {
@@ -1405,7 +1414,7 @@
       "fim": true
     },
     "KPS3": {
-      "pagina": 69,
+      "pagina": 73,
       "fim": false
     },
     "Noble Studios": {
@@ -1417,7 +1426,7 @@
       "fim": false
     },
     "Campaign Middle East": {
-      "pagina": 41,
+      "pagina": 45,
       "fim": false
     },
     "adobo Magazine": {
@@ -1445,9 +1454,9 @@
       "fim": false
     }
   },
-  "proxima_busca": 28,
-  "ultima_execucao": "2026-11-30T15:37:45.252415+00:00",
-  "ultimas_novas": 48,
+  "proxima_busca": 10,
+  "ultima_execucao": "2026-12-01T06:58:52.208789+00:00",
+  "ultimas_novas": 63,
   "sem_imagem": [
     "https://bookingagentinfo.com/news/coco-gauff-partners-with-mercedes-benz-on-new-u-s-open-campaign/",
     "https://campaignbrief.co.nz/2026/06/30/end-of-financial-year-is-today-get-a-tax-deductible-portfolio-reel-membership-with-latest-ad-agency-and-production-company-staff-lists-for-new-zealand-australia/",
@@ -1459,6 +1468,7 @@
     "https://campaignme.com/dubai-outdoor-advertising-content-guidelines/",
     "https://campaignme.com/first-wave-speakers-campaign-breakfast-briefing-out-of-home-2027/",
     "https://campaignme.com/industry-snapshot-a-case-for-qatar-in-the-ooh-media-plan/",
+    "https://campaignme.com/mediago-mobile-dooh-platform-jeddah/",
     "https://campaignme.com/reach-bolt-campaign-regional-talent/",
     "https://campaignme.com/salam-fouq-campaign-saudi-inventors/",
     "https://campaignme.com/squatwolf-puts-athletes-under-interrogation-in-off-duty-campaign/",
@@ -1498,6 +1508,7 @@
     "https://grandesnomesdapropaganda.com.br/mercado-digital/magalu-e-motiva-lancam-acao-sobre-seguranca-no-transito/",
     "https://grandesnomesdapropaganda.com.br/mercado-digital/motorola-lanca-campanha-tira-com-o-seu-motorola/",
     "https://grandesnomesdapropaganda.com.br/mercado-digital/petrobras-realiza-ativacoes-para-o-agente-secreto/",
+    "https://grandesnomesdapropaganda.com.br/mercado-digital/pizza-prime-celebra-15-anos-com-campanha-especial/",
     "https://grandesnomesdapropaganda.com.br/mercado-digital/supergasbras-mobiliza-influenciadores-para-celebrar-80-anos/",
     "https://grandesnomesdapropaganda.com.br/mercado/abap-bahia-celebra-mercado-publicitario-e-homenageia-primeira-presidente/",
     "https://grandesnomesdapropaganda.com.br/produtora/primeiro-filme-da-eyeball-comeca-a-ser-veiculado-no-cinemark/",
@@ -1551,6 +1562,7 @@
     "https://marketingdive.com/news/vitaminwater-broadens-multicultural-marketing-canvas-with-neighborhue/824744",
     "https://marketinginsiderreview.com/adsmurai-nuevo-technology-partner-de-openai-para-chatgpt-ads/",
     "https://marketinginsiderreview.com/ana-guerra-protagoniza-campana-navidad-2026-de-chovi/",
+    "https://marketinginsiderreview.com/asociacion-paraguaya-de-futbol-lanza-campana-hilos-de-ilusion/",
     "https://marketinginsiderreview.com/banco-santander-lanza-campana-para-iphone-18-pro/",
     "https://marketinginsiderreview.com/brugal-lanza-campana-hay-que-tirar-menos-fotos/",
     "https://marketinginsiderreview.com/central-lechera-asturiana-lanza-campana-nutricionales/",
@@ -1649,6 +1661,10 @@
     "https://www.adobomagazine.com/?p=337158",
     "https://www.advanced-television.com/2026/04/13/wrap-launches-sky-backed-rescue-me-tv-campaign/",
     "https://www.advanced-television.com/2026/07/13/ee-tv-launches-the-ultimate-flex-campaign/",
+    "https://www.adworld.ie/2025/05/23/bloom-cracks-open-new-campaign-for-radio-nova/",
+    "https://www.adworld.ie/2025/05/23/its-all-about-the-extras-for-apache-pizzas-new-campaign-from-javelin/",
+    "https://www.adworld.ie/2025/05/30/boysgirls-tap-into-phonewatch-phobia-in-latest-campaign-for-alarm-provider/",
+    "https://www.adworld.ie/2025/06/13/tenth-man-rolls-out-global-mma-campaign-for-champion/",
     "https://www.adworld.ie/2025/06/20/heineken-rolls-out-new-brand-platform-campaign-for-orchard-thieves/",
     "https://www.adworld.ie/2025/06/27/core-partners-with-justeat-for-pride-campaign/",
     "https://www.adworld.ie/2025/06/27/rte-offers-ad-package-for-gaa-hurling-football-tournaments-for-e325000/",
@@ -4100,6 +4116,8 @@
     "https://adsofbrands.net/en/news/john-lewis-and-saatchi-saatchi-offer-a-dose-of-gifting-honesty-with-daisy-may-cooper-for-mother-s-d/9587",
     "https://bmeditores.mx/avicultura/la-union-nacional-de-avicultores-presenta-el-poder-del-huevo-mexicano/",
     "https://campaignbrief.co.nz/",
+    "https://campaignbrief.co.nz/2024/06/25/auckland-transport-launches-major-new-campaign-platform-mix-your-go-via-federation/",
+    "https://campaignbrief.co.nz/2024/07/03/eat-it-karangahape-road-celebrates-hedonistic-past-and-present-in-new-campaign-for-inaugural-restaurant-month-via-motion-sickness/",
     "https://campaignbrief.co.nz/2024/07/10/waitoa-introduces-kiwis-to-a-fresh-take-on-dinnertime-in-new-campaign-via-quantum-jump/",
     "https://campaignbrief.co.nz/2024/07/15/ami-launches-new-ami-roadside-rescue-to-all-of-new-zealand-in-new-campaign-via-chemistry/",
     "https://campaignbrief.co.nz/2024/07/18/analogfolk-uk-transforms-iconic-ad-men-into-women-in-campaign-to-highlight-lack-of-visibility-of-female-creative-leadership-in-the-industry/",
@@ -4291,6 +4309,7 @@
     "https://campaignbrief.com/aussie-expat-tara-ford-leads-droga5-londons-reverse-campaign-for-ikea-in-saudi-arabia/",
     "https://campaignbrief.com/aussie-expat-tim-pashen-behind-plastic-changes-ballsy-campaign-via-worth-your-while-denmark/",
     "https://campaignbrief.com/aussie-expat-tim-pashen-co-writes-reject-the-rejections-campaign-for-people-like-us-tackling-ai-hiring-bias-via-worth-your-while/",
+    "https://campaignbrief.com/australian-bananas-launches-the-banana-swim-pass-in-new-summer-campaign-via-thinkerbell/",
     "https://campaignbrief.com/australian-bananas-turns-a-banana-into-a-gym-pass-for-two-in-new-campaign-via-thinkerbell/",
     "https://campaignbrief.com/australian-government-launches-first-national-perimenopause-awareness-campaign-via-ogilvy/",
     "https://campaignbrief.com/australian-macadamias-launches-youve-got-good-taste-campaign-via-weber-shandwick/",
@@ -4309,6 +4328,7 @@
     "https://campaignbrief.com/bureau-clara-wichmann-turns-linkedins-open-to-work-badge-into-a-demand-for-equal-pay-in-new-campaign-via-dawn-amsterdam/",
     "https://campaignbrief.com/butterfly-foundation-helps-australians-rethink-negative-self-body-talk-in-new-campaign-via-icon/",
     "https://campaignbrief.com/byrdli-launches-creator-led-travel-commerce-campaign-with-alabama-tourism-and-travel-south-usa/",
+    "https://campaignbrief.com/campaignlab-and-match-hospitality-team-up-for-afc-womens-asian-cup-australia-2026/",
     "https://campaignbrief.com/campaignlab-expands-into-the-us-with-first-multi-market-campaign-for-intercontinental-fiji/",
     "https://campaignbrief.com/chris-hemsworth-spins-a-tall-tale-about-whisky-to-brother-luke-in-archie-roses-new-global-campaign-directed-by-justin-mcmillan/",
     "https://campaignbrief.com/chupa-chups-unveils-free-the-funshine-campaign-via-the-idea-shed-and-havas-media-australia/",
@@ -4325,6 +4345,7 @@
     "https://campaignbrief.com/didi-makes-sore-losers-pay-for-leaving-the-game-early-in-latest-campaign-via-sunday-gravy/",
     "https://campaignbrief.com/dilmah-celebrates-purpose-heritage-and-quality-in-major-brand-campaign-via-rcj/",
     "https://campaignbrief.com/domain-strategy-for-campaign-launches-why-your-reseller-choice-is-a-marketing-decision/",
+    "https://campaignbrief.com/download-your-free-hi-res-pdf-of-the-campaign-brief-hot-agencies-chart-for-sydneymelbourne-perth-adelaide-brisbane-and-new-zealand-3/",
     "https://campaignbrief.com/droga5-anz-scores-grand-at-clio-entertainment-for-sbss-the-ad-that-can-only-be-seen-on-sbs/",
     "https://campaignbrief.com/eat-the-wild-campaign-via-bonfire-goes-viral-viewers-fall-for-skull-island-prawns-hook-line-and-sinker/",
     "https://campaignbrief.com/eatclub-launches-first-major-brand-campaign-dining-out-done-smart-via-its-friday/",
@@ -4341,6 +4362,7 @@
     "https://campaignbrief.com/iab-australia-launches-free-ai-impact-assessment-tool-to-help-advertising-professionals-prepare-for-the-future-of-work/",
     "https://campaignbrief.com/iab-australia-releases-industry-built-framework-to-address-inconsistent-ai-use-across-advertising-and-marketing-teams/",
     "https://campaignbrief.com/ing-celebrates-savvy-savers-in-new-saving-is-in-campaign-for-ing-savings-booster-via-ogilvy/",
+    "https://campaignbrief.com/island-direct-gets-straight-to-the-point-in-we-couldnt-be-any-more-direct-campaign-via-crave/",
     "https://campaignbrief.com/jack-daniels-brings-back-gentleman-jack-dad-ads-campaign-via-we-are-different-starcom/",
     "https://campaignbrief.com/jameson-makes-its-mark-on-gather-round-with-fan-first-clubhouse-activation-via-the-idea-shed/",
     "https://campaignbrief.com/jennifer-coolidge-gets-lost-in-audible-in-new-campaign-following-viral-bondi-stunt-via-hello/",
@@ -4405,6 +4427,7 @@
     "https://campaignbrief.com/suzuki-swift-hybrid-positioned-as-perfect-gift-for-mum-in-mothers-day-campaign-via-atimeplace/",
     "https://campaignbrief.com/tab-brings-australians-together-for-the-world-cup-in-new-the-cup-at-tab-campaign-via-bastion/",
     "https://campaignbrief.com/tac-turns-the-road-into-the-shredmill-to-put-motorcycle-protective-gear-to-the-test-in-new-activation-via-clemenger-bbdo/",
+    "https://campaignbrief.com/teachers-mutual-bank-celebrates-australian-teachers-in-latest-brand-campaign-via-vml/",
     "https://campaignbrief.com/telstra-celebrates-all-types-of-internetters-in-new-work-via-bear-meets-eagle-on-fire-with-61/",
     "https://campaignbrief.com/the-contenders-unveils-new-brand-with-a-sharper-focus-on-commercial-value/",
     "https://campaignbrief.com/the-idea-shed-launches-northern-rivers-flood-preparedness-campaign-to-empower-communities-with-achievable-action/",
@@ -4418,6 +4441,10 @@
     "https://campaignbrief.com/western-sydney-university-launches-new-brand-campaign-charge-towards-change-via-bmf/",
     "https://campaignbrief.com/wise-unveils-major-brand-campaign-in-australia-as-it-targets-financial-needs-at-home-and-abroad/",
     "https://campaignbrief.com/worksafe-victoria-helps-injured-workers-get-back-to-work-and-back-to-life-in-latest-campaign-via-shannon-behaviour-change/",
+    "https://campaignbriefasia.com/2025/04/07/npci-tois-anti-scam-shala-campaign-via-tgthr-spreads-scam-awareness-across-maha-kumbh/",
+    "https://campaignbriefasia.com/2025/04/09/ydm-thailands-buscape-campaign-transforms-everyday-school-supplies-into-life-saving-fire-escape-training-tools/",
+    "https://campaignbriefasia.com/2025/04/15/viagra-turns-intimacy-into-art-via-new-print-work-from-ogilvy-shanghai/",
+    "https://campaignbriefasia.com/2025/04/16/mumbai-gets-more-stylish-with-the-opening-of-almaari-a-premium-fashion-rental-store-for-individuals-and-the-advertising-industry/",
     "https://campaignbriefasia.com/2025/07/24/amazon-books-invites-readers-to-bring-a-book-to-life-in-new-campaign-via-droga5-london-helmed-by-aussie-expat-tara-ford-director-steve-rogers/",
     "https://campaignbriefasia.com/2025/08/06/innocean-unveils-real-time-safety-campaign-at-haeundae-beach-with-shinsegae-property/",
     "https://campaignbriefasia.com/2025/08/07/mcdonalds-bahrain-turns-market-volatility-into-a-flavour-opportunity-with-buy-the-dip-campaign/",
@@ -4472,6 +4499,7 @@
     "https://campaignme.com/dubai-outdoor-advertising-content-guidelines/",
     "https://campaignme.com/first-wave-speakers-campaign-breakfast-briefing-out-of-home-2027/",
     "https://campaignme.com/industry-snapshot-a-case-for-qatar-in-the-ooh-media-plan/",
+    "https://campaignme.com/mediago-mobile-dooh-platform-jeddah/",
     "https://campaignme.com/reach-bolt-campaign-regional-talent/",
     "https://campaignme.com/salam-fouq-campaign-saudi-inventors/",
     "https://campaignme.com/squatwolf-puts-athletes-under-interrogation-in-off-duty-campaign/",
@@ -4860,13 +4888,17 @@
     "https://creativosbr.com.br/terra-vivo-ads-lancam-experiencia-de-bem-estar/?utm_source=rss&utm_medium=rss&utm_campaign=terra-vivo-ads-lancam-experiencia-de-bem-estar",
     "https://creativosbr.com.br/terry-crews-revive-cena-de-as-branquelas-em-nova-campanha-da-shopee/?utm_source=rss&utm_medium=rss&utm_campaign=terry-crews-revive-cena-de-as-branquelas-em-nova-campanha-da-shopee",
     "https://creativosbr.com.br/tiktok-shop-lanca-primeira-campanha-de-black-friday-no-brasil/?utm_source=rss&utm_medium=rss&utm_campaign=tiktok-shop-lanca-primeira-campanha-de-black-friday-no-brasil",
+    "https://creativosbr.com.br/tinder-lanca-campanha-pelo-retorno-do-horario-de-verao/?utm_source=rss&utm_medium=rss&utm_campaign=tinder-lanca-campanha-pelo-retorno-do-horario-de-verao",
     "https://creativosbr.com.br/tnt-sports-e-youtube-apresentam-pacotes-comerciais-para-a-conmebol/?utm_source=rss&utm_medium=rss&utm_campaign=tnt-sports-e-youtube-apresentam-pacotes-comerciais-para-a-conmebol",
     "https://creativosbr.com.br/tupperware-transforma-seu-reconhecimento-cultural-em-nova-campanha/?utm_source=rss&utm_medium=rss&utm_campaign=tupperware-transforma-seu-reconhecimento-cultural-em-nova-campanha",
     "https://creativosbr.com.br/vera-fischer-friskies-em-campanha-de-nestle-purina/?utm_source=rss&utm_medium=rss&utm_campaign=vera-fischer-friskies-em-campanha-de-nestle-purina",
     "https://creativosbr.com.br/vivo-estreia-em-quem-ama-cuida-com-acao-que-conecta-conteudo-e-break-comercial/?utm_source=rss&utm_medium=rss&utm_campaign=vivo-estreia-em-quem-ama-cuida-com-acao-que-conecta-conteudo-e-break-comercial",
     "https://creativosbr.com.br/vozinha-vira-homem-aranha-em-campanha-do-novo-filme-da-marvel/?utm_source=rss&utm_medium=rss&utm_campaign=vozinha-vira-homem-aranha-em-campanha-do-novo-filme-da-marvel",
     "https://creativosbr.com.br/w3haus-coloca-prevencao-no-plano-de-voo-da-azul-em-campanha-de-outubro-rosa/?utm_source=rss&utm_medium=rss&utm_campaign=w3haus-coloca-prevencao-no-plano-de-voo-da-azul-em-campanha-de-outubro-rosa",
+    "https://creativosbr.com.br/we-super-ooh-evolui-para-we-ooh/?utm_source=rss&utm_medium=rss&utm_campaign=we-super-ooh-evolui-para-we-ooh",
     "https://creativosbr.com.br/yopro-promove-primeira-campanha-global-estrelada-pelo-tenista-carlos-alcaraz/?utm_source=rss&utm_medium=rss&utm_campaign=yopro-promove-primeira-campanha-global-estrelada-pelo-tenista-carlos-alcaraz",
+    "https://creativosbr.com.br/ype-lanca-campanha-nacional-inspirada-em-75-anos-de-historias-com-os-brasileiros/?utm_source=rss&utm_medium=rss&utm_campaign=ype-lanca-campanha-nacional-inspirada-em-75-anos-de-historias-com-os-brasileiros",
+    "https://creativosbr.com.br/yudi-tamashiro-estrela-nova-campanha-da-pizza-hut/?utm_source=rss&utm_medium=rss&utm_campaign=yudi-tamashiro-estrela-nova-campanha-da-pizza-hut",
     "https://expansion.mx/empresas/2025/12/23/miller-high-life-reinventa-ritual-ano-nuevo-esferas-cerveza",
     "https://fashionunited.com/news/fashion/marc-jacobs-expands-its-brand-storytelling-strategy-with-the-swap/2026081274062",
     "https://forbes.es/sports/997602/laliga-2026-27-campana-welcome-to-our-futbol/",
@@ -4888,6 +4920,7 @@
     "https://grandesnomesdapropaganda.com.br/mercado-digital/leve-saude-celebra-seis-anos/",
     "https://grandesnomesdapropaganda.com.br/mercado-digital/magalu-e-motiva-lancam-acao-sobre-seguranca-no-transito/",
     "https://grandesnomesdapropaganda.com.br/mercado-digital/motorola-lanca-campanha-tira-com-o-seu-motorola/",
+    "https://grandesnomesdapropaganda.com.br/mercado-digital/pizza-prime-celebra-15-anos-com-campanha-especial/",
     "https://grandesnomesdapropaganda.com.br/mercado-digital/supergasbras-mobiliza-influenciadores-para-celebrar-80-anos/",
     "https://grandesnomesdapropaganda.com.br/mercado/abap-bahia-celebra-mercado-publicitario-e-homenageia-primeira-presidente/",
     "https://grandesnomesdapropaganda.com.br/produtora/primeiro-filme-da-eyeball-comeca-a-ser-veiculado-no-cinemark/",
@@ -4992,6 +5025,7 @@
     "https://marketingdive.com/news/vitaminwater-broadens-multicultural-marketing-canvas-with-neighborhue/824744",
     "https://marketinginsiderreview.com/adsmurai-nuevo-technology-partner-de-openai-para-chatgpt-ads/",
     "https://marketinginsiderreview.com/asisa-estrena-campana-institucional-ahi-donde-pones-el-corazon/",
+    "https://marketinginsiderreview.com/asociacion-paraguaya-de-futbol-lanza-campana-hilos-de-ilusion/",
     "https://marketinginsiderreview.com/banco-santander-lanza-campana-para-iphone-18-pro/",
     "https://marketinginsiderreview.com/better-balance-lanza-campana-te-salvan-la-cena-no-el-planeta/",
     "https://marketinginsiderreview.com/brugal-lanza-campana-hay-que-tirar-menos-fotos/",
@@ -5016,6 +5050,7 @@
     "https://marketinginsiderreview.com/la-once-lanza-campana-sorteo-extraordinario-11-del-11-del-2026/",
     "https://marketinginsiderreview.com/mcdonalds-paraguay-estrena-campana-impacientes/",
     "https://marketinginsiderreview.com/nfl-mexico-lanza-hasta-la-muerte-campana-dia-de-muertos-2026/",
+    "https://marketinginsiderreview.com/paradores-estrena-campana-de-verano-2026-parahedonistas/",
     "https://marketinginsiderreview.com/paradores-lanza-paraintrepidos-tercera-pieza-campana-estacional-2026/",
     "https://marketinginsiderreview.com/primark-lanza-campana-style-your-season-navidad-2026/",
     "https://marketinginsiderreview.com/quilmes-estrena-campana-la-pizza-de-todas-las-pizzas/",
@@ -5051,6 +5086,7 @@
     "https://mercado.com.ar/marketing/ypf-serviclub-y-vml-argentina-estrenaron-campana-con-de-paul-rossi-y-attias",
     "https://mercadoeconsumo.com.br/24/12/2025/retail-media/coca-cola-e-hellmanns-lancam-experiencias-interativas-de-natal-no-ifood/amp/",
     "https://ministryofsport.com/starbucks-leverages-global-football-fever-with-captain-armband-cup-sleeve-activation/",
+    "https://mumbrella.com.au/advertising-industry-raises-121k-for-unltd-through-charity-climb-946693",
     "https://mumbrella.com.au/bench-media-launches-ai-assistant-aura-for-campaign-analysis-944811",
     "https://mumbrella.com.au/canningvale-taps-sticki-for-new-ugc-campaign-942867",
     "https://mumbrella.com.au/canteen-launches-latest-bandanna-day-campaign-to-support-young-people-with-cancer-940807",
@@ -5354,6 +5390,7 @@
     "https://www.adsoftheworld.com/campaigns/you-shouldn-t-have-cd386ac0-d2d4-4c98-bafe-9fc46b65fb91",
     "https://www.advanced-television.com/2026/04/13/wrap-launches-sky-backed-rescue-me-tv-campaign/",
     "https://www.advanced-television.com/2026/07/13/ee-tv-launches-the-ultimate-flex-campaign/",
+    "https://www.adworld.ie/2025/05/23/bloom-cracks-open-new-campaign-for-radio-nova/",
     "https://www.adworld.ie/2025/06/20/heineken-rolls-out-new-brand-platform-campaign-for-orchard-thieves/",
     "https://www.adworld.ie/2025/06/27/core-partners-with-justeat-for-pride-campaign/",
     "https://www.adworld.ie/2025/06/27/rte-offers-ad-package-for-gaa-hurling-football-tournaments-for-e325000/",
@@ -5557,6 +5594,7 @@
     "https://www.medianews4u.com/zee5-unite8-sports-launch-poora-india-watchega-campaign-ahead-of-fifa-world-cup-2026/",
     "https://www.medianews4u.com/zoo-media-and-foxymoron-turn-mentos-wilds-newspaper-ad-into-an-interactive-print-experience/",
     "https://www.mediaweek.com.au/agencies/72andsunny-sydney-launches-25-day-quit-smoking-campaign-for-cyventine",
+    "https://www.mediaweek.com.au/agency-marketing/youi-taps-three-agencies-for-el-nino-preparedness-campaign",
     "https://www.mediaweek.com.au/australia-post-turns-parcel-labels-into-national-outdoor-campaign",
     "https://www.mediaweek.com.au/brand-campaigns/football-australia-reprises-til-its-done-in-new-commbank-matildas-campaign-via-ogilvy",
     "https://www.mediaweek.com.au/brand-campaigns/suzuki-turns-victoria-s-pothole-problem-into-jimny-campaign",
@@ -6883,6 +6921,7 @@
     }
   },
   "texto_v1": [
+    "https://campaignbrief.co.nz/2024/07/05/cure-kids-encourages-kiwis-to-go-red-for-red-nose-day-in-new-campaign-via-bastion-shine/",
     "https://campaignbrief.co.nz/2024/10/10/colenso-bbdo-takes-out-the-direct-grand-lia-for-skinny-mobile-phone-it-in-campaign/",
     "https://campaignbrief.co.nz/2024/11/14/kroger-debuts-2024-holiday-ad-with-a-heartfelt-message-of-togetherness-via-adameveddb-ny/",
     "https://campaignbrief.co.nz/2024/11/15/john-lewis-brings-magic-memories-to-chrissy-in-new-festive-campaign-via-saatchi-saatchi-uk/",
@@ -6957,6 +6996,7 @@
     "https://campaignbrief.com/domain-brings-immersive-3d-property-tours-to-life-with-the-open-home-thats-always-open-campaign-via-howatsoncompany/",
     "https://campaignbrief.com/donut-king-puts-buddy-centre-stage-in-ai-created-all-buns-glazing-campaign-via-thinkerbell/",
     "https://campaignbrief.com/dorsogna-celebrates-lifes-secret-ingredient-in-new-campaign-via-rare/",
+    "https://campaignbrief.com/fitness-first-australia-launches-new-lets-put-fitness-first-campaign-via-leo-australia/",
     "https://campaignbrief.com/g-flip-reignites-all-fired-up-for-paramount-x-afc-womens-asian-cup-campaign-via-hello/",
     "https://campaignbrief.com/garnier-celebrates-every-version-of-you-with-new-me-micellar-and-i-campaign-via-the-reactor/",
     "https://campaignbrief.com/halter-launches-ai-farming-assistant-mav-with-underground-archive-built-into-a-new-zealand-hillside-in-new-campaign-via-motion-sickness/",
@@ -6976,8 +7016,10 @@
     "https://campaignbrief.com/racgp-launches-me-my-gp-campaign-via-bastion-celebrating-gp-patient-relationships/",
     "https://campaignbrief.com/residential-attitudes-and-directer-launch-perfect-homes-for-imperfect-lives-campaign/",
     "https://campaignbrief.com/road-safety-commission-and-the-brand-agency-launches-evolution-of-no-one-plans-a-crash-revealing-the-danger-close-to-home-2/",
+    "https://campaignbrief.com/safetyculture-returns-to-the-australian-open-with-its-largest-ever-integrated-campaign/",
     "https://campaignbrief.com/some-campaigns-take-months-engines-country-spirit-city-heart-for-the-ekka-took-150-years/",
     "https://campaignbrief.com/spca-makes-the-case-for-a-simpler-kind-of-family-in-new-have-a-dog-instead-campaign-via-special/",
+    "https://campaignbrief.com/specsavers-opens-public-vote-for-flickerfest-shouldve-gone-to-specsavers-tvc-competition/",
     "https://campaignbrief.com/sportsbet-turns-heads-and-eyeballs-in-new-keeping-an-eye-on-sport-live-streaming-campaign/",
     "https://campaignbrief.com/st-john-lottery-launches-new-good-good-campaign-via-ogilvy-and-wpp-media/",
     "https://campaignbrief.com/steggles-launches-its-2026-charity-chook-campaign-via-clemenger-bbdo/",
@@ -6997,7 +7039,14 @@
     "https://campaignbrief.com/westpac-transforms-iconic-red-w-into-symbol-of-partnership-in-double-you-campaign-via-bmf/",
     "https://campaignbrief.com/wildlings-and-wa-department-of-health-launch-be-wise-immunise-winter-health-campaign/",
     "https://campaignbrief.com/youth-off-the-streets-shows-the-cascading-effect-of-tiny-gestures-in-new-campaign-via-innocean/",
+    "https://campaignbriefasia.com/2025/04/04/monks-china-riot-games-unveil-april-fools-day-campaign-for-league-of-legends-wild-rift/",
+    "https://campaignbriefasia.com/2025/04/04/ogilvy-india-takes-minimalist-approach-to-latest-ad-campaign-for-coke-zero/",
+    "https://campaignbriefasia.com/2025/04/08/tiktok-shops-4-4-sale-turns-shoppers-into-superheroes-with-deal-masters-campaign/",
+    "https://campaignbriefasia.com/2025/04/09/singapores-diversity-shines-through-in-mccys-sg60-film-series-via-ddb-group-singapore/",
+    "https://campaignbriefasia.com/2025/04/24/fedex-reinforces-support-for-indian-smes-in-new-film-via-saatchi-saatchi-india/",
+    "https://campaignbriefasia.com/2025/04/24/klook-and-tsla-singapores-new-global-campaign-defines-travel-as-a-journey-to-the-best-you/",
     "https://campaignbriefasia.com/2025/04/28/airasia-makes-every-trip-count-with-travelista-campaign-via-ogilvy-thailand/",
+    "https://campaignbriefasia.com/2025/04/28/intels-new-film-via-fcb-kinnect-asks-parents-to-rethink-the-role-of-pcs-in-learning/",
     "https://campaignbriefasia.com/2025/04/28/publicis-middle-easts-there-we-are-campaign-for-home-centre-hijacks-other-brands-ads-to-spotlight-their-own-products/",
     "https://campaignbriefasia.com/2025/04/28/star-alliance-unveils-the-rhythm-of-excellence-global-campaign-to-highlight-seamless-travel/",
     "https://campaignbriefasia.com/2025/04/30/alcon-unveils-all-day-comfort-contact-lenses-via-new-scarecrow-mc-saatchi-spot/",
@@ -7335,8 +7384,8 @@
       "pagina": 0
     },
     "Creativosbr": {
-      "mes": "2025-01",
-      "pagina": 4
+      "mes": "2024-12",
+      "pagina": 2
     },
     "B9": {
       "mes": "2025-11",
@@ -7573,7 +7622,7 @@
       "sem_wp": true
     },
     "adam&eveDDB": {
-      "mes": "2022-09",
+      "mes": "2022-06",
       "pagina": 0
     },
     "Lucky Generals": {
@@ -7602,7 +7651,7 @@
       "sem_wp": true
     },
     "Forsman & Bodenfors": {
-      "mes": "2021-10",
+      "mes": "2021-06",
       "pagina": 0
     },
     "thjnk Zürich": {
@@ -7646,8 +7695,9 @@
       "sem_wp": true
     },
     "Pollinate": {
-      "mes": "2020-12",
-      "pagina": 0
+      "mes": "2020-10",
+      "pagina": 0,
+      "fim": true
     },
     "Cramer-Krasselt": {
       "mes": "2025-04",
@@ -7856,6 +7906,15 @@
     "https://adamandevetbwa.com/campaign-big-shortlists-2024",
     "https://adamandevetbwa.com/dad-annual-2023",
     "https://adamandevetbwa.com/dad-annual-2023-2",
+    "https://campaignbrief.co.nz/2024/05/21/11-finalists-from-nz-make-the-cut-in-first-round-of-dad-2024-shortlists-led-by-ddb-aotearoa",
+    "https://campaignbrief.co.nz/2024/05/21/air-new-zealand-says-farewell-to-dave-the-goose-as-aussie-icon-jets-off-to-hollywood-in-new-campaign-via-bastion-shine-and-vision-thing",
+    "https://campaignbrief.co.nz/2024/05/24/pepperstone-suggests-its-a-better-fit-for-traders-in-new-ad-via-saatchi-saatchi-nz",
+    "https://campaignbrief.co.nz/2024/05/27/division-crowned-production-company-of-the-year-for-the-4th-year-in-a-row-at-dad-2024",
+    "https://campaignbrief.co.nz/2024/05/28/popeyes-nzs-be-the-first-______-campaign-via-pitchblack-partners-and-hearts-science-helps-restaurant-chain-smash-global-sales-records",
+    "https://campaignbrief.co.nz/2024/05/31/love-food-hate-waste-nz-tbwa-launch-campaign-that-literally-goes-off-to-help-reduce-food-waste",
+    "https://campaignbrief.co.nz/2024/05/31/r-i-p-instant-coffee-1890-2024-laffare-announces-death-of-instant-coffee-in-new-work-via-eightyone",
+    "https://campaignbrief.co.nz/2024/06/04/it-pays-to-change-with-powerswitch-in-new-brand-campaign-via-reason",
+    "https://campaignbrief.co.nz/2024/06/13/academyex-lifts-engagement-across-all-marketing-channels-with-brand-new-campaign",
     "https://campaignbrief.co.nz/2024/06/17/neon-protects-the-nations-most-vulnerable-in-latest-house-of-the-dragon-campaign-via-ddb-nz",
     "https://campaignbrief.co.nz/2024/06/17/university-of-otago-otakou-whakaihu-waka-calls-students-to-join-the-great-migration-south-via-special-wellington-assembly-and-mindshare",
     "https://campaignbrief.co.nz/2024/06/18/aussie-and-kiwi-delegates-treated-to-the-annual-campaign-brief-cannes-welcome-cocktails-courtesy-of-photoplay-fin-designeffects-rumble-and-fbi-talent-co",
@@ -8147,8 +8206,10 @@
     "https://campaignbrief.co.nz/2025/11/17/fisher-funds-encourages-kiwis-to-connect-with-their-money-in-new-campaign-via-special-nz",
     "https://campaignbrief.com/25-years-of-the-work-part-one-2002-the-very-best-advertising-from-asia-australia-and-nz",
     "https://campaignbrief.com/a-fake-newspaper-to-end-fake-news-campaign-group-and-clemenger-bbdo-australia-send-misleading-times-to-mps-to-expose-absurdity-of-election-rules-allowing-fake-newspapers",
+    "https://campaignbrief.com/a-year-of-impact-a-look-back-at-the-creative-campaigns-supported-by-unltd-and-the-industry",
     "https://campaignbrief.com/aami-celebrates-2026-afl-season-with-luck-of-the-bounce-via-leo-australia",
     "https://campaignbrief.com/aami-finds-the-balance-of-good-luck-and-bad-in-new-campaign-via-leo-australia",
+    "https://campaignbrief.com/acc-showcases-power-of-active-recovery-in-new-campaign-via-vml-nz-and-film-construction",
     "https://campaignbrief.com/advance-care-planning-urges-aussies-to-plan-ahead-this-advance-care-planning-week-2026-in-new-campaign-via-binge-creative",
     "https://campaignbrief.com/afl-aims-to-inspire-next-generation-of-fans-in-new-kids-footy-month-campaign-via-reconnected",
     "https://campaignbrief.com/ai-isnt-coming-for-advertising-glasses-are-andy-flemming-on-the-future-of-well-everything",
@@ -8162,7 +8223,10 @@
     "https://campaignbrief.com/arnold-thomas-becker-enlists-new-creative-consultancy-kopilot-for-major-brand-campaign",
     "https://campaignbrief.com/ash-barty-hayden-quinn-ruel-step-outside-their-comfort-zones-in-singapore-for-travel-outside-your-algorithm-campaign-via-exceptional-alien",
     "https://campaignbrief.com/asics-set-to-launch-the-comfort-swap-shoe-exchange-activation-in-sydney-via-alt-shift",
+    "https://campaignbrief.com/audi-captures-the-real-ambitions-of-new-zealanders-in-new-campaign-via-ddb-aotearoa",
+    "https://campaignbrief.com/ausbuild-welcomes-new-neighbours-to-the-community-in-new-campaign-via-alt-shift",
     "https://campaignbrief.com/aussie-born-platform-envato-unveils-creative-flow-activated-global-campaign-via-superheroes",
+    "https://campaignbrief.com/aussie-expat-david-droga-to-be-inducted-into-75th-aaf-advertising-hall-of-fame",
     "https://campaignbrief.com/aussie-f1-driver-oscar-piastri-makes-the-switch-to-google-pixel-in-debut-campaign-by-emotive",
     "https://campaignbrief.com/aussie-skincare-brand-qv-launches-first-global-campaign-skincare-for-life-via-those-that-do",
     "https://campaignbrief.com/australia-post-connects-all-2655-postcodes-in-nationwide-brand-campaign-from-droga5-anz",
@@ -8170,12 +8234,14 @@
     "https://campaignbrief.com/australian-platform-neosframe-automates-retail-ad-production-for-brands-spending-millions-on-manual-workflows",
     "https://campaignbrief.com/australian-students-score-dad-new-blood-pencils-across-three-universities",
     "https://campaignbrief.com/australias-15-billion-best-kept-secret-ma-financial-finally-says-hello-with-first-national-brand-campaign-via-nibble-edge-and-houston",
+    "https://campaignbrief.com/autistica-highlights-hidden-challenges-of-xmas-for-people-with-autism-in-new-work-via-dojo-uk",
     "https://campaignbrief.com/batiste-partners-with-pop-trio-blusher-to-give-bad-hair-a-good-shh-in-new-campaign-via-bounce",
     "https://campaignbrief.com/bcf-gives-australias-fishing-shirt-obsession-a-winter-upgrade-in-new-campaign-via-thinkerbell",
     "https://campaignbrief.com/ben-liam-serve-up-breakfast-themed-campaign-as-they-take-over-kiis-1023-mornings",
     "https://campaignbrief.com/bestads-best-tv-film-of-the-week-absolut-vodkas-tabasco-via-wiedenkennedy-london",
     "https://campaignbrief.com/bestads-best-tv-film-of-the-week-alon-seiferts-better-safe-than-neutered",
     "https://campaignbrief.com/bestads-best-tv-film-of-the-week-andrexs-push-like-youre-pooing-via-fcb-london",
+    "https://campaignbrief.com/bestads-best-tv-film-of-the-week-chanels-metiers-dart-2026-metiers-dart-2026-show",
     "https://campaignbrief.com/bestads-best-tv-film-of-the-week-coopers-mild-ale-coober-pedy-classic-via-sunday-gravy",
     "https://campaignbrief.com/bestads-best-tv-film-of-the-week-end-violence-against-women-coalition-check-in",
     "https://campaignbrief.com/bestads-best-tv-film-of-the-week-flipkarts-sasa-lele-2-0-via-kinnect-india",
@@ -8188,7 +8254,9 @@
     "https://campaignbrief.com/bestads-best-tv-film-of-the-week-maxibons-go-full-cookie-via-sickdogwolfman",
     "https://campaignbrief.com/bestads-best-tv-film-of-the-week-pringles-pringleleo-via-bbdo-new-york",
     "https://campaignbrief.com/bestads-best-tv-film-of-the-week-skittles-deliver-the-rainbow-via-omnicom",
+    "https://campaignbrief.com/bestads-best-tv-film-of-the-week-world-of-tanks-holiday-ops-2026",
     "https://campaignbrief.com/bestads-best-tv-film-of-the-week-yapes-moments-via-121-latam-peru",
+    "https://campaignbrief.com/bevilles-reimagines-boldness-with-hyper-personalised-ooh-billboard-giveaway",
     "https://campaignbrief.com/beyond-the-brief-inside-snackachangis-wildly-impossible-one-chip-per-kiwi-campaign",
     "https://campaignbrief.com/beyond-the-brief-unpacking-the-creative-behind-mirvacs-building-the-imagine-nation-campaign",
     "https://campaignbrief.com/bluescope-marks-60-years-of-colorbond-steel-in-made-by-australia-campaign-via-clemenger-bbdo",
@@ -8199,6 +8267,7 @@
     "https://campaignbrief.com/brookvale-union-encourages-aussies-to-keep-the-nonsense-flowing-in-new-campaign-via-hello",
     "https://campaignbrief.com/brother-marks-new-step-in-brand-direction-with-new-campaign-for-when-it-matters-via-banter",
     "https://campaignbrief.com/budget-direct-opens-a-portal-to-the-future-to-highlight-1-5b-in-payouts-in-new-work-via-303",
+    "https://campaignbrief.com/budget-directs-sleuths-return-to-solve-a-classic-cold-case-in-new-campaign-via-303",
     "https://campaignbrief.com/bundy-r-bear-crashes-super-bowl-cola-wars-in-new-bundy-cola-campaign-via-activation-union-howatsonco-hearts-science-and-havas-red",
     "https://campaignbrief.com/campaign-brief-asia-creative-rankings-drive-record-940000-instagram-views-over-2-weeks",
     "https://campaignbrief.com/campaign-brief-qa-kenny-hill-on-life-after-akkomplice-and-why-leaders-need-a-kopilot",
@@ -8254,6 +8323,7 @@
     "https://campaignbrief.com/grocery-buyers-to-add-some-frills-to-dinner-in-new-ai-driven-kalettes-campaign-via-ten-past-ten",
     "https://campaignbrief.com/gwf-creative-surfaces-with-updates-across-commercial-and-social-impact-work",
     "https://campaignbrief.com/haier-serves-up-a-fresh-take-on-home-appliances-in-new-ao-ready-tv-campaign-via-tbwa-nz",
+    "https://campaignbrief.com/health-wellness-leader-st-lukes-launches-tasmanian-campaign-via-the-pangea-agency",
     "https://campaignbrief.com/healthy-harold-redefines-urgency-in-new-tax-appeal-campaign-via-nation-donor-republic",
     "https://campaignbrief.com/hearing-australia-doubles-down-on-commitment-to-care-in-new-campaign-via-the-station-agency",
     "https://campaignbrief.com/heineken-drives-fan-connections-at-aussie-grand-prix-with-immersive-activation-via-momentum",
@@ -8286,6 +8356,7 @@
     "https://campaignbrief.com/labuschagne-boland-and-carey-star-in-latest-apple-campaign-via-tbwa-media-arts-lab-sydney",
     "https://campaignbrief.com/leading-ai-health-platform-heidi-collaborates-with-cocogun-on-new-global-brand-campaign",
     "https://campaignbrief.com/levande-expands-everyday-exceptional-platform-with-new-levande-does-that-campaign-via-303",
+    "https://campaignbrief.com/lewis-communications-delivers-festive-message-with-ai-driven-short-film-simple-wish",
     "https://campaignbrief.com/lia-and-campaign-brief-announce-four-emerging-stars-for-2026-creative-liaisons-program",
     "https://campaignbrief.com/lisa-jackson-people-havent-changed-their-tolerance-for-forgettable-advertising-has",
     "https://campaignbrief.com/listnr-gives-aussie-ears-a-voice-in-playful-singing-ears-campaign-via-amok-creative",
@@ -8300,6 +8371,7 @@
     "https://campaignbrief.com/melbourne-market-authority-and-fresh-state-launch-new-real-good-campaign-via-littlebig",
     "https://campaignbrief.com/melbournes-advertising-design-and-creative-industry-gather-under-the-lights-of-the-forum-for-the-2026-madc-creative-gameshowcase",
     "https://campaignbrief.com/mg-motor-australia-showcases-refined-intensity-of-im-in-first-brand-campaign-via-elevencom",
+    "https://campaignbrief.com/mlas-blockbuster-summer-lamb-ad-via-droga5-takes-on-the-world-happiness-index",
     "https://campaignbrief.com/mobistorage-has-moving-and-storage-all-sorted-in-new-campaign-via-rare",
     "https://campaignbrief.com/momentum-energy-lends-energy-users-a-helping-hand-literally-in-playful-new-campaign",
     "https://campaignbrief.com/mutti-wears-its-obsession-on-its-fingertips-in-new-muttiholic-ooh-campaign-via-wiredco",
@@ -8332,6 +8404,7 @@
     "https://campaignbrief.com/rotoruanz-champions-relaxation-by-laying-down-the-robe-rules-in-latest-campaign-via-jnr",
     "https://campaignbrief.com/rsl-queensland-declares-the-anzac-spirit-lives-here-in-new-work-via-rumble-strategic-creative",
     "https://campaignbrief.com/samsonite-picks-a-fight-with-a-two-tonne-wrecking-ball-in-latest-campaign-via-trp",
+    "https://campaignbrief.com/santa-quits-in-mirakls-fully-ai-generated-global-christmas-campaign-via-aicandy-australia",
     "https://campaignbrief.com/satc-continues-campaign-via-fuller-to-support-south-australias-coastal-communities",
     "https://campaignbrief.com/sbs-champions-aussies-right-to-watch-the-world-cup-at-work-in-new-campaign-fronted-by-nick-mohammed-via-droga5-poem-hearts-science",
     "https://campaignbrief.com/scape-turns-student-inspired-stories-into-national-campaign-via-jane-doe-creation",
@@ -8356,6 +8429,7 @@
     "https://campaignbrief.com/sydney-swans-and-lifeblood-reimagine-round-24-as-round-42-in-new-campaign-via-mc-saatchi",
     "https://campaignbrief.com/tanya-hennessy-and-craig-foster-give-up-boozy-last-names-in-new-dry-july-campaign-via-hello",
     "https://campaignbrief.com/telstra-australian-retirement-trust-hold-top-spots-as-youi-surges-into-cubery-hot-list-q2",
+    "https://campaignbrief.com/telstra-builds-the-ultimate-drumroll-for-iphone-17-pro-in-a-single-shot-brand-film-via-61",
     "https://campaignbrief.com/telstra-lets-prices-and-phones-melt-away-in-end-of-summer-sale-campaign-via-61-and-bmeof",
     "https://campaignbrief.com/the-advertising-industry-has-a-producer-problem-and-ai-just-made-it-worse",
     "https://campaignbrief.com/the-bondi-feeling-campaign-invites-sydneysiders-to-rediscover-the-fun-of-bondi",
@@ -8367,6 +8441,7 @@
     "https://campaignbrief.com/tooheys-smuggles-blues-support-into-queensland-in-a-trojan-stag-in-new-campaign-via-thinkerbell",
     "https://campaignbrief.com/tooheys-ultra-slides-smoothly-down-a-never-ending-bar-in-new-campaign-via-thinkerbell",
     "https://campaignbrief.com/toyota-betts-big-in-latest-chapter-of-long-running-legendary-moments-campaign-via-gemba",
+    "https://campaignbrief.com/toyota-hilux-unleashes-dog-army-in-latest-saatchi-australia-film-directed-by-christopher-riggert",
     "https://campaignbrief.com/trade-me-marketplace-gives-kiwi-something-to-sing-about-in-new-goodbye-things-campaign-via-special-darkhorse-mbm-and-tra",
     "https://campaignbrief.com/trilby-misso-lawyers-calls-on-best-mates-for-latest-campaign-via-rumble-strategic-creative",
     "https://campaignbrief.com/uber-eats-calls-upon-sports-stars-and-a-very-unprofessional-checkout-assistant-in-ding-dong-deals-campaign-via-special-essencemediacom",
@@ -8374,6 +8449,10 @@
     "https://campaignbrief.com/underwear-brand-knobby-celebrates-fearless-aussie-spirit-in-new-campaign-via-howatsonco",
     "https://campaignbrief.com/unichem-and-life-pharmacy-make-everyday-empathy-the-hero-in-new-make-your-problems-our-problem-campaign-via-mccann-nz",
     "https://campaignbrief.com/urban-ethos-targets-kitchen-frustrations-in-new-integrated-campaign-via-trp",
+    "https://campaignbrief.com/vale-awarded-creative-john-bailey-co-creator-of-some-of-australias-most-memorable-campaigns",
+    "https://campaignbrief.com/vale-hylton-mackley-am-a-pioneering-figure-in-the-advertising-industry-in-australia-and-nz",
+    "https://campaignbrief.com/vale-legendary-ad-man-jim-omahony-a-legend-at-lion-nathan-a-legend-at-saatchi-saatchi",
+    "https://campaignbrief.com/vale-legendary-tv-commercial-producer-chez-gough-was-greatly-loved-by-all-who-knew-her",
     "https://campaignbrief.com/vandals-chris-scott-uses-generative-ai-to-illuminate-the-lost-years-of-a-sea-turtle-in-new-short-film-for-the-sea-turtle-foundation",
     "https://campaignbrief.com/velux-explores-the-magic-above-us-in-new-global-planes-campaign-via-twenty-copenhagen",
     "https://campaignbrief.com/vgccc-encourages-young-men-to-beat-dumb-thumb-in-latest-campaign-via-the-royals",
@@ -8389,7 +8468,26 @@
     "https://campaignbrief.com/with-bankwest-you-can-worry-about-things-other-than-banking-in-latest-just-enough-bank-campaign-via-bear-meets-eagle-on-fire",
     "https://campaignbrief.com/work-that-gets-talked-about-why-sunday-gravy-is-campaign-brief-medium-agency-of-the-year",
     "https://campaignbrief.com/worksafe-victoria-shifts-the-safety-narrative-in-new-farming-behaviour-change-campaign-via-hero",
+    "https://campaignbrief.com/world-renowned-choir-sings-get-some-pork-on-your-fork-in-new-campaign-via-dig-and-hello",
     "https://campaignbrief.com/youfoodz-targets-aussies-suffering-from-phaarc-in-new-campaign-via-saatchi-saatchi-australia",
+    "https://campaignbriefasia.com/2025/03/18/tohokushinsha-film-corporation-and-tracks-fields-collide-to-create-adfest-2025-film",
+    "https://campaignbriefasia.com/2025/03/20/jiang-nan-restaurant-receives-the-first-michelle-lyn-in-the-philippines-in-a-campaign-by-gigil",
+    "https://campaignbriefasia.com/2025/03/21/lup-jakartas-tire-quotes-campaign-fuels-a-new-generations-journey",
+    "https://campaignbriefasia.com/2025/03/21/singapores-nexgen-2025-advertising-competition-for-young-creatives-returns-with-lazada",
+    "https://campaignbriefasia.com/2025/03/21/talented-india-creates-new-spot-inspired-by-an-emoji-for-amusement-park-brand-wonderla",
+    "https://campaignbriefasia.com/2025/03/24/embrace-your-best-self-this-raya-with-guardians-serlahkan-perayaanmu-campaign-via-fcb-shout",
+    "https://campaignbriefasia.com/2025/03/25/mandai-wildlife-group-and-tbwasingapore-launch-choose-your-wild-adventure-campaign",
+    "https://campaignbriefasia.com/2025/03/26/mccy-shares-stories-from-team-singapore-athletes-to-show-how-every-support-counts-via-new-dentsu-creative-singapore-campaign",
+    "https://campaignbriefasia.com/2025/03/26/nandos-spices-up-ramadan-via-pick-up-line-battles-campaign-created-by-mbcs",
+    "https://campaignbriefasia.com/2025/03/27/22feet-tribal-worldwide-and-flipkart-highlight-summer-challenges-in-india-via-new-campaign",
+    "https://campaignbriefasia.com/2025/03/28/new-holland-and-yuvraj-singh-celebrate-indian-farmers-via-new-dentsu-creative-webchutney-film",
+    "https://campaignbriefasia.com/2025/03/31/igi-and-ogilvy-gurugram-create-moments-campaign-celebrating-certified-diamonds",
+    "https://campaignbriefasia.com/2025/03/31/pizza-hut-indonesia-grabs-attention-in-a-different-way-during-ramadan-with-2-hour-long-ad",
+    "https://campaignbriefasia.com/2025/04/01/ahc-partners-with-taemin-to-connect-with-gen-z-via-new-innored-campaign",
+    "https://campaignbriefasia.com/2025/04/01/bbh-london-creators-inc-recreates-iconic-johnnie-walker-ad-to-launch-ipa-president-karen-martins-manifesto-to-revitalise-uk-advertising",
+    "https://campaignbriefasia.com/2025/04/01/flash-bomber-raises-awareness-of-thailands-air-pollution-crisis-with-lamphun-warriors-f-c-via-new-the-air-pollution-jersey-campaign",
+    "https://campaignbriefasia.com/2025/04/03/arcade-film-factorys-jm-miranda-at-filmart-2025-my-experience-in-hong-kong",
+    "https://campaignbriefasia.com/2025/04/03/malaysia-aviation-group-and-mbcs-celebrate-unity-and-respect-in-hari-raya-film",
     "https://campaignbriefasia.com/2025/04/06/campaign-briefs-the-work-2025-opens-for-entries-free-to-enter-deadline-may-20th",
     "https://campaignbriefasia.com/2025/04/07/dtts-hyrul-anuar-and-talon-creative-launch-festive-astro-film-celebrating-malaysians",
     "https://campaignbriefasia.com/2025/04/09/travis-head-pranks-rival-team-in-uber-motos-hyderabaddie-campaign-via-fcb-india",
@@ -8676,6 +8774,7 @@
     "https://campaignme.com/real-journeys-with-bayut-when-real-people-tell-the-story-ads-take-a-back-seat",
     "https://campaignme.com/reddit-is-testing-new-ad-placements",
     "https://campaignme.com/tbwa-raad-dad-new-blood-portfolio-review-dubai",
+    "https://campaignme.com/the-mena-power-list-2026-onsor-mosha-advertisings-ahmad-f-konash",
     "https://campaignme.com/the-spin-misinterpreted-and-missing-advertising",
     "https://campaignme.com/travel-marketing-conversion-blind-spot-middle-east",
     "https://campaignme.com/xtb-zlatan-ibrahimovic-tyson-fury-global-campaign",
@@ -8690,10 +8789,13 @@
     "https://creativosbr.com.br/ana-maria-se-une-a-turma-da-monica-em-campanha-pelos-50-anos-da-marca",
     "https://creativosbr.com.br/azeite-andorinha-une-rita-lobo-e-narcisa-tamborindeguy-em-nova-campanha",
     "https://creativosbr.com.br/bic-acende-nova-conexao-emocional-com-consumidores-em-campanha-criada-pela-omg-brasil",
+    "https://creativosbr.com.br/binder-assina-campanha-de-investimentos-da-caixa",
     "https://creativosbr.com.br/bis-leva-pequenos-crimes-do-dia-a-dia-ao-tribunal-em-nova-campanha",
     "https://creativosbr.com.br/brad-pitt-e-cobrado-por-16-cachorros-em-campanha-da-delonghi",
     "https://creativosbr.com.br/bradesco-seguros-e-leroy-merlin-lancam-campanha-sobre-protecao-residencial",
+    "https://creativosbr.com.br/bradesco-seguros-tem-campanha-eleita-como-anuncio-do-mes-pela-system1",
     "https://creativosbr.com.br/brahma-apresenta-filme-da-campanha-para-a-festa-do-peao-2026",
+    "https://creativosbr.com.br/brahma-lanca-filme-musical-para-chopp-brahma-e-resgata-tradicao-de-jingles",
     "https://creativosbr.com.br/britania-adesiva-metro-de-salvador-em-campanha-divertida-de-ventiladores",
     "https://creativosbr.com.br/burger-king-coloca-o-fogo-no-centro-de-sua-nova-campanha-global",
     "https://creativosbr.com.br/byd-coloca-criticos-de-carros-eletricos-no-centro-de-campanha-para-novo-hibrido",
@@ -8748,6 +8850,7 @@
     "https://creativosbr.com.br/mormaii-oculos-assina-campanha-com-atletas-olimpicos",
     "https://creativosbr.com.br/morre-dorian-taterka-um-dos-nomes-mais-importantes-da-publicidade-brasileira",
     "https://creativosbr.com.br/mulheres-passam-a-liderar-presenca-em-campanhas-digitais-de-grandes-marcas",
+    "https://creativosbr.com.br/nany-people-amadrinha-432-apaes-de-minas-gerais-com-campanha-e-show-beneficente-no-palacio-das-artes-em-belo-horizonte",
     "https://creativosbr.com.br/notredame-saude-coloca-pedro-bial-no-centro-de-nova-campanha",
     "https://creativosbr.com.br/nubank-e-wiedenkennedy-lancam-1a-campanha-do-novo-segmento-croma",
     "https://creativosbr.com.br/odontoprev-lanca-campanha-para-celebrar-seus-39-anos-com-historias-reais",
@@ -8762,6 +8865,7 @@
     "https://creativosbr.com.br/professor-publicitario-e-especialista-em-marketing-lanca-livro-que-propoe-uma-nova-forma-de-construir-marcas-na-era-da-confianca",
     "https://creativosbr.com.br/renault-inaugura-nova-fase-no-brasil-com-campanha-viva-a-nova-renault",
     "https://creativosbr.com.br/renner-destaca-presenca-em-campanha-de-dia-dos-pais",
+    "https://creativosbr.com.br/reserva-investe-em-ooh-com-a-chicooh-e-adota-selo-de-neutralizacao-de-carbono",
     "https://creativosbr.com.br/rivalo-revive-narracoes-esportivas-historicas-em-nova-campanha",
     "https://creativosbr.com.br/ronaldinho-gaucho-e-o-novo-embaixador-da-shopee-e-estrela-campanha-do-dia-do-consumidor",
     "https://creativosbr.com.br/sbp-vai-a-elevadores-residenciais-em-acao-no-ooh-para-combate-a-dengue",
@@ -8776,17 +8880,21 @@
     "https://creativosbr.com.br/vitrio-conecta-marcia-sensitiva-e-up-brasil-em-nova-campanha-de-bem-estar",
     "https://creativosbr.com.br/vult-e-lore-improta-promovem-aulao-de-danca-em-campanha-da-linha-super-fix",
     "https://creativosbr.com.br/w3haus-cria-campanha-de-lancamento-do-aplicativo-luzia-no-brasil-latam-e-mexico",
+    "https://creativosbr.com.br/xp-escala-rodrigo-santoro-para-campanha-onde-o-investidor-e-protagonista",
     "https://creativosbr.com.br/youtube-desacelera-crescimento-mesmo-apos-faturar-us-40-bilhoes-com-anuncios",
     "https://duncanchannon.com/dcla/services/social/influencer/tiktok-campaign-breaks-records",
+    "https://jai-un-pote-dans-la.com/ai-max-google-etend-perimetre-pilotage-campagnes",
     "https://jai-un-pote-dans-la.com/all-accor-activations-roland-garros",
     "https://jai-un-pote-dans-la.com/alpro-strategie-activation-estivale-nouveautes",
     "https://jai-un-pote-dans-la.com/amazon-trimestre-record-publicite-cloud-ia-aws-anthropic",
     "https://jai-un-pote-dans-la.com/application-cetelemcampagne-tbwa-paris",
     "https://jai-un-pote-dans-la.com/axa-campagne-inclusion-solidarite-intergenerationnelle-publicis-conseil",
     "https://jai-un-pote-dans-la.com/axa-familles-monoparentales-publicis-conseil",
+    "https://jai-un-pote-dans-la.com/blutopia-etendard-la-campagne-de-don-qui-tombe-a-leau",
     "https://jai-un-pote-dans-la.com/campagne-10-ans-region-grand-est",
     "https://jai-un-pote-dans-la.com/campagne-belle-dooh-canicule-degre-violence-femmes",
     "https://jai-un-pote-dans-la.com/campagnes-prevention-sante-expose-archives-nationales",
+    "https://jai-un-pote-dans-la.com/canva-choisit-gael-monfils-nouvelle-campagne-france",
     "https://jai-un-pote-dans-la.com/carrefour-reflets-de-france-30-ans",
     "https://jai-un-pote-dans-la.com/celebrista-celebrity-marketing-frank-leboeuf-vendezvotrevoiture",
     "https://jai-un-pote-dans-la.com/cgv-2027-tf1-pub-simplifie-acces-pub-tv-mise-convergence",
@@ -8803,11 +8911,13 @@
     "https://jai-un-pote-dans-la.com/grand-frais-relance-kad-merad-nouvelle-campagne-signee-rosa-paris",
     "https://jai-un-pote-dans-la.com/julien-platteaux-direction-agence-design-publicite-hula-hoop",
     "https://jai-un-pote-dans-la.com/kipling-mise-experience-immersive-avec-wild-buzz-agency-campagne",
+    "https://jai-un-pote-dans-la.com/la-ffr-sadresse-aux-ados-avec-le-second-volet-de-sa-campagne-jai-choisi-le-rugby",
     "https://jai-un-pote-dans-la.com/laude-confie-sa-nouvelle-campagne-a-sang-neuf-et-donne-la-parole-a-ses-paysages",
     "https://jai-un-pote-dans-la.com/leapmotor-agence-small-freres-lebrun-lancement-b10",
     "https://jai-un-pote-dans-la.com/lunion-hacke-les-grandes-agences-avec-sa-campagne-dauto-promotion",
     "https://jai-un-pote-dans-la.com/mcdonalds-france-associe-blue-lock-episode-nagi-bbdo-paris",
     "https://jai-un-pote-dans-la.com/melissa-simoni-prend-la-direction-de-veepeead",
+    "https://jai-un-pote-dans-la.com/meta-ads-ai-connectors-ia-annonceurs",
     "https://jai-un-pote-dans-la.com/nrj-global-rembourse-campagnes-radio-atteignent-pas-objectif",
     "https://jai-un-pote-dans-la.com/nutripure-reverse-campagne-full-funnel-portee-par-trois-athletes",
     "https://jai-un-pote-dans-la.com/orange-publicis-conseil-campagne-internationale-reseau-innovation",
@@ -8837,6 +8947,7 @@
     "https://marketinginsiderreview.com/diputacion-foral-de-bizkaia-lanza-campana-a-la-bizkaina",
     "https://marketinginsiderreview.com/donte-group-asigna-havas-market-estrategia-de-medios-y-campanas-performance-media",
     "https://marketinginsiderreview.com/el-ojo-de-iberoamerica-2026-completa-lista-de-presidentes-de-jurados",
+    "https://marketinginsiderreview.com/entrevista-paola-gutierrez-country-manager-spain-de-legendary-iberia",
     "https://marketinginsiderreview.com/festival-el-ojo-de-iberoamerica-2026-lanza-campana-cierre-de-inscripciones",
     "https://marketinginsiderreview.com/fotocasa-lleva-camion-mudanza-barbie-el-corte-ingles-castellana",
     "https://marketinginsiderreview.com/fundacion-secretariado-gitano-elige-sra-rushmore-para-campana-sensibilizacion-sobre-educacion",
@@ -8850,6 +8961,7 @@
     "https://marketinginsiderreview.com/leroy-merlin-estrena-campana-las-ofertas-que-estabas-esperando",
     "https://marketinginsiderreview.com/lo-que-especialistas-en-marketing-deben-saber-de-anuncios-de-chatgpt",
     "https://marketinginsiderreview.com/madrid-turismo-by-ifema-madrid-estrena-campana-con-concepto-madrid-beats",
+    "https://marketinginsiderreview.com/mapfre-lanza-campana-apoyo-seleccion-espanola-de-futbol-para-mundial-2026",
     "https://marketinginsiderreview.com/merchandising-textil-cuatro-senales-para-saber-si-una-campana-ha-sido-util",
     "https://marketinginsiderreview.com/proyecto-libera-vuelve-lanzar-campana-si-la-naturaleza-hablara",
     "https://marketinginsiderreview.com/revolut-lanza-campana-sobre-ansiedad-de-gestiones-bancarias-con-ibai-llanos",
@@ -8860,6 +8972,7 @@
     "https://marketinginsiderreview.com/the-trade-desk-y-unlimitail-dan-acceso-a-80-segmentos-de-carrefour-para-agencias-y-anunciantes",
     "https://marketinginsiderreview.com/uber-eats-lanza-campana-oficial-temporada-2026-2027-laliga",
     "https://marketinginsiderreview.com/unicaja-incorpora-chatgpt-ads-a-su-estrategia-digital",
+    "https://marketinginsiderreview.com/wilkinson-sword-y-atlassian-williams-f1-team-estrena-plataforma-partners-in-smooth",
     "https://marketinginsiderreview.com/zalando-patrocinador-oficial-maraton-valencia-trinidad-alfonso-zurich-2026",
     "https://musebyclios.com/advertising/2-minutes-with-andrea-serrano-villaverde-senior-ad-at-mrm",
     "https://musebyclios.com/advertising/2-minutes-with-jennifer-prince-chief-commercial-officer-of-the-l-a-rams",
@@ -9383,6 +9496,7 @@
     "https://propmark.com.br/anunciantes/itau-personnalite-lanca-campanha-e-nova-assinatura-aos-30-anos",
     "https://propmark.com.br/anunciantes/kenner-e-flamengo-resgatam-origem-no-remo-em-nova-campanha",
     "https://propmark.com.br/anunciantes/mcdonalds-apresenta-mequi-box-em-campanha-sobre-diferentes-momentos",
+    "https://propmark.com.br/anunciantes/pluxee-fecha-campanhas-com-marco-luque-ate-2027-e-investe-10-mi",
     "https://propmark.com.br/anunciantes/sabin-lanca-campanha-prevencao-sem-vergonha-com-a-wmccann",
     "https://propmark.com.br/anunciantes/selton-mello-estrela-nova-fase-da-campanha-do-bradesco-empresas",
     "https://propmark.com.br/anunciantes/vivo-e-disney-apresentam-campanha-para-chegada-de-toy-story-5-ao-streaming",
@@ -9393,6 +9507,7 @@
     "https://propmark.com.br/digital/google-integra-anuncios-do-waze-ao-performance-max",
     "https://propmark.com.br/digital/netflix-completa-15-anos-no-brasil-e-avanca-na-publicidade",
     "https://propmark.com.br/digital/tiktok-e-scanntech-se-unem-para-medir-impacto-de-campanhas-nas-vendas",
+    "https://propmark.com.br/mercado/45-das-campanhas-mais-premiadas-tambem-geram-efetividade-diz-warc",
     "https://propmark.com.br/mercado/aumento-da-publicidade-ilegal-preocupa-entidades-apos-proibicao-das-bets",
     "https://propmark.com.br/mercado/banco-de-alimentos-resgata-memoria-publicitaria-em-acao-contra-fome",
     "https://propmark.com.br/mercado/forum-longevidade-debate-representatividade-50-na-publicidade",
@@ -9496,6 +9611,12 @@
     "https://www.adobomagazine.com/insight/dad-finds-creativity-thriving-under-constraints-in-2026",
     "https://www.adobomagazine.com/insight/fifty5blue-strengthens-digital-advertising-intelligence-in-the-philippines-with-adclarity",
     "https://www.adobomagazine.com/uncategorized/sports-direct-nike-land-global-sporting-star-erling-haaland-to-lead-2026-christmas-ad",
+    "https://www.adworld.ie/2025/05/09/brennans-celebrates-its-waxed-paper-in-new-campaign-from-folk-vml",
+    "https://www.adworld.ie/2025/05/09/lucozade-energy-kicks-off-summer-with-sparkling-campaign-from-invention",
+    "https://www.adworld.ie/2025/05/16/an-post-delivers-new-campaign-as-part-of-brand-reset",
+    "https://www.adworld.ie/2025/05/16/bulmers-launches-campaign-to-promote-zero-zero-offering",
+    "https://www.adworld.ie/2025/05/16/mr-tayto-saves-the-date-in-new-campaign-from-publicis-dublin",
+    "https://www.adworld.ie/2025/05/23/fbd-the-public-house-rolls-out-new-campaign-to-promote-smes",
     "https://www.adworld.ie/2025/05/30/boys-girls-launches-multi-channel-campaign-to-announce-that-three-is-now-one",
     "https://www.adworld.ie/2025/05/30/vodafone-captures-real-life-conversations-in-new-campaign",
     "https://www.adworld.ie/2025/06/06/supervalu-highlights-real-differences-in-new-campaign-from-boysgirls",
@@ -9591,6 +9712,7 @@
     "https://www.adworld.ie/2026/05/01/michael-jackson-movie-gets-the-nationwide-blockbuster-ooh-treatment",
     "https://www.adworld.ie/2026/05/08/ardmore-uses-ooh-to-power-phoenix-energy-marathon",
     "https://www.adworld.ie/2026/05/08/tu-dublin-students-collaborate-with-cairn-homes-in-javelin-led-ad-collaboration",
+    "https://www.b9.com.br/artificial-poster-erros-ia-feitos-a-mao",
     "https://www.bandt.com.au/36-months-campaign-sees-landmark-success-as-government-commits-to-raising-social-media-age-to-16",
     "https://www.bandt.com.au/5-of-australians-still-oppose-truth-in-political-advertising",
     "https://www.bandt.com.au/aamis-first-festive-campaign-captures-quirks-of-aussie-christmas-by-ogilvy",
@@ -9784,6 +9906,7 @@
     "https://www.medianews4u.com/advertising-veteran-sanjeev-jasani-and-tech-expert-shubham-saurabh-launch-ai-marketing-platform-turboagents",
     "https://www.medianews4u.com/ai-recommendations-are-not-determined-by-advertising-scale-alone-kirthiga-reddy-optimizegeo",
     "https://www.medianews4u.com/airpay-money-launches-safalta-ka-sukoon-campaign-to-highlight-financial-wellness-during-festive-season",
+    "https://www.medianews4u.com/anoushka-shankar-stars-in-zoyas-her-again-campaign-celebrating-the-many-facets-of-womanhood",
     "https://www.medianews4u.com/bayers-diabetes-grab-a-thon-film-spotlights-uacr-as-the-missing-piece-in-diabetes-care",
     "https://www.medianews4u.com/bosch-and-ting-launch-kitchen-up-campaign-featuring-vikrant-massey",
     "https://www.medianews4u.com/brands-celebrate-the-festive-spirit-through-campaigns-diwali-2026",
@@ -9814,12 +9937,14 @@
     "https://www.medianews4u.com/pickyourtrail-launches-diwali-campaign-encouraging-couples-to-prioritise-us-time-with-international-getaways",
     "https://www.medianews4u.com/pratap-suthan-inducted-into-love-of-advertising-hall-of-fame",
     "https://www.medianews4u.com/prime-volleyball-league-highlights-sports-explosive-action-through-new-season-5-campaign",
+    "https://www.medianews4u.com/programmatic-advertising-associate-leads-fresher-hiring-in-delhi-at-50-digital-marketing-executive-in-mumbai-at-48-teamlease-edtech",
     "https://www.medianews4u.com/ranbir-kapoor-questions-mantra-properties-md-rohit-gupta-in-alchemists-new-brand-campaign",
     "https://www.medianews4u.com/ravis-role-will-be-much-broader-than-appearing-in-advertising-or-attending-launches-peter-matthews-century-21",
     "https://www.medianews4u.com/reddit-tests-ads-in-search-results-as-platform-looks-to-monetise-existing-users-amid-traffic-concerns",
     "https://www.medianews4u.com/repeat-advertisers-returning-season-after-season-are-the-strongest-proof-of-cinema-advertising-effectiveness-sachiin-guptaa-ufo-moviez",
     "https://www.medianews4u.com/runwal-enterprises-unveils-new-brand-campaign-celebrating-life-beyond-structures",
     "https://www.medianews4u.com/samsung-galaxy-and-cheil-india-unveil-festive-brand-film-celebrating-family-bonds-and-connections",
+    "https://www.medianews4u.com/shah-rukh-khan-leads-tv-ad-visibility-with-26-hours-daily-akshay-kumar-tops-endorsements-with-35-brands-tam-adex",
     "https://www.medianews4u.com/sironas-unpause-menopause-campaign-challenges-stigma-surrounding-menopause",
     "https://www.medianews4u.com/sony-liv-to-premiere-hindi-original-film-parivarik-manuranjan-on-november-13",
     "https://www.medianews4u.com/spinny-brings-manki-bhai-aka-monkesh-into-its-latest-digital-storytelling-campaign",
