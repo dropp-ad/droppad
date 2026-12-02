@@ -1583,6 +1583,16 @@ def main():
         titulo = it["titulo"]
         resumo_txt = limpar(it["resumo"]) or limpar(desc) or limpar(it["corpo"])
         texto = f"{titulo}. {resumo_txt}. {limpar(it['corpo'])[:1500]}"
+        if not (yts or vimeo or img or fotos):
+            continue
+        if any(paragrafo.count("\ufffd") > 3 for paragrafo in hist):
+            continue
+        if not (yts or vimeo or fotos) and re.search(
+            r"\b(?:lan[çc]a|apresenta|anuncia|launches|unveils|announces)\b.{0,45}"
+            r"\b(?:campanha de natal|christmas campaign)\b",
+            titulo, re.I,
+        ):
+            continue
         if not yts and not vimeo and PLATAFORMA_DE_PESQUISA.search(texto[:650]):
             continue
         marca = marca_de(titulo)
