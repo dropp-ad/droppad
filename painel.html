@@ -244,6 +244,7 @@
     var link = campo(entrada, "Link público da campanha", "url", true);
     var notas = campo(entrada, "Contexto ou fonte complementar (opcional)", "textarea");
     var gerar = botao(entrada, "Gerar rascunho", "submit");
+    var manual = botao(entrada, "Criar rascunho manual", "button");
     var evidencias = el("p", "mut small");
     var campos = {};
     [["brand","Marca","text",true], ["agency","Agência ou produtora","text",false],
@@ -333,11 +334,19 @@
       });
       return draft;
     }
+    manual.addEventListener("click", function () {
+      if (edicao.hidden) {
+        rascunhoPostar = {url: link.value, notes: notas.value};
+        preencher(rascunhoPostar);
+      }
+      status.textContent = "Preencha os dados, o texto nos três idiomas e a mídia da campanha.";
+      campos.brand.focus();
+    });
     if (rascunhoPostar) preencher(rascunhoPostar);
     edicao.addEventListener("input", function () { rascunhoPostar = lerRascunho(); });
     entrada.addEventListener("submit",async function (event) {
       event.preventDefault();
-      gerar.disabled = true;
+      gerar.disabled = manual.disabled = true;
       publicar.disabled = true;
       status.textContent = "Apurando a campanha e preparando o rascunho…";
       try {
@@ -346,12 +355,12 @@
         preencher(draft);
         status.textContent = "Rascunho pronto. Confira o texto, os créditos, a data e a mídia antes de publicar.";
       } catch (error) { status.textContent = error.message; }
-      finally { gerar.disabled = false; publicar.disabled = false; }
+      finally { gerar.disabled = manual.disabled = false; publicar.disabled = false; }
     });
     edicao.addEventListener("submit",async function (event) {
       event.preventDefault();
       publicar.disabled = true;
-      gerar.disabled = true;
+      gerar.disabled = manual.disabled = true;
       status.textContent = "Enviando para publicação…";
       var draft = lerRascunho();
       try {
@@ -362,7 +371,7 @@
         rascunhoPostar = null;
         edicao.hidden = true;
       } catch (error) { status.textContent = error.message; }
-      finally { publicar.disabled = false; gerar.disabled = false; }
+      finally { publicar.disabled = false; gerar.disabled = manual.disabled = false; }
     });
     secao.append(entrada,status,edicao);
     app.appendChild(secao);
