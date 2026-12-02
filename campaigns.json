@@ -5004,7 +5004,29 @@
       }
     },
     "mediaVideo": "https://dropp.ad/campaign-media/st-marys-smell-forecast.mp4",
-    "image": "https://dropp.ad/campaign-media/st-marys-smell-forecast.jpg"
+    "image": "https://dropp.ad/campaign-media/st-marys-smell-forecast.jpg",
+    "credits": [
+      {
+        "role": "Creative and Strategy",
+        "name": "Publicis Toronto and the community"
+      },
+      {
+        "role": "Influencer/PR",
+        "name": "Veritas Communications"
+      },
+      {
+        "role": "Media",
+        "name": "Starcom Toronto"
+      },
+      {
+        "role": "Production and Post-Production",
+        "name": "The Pub Productions"
+      },
+      {
+        "role": "Audio House",
+        "name": "Jamute"
+      }
+    ]
   },
   {
     "id": "2026-11-25-gen-z-traditional-milestones-like-marriage",
@@ -92404,7 +92426,49 @@
           "“Ese paso extra de Heinz se convirtió en una coreografía que acompaña el ritmo de la música, mostrando que Heinz Zero Ketchup deja a las personas libres para disfrutar aún más del mejor ketchup del mundo”, dice João Gandara, ECD de DAVID."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Direção de fotografia",
+        "name": "Fe Oliveira"
+      },
+      {
+        "role": "1ª. Ass. Direção",
+        "name": "Taciana Fortunati"
+      },
+      {
+        "role": "2ª. Ass. Direção",
+        "name": "Priscila Trabulsi e Ana Bianco"
+      },
+      {
+        "role": "Direção de Arte",
+        "name": "Mariana Godone"
+      },
+      {
+        "role": "Assistente de Direção de arte",
+        "name": "Larissa Infante"
+      },
+      {
+        "role": "Produção de arte",
+        "name": "Soraia Matia"
+      },
+      {
+        "role": "Produção de objetos",
+        "name": "Bruna Ramos e Sergio Heineck"
+      },
+      {
+        "role": "Direção de produção",
+        "name": "Marcos Teshima"
+      },
+      {
+        "role": "Produção",
+        "name": "Livia Maria"
+      },
+      {
+        "role": "Assistência de produção",
+        "name": "Carol Novaes e Milenka Cuajera"
+      }
+    ]
   },
   {
     "id": "2026-07-13-bank-of-queensland-bank-of-queensland-goes-full-queensl",
@@ -94118,7 +94182,129 @@
           "Como evolución de un formato ya exitoso, la estrategia gana aún más consistencia al ampliar la presencia digital en las redes sociales."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Agência",
+        "name": "AlmapBBDO"
+      },
+      {
+        "role": "Cliente",
+        "name": "Banco Bradesco"
+      },
+      {
+        "role": "Presidente e CEO",
+        "name": "Filipe Bartholomeu"
+      },
+      {
+        "role": "CCO",
+        "name": "Pernil"
+      },
+      {
+        "role": "Vice-presidentes de Criação",
+        "name": "Fernando Duarte e Henrique Del Lama"
+      },
+      {
+        "role": "Diretores Executivos de Criação",
+        "name": "Felipe Cury e Philippe Degen"
+      },
+      {
+        "role": "Diretor de Criação",
+        "name": "Rodrigo Visconti"
+      },
+      {
+        "role": "Criação",
+        "name": "Eduardo Vilalba, Fabio Nagano e Leandro Borges"
+      },
+      {
+        "role": "VP de Atendimento e Negócios",
+        "name": "Carol Escorel"
+      },
+      {
+        "role": "Atendimento",
+        "name": "Marcelo Trivilato, Marcus Faco, Rafael Morandini, Paola Queiroz, Giovana Lastori"
+      },
+      {
+        "role": "Estratégia",
+        "name": "David Gross, Maria Elisa, Isabela Crajoinas, Eduarda Ramos, Ana Cecilia da Costa"
+      },
+      {
+        "role": "Mídia",
+        "name": "Melissa Carvalho, Ana Carolina Campos, Amanda Sousa, Rayza Oliveira, Letícia Ferrer,Thais Anizio, Ana Beatriz Lopes Zabeu"
+      },
+      {
+        "role": "Aprovação do Cliente",
+        "name": "Renato Camargo, Jose Mauricio Lilla, Paulo Batista, Daniela Fachini, Roberta Mendes, Camila Fachin, Vagner Soares, Paula Leite"
+      },
+      {
+        "role": "Produção Audiovisual",
+        "name": "Diego Villas Boas, Victor Alloza, Milaine Almeida e Bianca Aguiar"
+      },
+      {
+        "role": "PRODUTORA",
+        "name": "PRODIGO FILMES"
+      },
+      {
+        "role": "DIREÇÃO DE CENA",
+        "name": "André Godoi"
+      },
+      {
+        "role": "DIREÇÃO DE DIGITAIS",
+        "name": "Amália Agatha"
+      },
+      {
+        "role": "PRODUÇÃO EXECUTIVA",
+        "name": "Ana Chrysostomo, Carol Fonseca e Anna Paula Servián"
+      },
+      {
+        "role": "ATENDIMENTO PÓS PRODUÇÃO",
+        "name": "Jin Par"
+      },
+      {
+        "role": "COORDENAÇÃO DE PRODUÇÃO",
+        "name": "Cris Moura, Samantha Assis e Beatriz Prado"
+      },
+      {
+        "role": "DIREÇÃO DE FOTOGRAFIA",
+        "name": "Daniel Klajmic"
+      },
+      {
+        "role": "DIRETOR DE ARTE",
+        "name": "Vicente Saldanha"
+      },
+      {
+        "role": "DIREÇÃO CRIATIVA",
+        "name": "Maggie Landim e Tunico Rodrix"
+      },
+      {
+        "role": "1º ASSISTENTE DE DIREÇÃO",
+        "name": "Flávia Meszberg"
+      },
+      {
+        "role": "2º ASSISTENTES DE DIREÇÃO",
+        "name": "Ana Bianco"
+      },
+      {
+        "role": "1º ASSISTENTE DE DIREÇÃO DIGITAIS",
+        "name": "Beatriz Oioli"
+      },
+      {
+        "role": "DIREÇÃO DE PRODUÇÃO",
+        "name": "Davis Fabri"
+      },
+      {
+        "role": "ASSISTENTES DE PRODUÇÃO",
+        "name": "Patricia Carvalho, Erlon Sousa, Sara Serra e Marina Montejano"
+      },
+      {
+        "role": "PRODUTORA DE OBJETOS",
+        "name": "Ana Rosa"
+      },
+      {
+        "role": "PRODUTORA DE FIGURINO",
+        "name": "Gabriela Pinesso"
+      }
+    ]
   },
   {
     "id": "2026-07-08-layer-up-layer-up-transforma-o-ceu-de-camacar",
@@ -112221,7 +112407,45 @@
         "summary": "OUIGO lanza su campaña verano 2026, 'Get Ready', para reposicionarse y promocionar los viajes de alta velocidad.",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Director de servicios al cliente",
+        "name": "Ana Pozuelo"
+      },
+      {
+        "role": "Directora de cuentas",
+        "name": "Ana Pozuelo"
+      },
+      {
+        "role": "Supervisora de cuentas",
+        "name": "Cristina Escobar"
+      },
+      {
+        "role": "Ejecutiva de cuentas",
+        "name": "Raquel Barquín"
+      },
+      {
+        "role": "Equipo de PR",
+        "name": "Sofía Felipe, Adela de Miguel, Judith Sierra, Karen Abadías"
+      },
+      {
+        "role": "Social Media Strategist",
+        "name": "Lucía Ramos"
+      },
+      {
+        "role": "Content Creator & Community Manager",
+        "name": "Salvatore Di Palma"
+      },
+      {
+        "role": "Directora de producción",
+        "name": "Vanesa San Millán"
+      },
+      {
+        "role": "Productora",
+        "name": "Sauvage"
+      }
+    ]
   },
   {
     "id": "2026-05-29-currys-puts-family-s-core-campaign-for-currys-puts-family",
@@ -113168,7 +113392,57 @@
         "summary": "García Millán lanza la campaña 'Gazpachazo' para \"redefinir\" la categoría del gazpacho en España.",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Título",
+        "name": "Gazpachazo"
+      },
+      {
+        "role": "Agencia",
+        "name": "JosebayGalindo"
+      },
+      {
+        "role": "Contacto cliente",
+        "name": "Antonio Araujo y Reyes Florit"
+      },
+      {
+        "role": "Directores creativos",
+        "name": "Fernando Galindo y José María Cornejo"
+      },
+      {
+        "role": "Equipo de cuentas",
+        "name": "Clemente Manzano y Tamara Feijoo"
+      },
+      {
+        "role": "Planner",
+        "name": "Rigoberto Capafons Febles"
+      },
+      {
+        "role": "Productora",
+        "name": "Jakiens"
+      },
+      {
+        "role": "Realizador",
+        "name": "Marco Huertas"
+      },
+      {
+        "role": "Producer",
+        "name": "Chiara Torinos"
+      },
+      {
+        "role": "DOP",
+        "name": "Víctor Entrecanales"
+      },
+      {
+        "role": "Post",
+        "name": "Gabriel Martínez y Malo de Dios"
+      },
+      {
+        "role": "Agencia de medios",
+        "name": "Arena Media y Proximia"
+      }
+    ]
   },
   {
     "id": "2026-05-27-oreo-oreo-estrena-la-campana-el-ritual-pa",
@@ -113196,7 +113470,73 @@
         "summary": "OREO lanza la campaña 'El Ritual' para transformar su consumo en una propuesta \"musical, vinculada al público español\".",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Anunciante",
+        "name": "Mondelez España"
+      },
+      {
+        "role": "Marca",
+        "name": "Oreo"
+      },
+      {
+        "role": "Agencia creativa",
+        "name": "Publicis España"
+      },
+      {
+        "role": "Client Lead",
+        "name": "Silvia López"
+      },
+      {
+        "role": "Directora de cuentas",
+        "name": "Paloma Cencerrado"
+      },
+      {
+        "role": "Ejecutiva de cuentas",
+        "name": "Nuoting Chen"
+      },
+      {
+        "role": "Chief Creative Officer",
+        "name": "Óscar Martínez"
+      },
+      {
+        "role": "Directora Creativa Ejecutiva",
+        "name": "Miriam Gutiérrez"
+      },
+      {
+        "role": "Directora Creativa",
+        "name": "Isabel Villarroel"
+      },
+      {
+        "role": "Supervisor Creativo",
+        "name": "David Mora"
+      },
+      {
+        "role": "Agencia de medios",
+        "name": "Spark Foundry"
+      },
+      {
+        "role": "Directora de cuentas",
+        "name": "Yolanda Piñol"
+      },
+      {
+        "role": "Account Manager",
+        "name": "Miguel Mengas"
+      },
+      {
+        "role": "Directora de Social, Influencers & Entertainment",
+        "name": "Andrea Loira"
+      },
+      {
+        "role": "Social Media Manager",
+        "name": "Sebastian Sandoli"
+      },
+      {
+        "role": "Community Manager",
+        "name": "David Sánchez-Velaza"
+      }
+    ]
   },
   {
     "id": "2026-05-27-sunsweet-sunsweet-launches-new-influencer-cam",
@@ -159954,7 +160294,101 @@
           "Dicen Adam Ferrie y Pete Cvetkovski, directores creativos de Special: \"Al secuestrar los medios tradicionales para transmitir los primeros overs de The Ashes, se convirtieron no solo en los overs que detuvieron a una nación, sino en los overs que detuvieron la publicidad en celebración y anticipación de una serie imperdible de Ashes\"."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Client",
+        "name": "Cricket Australia"
+      },
+      {
+        "role": "Head of Brand & Marketing",
+        "name": "Teresa Basile"
+      },
+      {
+        "role": "Senior Marketing Manager, Participation & International",
+        "name": "David Hutchinson"
+      },
+      {
+        "role": "Marketing Specialist",
+        "name": "Samantha Scott"
+      },
+      {
+        "role": "Channel Strategy & Implementation Lead",
+        "name": "Harrison Orchard"
+      },
+      {
+        "role": "Senior Broadcast Manager",
+        "name": "Sarah Lord"
+      },
+      {
+        "role": "Senior Content Producer",
+        "name": "Dan Allan"
+      },
+      {
+        "role": "Creative Agency",
+        "name": "Special"
+      },
+      {
+        "role": "Partner/CEO",
+        "name": "Lindsey Evans"
+      },
+      {
+        "role": "Partners/CCO",
+        "name": "Tom Martin & Julian Schreiber"
+      },
+      {
+        "role": "Partner/CSO",
+        "name": "Rebecca Stambanis"
+      },
+      {
+        "role": "ECD",
+        "name": "Ryan Fitzgerald"
+      },
+      {
+        "role": "Creative Directors/Creatives",
+        "name": "Peter Cvetkovski & Adam Ferrie"
+      },
+      {
+        "role": "Team Lead/Director of Business Management",
+        "name": "Ollie May"
+      },
+      {
+        "role": "Senior Business Director",
+        "name": "Ed Taylor"
+      },
+      {
+        "role": "Integrated Producer",
+        "name": "Katherine Muir"
+      },
+      {
+        "role": "Planner",
+        "name": "Ollie Immurs"
+      },
+      {
+        "role": "Media Agency",
+        "name": "Initiative"
+      },
+      {
+        "role": "Client Partner",
+        "name": "Aaron Farrelly"
+      },
+      {
+        "role": "Chief Strategy Officer",
+        "name": "Tom Dodd"
+      },
+      {
+        "role": "Client Director",
+        "name": "Ben Clarke"
+      },
+      {
+        "role": "Strategy Director",
+        "name": "Tate Nalen"
+      },
+      {
+        "role": "Group Investment Director",
+        "name": "Sam Bailey"
+      }
+    ]
   },
   {
     "id": "2026-01-11-teachers-mutual-bank-teachers-mutual-bank-celebrates-aust",
@@ -161345,7 +161779,61 @@
         "summary": "Sistema, el emprendedor de cocinas silenciosas, se ha asociado con la agencia Bounce de Sydney para ofrecer a los padres de todo el país...",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Client",
+        "name": "Sistema"
+      },
+      {
+        "role": "Marketing Communications Manager",
+        "name": "Marie Liganaris"
+      },
+      {
+        "role": "Brand Manager",
+        "name": "Nicole Norton"
+      },
+      {
+        "role": "Associate Brand Manager",
+        "name": "Bec Collins"
+      },
+      {
+        "role": "Creative Agency",
+        "name": "Bounce"
+      },
+      {
+        "role": "General Manager",
+        "name": "Danielle Collins"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "Joel Chapman"
+      },
+      {
+        "role": "Associate Creative Director",
+        "name": "Jacob Lumsdaine"
+      },
+      {
+        "role": "Art Director",
+        "name": "Mikey Felczynski"
+      },
+      {
+        "role": "Production Company",
+        "name": "Somewhere Nowhere"
+      },
+      {
+        "role": "Director",
+        "name": "Finn Ashton"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Zac Warneford"
+      },
+      {
+        "role": "Production Assistant",
+        "name": "Bridget Ashton"
+      }
+    ]
   },
   {
     "id": "2026-01-05-oppo-india-oppo-india-launches-live-it-your-way",
@@ -162823,7 +163311,37 @@
           "Dice Jason Byrne, propietario/fundador de +Ape: “Trabajar con Grant Rutherford y 'East of Everything' siempre es un placer."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Client",
+        "name": "Zeigler/Bailey"
+      },
+      {
+        "role": "Agency",
+        "name": "East of Everything Strategic / Creative Consultancy"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Grant Rutherford"
+      },
+      {
+        "role": "Strategic Director",
+        "name": "Kat Kelly"
+      },
+      {
+        "role": "Production",
+        "name": "+Ape"
+      },
+      {
+        "role": "Executive Producer / Founder",
+        "name": "Jason Byrne"
+      },
+      {
+        "role": "Production",
+        "name": "Caitlin Devos & Jack Davies"
+      }
+    ]
   },
   {
     "id": "2025-12-19-q4-coca-cola-s-ai-christmas-ad-tops-int",
@@ -164329,7 +164847,41 @@
           "Dice Ken Chow, director de cuentas de grupo de The Fuel Agency: \"Trabajar en Free TAFE ha sido increíblemente gratificante porque los resultados son muy tangibles. Se ve la diferencia que la educación hace en la vida de las personas, y nuestro trabajo era traducir eso en una campaña que conecte a Victoria\"."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Agency",
+        "name": "The Fuel Agency"
+      },
+      {
+        "role": "CEO",
+        "name": "Tim Kidman"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "Ed Bechervaise"
+      },
+      {
+        "role": "Group Account Director",
+        "name": "Ken Chow"
+      },
+      {
+        "role": "Senior Account Manager",
+        "name": "Heather Jaboor"
+      },
+      {
+        "role": "Head of Design",
+        "name": "Kerry Thoonen"
+      },
+      {
+        "role": "Senior Designer/Animator",
+        "name": "Marta Siwecka"
+      },
+      {
+        "role": "Senior Designer",
+        "name": "Jon Quinnell"
+      }
+    ]
   },
   {
     "id": "2025-12-16-beger-paint-new-thai-indie-agency-nuts-debut-fil",
@@ -165375,7 +165927,49 @@
         "summary": "World Vision Australia ha lanzado su campaña navideña de 2025, “Give Kindness, Feel Joy”, una campaña brillante y optimista...",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Head of Content & Social",
+        "name": "Bridie McKenna-Parry"
+      },
+      {
+        "role": "Social Lead",
+        "name": "Tracy Keogh"
+      },
+      {
+        "role": "Senior Content Producer",
+        "name": "Joe Callanan"
+      },
+      {
+        "role": "Content Producers and Integrated Designer",
+        "name": "Bella Kent, Sneha Das, Caleb Hart and Luka Dickson"
+      },
+      {
+        "role": "Integrated Marketing Advisor",
+        "name": "Rosie Van Vloten"
+      },
+      {
+        "role": "Marketing Manager",
+        "name": "Kate Barnes"
+      },
+      {
+        "role": "Senior Digital Marketing Manager",
+        "name": "Jacqui Martin"
+      },
+      {
+        "role": "Digital Marketing Lead",
+        "name": "Nikki de Leon"
+      },
+      {
+        "role": "Creative Services Manager",
+        "name": "Jacquie Pratt"
+      },
+      {
+        "role": "Head of Brand Comms & Ambassadors",
+        "name": "Lucy Fogarty"
+      }
+    ]
   },
   {
     "id": "2025-12-14-samsung-samsung-celebrates-imagination-as-a",
@@ -203050,7 +203644,133 @@
         "summary": "Droga5 Dublin, parte de Accenture Song, ha lanzado una nueva e importante campaña europea para Smyths Toys, uno de los minoristas de juguetes más grandes de Europa.",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Client",
+        "name": "Smyths Toys"
+      },
+      {
+        "role": "Joint European Marketing Directors",
+        "name": "Sinead Byrne & Martina Ruane"
+      },
+      {
+        "role": "Senior Marketing Executive",
+        "name": "Christian Walsh"
+      },
+      {
+        "role": "Multimedia Designer",
+        "name": "Andrea Duci"
+      },
+      {
+        "role": "Agency",
+        "name": "Droga5 Dublin, part of Accenture Song"
+      },
+      {
+        "role": "Chief Creative Officer",
+        "name": "Jen Speirs"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Alex Ingarfield"
+      },
+      {
+        "role": "Associate Creative Director",
+        "name": "Carina Caye"
+      },
+      {
+        "role": "Art Director",
+        "name": "Steve Clifford"
+      },
+      {
+        "role": "Copywriter",
+        "name": "Emmet Heneghan"
+      },
+      {
+        "role": "Chief Strategy Officer",
+        "name": "Emma Sharkey"
+      },
+      {
+        "role": "Head of Social & Digital",
+        "name": "Sarah Jane Lowes"
+      },
+      {
+        "role": "Executive Group Account Director",
+        "name": "James Moore"
+      },
+      {
+        "role": "Senior Account Director",
+        "name": "David Curran"
+      },
+      {
+        "role": "Account Manager",
+        "name": "Steven Nagle"
+      },
+      {
+        "role": "Head of Production",
+        "name": "Jessica Bermingham"
+      },
+      {
+        "role": "Senior Producer",
+        "name": "Aisling O’Dwyer"
+      },
+      {
+        "role": "Business Affairs Manager",
+        "name": "Dominique Mulvaney"
+      },
+      {
+        "role": "Production Company",
+        "name": "Banjoman"
+      },
+      {
+        "role": "Director",
+        "name": "Big Red Button"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Matt D’Arcy"
+      },
+      {
+        "role": "Producer",
+        "name": "Steve Battle / Keith Bradley"
+      },
+      {
+        "role": "DOP",
+        "name": "Luke Jacobs"
+      },
+      {
+        "role": "Editor",
+        "name": "Rachael Spann"
+      },
+      {
+        "role": "Post Production & VFX",
+        "name": "Gabha Studios"
+      },
+      {
+        "role": "Creative Director & VFX Supervisor",
+        "name": "Danny Morris"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Dafydd Upsdell"
+      },
+      {
+        "role": "Sound",
+        "name": "Blast Audio"
+      },
+      {
+        "role": "Sound Design & Mix",
+        "name": "Will Farrell"
+      },
+      {
+        "role": "Music composition",
+        "name": "Blackbook Music"
+      },
+      {
+        "role": "Blackbook Music",
+        "name": "Anthony Andrews"
+      }
+    ]
   },
   {
     "id": "2025-05-16-allianz-harness-f-b-campaign-for-allianz-harness-the",
@@ -203078,7 +203798,93 @@
         "summary": "La agencia creativa Forsman & Bodenfors Dublin (F&B) y Allianz han utilizado la plataforma de streaming Spotify para aprovechar \"el poder de la música, la ciencia y los datos\" para ayudar a mejorar los comportamientos de seguridad vial de los conductores irlandeses como parte de una nueva campaña...",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Client",
+        "name": "Allianz Ireland"
+      },
+      {
+        "role": "Chief Marketing Officer",
+        "name": "Mark Brennan"
+      },
+      {
+        "role": "Marketing Communications Manager",
+        "name": "Valerie Hedin"
+      },
+      {
+        "role": "Marketing Communications Executive",
+        "name": "Rachel Hanratty"
+      },
+      {
+        "role": "Marketing Communications Specialist",
+        "name": "Carrie McGrath"
+      },
+      {
+        "role": "Marketing Communications Intern",
+        "name": "Gabriela Dyrcz"
+      },
+      {
+        "role": "Advertising Agency",
+        "name": "Forsman & Bodenfors Dublin"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "Damian Hanley"
+      },
+      {
+        "role": "Art Director",
+        "name": "Helen O’Higgins"
+      },
+      {
+        "role": "Copywriter",
+        "name": "Gerry McBride"
+      },
+      {
+        "role": "Head of Brand Design",
+        "name": "Nicole McMahon"
+      },
+      {
+        "role": "Senior Designer",
+        "name": "Alan Ruane"
+      },
+      {
+        "role": "Head of Content Production",
+        "name": "Ciaran Walsh"
+      },
+      {
+        "role": "Head of Planning and Behavioural Insights",
+        "name": "Niamh Murphy"
+      },
+      {
+        "role": "Client Director",
+        "name": "Pia Schuster, Anna Hickey & Sarah Deeny"
+      },
+      {
+        "role": "Production Company",
+        "name": "Vibrant Films"
+      },
+      {
+        "role": "Director",
+        "name": "Herman duToit"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Stephen Reynolds"
+      },
+      {
+        "role": "Creative Producer",
+        "name": "Michael Roulstone"
+      },
+      {
+        "role": "Assistant Director",
+        "name": "Cara Gaynor"
+      },
+      {
+        "role": "Director of Photography",
+        "name": "Ignas Laugalis"
+      }
+    ]
   },
   {
     "id": "2025-05-13-carlsberg-carlsberg-launches-global-campaign-b",
@@ -203975,7 +204781,49 @@
         "summary": "Lyons Tea, una de las marcas locales más emblemáticas de Irlanda, ha lanzado una nueva campaña que reaviva su conocido eslogan \"Pon la conversación en el té\".",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Executive Creative Director",
+        "name": "Caomhán Connolly"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Naomi Quinn"
+      },
+      {
+        "role": "Creative Team",
+        "name": "Dave Fox, Katie Love, Caomhán Connolly"
+      },
+      {
+        "role": "Creative Strategist",
+        "name": "Adina Whyte"
+      },
+      {
+        "role": "Design Team",
+        "name": "Joe Clarke, Gerard McCabe"
+      },
+      {
+        "role": "Production",
+        "name": "Bold Studios"
+      },
+      {
+        "role": "Director",
+        "name": "Dave Fox"
+      },
+      {
+        "role": "Producer",
+        "name": "Anja Marais"
+      },
+      {
+        "role": "Assistant Producer",
+        "name": "Georgia Kelly"
+      },
+      {
+        "role": "DOP",
+        "name": "Alex Quinn"
+      }
+    ]
   },
   {
     "id": "2025-05-09-grab-grab-launches-rider-powered-missing",
@@ -209080,7 +209928,73 @@
           "\"McDonald's EAU siempre ha sido un lugar donde las personas pueden ser ellas mismas, compartir comidas y crear recuerdos duraderos. Esta campaña resalta esa familiaridad, comodidad y conexión\"."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Chief Creative Officer",
+        "name": "Federico Fanti"
+      },
+      {
+        "role": "Executive Creative Officer",
+        "name": "Nayaab Rais"
+      },
+      {
+        "role": "Senior Creative Director & Head of Art",
+        "name": "Paulo Engler"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Jonathan Cruz"
+      },
+      {
+        "role": "Associate Creative Director",
+        "name": "Liam Galt"
+      },
+      {
+        "role": "Senior Copywriter",
+        "name": "Diego Fernandez-Cid"
+      },
+      {
+        "role": "Senior Art Director",
+        "name": "Arthur Melo"
+      },
+      {
+        "role": "Senior Art Director",
+        "name": "Roy Sebastian"
+      },
+      {
+        "role": "Managing Director",
+        "name": "Tarek Ali Ahmad"
+      },
+      {
+        "role": "Head of Business Leadership",
+        "name": "Sana Omran"
+      },
+      {
+        "role": "Account Director",
+        "name": "Karim Takieddine"
+      },
+      {
+        "role": "Account Manager",
+        "name": "Maryam Aqueel"
+      },
+      {
+        "role": "Global CCO",
+        "name": "Javier Campopiano – McCann Worldgroup"
+      },
+      {
+        "role": "Global ECD & CCO Europe",
+        "name": "Adrian Botan – McCann Worldgroup"
+      },
+      {
+        "role": "Global Product Excellence Director",
+        "name": "Carmen Bistrian – McCann Worldgroup"
+      },
+      {
+        "role": "Creative Excellence Senior Manager",
+        "name": "Lara De Souza – MCN"
+      }
+    ]
   },
   {
     "id": "2025-04-02-dentsu-creative-mala-dentsu-creative-malaysia-s-new-campa",
@@ -209166,7 +210080,85 @@
         "summary": "RHB Bank se unió a FCB SHOUT Malaysia para lanzar su campaña Hari Raya 2025, “Sulaman Kebersamaan̶...",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Group Chief Marketing Officer",
+        "name": "Abdul Sani"
+      },
+      {
+        "role": "Head, Group Brand Comms",
+        "name": "Tunku Hazli Tunku Tolha"
+      },
+      {
+        "role": "Manager, Group Brand Comms",
+        "name": "Anwar Amin"
+      },
+      {
+        "role": "Managing Director",
+        "name": "Syahriza Badron"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "Wang Ie Tjer"
+      },
+      {
+        "role": "Creative Director",
+        "name": "James Voon"
+      },
+      {
+        "role": "Copywriter",
+        "name": "Sal Abdul Malik"
+      },
+      {
+        "role": "Senior Producer",
+        "name": "Amin Taib"
+      },
+      {
+        "role": "Senior Brand Director",
+        "name": "Timothy Teh"
+      },
+      {
+        "role": "Production House",
+        "name": "D Moving Pictures"
+      },
+      {
+        "role": "Director",
+        "name": "Dick Chua"
+      },
+      {
+        "role": "Producer",
+        "name": "Jocny Lai"
+      },
+      {
+        "role": "Director of Photography",
+        "name": "Jordan Chiam"
+      },
+      {
+        "role": "Music, Sound Design & Composer",
+        "name": "GT Records"
+      },
+      {
+        "role": "Executive Producer & Sound Engineer",
+        "name": "Ram Nabil Chia"
+      },
+      {
+        "role": "Post House",
+        "name": "Asia Pacific Videolab"
+      },
+      {
+        "role": "Producer",
+        "name": "Ling"
+      },
+      {
+        "role": "Offline Editor",
+        "name": "Koon Pak Fei"
+      },
+      {
+        "role": "Colorist",
+        "name": "Kah Seng"
+      }
+    ]
   },
   {
     "id": "2025-03-31-cardrona-alpine-reso-grown-ups-throw-a-tantrum-in-cardron",
@@ -209704,7 +210696,57 @@
         "summary": "Tiger Beer cerró 2024 con el lanzamiento de una nueva y emocionante plataforma de marca global, “You Never Roar Alone”. ¿Y qué...?",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Agency Name, ",
+        "name": "Teeth"
+      },
+      {
+        "role": "Founder & Creative Partner",
+        "name": "Zee Agnew"
+      },
+      {
+        "role": "Co-Founder & Managing Director",
+        "name": "Ben Agnew"
+      },
+      {
+        "role": "Creative Director & Strategy Director",
+        "name": "Stephen Kyriakou"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Diego Barboza"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Mikey Batt"
+      },
+      {
+        "role": "Head of Art",
+        "name": "Hazyrah Mokhlas"
+      },
+      {
+        "role": "Art Director",
+        "name": "Chee Yi Wong"
+      },
+      {
+        "role": "Jr. Art Director",
+        "name": "Dion Chai"
+      },
+      {
+        "role": "Jr. Art Director",
+        "name": "Li Lyn Tan"
+      },
+      {
+        "role": "Sr. Producer",
+        "name": "Michelle Tan"
+      },
+      {
+        "role": "Account Director",
+        "name": "Gilda Orrù"
+      }
+    ]
   },
   {
     "id": "2025-03-27-campanha-de-wellhub-campanha-de-wellhub-celebra-o-bem-es",
@@ -210211,7 +211253,33 @@
         "summary": "La última campaña Galaxy M Series de Samsung India, en colaboración con Cheil India, aprovecha la nostalgia.",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Client",
+        "name": "Samsung India"
+      },
+      {
+        "role": "Chief Creative Officer",
+        "name": "Vikash Chemjong"
+      },
+      {
+        "role": "National Head, Cheil India, Samsung business",
+        "name": "Mandeep Sharma"
+      },
+      {
+        "role": "Creative Core team",
+        "name": "Sudhir Das, Nitesh Sah, Hitesh Razdan, Akriti Bahl, Sohon Simlai, Rashmi Ranjan Sahoo, Sandeep Aryan, Ravi Pal"
+      },
+      {
+        "role": "Account Management HOD & VP",
+        "name": "Aman Kishore"
+      },
+      {
+        "role": "Account Management Team",
+        "name": "Anirban Pal, Siddharth Sharma"
+      }
+    ]
   },
   {
     "id": "2025-03-24-seara-seara-lanca-campanha-para-anunciar-a",
@@ -210790,7 +211858,125 @@
         "summary": "En el espíritu del Ramadán, una época en la que los corazones y los hogares se abren, McDonald's Indonesia se ha asociado con Leo Indo...",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Client",
+        "name": "McDonald’s Indonesia"
+      },
+      {
+        "role": "Director of Marcomms, CBI & Digital",
+        "name": "Michael Hartono"
+      },
+      {
+        "role": "Associate Director of Marketing",
+        "name": "Caroline Kurniadjaja"
+      },
+      {
+        "role": "Marketing Manager",
+        "name": "Anastasia Walla"
+      },
+      {
+        "role": "Assistant Marketing Manager",
+        "name": "Widya Novianta"
+      },
+      {
+        "role": "Marketing Executive",
+        "name": "Ria Waraswati"
+      },
+      {
+        "role": "Agency",
+        "name": "Leo Burnett Indonesia"
+      },
+      {
+        "role": "CEO",
+        "name": "Sony Nichani"
+      },
+      {
+        "role": "CCO",
+        "name": "Ravi Shanker"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "William Mathovani"
+      },
+      {
+        "role": "Business Director",
+        "name": "Adnin Ardhias"
+      },
+      {
+        "role": "Head of Planning",
+        "name": "Nilakshi Medhi"
+      },
+      {
+        "role": "Senior Copywriter",
+        "name": "Oei Sonny"
+      },
+      {
+        "role": "Senior Copywriter",
+        "name": "Ray Satriaputra"
+      },
+      {
+        "role": "Senior Art Director",
+        "name": "Levina Christy"
+      },
+      {
+        "role": "Group Account Director",
+        "name": "Bhara Mariska Felder"
+      },
+      {
+        "role": "Account Manager",
+        "name": "Indah Perdana Kusuma"
+      },
+      {
+        "role": "Assoc. Planning Director",
+        "name": "Andreas Kennardi"
+      },
+      {
+        "role": "Sr. Planning",
+        "name": "Randi Rakasiwi"
+      },
+      {
+        "role": "Junior Art Director",
+        "name": "Muhammad Yusuf"
+      },
+      {
+        "role": "Junior Art Director",
+        "name": "Sarah Aghnia"
+      },
+      {
+        "role": "Senior Project Manager",
+        "name": "Vidiyanti Shariff"
+      },
+      {
+        "role": "Production Lead",
+        "name": "Anti Istianti"
+      },
+      {
+        "role": "Senior Producer",
+        "name": "Shabrina Nugroho"
+      },
+      {
+        "role": "Production Company",
+        "name": "ThinkTank Production"
+      },
+      {
+        "role": "Director",
+        "name": "Chevie Law"
+      },
+      {
+        "role": "DoP",
+        "name": "Gandang"
+      },
+      {
+        "role": "Post Production",
+        "name": "Tank3 Asia"
+      },
+      {
+        "role": "Audio Post",
+        "name": "Manna Inc"
+      }
+    ]
   },
   {
     "id": "2025-03-19-community-chest-community-chest-s-latest-campaign-vi",
@@ -213741,7 +214927,121 @@
           "El video manifiesto tiene como objetivo acercar aún más la marca al universo musical y reforzar la relación y relevancia de Jack en este territorio para las nuevas generaciones”, comenta Daniela Molinos, directora de Jack Daniel’s Brasil."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Título",
+        "name": "Manifesto Jack & Música"
+      },
+      {
+        "role": "Anunciante",
+        "name": "Brown-Forman – Jack Daniel’s"
+      },
+      {
+        "role": "Equipe Marketing",
+        "name": "Daniela Molinos, Mariana Visconde, Gustavo Mata e João Magnani"
+      },
+      {
+        "role": "Agência",
+        "name": "Mutato"
+      },
+      {
+        "role": "CEO",
+        "name": "Daniel Cecconello"
+      },
+      {
+        "role": "Vice-presidente de Criação",
+        "name": "Dindi Coelho"
+      },
+      {
+        "role": "Diretor de Criaçāo",
+        "name": "Wilson Jr"
+      },
+      {
+        "role": "Redação",
+        "name": "Wilson Jr"
+      },
+      {
+        "role": "Direção de Arte",
+        "name": "Lucas Oliveira"
+      },
+      {
+        "role": "Community Manager",
+        "name": "Luiz Lima"
+      },
+      {
+        "role": "Diretora Geral de Estratégia",
+        "name": "Juliana Morganti"
+      },
+      {
+        "role": "Diretora de Estratégia",
+        "name": "Izabella Demercian"
+      },
+      {
+        "role": "Diretora de Atendimento",
+        "name": "Camila Assad"
+      },
+      {
+        "role": "Atendimento",
+        "name": "Leandro França, Camila Santos"
+      },
+      {
+        "role": "Diretora Executiva de Produção Integrada",
+        "name": "Renata Ruas"
+      },
+      {
+        "role": "Produção Integrada",
+        "name": "Thais Soares"
+      },
+      {
+        "role": "Produtora de Imagem",
+        "name": "Untitled"
+      },
+      {
+        "role": "Produtora executiva",
+        "name": "Karin Nantes"
+      },
+      {
+        "role": "Atendimento",
+        "name": "Thaís Lopes"
+      },
+      {
+        "role": "Assistente de Direção",
+        "name": "Carol Bretas"
+      },
+      {
+        "role": "Diretora de Fotografia",
+        "name": "Gabriela Mo"
+      },
+      {
+        "role": "Diretora de Produção",
+        "name": "Alline Blanco"
+      },
+      {
+        "role": "Pós-produtora",
+        "name": "Space Gorilla Post"
+      },
+      {
+        "role": "Coordenadora de Pós-produção",
+        "name": "Rafaela Bittencourt"
+      },
+      {
+        "role": "Produtora de Áudio",
+        "name": "TDL Music"
+      },
+      {
+        "role": "Atendimento",
+        "name": "Pryscilla Coelho"
+      },
+      {
+        "role": "Produtor musical",
+        "name": "Jeronimo Villarroya"
+      },
+      {
+        "role": "VFX",
+        "name": "Jeronimo Villarroya"
+      }
+    ]
   },
   {
     "id": "2025-01-28-azul-e-itau-azul-e-itau-lancam-campanha-para-cli",
@@ -213769,7 +215069,29 @@
         "summary": "En colaboración con la agencia Africa Creative, la acción aporta varios beneficios a la tarjeta Visa Infinite. Azul e Itaú lanzaron, en alianza con la agencia África Creative, una nueva campaña para la tarjeta Visa Infinite, que cubre todos…",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "CCO",
+        "name": "Sergio Gordilho"
+      },
+      {
+        "role": "CO-CCO",
+        "name": "Joanna Monteiro"
+      },
+      {
+        "role": "ECD",
+        "name": "Mihail Aleksandrov"
+      },
+      {
+        "role": "Diretores de Criação",
+        "name": "Eduardo Ferraz e Milena Zindeluk"
+      },
+      {
+        "role": "Criação",
+        "name": "Bruno Cavalcante, Murilo Israel, Victor Capato, Vitor Moraes, Isabela Gómez e Rodrigo Passos"
+      }
+    ]
   },
   {
     "id": "2025-01-28-tinder-tinder-lanca-campanha-pelo-retorno-d",
@@ -216030,7 +217352,117 @@
         "summary": "“Quien es Inteligente, sabe” muestra los retos y el valor de la rutina a la hora de entrenar Smart Fit lanza su nueva campaña publicitaria con el lema “Quien es Inteligente, sabe”, que acerca el sentimiento de pertenencia de quienes entrenan en la red, a través…",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Cliente",
+        "name": "Smart Fit"
+      },
+      {
+        "role": "Produto",
+        "name": "Institucional"
+      },
+      {
+        "role": "Campanha",
+        "name": "Quem É Smart Sabe"
+      },
+      {
+        "role": "Agência",
+        "name": "Galeria.Holding"
+      },
+      {
+        "role": "CEO",
+        "name": "Leo Balbi"
+      },
+      {
+        "role": "CCO",
+        "name": "Sleyman Khodor"
+      },
+      {
+        "role": "Direção Executiva de Criação",
+        "name": "Marcos Magário e Pedro Lazera"
+      },
+      {
+        "role": "Criação",
+        "name": "Sleyman Khodor, Marcos Magário e Pedro Lazera"
+      },
+      {
+        "role": "Atendimento",
+        "name": "Tatiana Marcondes"
+      },
+      {
+        "role": "Aprovação Cliente",
+        "name": "Dafne Corletto"
+      },
+      {
+        "role": "Mídia",
+        "name": "Camila Felix"
+      },
+      {
+        "role": "Head de Estratégia",
+        "name": "Marcelo Germano"
+      },
+      {
+        "role": "PR",
+        "name": "Patrícia Capuchinho"
+      },
+      {
+        "role": "Produtora do Filme",
+        "name": "Boiler Filmes"
+      },
+      {
+        "role": "Direção",
+        "name": "Sala 12"
+      },
+      {
+        "role": "Produção Executiva",
+        "name": "Juliana Martellotta"
+      },
+      {
+        "role": "Atendimento",
+        "name": "Manu Fenerich, Jonas Monte e Sheila Santos"
+      },
+      {
+        "role": "Diretor de Fotografia",
+        "name": "Fe Oliveira"
+      },
+      {
+        "role": "Produtora de Áudio",
+        "name": "Lucha Libreaudio"
+      },
+      {
+        "role": "Direção e Produção Musical",
+        "name": "Danilo Barbalaco"
+      },
+      {
+        "role": "Sound Design, Mixagem e Finalização",
+        "name": "Thacio Palanca"
+      },
+      {
+        "role": "Atendimento",
+        "name": "Thais Urenha"
+      },
+      {
+        "role": "Pós Produção",
+        "name": "Frame"
+      },
+      {
+        "role": "Produção Executiva",
+        "name": "Ducha Lopes"
+      },
+      {
+        "role": "Coordenador de Pós",
+        "name": "Fred Sivieiro"
+      },
+      {
+        "role": "Supervisora de Pós Produção",
+        "name": "Luiza Simon"
+      },
+      {
+        "role": "Edição",
+        "name": "Rodolpho Ponzio"
+      }
+    ]
   },
   {
     "id": "2024-12-23-campanha-da-iberia-campanha-da-iberia-aposta-na-conexao",
@@ -235360,7 +236792,25 @@
           "Ingrese su dirección de correo electrónico en el espacio a continuación."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Group Business Director",
+        "name": "Caroline Logan"
+      },
+      {
+        "role": "Business Director",
+        "name": "Hitesh Patel"
+      },
+      {
+        "role": "Producer",
+        "name": "Mark Paisey"
+      },
+      {
+        "role": "Production Partner",
+        "name": "A0 Studios"
+      }
+    ]
   },
   {
     "id": "2024-06-03-tab-tab-launches-major-new-campaign-and",
@@ -235387,7 +236837,45 @@
         "summary": "TAB ha lanzado una nueva campaña y plataforma de marca a través de Special, presentando una nueva plataforma creativa que tiene como objetivo redefinir...",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Creative Chairman, CEO",
+        "name": "Tony Bradbourne"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "Stu Mallarkey"
+      },
+      {
+        "role": "Group Creative Director",
+        "name": "Matt Simpkins"
+      },
+      {
+        "role": "Senior Art Director",
+        "name": "Kim Scott"
+      },
+      {
+        "role": "Chief Strategy Officer",
+        "name": "Rory Gallery"
+      },
+      {
+        "role": "Group Strategy Director",
+        "name": "Josh Taylor-Dadds"
+      },
+      {
+        "role": "Lead Business Partner",
+        "name": "Zoe Alden"
+      },
+      {
+        "role": "Senior Business Manager",
+        "name": "Jeremy Sinniah"
+      },
+      {
+        "role": "Senior Producer",
+        "name": "Liz Garneau"
+      }
+    ]
   },
   {
     "id": "2024-05-30-lg-electronics-lg-electronics-launches-new-global-c",
@@ -236061,7 +237549,29 @@
           "Las organizaciones y empresas tendrán ahora el conocimiento interno para prepararse mejor para esta fase y la posibilidad de ser convocadas si no lo hacen”. Dice Wayne Naylor, director ejecutivo de Hospice NZ: “Con Dying Reviews, ahora habrá algo para las empresas."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Client",
+        "name": "Te Kahu Pairuri o Aotearoa Hospice NZ"
+      },
+      {
+        "role": "Agency",
+        "name": "Clemenger BBDO Wellington"
+      },
+      {
+        "role": "PR",
+        "name": "GRC Partners + Porter Novelli"
+      },
+      {
+        "role": "Dying Review Form Design",
+        "name": "Perceptive NZ"
+      },
+      {
+        "role": "Dying Review Website Design",
+        "name": "Levo"
+      }
+    ]
   },
   {
     "id": "2024-05-22-wendy-one-nz-warriors-take-to-the-kitchen",
@@ -236122,7 +237632,57 @@
           "Mientras que el director creativo de MetroEXP, Matt Watts, dijo que era fantástico tener jugadores involucrados en la creación del nuevo Baconator: \"Llegamos al rodaje armados con un montón de nombres, pero los más divertidos vinieron de los propios chicos de forma improvisada. Ojalá fuera tan bueno en la liga como ellos en publicidad”."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Wendy’s NZ CEO New Zealand",
+        "name": "Danielle Lendich"
+      },
+      {
+        "role": "Wendy’s NZ Marketing Support",
+        "name": "Phoebe Rey Subritzky"
+      },
+      {
+        "role": "One New Zealand Warriors Partnership Manager",
+        "name": "Natasha Eady"
+      },
+      {
+        "role": "Agency",
+        "name": "MetroEXP"
+      },
+      {
+        "role": "Creative Directors",
+        "name": "Matt Watts, Sarah Chernishov"
+      },
+      {
+        "role": "Business Partner",
+        "name": "Nick Maltby"
+      },
+      {
+        "role": "Business Director",
+        "name": "Kimberley Warren"
+      },
+      {
+        "role": "Production Company",
+        "name": "Eyes & Ears"
+      },
+      {
+        "role": "Director & Editor",
+        "name": "Lee Stapleton"
+      },
+      {
+        "role": "Producer",
+        "name": "Holly Pollock, Paige Taniora"
+      },
+      {
+        "role": "Production Manager",
+        "name": "Jazzmin Heaven"
+      },
+      {
+        "role": "DOP",
+        "name": "Daryl Wong"
+      }
+    ]
   },
   {
     "id": "2024-05-21-valor-economico-valor",
@@ -236397,7 +237957,45 @@
         "summary": "Deloitte y el Comité Olímpico Internacional (COI) lanzaron 'El primer efecto', una campaña conjunta que...",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Client",
+        "name": "International Olympic Committee, International Paralympic Committee and Deloitte"
+      },
+      {
+        "role": "Creative",
+        "name": "Deloitte Digital Australia & New Zealand"
+      },
+      {
+        "role": "Creative Partners",
+        "name": "Dan Wright & Matt Lawson"
+      },
+      {
+        "role": "Brand & Strategy Partners",
+        "name": "Adrian Mills & Ahmad Salim"
+      },
+      {
+        "role": "Deloitte Access Economics Partner",
+        "name": "John O’Mahoney"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "Thomas Darlow"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Gustavo Vampre Franco"
+      },
+      {
+        "role": "Art Director",
+        "name": "Harry Skelton"
+      },
+      {
+        "role": "Copywriter",
+        "name": "Erin Mattingly, Emily Smibert @ Deloitte Global"
+      }
+    ]
   },
   {
     "id": "2024-05-16-pedigree-pedigree-puts-real-dogs-from-local-s",
@@ -236457,7 +238055,25 @@
           "Desarrollando esta tecnología podemos darle sentido a la realidad comercial de una marca de gran consumo. La focalización de ventas y el trabajo centrado en el producto ahora pueden impulsar nuestra ambición de acabar con la falta de hogar de los perros”."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Client",
+        "name": "Mars / PEDIGREE"
+      },
+      {
+        "role": "Agency",
+        "name": "Colenso BBDO"
+      },
+      {
+        "role": "Production",
+        "name": "Nexus Studios"
+      },
+      {
+        "role": "Media Agency",
+        "name": "Essence Mediacom / Hyper Media"
+      }
+    ]
   },
   {
     "id": "2024-05-15-bargain-box-bargain-box-makes-special-delivery-t",
@@ -236484,7 +238100,41 @@
         "summary": "Para celebrar los productos e ingredientes locales que Bargain Box entrega en todo el país cada semana, Nueva Zelanda...",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Client",
+        "name": "My Food Bag"
+      },
+      {
+        "role": "Chief Marketing Officer",
+        "name": "Trish Whitwell"
+      },
+      {
+        "role": "Head of Marketing",
+        "name": "Anya Saikkonen"
+      },
+      {
+        "role": "Brand Manager",
+        "name": "Tessa Wilson"
+      },
+      {
+        "role": "Creative Agency",
+        "name": "Yarn"
+      },
+      {
+        "role": "CEO",
+        "name": "Heath Davy"
+      },
+      {
+        "role": "Executive Creative Directors",
+        "name": "Rich Robson, Matt Sellars"
+      },
+      {
+        "role": "Designer",
+        "name": "Caroline Wilkie"
+      }
+    ]
   },
   {
     "id": "2024-05-15-wasteminz-wasteminz-shows-its-commitment-to-ke",
@@ -236541,7 +238191,25 @@
           "McClure dice: “Esta campaña adopta un enfoque alegre para educar a los usuarios de carreteras y senderos sobre los peligros de los camiones de basura y reciclaje, y cómo esperar 30 segundos a que pase el camión es más seguro para usted y el conductor del camión."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Client",
+        "name": "WasteMINZ"
+      },
+      {
+        "role": "Sector Projects Manager",
+        "name": "Lena Kovac"
+      },
+      {
+        "role": "Agency",
+        "name": "Chemistry"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "Susan Young"
+      }
+    ]
   },
   {
     "id": "2024-05-08-kopenhagen-eu-me-vejo-em-voce",
