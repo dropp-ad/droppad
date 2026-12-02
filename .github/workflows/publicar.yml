@@ -29,7 +29,7 @@ jobs:
       - name: Separar só os arquivos do site
         run: |
           mkdir _site
-          cp -r index.html app.js visitas.js style.css favicon.svg logo.* logo-transparente.png logo-loop.webm logo-loop.mp4 logo-poster.jpg og.png apple-touch-icon.png icon-512.png painel.html privacidade.html \
+          cp -r index.html app.js visitas.js moderacao-publica.js style.css favicon.svg logo.* logo-transparente.png logo-loop.webm logo-loop.mp4 logo-poster.jpg og.png apple-touch-icon.png icon-512.png painel.html privacidade.html \
                 campaigns.json novidades.json views.json arquivo.json campaign-media christmas .nojekyll _site/
           # imagem que aparece ao compartilhar o link (WhatsApp, redes)
           cp image.png _site/compartilhar.png

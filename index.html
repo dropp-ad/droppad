@@ -67,6 +67,9 @@
   <div id="feed"></div>
 </main>
 <script src="/visitas.js?v=1" defer></script>
-<script src="app.js?v=98" defer></script>
+<script>if (/^\/(?:en\/|es\/)?c\//.test(location.pathname)) document.documentElement.classList.add("checando-moderacao");</script>
+<style>.checando-moderacao #detalhe { visibility: hidden; }</style>
+<script src="/moderacao-publica.js?v=1" defer></script>
+<script src="app.js?v=99" defer></script>
 </body>
 </html>

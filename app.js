@@ -1557,7 +1557,7 @@
     });
   }
   function abrirPagina(caminho, empurrar) {
-    if (!caminho) return;
+    if (!caminho || campanhaOculta(window.droppModeracao?.idDaPagina(caminho))) return;
     var cont = (caixa(), $("detalhe-conteudo"));
     cont.innerHTML = '<p class="detalhe-carregando">…</p>';
     var estava = detAberto;
@@ -1570,7 +1570,7 @@
       var doc = new DOMParser().parseFromString(h, "text/html");
       var m = doc.getElementById("detalhe-conteudo");
       if (!m) throw new Error("sem conteúdo");
-      if (!detAberto || location.pathname !== new URL(caminho, location.href).pathname) return;
+      if (campanhaOculta(window.droppModeracao?.idDaPagina(caminho)) || !detAberto || location.pathname !== new URL(caminho, location.href).pathname) return;
       cont.innerHTML = m.innerHTML; // página do próprio site
       playCentralDetalhe();
       localizarDetalhe(cont);
@@ -1682,7 +1682,7 @@
   }
   // abre a timeline a partir da campanha do link (sem montar centenas de telas antes dela)
   function goTo(id) {
-    if (!id) return false;
+    if (!id || campanhaOculta(id)) return false;
     function find() { for (var i = 0; i < state.list.length; i++) if (state.list[i].id === id) return i; return -1; }
     var idx = find();
     if (idx < 0) {
@@ -2113,9 +2113,11 @@
   function textoBusca(text) {
     return text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   }
+  function campanhaOculta(id) { return !!window.droppModeracao?.oculta(id); }
   function filtrarLista() {
     var termos = state.query ? state.query.split(/\s+/) : [];
     state.list = state.items.filter(function (c) {
+      if (campanhaOculta(c.id)) return false;
       if (termos.length) {
         var texto = textoBusca([c.brand, c.agency, c.title, c.summary, c.frase].join(" "));
         return termos.every(function (termo) { return texto.indexOf(termo) !== -1; });
@@ -2431,12 +2433,29 @@
       .catch(function () { return get("/campaigns.json"); });
   }
   // dados e país de quem entra chegam ao mesmo tempo
-  var idChegada = caixaDaChegada(); // chegou por um link /c/<id>/: a campanha aberta por cima do feed
-  if (veioDoNatal && idChegada) {
-    try { localStorage.setItem("ddrop-natal-visto:" + idChegada, "1"); } catch (e) { /* sem armazenamento local */ }
+  var idChegada = "";
+  function retirarDetalheOculto() {
+    var id = window.droppModeracao?.idDaPagina(location.href);
+    if (!campanhaOculta(id)) return false;
+    if (detAberto) fecharCaixa(true);
+    else $("detalhe")?.remove();
+    if (veioDoNatal) location.replace("/christmas/");
+    else history.replaceState(null, "", "/");
+    return true;
   }
+  var moderacaoInicial = Promise.resolve(window.droppModeracao?.inicio).then(function () {
+    if (!retirarDetalheOculto()) idChegada = caixaDaChegada();
+    document.documentElement.classList.remove("checando-moderacao");
+    if (veioDoNatal && idChegada) {
+      try { localStorage.setItem("ddrop-natal-visto:" + idChegada, "1"); } catch (e) { /* nada */ }
+    }
+    window.addEventListener("dropp:moderacao", function () {
+      retirarDetalheOculto();
+      if (state.items.length) renderAll();
+    });
+  });
   aplicarLingua(linguaContato()); // primeiro palpite (país salvo ou língua do navegador)
-  Promise.all([loadData("no-cache"), detectCountry(), carregarIndice()])
+  Promise.all([loadData("no-cache"), detectCountry(), carregarIndice(), moderacaoInicial])
     .then(function (res) {
       paisVisita = res[1] || "";
       aplicarLingua(linguaContato()); // a língua do país de onde vem o acesso

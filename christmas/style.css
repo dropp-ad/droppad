@@ -72,3 +72,5 @@ footer { border-top: 1px solid var(--line); }
   font-size: 19px;
   line-height: 1;
 }
+
+.campaign[hidden], .featured a[hidden] { display: none; }

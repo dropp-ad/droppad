@@ -185,7 +185,8 @@
               if (result.error) throw result.error;
               if (ocultar) ocultas.add(post.id);
               else ocultas.delete(post.id);
-              status.textContent = "Alteração salva. Ela entra no ar na próxima publicação do site.";
+              try { localStorage.setItem("dropp-moderacao-atualizada", String(Date.now())); } catch (e) { /* nada */ }
+              status.textContent = ocultar ? "Publicação retirada do site." : "Publicação restaurada. Se ela já saiu do catálogo, volta no próximo deploy.";
               render();
             } catch {
               status.textContent = "Não foi possível salvar a alteração.";
