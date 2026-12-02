@@ -34,6 +34,13 @@
   td.n { text-align: right; font-variant-numeric: tabular-nums; width: 90px; font-weight: 600; }
   .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
   @media (max-width: 680px) { .cols { grid-template-columns: 1fr; } }
+  .postar { display: grid; gap: 14px; max-width: 760px; }
+  .postar label { display: grid; gap: 4px; }
+  .postar input, .postar textarea { width: 100%; box-sizing: border-box; padding: 9px; font: inherit; }
+  .postar fieldset { display: grid; gap: 12px; min-width: 0; border: 1px solid var(--line); border-radius: 12px; }
+  .postar img, .postar video, .postar iframe { display: block; width: 100%; max-height: 440px; object-fit: contain; border: 0; }
+  .postar iframe { aspect-ratio: 16/9; }
+  .postar [hidden] { display: none; }
   .painel-abas { margin-bottom: 16px; }
   .seg { display: inline-flex; background: rgba(0,0,0,.06); border-radius: 999px; padding: 2px; }
   .seg button { border: 0; background: none; padding: 4px 12px; border-radius: 999px; font: inherit; font-size: 13px; cursor: pointer; color: var(--ink); }
@@ -62,6 +69,7 @@
   var sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, { auth: { flowType: "pkce", persistSession: true, detectSessionInUrl: true } });
   var dias = 30, titulos = {};
   var abaAtual = "acessos";
+  var rascunhoPostar = null;
   var visitasExcluidas = false;
   var fmt = new Intl.NumberFormat("pt-BR");
 
@@ -195,12 +203,176 @@
     });
   }
 
+  function postar() {
+    var secao = el("section", "postar");
+    var entrada = el("form", "postar");
+    var edicao = el("form", "postar");
+    edicao.hidden = true;
+    var status = el("div");
+    status.setAttribute("role", "status");
+    function campo(container, titulo, tipo, obrigatorio) {
+      var label = el("label", null, titulo);
+      var input = el(tipo === "textarea" ? "textarea" : "input");
+      if (tipo !== "textarea") input.type = tipo;
+      input.required = !!obrigatorio;
+      label.appendChild(input);
+      container.appendChild(label);
+      return input;
+    }
+    function botao(container, titulo, tipo) {
+      var b = el("button", "btn", titulo);
+      b.type = tipo;
+      container.appendChild(b);
+      return b;
+    }
+    async function chamar(payload) {
+      var result = await sb.auth.getSession();
+      if (!result.data.session) throw new Error("Entre no painel novamente.");
+      var response = await fetch(SUPABASE_URL + "/functions/v1/postar", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", apikey: SUPABASE_KEY,
+          Authorization: "Bearer " + result.data.session.access_token },
+        body: JSON.stringify(payload),
+      });
+      if (response.status === 404) throw new Error("A geração e a publicação ainda precisam ser ativadas no Supabase.");
+      var data = await response.json();
+      if (!response.ok || data.error) throw new Error(data.error || data.message || "Não foi possível concluir.");
+      return data;
+    }
+
+    var link = campo(entrada, "Link público da campanha", "url", true);
+    var notas = campo(entrada, "Contexto ou fonte complementar (opcional)", "textarea");
+    var gerar = botao(entrada, "Gerar rascunho", "submit");
+    var evidencias = el("p", "mut small");
+    var campos = {};
+    [["brand","Marca","text",true], ["agency","Agência ou produtora","text",false],
+      ["date","Data","date",true], ["cc","Código do país (ex. BR)","text",true],
+      ["region","País ou região","text",true], ["source","Crédito da fonte","text",true],
+      ["url","URL da fonte","url",true], ["media","Mídia em ordem, um link direto por linha","textarea",true]]
+      .forEach(function (item) { campos[item[0]] = campo(edicao,item[1],item[2],item[3]); });
+    var previa = el("div");
+    var navegar = el("div", "seg");
+    var indice = 0;
+    function midias() { return campos.media.value.split(/\s+/).filter(Boolean); }
+    function mostrarMidia() {
+      previa.replaceChildren();
+      navegar.hidden = midias().length < 2;
+      var valor = midias()[indice];
+      if (!valor) return;
+      try {
+        var u = new URL(valor);
+        if (u.protocol !== "https:" || u.username || u.password) return;
+        var host = u.hostname.replace(/^www\./,"");
+        var yt = host === "youtu.be" ? u.pathname.slice(1) : ["youtube.com","m.youtube.com"].includes(host) &&
+          (u.searchParams.get("v") || u.pathname.match(/^\/(?:embed|shorts)\/([^/]+)/)?.[1]);
+        var vimeo = ["vimeo.com","player.vimeo.com"].includes(host) && u.pathname.match(/\/(\d+)\/?$/)?.[1];
+        var midia;
+        if (yt && /^[\w-]{11}$/.test(yt) || vimeo) {
+          midia = el("iframe");
+          midia.title = "Prévia do vídeo";
+          midia.allowFullscreen = true;
+          midia.src = yt ? "https://www.youtube-nocookie.com/embed/" + yt : "https://player.vimeo.com/video/" + vimeo;
+        } else if (/\.mp4$/i.test(u.pathname)) {
+          midia = el("video");
+          midia.controls = true;
+          midia.preload = "metadata";
+          midia.src = u.href;
+        } else if (/\.(?:jpe?g|png|webp|gif|avif)$/i.test(u.pathname)) {
+          midia = el("img");
+          midia.alt = "Imagem " + (indice + 1) + " da campanha";
+          midia.src = u.href;
+        }
+        if (midia) previa.appendChild(midia);
+      } catch { /* o servidor valida os links antes de publicar */ }
+    }
+    ["←", "→"].forEach(function (seta, i) {
+      var b = botao(navegar,seta,"button");
+      b.setAttribute("aria-label",i ? "Próxima mídia" : "Mídia anterior");
+      b.addEventListener("click",function () {
+        var total = midias().length;
+        if (total) indice = (indice + total + (i ? 1 : -1)) % total;
+        mostrarMidia();
+      });
+    });
+    campos.media.addEventListener("change",function () { indice = 0; mostrarMidia(); });
+    edicao.append(previa,navegar,evidencias);
+    var textos = {};
+    [["pt","Português"],["en","Inglês"],["es","Espanhol"]].forEach(function (idioma) {
+      var grupo = el("fieldset");
+      grupo.appendChild(el("legend", null, idioma[1]));
+      textos[idioma[0]] = {
+        title: campo(grupo,"Título","text",true),
+        summary: campo(grupo,"Resumo","textarea",true),
+        story: campo(grupo,"Matéria","textarea",true)
+      };
+      edicao.appendChild(grupo);
+    });
+    var publicar = botao(edicao,"Publicar na Dropp.ad","submit");
+    function preencher(draft) {
+      Object.keys(campos).forEach(function (key) {
+        campos[key].value = key === "media" ? (Array.isArray(draft.media) ? draft.media.join("\n") : "") : (draft[key] || "");
+      });
+      campos.url.value ||= link.value;
+      Object.keys(textos).forEach(function (lang) {
+        Object.keys(textos[lang]).forEach(function (key) {
+          textos[lang][key].value = draft[lang]?.[key] || "";
+        });
+      });
+      evidencias.textContent = draft.notes || "";
+      edicao.hidden = false;
+      indice = 0;
+      mostrarMidia();
+    }
+    function lerRascunho() {
+      var draft = {media:midias(), notes:evidencias.textContent};
+      Object.keys(campos).filter(k => k !== "media").forEach(k => { draft[k] = campos[k].value; });
+      Object.keys(textos).forEach(function (lang) {
+        draft[lang] = {};
+        Object.keys(textos[lang]).forEach(k => { draft[lang][k] = textos[lang][k].value; });
+      });
+      return draft;
+    }
+    if (rascunhoPostar) preencher(rascunhoPostar);
+    edicao.addEventListener("input", function () { rascunhoPostar = lerRascunho(); });
+    entrada.addEventListener("submit",async function (event) {
+      event.preventDefault();
+      gerar.disabled = true;
+      publicar.disabled = true;
+      status.textContent = "Apurando a campanha e preparando o rascunho…";
+      try {
+        var draft = await chamar({action:"generate",url:link.value,context:notas.value});
+        rascunhoPostar = draft;
+        preencher(draft);
+        status.textContent = "Rascunho pronto. Confira o texto, os créditos, a data e a mídia antes de publicar.";
+      } catch (error) { status.textContent = error.message; }
+      finally { gerar.disabled = false; publicar.disabled = false; }
+    });
+    edicao.addEventListener("submit",async function (event) {
+      event.preventDefault();
+      publicar.disabled = true;
+      gerar.disabled = true;
+      status.textContent = "Enviando para publicação…";
+      var draft = lerRascunho();
+      try {
+        var result = await chamar({action:"publish",draft:draft});
+        var a = el("a",null,"Abrir campanha após o deploy");
+        a.href = result.url;
+        status.replaceChildren("Campanha enviada. ",a);
+        rascunhoPostar = null;
+        edicao.hidden = true;
+      } catch (error) { status.textContent = error.message; }
+      finally { publicar.disabled = false; gerar.disabled = false; }
+    });
+    secao.append(entrada,status,edicao);
+    app.appendChild(secao);
+  }
+
   function desenhar(d) {
     app.textContent = "";
     var h = el("header");
     var t = el("div"); t.appendChild(el("h1", null, "Painel · droppad"));
     var sub = el("div", "mut small"); sub.textContent = "Só você vê esta página. "; var sair = el("a", null, "sair"); sair.href = "#";
-    sair.addEventListener("click", function (e) { e.preventDefault(); sb.auth.signOut().then(entrar); });
+    sair.addEventListener("click", function (e) { e.preventDefault(); sb.auth.signOut().then(function () { rascunhoPostar = null; entrar(); }); });
     sub.appendChild(sair); t.appendChild(sub);
     t.appendChild(el("div", "mut small", visitasExcluidas ? "As próximas visitas deste navegador ficam fora do contador." : "Permita o armazenamento local para excluir as visitas deste navegador."));
     h.appendChild(t);
@@ -208,7 +380,7 @@
 
     var abas = el("nav", "seg painel-abas");
     abas.setAttribute("aria-label", "Seções do painel");
-    [["acessos", "Acessos"], ["moderacao", "Moderação"]].forEach(function (aba) {
+    [["acessos", "Acessos"], ["moderacao", "Moderação"], ["postar", "Postar"]].forEach(function (aba) {
       var botao = el("button", null, aba[1]);
       botao.type = "button";
       botao.id = "painel-aba-" + aba[0];
@@ -225,6 +397,11 @@
 
     if (abaAtual === "moderacao") {
       moderacao();
+      return;
+    }
+
+    if (abaAtual === "postar") {
+      postar();
       return;
     }
 
@@ -356,7 +533,7 @@
       if (r.error) {
         if (/restrito/.test(r.error.message)) {
           var b = el("button", "btn", "Entrar com outra conta");
-          b.addEventListener("click", function () { sb.auth.signOut().then(entrar); });
+          b.addEventListener("click", function () { sb.auth.signOut().then(function () { rascunhoPostar = null; entrar(); }); });
           msg("Esta conta não tem acesso ao painel.", b);
         } else if (/does not exist|not find the function|schema cache/i.test(r.error.message)) {
           msg("O contador ainda não foi ligado no Supabase (falta rodar supabase/acessos.sql).");

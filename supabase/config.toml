@@ -1,0 +1,5 @@
+project_id = "lwbqnvmagcplfheabcqp"
+
+[functions.postar]
+# The function validates the access token with Supabase Auth before any operation.
+verify_jwt = false
