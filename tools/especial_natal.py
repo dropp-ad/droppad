@@ -34,7 +34,16 @@ def main(database, special):
         return (f'{link}<img class="campaign-thumb" src="{html.escape(image, quote=True)}" '
                 'alt="" width="480" height="270" loading="lazy" decoding="async">\n')
 
-    page.write_text(LINK.sub(decorate, page.read_text()))
+    hidden = {slug for slug, campaign in campaigns.items() if campaign.get("hidden")}
+    text = re.sub(
+        r'<a (?:class="campaign" )?href="/(?:en/|es/)?c/([\w-]+)/">.*?</a>\n?',
+        lambda match: "" if match[1] in hidden else match[0],
+        page.read_text(),
+        flags=re.S,
+    )
+    count = text.count('<a class="campaign"')
+    text = re.sub(r">\d+ campaigns</output>", f">{count} campaigns</output>", text)
+    page.write_text(LINK.sub(decorate, text))
 
 
 if __name__ == "__main__":

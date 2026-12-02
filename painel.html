@@ -77,7 +77,39 @@
     b.addEventListener("click", function () {
       sb.auth.signInWithOAuth({ provider: "google", options: { redirectTo: location.origin + location.pathname } });
     });
-    msg("Painel privado do droppad.", b);
+    var form = el("form");
+    var email = el("input");
+    email.type = "email";
+    email.name = "email";
+    email.required = true;
+    email.autocomplete = "username";
+    email.setAttribute("aria-label", "E-mail");
+    email.placeholder = "E-mail";
+    var senha = el("input");
+    senha.type = "password";
+    senha.required = true;
+    senha.autocomplete = "current-password";
+    senha.setAttribute("aria-label", "Senha");
+    senha.placeholder = "Senha";
+    var enviar = el("button", "btn", "Entrar");
+    var status = el("p");
+    status.setAttribute("role", "status");
+    form.append(email, senha, enviar, status);
+    form.addEventListener("submit", async function (event) {
+      event.preventDefault();
+      enviar.disabled = true;
+      try {
+        var result = await sb.auth.signInWithPassword({email: email.value.trim(), password: senha.value});
+        senha.value = "";
+        if (result.error) status.textContent = "Não foi possível entrar com esse e-mail e senha.";
+        else carregar();
+      } finally {
+        enviar.disabled = false;
+      }
+    });
+    var controles = el("div");
+    controles.append(form, b);
+    msg("Painel privado do droppad.", controles);
   }
 
   // nomes das campanhas para a lista de mais acessadas
@@ -103,6 +135,64 @@
     return tb;
   }
 
+  function moderacao() {
+    var caixa = el("section");
+    var busca = el("input");
+    busca.type = "search";
+    busca.placeholder = "Buscar por marca ou título";
+    busca.setAttribute("aria-label", "Buscar campanhas");
+    var status = el("p");
+    status.setAttribute("role", "status");
+    var lista = el("ul");
+    caixa.append(el("h2", null, "Moderar publicações"), busca, status, lista);
+    app.appendChild(caixa);
+    Promise.all([
+      sb.rpc("listar_campanhas_ocultas"),
+      fetch("campaigns.json", {cache: "no-store"}).then(function (response) {
+        if (!response.ok) throw new Error("Catálogo indisponível");
+        return response.json();
+      })
+    ]).then(function (dados) {
+      if (dados[0].error) throw dados[0].error;
+      var ocultas = new Set(dados[0].data);
+      var posts = dados[1].filter(function (post) { return !post.hidden || ocultas.has(post.id); });
+      function render() {
+        var termo = busca.value.trim().toLowerCase();
+        lista.replaceChildren();
+        posts.filter(function (post) {
+          return (post.brand + " " + post.title + " " + post.id).toLowerCase().includes(termo);
+        }).slice(0, 40).forEach(function (post) {
+          var item = el("li");
+          var ocultar = !ocultas.has(post.id);
+          var botao = el("button", "btn", ocultar ? "×" : "Restaurar");
+          botao.type = "button";
+          botao.setAttribute("aria-label", (ocultar ? "Ocultar " : "Restaurar ") + post.title);
+          item.append(el("span", null, post.brand + " · " + post.title + " "), botao);
+          botao.addEventListener("click", async function () {
+            botao.disabled = true;
+            try {
+              var result = await sb.rpc("moderar_campanha", {campanha_id: post.id, ocultar: ocultar});
+              if (result.error) throw result.error;
+              if (ocultar) ocultas.add(post.id);
+              else ocultas.delete(post.id);
+              status.textContent = "Alteração salva. Ela entra no ar na próxima publicação do site.";
+              render();
+            } catch {
+              status.textContent = "Não foi possível salvar a alteração.";
+              botao.disabled = false;
+            }
+          });
+          lista.appendChild(item);
+        });
+      }
+      busca.addEventListener("input", render);
+      render();
+    }).catch(function () {
+      status.textContent = "A moderação está indisponível.";
+      busca.disabled = true;
+    });
+  }
+
   function desenhar(d) {
     app.textContent = "";
     var h = el("header");
@@ -120,6 +210,7 @@
     });
     h.appendChild(seg);
     app.appendChild(h);
+    moderacao();
 
     var tiles = el("div", "tiles");
     tiles.appendChild(tile("No site agora", n(d.agora), "últimos 5 minutos", "live"));
@@ -260,7 +351,7 @@
     if (location.search.indexOf("code=") >= 0) history.replaceState(null, "", location.pathname);
     if (r.data.session) carregar(); else entrar();
   });
-  setInterval(function () { if (!document.hidden && document.querySelector(".tiles")) carregar(); }, 60000);
+  setInterval(function () { if (!document.hidden && document.querySelector(".tiles") && !document.querySelector("section:focus-within")) carregar(); }, 60000);
 })();
 </script>
 </body>

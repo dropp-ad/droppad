@@ -36,10 +36,11 @@ jobs:
           # arquivo de verificação do Google Search Console
           cp google70ed4a174e58c73b.html _site/
           # versão enxuta das campanhas, que é o que o site carrega
-          python3 tools/feed.py campaigns.json _site
+          python3 tools/moderacao.py _site/campaigns.json
+          python3 tools/feed.py _site/campaigns.json _site
           # uma página por campanha (Google e prévia de link) + sitemap.xml e robots.txt
-          python3 tools/paginas.py campaigns.json _site
-          python3 tools/especial_natal.py campaigns.json _site/christmas
+          python3 tools/paginas.py _site/campaigns.json _site
+          python3 tools/especial_natal.py _site/campaigns.json _site/christmas
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
