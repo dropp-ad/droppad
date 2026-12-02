@@ -1182,7 +1182,16 @@ DICA_CRM = re.compile(
 )
 CONVITE_AGENCIA = re.compile(
     r"\b(?:our (?:very )?own|join us|come see us|see you)\b.{0,150}\b"
-    r"(?:takeover|art week|festival|conference|summit|event)\b", re.I,
+    r"(?:takeover|art week|art basel|festival|conference|summit|event)\b"
+    r"|\b(?:your (?:art )?basel plans|don[’']?t miss this art basel|casavayner)\b", re.I,
+)
+
+
+PROMOCAO_ANIVERSARIO = re.compile(
+    r"(?=.*\b(?:anivers[aá]rio|anniversary|cumplea[nñ]os|celebra\s+\d+\s+anos)\b)"
+    r"(?=.*\b(?:raspe e ganhe|raspadinhas?|(?:distribuir[aá]|distribui|sortear[aá]|sorteia)"
+    r".{0,65}pr[eê]mios|scratch[- ](?:card|off)|giveaway)\b)",
+    re.I,
 )
 
 
@@ -1583,6 +1592,8 @@ def main():
         titulo = it["titulo"]
         resumo_txt = limpar(it["resumo"]) or limpar(desc) or limpar(it["corpo"])
         texto = f"{titulo}. {resumo_txt}. {limpar(it['corpo'])[:1500]}"
+        if PROMOCAO_ANIVERSARIO.search(texto[:1000]):
+            continue
         if not (yts or vimeo or img or fotos):
             continue
         if any(paragrafo.count("\ufffd") > 3 for paragrafo in hist):
