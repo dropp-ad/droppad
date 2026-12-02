@@ -34,6 +34,7 @@
   td.n { text-align: right; font-variant-numeric: tabular-nums; width: 90px; font-weight: 600; }
   .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
   @media (max-width: 680px) { .cols { grid-template-columns: 1fr; } }
+  .painel-abas { margin-bottom: 16px; }
   .seg { display: inline-flex; background: rgba(0,0,0,.06); border-radius: 999px; padding: 2px; }
   .seg button { border: 0; background: none; padding: 4px 12px; border-radius: 999px; font: inherit; font-size: 13px; cursor: pointer; color: var(--ink); }
   .seg button[aria-pressed="true"] { background: var(--ink); color: #fff; }
@@ -60,6 +61,7 @@
   var app = document.getElementById("app");
   var sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, { auth: { flowType: "pkce", persistSession: true, detectSessionInUrl: true } });
   var dias = 30, titulos = {};
+  var abaAtual = "acessos";
   var visitasExcluidas = false;
   var fmt = new Intl.NumberFormat("pt-BR");
 
@@ -196,12 +198,36 @@
   function desenhar(d) {
     app.textContent = "";
     var h = el("header");
-    var t = el("div"); t.appendChild(el("h1", null, "Acessos · droppad"));
+    var t = el("div"); t.appendChild(el("h1", null, "Painel · droppad"));
     var sub = el("div", "mut small"); sub.textContent = "Só você vê esta página. "; var sair = el("a", null, "sair"); sair.href = "#";
     sair.addEventListener("click", function (e) { e.preventDefault(); sb.auth.signOut().then(entrar); });
     sub.appendChild(sair); t.appendChild(sub);
     t.appendChild(el("div", "mut small", visitasExcluidas ? "As próximas visitas deste navegador ficam fora do contador." : "Permita o armazenamento local para excluir as visitas deste navegador."));
     h.appendChild(t);
+    app.appendChild(h);
+
+    var abas = el("nav", "seg painel-abas");
+    abas.setAttribute("aria-label", "Seções do painel");
+    [["acessos", "Acessos"], ["moderacao", "Moderação"]].forEach(function (aba) {
+      var botao = el("button", null, aba[1]);
+      botao.type = "button";
+      botao.id = "painel-aba-" + aba[0];
+      botao.setAttribute("aria-pressed", String(abaAtual === aba[0]));
+      botao.addEventListener("click", function () {
+        if (abaAtual === aba[0]) return;
+        abaAtual = aba[0];
+        desenhar(d);
+        document.getElementById(botao.id).focus();
+      });
+      abas.appendChild(botao);
+    });
+    app.appendChild(abas);
+
+    if (abaAtual === "moderacao") {
+      moderacao();
+      return;
+    }
+
     var seg = el("div", "seg");
     [[7, "7 dias"], [30, "30 dias"], [90, "90 dias"]].forEach(function (o) {
       var b = el("button", null, o[1]); b.setAttribute("aria-pressed", o[0] === dias ? "true" : "false");
@@ -209,8 +235,6 @@
       seg.appendChild(b);
     });
     h.appendChild(seg);
-    app.appendChild(h);
-    moderacao();
 
     var tiles = el("div", "tiles");
     tiles.appendChild(tile("No site agora", n(d.agora), "últimos 5 minutos", "live"));
@@ -351,7 +375,7 @@
     if (location.search.indexOf("code=") >= 0) history.replaceState(null, "", location.pathname);
     if (r.data.session) carregar(); else entrar();
   });
-  setInterval(function () { if (!document.hidden && document.querySelector(".tiles") && !document.querySelector("section:focus-within")) carregar(); }, 60000);
+  setInterval(function () { if (!document.hidden && document.querySelector(".tiles") && abaAtual === "acessos" && !document.querySelector(".painel-abas:focus-within")) carregar(); }, 60000);
 })();
 </script>
 </body>
