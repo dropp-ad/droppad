@@ -1025,9 +1025,9 @@
    "Liquorice": 1
   },
   "pos": {
-   "apify_empresas": 508,
-   "apify_buscas": 1020,
-   "coresignal": 508
+   "apify_empresas": 658,
+   "apify_buscas": 43,
+   "coresignal": 658
   },
   "cs_filtro": {
    "company_post": "company_name",
@@ -6243,56 +6243,6 @@
     "campanhas": 0,
     "atraso_mediano_h": null
    },
-   "lidos": [
-    {
-     "fonte": "coresignal",
-     "tipo": "empresa",
-     "agencia": "Giant Spoon",
-     "data": "2026-11-27",
-     "url": "https://es.linkedin.com/posts/unitec-business-school_d%C3%ADa3-activity-7530680148954742784-K3rf",
-     "texto": ""
-    },
-    {
-     "fonte": "coresignal",
-     "tipo": "empresa",
-     "agencia": "Giant Spoon",
-     "data": "2026-11-27",
-     "url": "https://ro.linkedin.com/posts/iaf-romania_vineri-27-noiembrie-de-la-1030-petrea-activity-7530871276660211713-PnS9",
-     "texto": ""
-    },
-    {
-     "fonte": "coresignal",
-     "tipo": "empresa",
-     "agencia": "Giant Spoon",
-     "data": "2026-11-27",
-     "url": "https://www.linkedin.com/posts/spjainschoolofglobalmanagement_in-a-world-of-supply-chain-shocks-geopolitical-activity-7531326160958476289-mANK",
-     "texto": ""
-    },
-    {
-     "fonte": "coresignal",
-     "tipo": "funcionario",
-     "agencia": "Giant Spoon",
-     "data": "2026-11-28",
-     "url": "https://www.linkedin.com/posts/tamara-adams-b3b90441_3-books-150-cases-puzzles-one-big-activity-7532232057486499840-hmDP",
-     "texto": ""
-    },
-    {
-     "fonte": "coresignal",
-     "tipo": "funcionario",
-     "agencia": "Giant Spoon",
-     "data": "2026-11-28",
-     "url": "https://www.linkedin.com/posts/sheyenne-moore-686946254_httpslnkdingb3r-npe-activity-7532232287967494144-CIAi",
-     "texto": ""
-    },
-    {
-     "fonte": "coresignal",
-     "tipo": "funcionario",
-     "agencia": "Giant Spoon",
-     "data": "2026-11-28",
-     "url": "https://www.linkedin.com/posts/sheilaarchitect_sheilamoneyarchitect-blackfridayspecial-activity-7532232423795818496-V8rs",
-     "texto": ""
-    }
-   ],
    "so_apify": 0,
    "so_coresignal": 0,
    "nas_duas": 0,
@@ -6888,6 +6838,172 @@
      "agencia": "LiveAD",
      "data": "2026-11-29",
      "url": "https://www.linkedin.com/posts/carlo-kristian-carredo-13869a26a_artificialmechanoreceptors-robotics-artificialintelligence-activity-7532602928226910208-SO4B",
+     "texto": ""
+    }
+   ],
+   "so_apify": 0,
+   "so_coresignal": 0,
+   "nas_duas": 0,
+   "paginas_linkedin_achadas": 299
+  },
+  {
+   "quando": "2026-12-02T08:53:39Z",
+   "agencias_na_lista": 1037,
+   "apify": {
+    "empresas": {
+     "http": 403,
+     "paginas": 68,
+     "erro": "{'error': {'type': 'platform-feature-disabled', 'message': \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). T"
+    },
+    "citacoes_erro": "{'error': {'type': 'platform-feature-disabled', 'message': \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). T",
+    "citacoes": {
+     "http": 403,
+     "buscas": 60,
+     "posts": 0
+    },
+    "perfis_erro": "{'error': {'type': 'platform-feature-disabled', 'message': \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). T",
+    "perfis": {
+     "http": 403,
+     "posts": 0
+    },
+    "publicacoes_erro": "{'error': {'type': 'platform-feature-disabled', 'message': \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). T",
+    "publicacoes": {
+     "http": 403,
+     "paginas": 10,
+     "com_post": [],
+     "posts": 0
+    },
+    "status": "ok",
+    "custo_usd": 0.0,
+    "campanhas": 0,
+    "atraso_mediano_h": null
+   },
+   "coresignal": {
+    "ids": 6,
+    "agencias": 150,
+    "amostra": [
+     {
+      "id": 7533264052244938752,
+      "url": "https://www.linkedin.com/posts/lincolnsquarehq_bobby-jones-breaks-down-the-biggest-stories-activity-7533264052244938752--ztZ",
+      "company_id": 89036088,
+      "company_source_id": 89775244,
+      "company_name": "Lincoln Square Media",
+      "company_url": "https://www.linkedin.com/company/lincolnsquarehq",
+      "company_headline": null,
+      "company_logo_url": "https://media.licdn.com/dms/image/v2/D560BAQHciWs73Hmtgw/company-logo_100_100/B56ZXNuzsHGcAc-/0/1742913355139/resolute_square_logo?e=2147483647&v=beta&t=YpbMAFY3YbUCHPAC-uPwmxbhH3IY2De5tPVve1aMxFU",
+      "company_posts_count": 0,
+      "follower_count": 1228,
+      "date_published": "2026-12-01",
+      "created_at": "2026-12-01 02:05:13",
+      "deleted": 0,
+      "updated_at": "2026-12-01 02:05:13",
+      "processed_at": "2026-12-02 00:55:04",
+      "received_at": "2026-12-01 02:05:13",
+      "article_body": "Bobby Jones breaks down the biggest stories headed into this week.",
+      "image_url": null,
+      "hashtags": null,
+      "mentions": [],
+      "reaction_count": 0,
+      "comment_count": 0,
+      "comments": [],
+      "reshared_post": null
+     },
+     {
+      "id": 7533318959094484992,
+      "url": "https://www.linkedin.com/posts/nnahra_nnahra-denimdiamondsandturquoise-gala2027-activity-7533318959094484992-4Ar9",
+      "company_id": 26372134,
+      "company_source_id": 37208750,
+      "company_name": "National Native American Human Resources Association (NNAHRA)",
+      "company_url": "https://www.linkedin.com/company/nnahra",
+      "company_headline": null,
+      "company_logo_url": "https://media.licdn.com/dms/image/v2/C560BAQEvyjZOZM9x-w/company-logo_100_100/company-logo_100_100/0/1646147512510/nnahra_logo?e=2147483647&v=beta&t=mR-_DP1vXQe7KGYgB54aWm8JDeoB0dIaasrvK7BA-Ug",
+      "company_posts_count": 0,
+      "follower_count": 17163,
+      "date_published": "2026-12-01",
+      "created_at": "2026-12-01 02:05:19",
+      "deleted": 0,
+      "updated_at": "2026-12-01 02:05:19",
+      "processed_at": "2026-12-02 00:55:04",
+      "received_at": "2026-12-01 02:05:19",
+      "article_body": "Denim, Diamonds & Turquoise is BACK for 2027!\n\nWhat an incredible evening of celebration, friendship, and community! As we look back at the special moments from our previous gala, we're reminded that this event is about so much more than a beautiful evening.\n\nIt's about coming together, building meaningful relationships, and supporting Native-led nonprofits! \n\nTake a look at our gala highlights video and relive the memories!\n\nNow, we're getting ready to make even more memories at the 3rd Annual Denim, Diamonds & Turquoise Gala!\n\n📅 Monday, March 8, 2027\n📍 Palms Casino Resort Spa | Las Vegas, Nevada\n🥂 Doors Open: 5:00 PM\n✨ Gala Begins: 6:00 PM\n\nProudly hosted by Tribal Leadership Council,  National Native American Hall of Fame, and NNAHRA Foundation.\n\nEarly Bird Table Pricing — $2,500 through December 31, 2026!\nBeginning January 1, 2027, tables will be $3,000.\nJoin us for another unforgettable evening where celebration meets purpose!\n\nTickets & Sponsorship Opportunities:\nhttps://lnkd.in/g6kjpc5i\n\nSupport Native-Led Nonprofits. Celebrate Community. Create Lasting Memories.\n\n#NNAHRA #DenimDiamondsAndTurquoise #Gala2027 #TribalLeadership #NativeLedNonprofits #TribalCommunity #CelebrateWithPurpose",
+      "image_url": null,
+      "hashtags": [
+       "#NNAHRA",
+       "#DenimDiamondsAndTurquoise",
+       "#Gala2027",
+       "#TribalLeadership",
+       "#NativeLedNonprofits",
+       "#TribalCommunity",
+       "#CelebrateWithPurpose"
+      ],
+      "mentions": [
+       {
+        "full_name": "Tribal Leadership Council",
+        "url": "https://www.linkedin.com/company/tribal-leadership-council"
+       },
+       {
+        "full_name": "National Native American Hall of Fame",
+        "url": "https://www.linkedin.com/company/nativehalloffame"
+       }
+      ],
+      "reaction_count": 2,
+      "comment_count": 0,
+      "comments": [],
+      "reshared_post": null
+     }
+    ],
+    "status": "ok",
+    "creditos": 6,
+    "campanhas": 0,
+    "atraso_mediano_h": null
+   },
+   "lidos": [
+    {
+     "fonte": "coresignal",
+     "tipo": "empresa",
+     "agencia": "UM Worldwide",
+     "data": "2026-12-01",
+     "url": "https://www.linkedin.com/posts/lincolnsquarehq_bobby-jones-breaks-down-the-biggest-stories-activity-7533264052244938752--ztZ",
+     "texto": ""
+    },
+    {
+     "fonte": "coresignal",
+     "tipo": "empresa",
+     "agencia": "UM Worldwide",
+     "data": "2026-12-01",
+     "url": "https://www.linkedin.com/posts/nnahra_nnahra-denimdiamondsandturquoise-gala2027-activity-7533318959094484992-4Ar9",
+     "texto": ""
+    },
+    {
+     "fonte": "coresignal",
+     "tipo": "empresa",
+     "agencia": "UM Worldwide",
+     "data": "2026-12-01",
+     "url": "https://www.linkedin.com/posts/saferoad-compliance_activity-7533318963036979200-tsuC",
+     "texto": ""
+    },
+    {
+     "fonte": "coresignal",
+     "tipo": "funcionario",
+     "agencia": "UM Worldwide",
+     "data": "2026-12-01",
+     "url": "https://www.linkedin.com/posts/e-spencer-keck-b6571114_hillbillythinktank-kentuckybluewave-iranwar-activity-7533034191249256449-LLdo",
+     "texto": ""
+    },
+    {
+     "fonte": "coresignal",
+     "tipo": "funcionario",
+     "agencia": "UM Worldwide",
+     "data": "2026-12-01",
+     "url": "https://www.linkedin.com/posts/yoonjeong-christina-cho-45a887410_what-ai-security-guard-actually-does-and-activity-7533318992225087488-7nVn",
+     "texto": ""
+    },
+    {
+     "fonte": "coresignal",
+     "tipo": "funcionario",
+     "agencia": "UM Worldwide",
+     "data": "2026-12-01",
+     "url": "https://es.linkedin.com/posts/instituto-ascende-2b066343a_productividad-gestiondeltiempo-planificacion-activity-7533319501103132672-zRq_",
      "texto": ""
     }
    ],
