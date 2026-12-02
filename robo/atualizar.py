@@ -309,6 +309,12 @@ FORMATO_PUBLICITARIO = re.compile(
     r"\b(?:new (?:advertising|ad) formats?|new suite of interactive ads|novo formato (?:publicit[aá]rio|de an[uú]ncios?)|"
     r"nuevo formato (?:publicitario|de anuncios?)|nouveau format publicitaire)\b", re.I,
 )
+PLATAFORMA_DE_PESQUISA = re.compile(
+    r"\b(?:launch(?:es|ed)?|introduc(?:es|ed)|lan[çc](?:a|ou)|apresenta|lanza)\b.{0,130}"
+    r"\b(?:research(?: and community engagement)? platform|community (?:research|engagement) platform|"
+    r"plataforma de (?:pesquisa|investigaci[oó]n|engajamento comunit[aá]rio|participaci[oó]n comunitaria))\b",
+    re.I,
+)
 CONTRATACAO_AGENCIA = re.compile(
     r"\b(?:taps?|hires?|appoints?|enlists?|contrata|nomeia|elige|nomme|recrute)\s+"
     r"(?:(?:\w+|\d+)\s+){0,3}(?:agency|agencies|ag[eê]ncias?|agencias?|agences?)\b", re.I,
@@ -1159,7 +1165,16 @@ def limpar_marca_ig(m):
     return marca_ok(m)
 
 
-BOLETIM_AGENCIA = re.compile(r"\b(?:social media digest|(?:monthly|weekly) (?:marketing|social media|trend) (?:digest|roundup))\b", re.I)
+BOLETIM_AGENCIA = re.compile(
+    r"\b(?:social media digest|social[ /-]+brief|socialbrief|swipe for the breakdown|"
+    r"stories like this in your inbox|(?:monthly|weekly) (?:marketing|social media|trend) (?:digest|roundup))\b",
+    re.I,
+)
+ANALISE_DE_SITE = re.compile(
+    r"\b(?:una p[aá]gina web|tu sitio web|um site|seu site|your website)\b.{0,95}"
+    r"\b(?:generar confianza|gerar confian[çc]a|build trust|convert(?:ir|ing)? visitas|converting visits)\b",
+    re.I,
+)
 DICA_CRM = re.compile(
     r"\b(?:your crm|seu crm)\b.{0,100}\b(?:strategy|estrat[eé]gia|spreadsheet|planilha)\b"
     r"|\b(?:crm|lead generation|gera[çc][ãa]o de leads)\b.{0,75}\b(?:tips|tutorial|checklist|dicas|best practices)\b",
@@ -1186,7 +1201,7 @@ def post_para_campanha(p, conta, limite):
     texto = limpar(HASHTAG.sub(" ", legenda))
     if not titulo or EXCLUI.search(titulo) or PERGUNTA.search(titulo) or ENTREVISTA.search(texto[:400]):
         return None
-    if DICA_CRM.search(titulo):
+    if DICA_CRM.search(titulo) or ANALISE_DE_SITE.search(texto[:400]):
         return None
     if BOLETIM_AGENCIA.search(texto[:400]) or (CONVITE_AGENCIA.search(texto[:400]) and not TEM_PECA.search(titulo)):
         return None
@@ -1568,6 +1583,8 @@ def main():
         titulo = it["titulo"]
         resumo_txt = limpar(it["resumo"]) or limpar(desc) or limpar(it["corpo"])
         texto = f"{titulo}. {resumo_txt}. {limpar(it['corpo'])[:1500]}"
+        if not yts and not vimeo and PLATAFORMA_DE_PESQUISA.search(texto[:650]):
+            continue
         marca = marca_de(titulo)
         if not marca:
             continue  # sem marca identificável, provavelmente não é campanha
