@@ -68,6 +68,7 @@ function mediaInfo(values: unknown) {
     else if (vm && !embed) embed = "https://player.vimeo.com/video/" + vm;
     else if (instagramReel(u) && !embed) embed = value;
     else if ((/\.mp4$/i.test(u.pathname) || linkedInVideo(u)) && !video) video = linkedInVideo(u) ? values.find(item => canonical(item) === value) : value;
+    else if (linkedInImage(u)) images.push(values.find(item => canonical(item) === value));
     else if (/\.(?:jpe?g|png|webp|gif|avif)$/i.test(u.pathname)) images.push(value);
     else throw new Failure(400, "Use YouTube, Vimeo, Reel público, MP4 ou imagens diretas.");
   }
@@ -81,6 +82,8 @@ type SourceEvidence = {url: string; title: string; article: string; date: string
 const publicHosts = /^(?:(?:www|[a-z]{2})\.)?linkedin\.com$|^(?:www\.)?(?:instagram\.com|clubedecriacao\.com\.br)$|^lnkd\.in$/i;
 const linkedInVideo = (u: URL) => u.hostname === "dms.licdn.com" &&
   /^\/playlist\/vid\/v2\/[^/]+\/mp4-/.test(u.pathname);
+const linkedInImage = (u: URL) => ["media.licdn.com", "dms.licdn.com"].includes(u.hostname) &&
+  /^\/dms\/image\/(?:v2\/)?([^/]+)\/feedshare-(?:shrink|scale|original)[^/]*(?:\/|$)/i.exec(u.pathname)?.[1];
 const instagramReel = (u: URL) => /^(?:www\.)?instagram\.com$/.test(u.hostname) &&
   /^\/(?:reel|reels|tv)\/[\w-]+\/?$/.test(u.pathname);
 
@@ -117,6 +120,29 @@ function pageVideos(html: string, base: URL) {
   }
   return found;
 }
+function linkedInImages(html: string, images: unknown[], base: URL) {
+  const gallery = /<ul\b[^>]*class=["'][^"']*\bfeed-images-content__list\b[^"']*["'][^>]*>([\s\S]*?)<\/ul>/i.exec(html)?.[1];
+  const candidates: unknown[] = [];
+  for (const [tag] of (gallery || html).matchAll(/<img\b[^>]*>/gi)) {
+    if (!gallery && !/\bfeed-images-content__[\w-]+/i.test(tag)) continue;
+    const attrs = Object.fromEntries([...tag.matchAll(/([\w:-]+)\s*=\s*(["'])(.*?)\2/gs)]
+      .map(([,key,,value]) => [key.toLowerCase(),value]));
+    candidates.push(attrs["data-delayed-url"], attrs["data-src"], attrs.src);
+  }
+  const ordered = new Map<string,string>();
+  for (const item of [...candidates, ...images]) {
+    const value = typeof item === "string" ? item :
+      item && typeof item === "object" ? (item as Record<string, unknown>).contentUrl ??
+        (item as Record<string, unknown>).url : null;
+    if (typeof value !== "string") continue;
+    const media = supportedMedia(value,base);
+    if (!media) continue;
+    const id = linkedInImage(new URL(media));
+    if (id && !ordered.has(id)) ordered.set(id,media);
+    if (ordered.size === 20) break;
+  }
+  return [...ordered.values()];
+}
 async function publicSource(input: URL): Promise<SourceEvidence | null> {
   if (!publicHosts.test(input.hostname)) return null;
   try {
@@ -150,10 +176,12 @@ async function publicSource(input: URL): Promise<SourceEvidence | null> {
         }
         media = pageVideos(html, url);
       } else {
+        const images: unknown[] = [];
         for (const [,raw] of html.matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)) {
           try {
             const data = JSON.parse(raw);
             const video = data.video || data;
+            if (data.image) images.push(...[data.image].flat());
             const mediaUrl = supportedMedia(video.contentUrl || video.embedUrl || "",url);
             if (mediaUrl && (video.contentUrl || video.embedUrl)) media.push(mediaUrl);
             date ||= video.uploadDate || data.datePublished || "";
@@ -163,6 +191,9 @@ async function publicSource(input: URL): Promise<SourceEvidence | null> {
         if (!media.length && native) {
           const value = supportedMedia(native,url);
           if (value) media.push(value);
+        }
+        if (!media.length && /(?:^|\.)linkedin\.com$/.test(url.hostname)) {
+          media = linkedInImages(html,images,url);
         }
         if (!media.length && instagramReel(url) && description) media.push(url.href);
       }

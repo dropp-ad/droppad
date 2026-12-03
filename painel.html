@@ -318,7 +318,9 @@
           midia.controls = true;
           midia.preload = "metadata";
           midia.src = u.href;
-        } else if (/\.(?:jpe?g|png|webp|gif|avif)$/i.test(u.pathname)) {
+        } else if (/\.(?:jpe?g|png|webp|gif|avif)$/i.test(u.pathname) ||
+            ["media.licdn.com","dms.licdn.com"].includes(host) &&
+            /^\/dms\/image\/(?:v2\/)?[^/]+\/feedshare-(?:shrink|scale|original)[^/]*(?:\/|$)/i.test(u.pathname)) {
           midia = el("img");
           midia.alt = "Imagem " + (indice + 1) + " da campanha";
           midia.src = u.href;
@@ -359,7 +361,12 @@
           textos[lang][key].value = draft[lang]?.[key] || "";
         });
       });
-      evidencias.textContent = draft.notes || "";
+      function textoEvidencias(valor) {
+        if (typeof valor === "string") return valor;
+        if (!valor || typeof valor !== "object") return "";
+        return Object.values(valor).map(textoEvidencias).filter(Boolean).join(" · ");
+      }
+      evidencias.textContent = textoEvidencias(draft.notes);
       edicao.hidden = false;
       indice = 0;
       mostrarMidia();
