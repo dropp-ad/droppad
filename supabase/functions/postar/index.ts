@@ -113,10 +113,11 @@ function supportedMedia(value: string, base: URL) {
 function pageVideos(html: string, base: URL) {
   const found: string[] = [];
   for (const [tag] of html.matchAll(/<(?:iframe|video|source|a)\b[^>]*>/gi)) {
-    const value = /(?:\s)(?:src|data-src|href)=["']([^"']+)["']/i.exec(tag)?.[1];
-    if (!value || !/youtu(?:\.be|be(?:-nocookie)?\.com)|vimeo\.com|\.mp4(?:[?#]|$)/i.test(value)) continue;
-    const url = supportedMedia(value.replace("youtube-nocookie.com","youtube.com"),base);
-    if (url) found.push(url);
+    for (const [,value] of tag.matchAll(/\s(?:src|data-src|data-lazy-src|href)\s*=\s*["']([^"']+)["']/gi)) {
+      if (!/youtu(?:\.be|be(?:-nocookie)?\.com)|vimeo\.com|instagram\.com\/reels?\/|\.mp4(?:[?#]|$)/i.test(value)) continue;
+      const url = supportedMedia(value.replace("youtube-nocookie.com","youtube.com"),base);
+      if (url) found.push(url);
+    }
   }
   return found;
 }
@@ -238,6 +239,10 @@ async function newsSource(input: URL): Promise<SourceEvidence | null> {
   if (article.length < 160) return null;
   const images: string[] = [];
   const videos = pageVideos(clean,url);
+  for (const name of ["og:video:secure_url","og:video:url","og:video","twitter:player:stream","twitter:player"]) {
+    const value = meta(html,name);
+    if (value) videos.push(supportedMedia(value.replace("youtube-nocookie.com","youtube.com"),url));
+  }
   const embedded = [structured.video].flat();
   for (const value of embedded) {
     if (!value || typeof value !== "object") continue;
@@ -353,13 +358,18 @@ async function generate(url: URL, context: string) {
   const key = Deno.env.get("GEMINI_API_KEY");
   if (!key) throw new Failure(503, "Gemini ainda não está configurado. Você pode criar o rascunho manualmente.");
   const model = Deno.env.get("DROPP_GEMINI_MODEL") || "gemini-3.1-flash-lite";
-  const source = await publicSource(url).catch(() => null);
+  const links = [...new Set(context.match(/https:\/\/[^\s<>"']+/g) || [])].slice(0,3).flatMap(value => {
+    try { return [sourceUrl(value.replace(/[),.;]+$/,""))]; } catch { return []; }
+  });
+  const [source,...references] = await Promise.all([url,...links].map(link=>publicSource(link).catch(()=>null)));
+  const supplied = [url,...links].map(link=>supportedMedia(link.href,link)).filter(Boolean);
+  const referenceMedia = references.flatMap(reference=>reference?.media || []);
   const response = await fetch("https://generativelanguage.googleapis.com/v1beta/models/" + encodeURIComponent(model) + ":generateContent", {
     method: "POST", signal: AbortSignal.timeout(90_000),
     headers: {"Content-Type": "application/json", "x-goog-api-key": key},
     body: JSON.stringify({
       systemInstruction: {parts: [{text: editorialInstructions}]},
-      contents: [{role: "user", parts: [{text: JSON.stringify({url: url.href, context, source})}]}],
+      contents: [{role: "user", parts: [{text: JSON.stringify({url: url.href, context, source, references})}]}],
       ...(!source?.media.length || (!clubHost.test(url.hostname) && publicHosts.test(url.hostname)) ? {tools: [{urlContext: {}}]} : {}),
     }),
   });
@@ -388,10 +398,18 @@ async function generate(url: URL, context: string) {
         "Data preenchida com a data de hoje. Confira a estreia."].filter(Boolean).join("\n");
     }
     draft.agency ||= source?.agency || "";
-    const supplied = supportedMedia(url.href,url);
-    const media = source?.media.length ? source.media : supplied ? [supplied] :
-      (Array.isArray(draft.media) ? draft.media : []).filter((value: unknown) =>
-        typeof value === "string" && /^https:\/\//.test(value) && supportedMedia(value,url));
+    const suggested = (Array.isArray(draft.media) ? draft.media : []).flatMap((value: unknown) =>
+      typeof value === "string" && /^https:\/\//.test(value) ? [supportedMedia(value,url)].filter(Boolean) : []);
+    const groups = [source?.media || [], supplied, referenceMedia, suggested];
+    const hasFilm = (urls: string[]) => urls.some(value => {
+      const parsed = mediaInfo([value]);
+      return Boolean(parsed.yt || parsed.video || parsed.mediaVideo);
+    });
+    const media = (groups.find(hasFilm) || groups.find(group=>group.length) || []).slice(0,20);
+    if (!media.length) {
+      const notes = typeof draft.notes === "string" ? [draft.notes] : [];
+      draft.notes = [...notes, "A matéria não expôs uma mídia compatível. Cole o link de outra fonte pública da mesma campanha no campo de contexto para buscar a peça nessa página."].join("\n");
+    }
     try { if (media.length) mediaInfo(media); draft.media = media; }
     catch { draft.media = media.slice(0,1); }
     return draft;
