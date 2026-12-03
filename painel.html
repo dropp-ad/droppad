@@ -70,6 +70,9 @@
   var dias = 30, titulos = {};
   var abaAtual = "acessos";
   var rascunhoPostar = null;
+  var chavePublicacao = "droppad-painel-publicacao";
+  var ultimaPublicacao;
+  try { ultimaPublicacao = sessionStorage.getItem(chavePublicacao); } catch { /* armazenamento opcional */ }
   var visitasExcluidas = false;
   var fmt = new Intl.NumberFormat("pt-BR");
 
@@ -211,6 +214,37 @@
     edicao.hidden = true;
     var status = el("div");
     status.setAttribute("role", "status");
+    var statusPublicacao = el("div");
+    statusPublicacao.setAttribute("role", "status");
+
+    async function acompanharPublicacao(endereco) {
+      var url;
+      try { url = new URL(endereco); } catch { return; }
+      if (url.origin !== location.origin || !/^\/c\/[a-z0-9-]+\/$/.test(url.pathname)) return;
+      statusPublicacao.textContent = "Campanha salva. A publicação no site é automática. Confirmando quando entrar no ar…";
+      var limite = Date.now() + 25 * 60 * 1000;
+      while (statusPublicacao.isConnected && ultimaPublicacao === endereco && Date.now() < limite) {
+        try {
+          var resposta = await fetch(url.href, {cache:"no-store", signal:AbortSignal.timeout(8000)});
+          if (resposta.ok) {
+            var html = new DOMParser().parseFromString(await resposta.text(),"text/html");
+            if (html.querySelector('link[rel="canonical"]')?.getAttribute("href") === url.href) {
+              if (!statusPublicacao.isConnected || ultimaPublicacao !== endereco) return;
+              var linkPublico = el("a", null, "Abrir campanha");
+              linkPublico.href = url.href;
+              statusPublicacao.replaceChildren("Campanha no ar. ", linkPublico);
+              return;
+            }
+          }
+        } catch { /* uma falha de rede não invalida a publicação salva */ }
+        await new Promise(function (resolve) { setTimeout(resolve, 12000); });
+      }
+      if (statusPublicacao.isConnected && ultimaPublicacao === endereco) {
+        statusPublicacao.textContent = "Campanha salva. O site ainda não confirmou a publicação. ";
+        var verificar = botao(statusPublicacao, "Verificar publicação", "button");
+        verificar.addEventListener("click", function () { acompanharPublicacao(endereco); });
+      }
+    }
     function campo(container, titulo, tipo, obrigatorio) {
       var label = el("label", null, titulo);
       var input = el(tipo === "textarea" ? "textarea" : "input");
@@ -370,16 +404,18 @@
       var draft = lerRascunho();
       try {
         var result = await chamar({action:"publish",draft:draft});
-        var a = el("a",null,"Abrir campanha após o deploy");
-        a.href = result.url;
-        status.replaceChildren("Campanha enviada. ",a);
+        ultimaPublicacao = result.url;
+        try { sessionStorage.setItem(chavePublicacao, ultimaPublicacao); } catch { /* armazenamento opcional */ }
+        status.textContent = "";
         rascunhoPostar = null;
         edicao.hidden = true;
+        acompanharPublicacao(ultimaPublicacao);
       } catch (error) { status.textContent = error.message; }
       finally { publicar.disabled = false; gerar.disabled = manual.disabled = false; }
     });
-    secao.append(entrada,status,edicao);
+    secao.append(entrada,status,statusPublicacao,edicao);
     app.appendChild(secao);
+    if (ultimaPublicacao) acompanharPublicacao(ultimaPublicacao);
   }
 
   function desenhar(d) {
