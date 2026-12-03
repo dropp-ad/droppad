@@ -1025,9 +1025,9 @@
    "Liquorice": 1
   },
   "pos": {
-   "apify_empresas": 658,
-   "apify_buscas": 43,
-   "coresignal": 658
+   "apify_empresas": 808,
+   "apify_buscas": 103,
+   "coresignal": 808
   },
   "cs_filtro": {
    "company_post": "company_name",
@@ -6492,56 +6492,6 @@
     "campanhas": 0,
     "atraso_mediano_h": null
    },
-   "lidos": [
-    {
-     "fonte": "coresignal",
-     "tipo": "empresa",
-     "agencia": "Highdive",
-     "data": "2026-11-28",
-     "url": "https://es.linkedin.com/posts/valora-analitik_el-vicepresidente-jos%C3%A9-manuel-restrepo-activity-7532231800392445952-7fyl",
-     "texto": ""
-    },
-    {
-     "fonte": "coresignal",
-     "tipo": "empresa",
-     "agencia": "Highdive",
-     "data": "2026-11-28",
-     "url": "https://www.linkedin.com/posts/cristointerior_activity-7532231821498159104-DqPh",
-     "texto": ""
-    },
-    {
-     "fonte": "coresignal",
-     "tipo": "empresa",
-     "agencia": "Highdive",
-     "data": "2026-11-28",
-     "url": "https://www.linkedin.com/posts/the-ghana-chamber-of-mines_gmia2026-womeninmining-activity-7532232252848635905-ZHET",
-     "texto": ""
-    },
-    {
-     "fonte": "coresignal",
-     "tipo": "funcionario",
-     "agencia": "Highdive",
-     "data": "2026-11-29",
-     "url": "https://pt.linkedin.com/posts/giovanni-pinheiro-2a3202117_se-algu%C3%A9m-tiver-interesse-em-desenvolver-activity-7532595865287286786-9dwz",
-     "texto": ""
-    },
-    {
-     "fonte": "coresignal",
-     "tipo": "funcionario",
-     "agencia": "Highdive",
-     "data": "2026-11-29",
-     "url": "https://pt.linkedin.com/posts/alexander-rodrigues-grubert-884401243_celulose-cerrado-activity-7532600599956058112-LrLX",
-     "texto": ""
-    },
-    {
-     "fonte": "coresignal",
-     "tipo": "funcionario",
-     "agencia": "Highdive",
-     "data": "2026-11-29",
-     "url": "https://www.linkedin.com/posts/carlo-kristian-carredo-13869a26a_artificialmechanoreceptors-robotics-artificialintelligence-activity-7532602928226910208-SO4B",
-     "texto": ""
-    }
-   ],
    "so_apify": 0,
    "so_coresignal": 0,
    "nas_duas": 0,
@@ -7007,6 +6957,60 @@
      "texto": ""
     }
    ],
+   "so_apify": 0,
+   "so_coresignal": 0,
+   "nas_duas": 0,
+   "paginas_linkedin_achadas": 299
+  },
+  {
+   "quando": "2026-12-03T13:18:51Z",
+   "agencias_na_lista": 1037,
+   "apify": {
+    "empresas": {
+     "http": 403,
+     "paginas": 148,
+     "erro": "{'error': {'type': 'platform-feature-disabled', 'message': \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). T"
+    },
+    "citacoes_erro": "{'error': {'type': 'platform-feature-disabled', 'message': \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). T",
+    "citacoes": {
+     "http": 403,
+     "buscas": 60,
+     "posts": 0
+    },
+    "perfis_erro": "{'error': {'type': 'platform-feature-disabled', 'message': \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). T",
+    "perfis": {
+     "http": 403,
+     "posts": 0
+    },
+    "publicacoes_erro": "{'error': {'type': 'platform-feature-disabled', 'message': \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). T",
+    "publicacoes": {
+     "http": 403,
+     "paginas": 10,
+     "com_post": [],
+     "posts": 0
+    },
+    "status": "ok",
+    "custo_usd": 0.0,
+    "campanhas": 0,
+    "atraso_mediano_h": null
+   },
+   "coresignal": {
+    "recusas": {
+     "company_post": {
+      "company_name": "403 {'message': 'You cannot consume this service', 'request_id': 'cea2e666e1b669558b0ec972d51d3b53'}"
+     },
+     "employee_post": {
+      "company_name": "403 {'message': 'You cannot consume this service', 'request_id': '128928426b7d69649afef60bc67e2c47'}"
+     }
+    },
+    "ids": 0,
+    "agencias": 150,
+    "status": "ok",
+    "creditos": 0,
+    "campanhas": 0,
+    "atraso_mediano_h": null
+   },
+   "lidos": [],
    "so_apify": 0,
    "so_coresignal": 0,
    "nas_duas": 0,
