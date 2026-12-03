@@ -279,6 +279,71 @@
     var notas = campo(entrada, "Contexto ou fonte complementar (opcional)", "textarea");
     var gerar = botao(entrada, "Gerar rascunho", "submit");
     var manual = botao(entrada, "Criar rascunho manual", "button");
+    var pesquisa = el("form", "postar");
+    var tema = campo(pesquisa, "Buscar campanhas por tema", "search", true);
+    tema.placeholder = "Ex. GTA VI";
+    tema.maxLength = 180;
+    var buscar = botao(pesquisa, "Buscar campanhas", "submit");
+    var statusBusca = el("p", "mut small");
+    statusBusca.setAttribute("role", "status");
+    var achados = el("ul");
+    pesquisa.append(statusBusca, achados);
+    function chaveFonte(endereco) {
+      var url = new URL(endereco);
+      return url.hostname.replace(/^www\./, "") + url.pathname.replace(/\/$/, "");
+    }
+    function chaveTitulo(titulo) {
+      return titulo.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    }
+    pesquisa.addEventListener("submit", async function (event) {
+      event.preventDefault();
+      buscar.disabled = true;
+      achados.replaceChildren();
+      var assunto = tema.value.trim();
+      statusBusca.textContent = "Buscando em fontes públicas…";
+      try {
+        var [resposta, catalogo] = await Promise.all([
+          chamar({action:"discover",topic:assunto}),
+          fetch("campaigns.json").then(function (r) { return r.json(); }).catch(function () { return []; }),
+        ]);
+        var fontes = new Map(), titulos = new Map();
+        catalogo.forEach(function (campanha) {
+          try { fontes.set(chaveFonte(campanha.url), campanha.id); } catch {}
+          if (typeof campanha.title === "string") titulos.set(chaveTitulo(campanha.title), campanha.id);
+        });
+        resposta.results.forEach(function (resultado) {
+          var url = new URL(resultado.url);
+          if (url.protocol !== "https:") return;
+          var item = el("li");
+          var fonte = el("a", null, resultado.title);
+          fonte.href = url.href;
+          fonte.target = "_blank";
+          fonte.rel = "noopener";
+          item.append(fonte, el("small", "mut", " · " + url.hostname));
+          var publicado = fontes.get(chaveFonte(url.href)) || titulos.get(chaveTitulo(resultado.title));
+          if (publicado) {
+            var campanha = el("a", null, " · Já na Dropp.ad");
+            campanha.href = "/c/" + encodeURIComponent(publicado) + "/";
+            item.appendChild(campanha);
+          } else {
+            var usar = botao(item, "Usar fonte no rascunho", "button");
+            usar.addEventListener("click", function () {
+              link.value = url.href;
+              if (!notas.value.trim()) notas.value = "Tema da pesquisa: " + assunto;
+              link.focus();
+            });
+          }
+          achados.appendChild(item);
+        });
+        statusBusca.textContent = achados.childElementCount ?
+          achados.childElementCount + " fontes encontradas. Abra a fonte para conferir a peça ou use-a no rascunho." :
+          "Nenhuma fonte encontrada. Tente o nome da campanha ou termos em outro idioma.";
+      } catch (error) {
+        statusBusca.textContent = error.message;
+      } finally {
+        buscar.disabled = false;
+      }
+    });
     var evidencias = el("p", "mut small");
     var campos = {};
     [["brand","Marca","text",true], ["agency","Agência ou produtora","text",false],
@@ -420,7 +485,7 @@
       } catch (error) { status.textContent = error.message; }
       finally { publicar.disabled = false; gerar.disabled = manual.disabled = false; }
     });
-    secao.append(entrada,status,statusPublicacao,edicao);
+    secao.append(pesquisa,entrada,status,statusPublicacao,edicao);
     app.appendChild(secao);
     if (ultimaPublicacao) acompanharPublicacao(ultimaPublicacao);
   }

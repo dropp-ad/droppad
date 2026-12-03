@@ -459,6 +459,53 @@ async function publish(draft: Record<string, unknown>) {
   if (!saved.ok) throw new Failure(502,"O repositório recusou a publicação. Confira a permissão do token.");
   return {url: origin + "/c/" + id + "/"};
 }
+type SearchResult = {title: string; url: string};
+
+function searchEntries(html: string): SearchResult[] {
+  return html.split('data-type="web"').slice(1,5).flatMap(block=>{
+    const href = /<a\b[^>]*href="([^"]+)"/i.exec(block)?.[1];
+    const title = /<div\b[^>]*class="[^"]*\bsearch-snippet-title\b[^"]*"[^>]*title="([^"]+)"/i.exec(block)?.[1];
+    return href && title ? [{title:decodeHtml(title),url:decodeHtml(href)}] : [];
+  });
+}
+
+async function discover(topic: unknown) {
+  const query = typeof topic === "string" ? topic.trim().replace(/\s+/g," ") : "";
+  if (query.length < 2 || query.length > 180) throw new Failure(400,"Informe um tema de 2 a 180 caracteres.");
+  const base = new URL("https://search.brave.com");
+  const queries = ["brand advertising campaigns", "marcas campanha publicidade",
+    "marcas campaña publicidad", "site:linkedin.com/posts campaign brands"].map(terms=>query+" "+terms);
+  const signal = AbortSignal.timeout(9500);
+  const read = (url: URL, redirect: RequestRedirect="error") => fetch(url,{redirect,signal});
+  const batches = await Promise.allSettled(queries.map(async text=>{
+    const url = new URL("/search",base);
+    url.searchParams.set("q",text);
+    const page = await read(url);
+    if (!page.ok) throw new Error("Pesquisa indisponível");
+    const entries = searchEntries(await page.text());
+    return Promise.all(entries.map(async entry=>{
+      try {
+        const target = new URL(entry.url,base);
+        if (target.origin !== base.origin) return {...entry,url:canonical(target.href)};
+        if (!/^\/go\/v1\/[\w-]+$/.test(target.pathname)) return null;
+        const response = await read(target,"manual");
+        const location = response.headers.get("location");
+        const direct = response.ok ? /<a\b[^>]*class="destination\b[^"]*"[^>]*href="([^"]+)"/i
+          .exec(await response.text())?.[1] : location;
+        return direct ? {...entry,url:canonical(decodeHtml(direct))} : null;
+      } catch { return null; }
+    }));
+  }));
+  if (batches.every(batch=>batch.status==="rejected"))
+    throw new Failure(502,"A busca pública está indisponível. Tente novamente.");
+  const results = new Map<string,SearchResult>();
+  for (const batch of batches) {
+    if (batch.status !== "fulfilled") continue;
+    for (const item of batch.value) if (item && !results.has(item.url)) results.set(item.url,item);
+  }
+  return {results:[...results.values()]};
+}
+
 Deno.serve(async (request) => {
   if (request.method === "OPTIONS") return new Response(null,{headers});
   const send = (data: unknown, status=200) => new Response(JSON.stringify(data),{status,headers});
@@ -476,6 +523,7 @@ Deno.serve(async (request) => {
     const raw = await request.text();
     if (raw.length > 48_000) return send({error:"O rascunho é grande demais."},413);
     const data = JSON.parse(raw);
+    if (data.action === "discover") return send(await discover(data.topic));
     if (data.action === "generate") return send(await generate(sourceUrl(data.url), String(data.context || "").slice(0,6000)));
     if (data.action === "publish" && data.draft) return send(await publish(data.draft));
     return send({error:"Ação inválida."},400);
