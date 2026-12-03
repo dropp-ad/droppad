@@ -94,8 +94,8 @@ function decodeHtml(raw: string) {
 }
 function meta(html: string, name: string) {
   for (const [tag] of html.matchAll(/<meta\b[^>]*>/gi)) {
-    const attrs = Object.fromEntries([...tag.matchAll(/([\w:-]+)\s*=\s*["']([^"']*)["']/g)]
-      .map(([,key,value]) => [key.toLowerCase(),value]));
+    const attrs = Object.fromEntries([...tag.matchAll(/([\w:-]+)\s*=\s*(["'])(.*?)\2/gs)]
+      .map(([,key,,value]) => [key.toLowerCase(),value]));
     if ((attrs.property || attrs.name)?.toLowerCase() === name) return decodeHtml(attrs.content || "");
   }
   return "";
