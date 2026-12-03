@@ -193,10 +193,95 @@ async function clubSource(url: URL, slug: string): Promise<SourceEvidence | null
   return {url:url.href,title,article:article.slice(0,16000),date,agency,media};
 }
 
+function contentDiv(html: string, className: RegExp) {
+  const tags = /<\/?div\b[^>]*>/gi;
+  for (const match of html.matchAll(tags)) {
+    const attrs = /\sclass=(["'])(.*?)\1/i.exec(match[0]);
+    if (!className.test(attrs?.[2] || "")) continue;
+    const start = match.index + match[0].length;
+    tags.lastIndex = start;
+    let depth = 1;
+    for (let tag; (tag = tags.exec(html));) {
+      depth += tag[0].startsWith("</") ? -1 : 1;
+      if (depth === 0) return html.slice(start,tag.index);
+    }
+  }
+  return "";
+}
+
+async function newsSource(input: URL): Promise<SourceEvidence | null> {
+  if (!/\.[a-z][a-z0-9-]*$/i.test(input.hostname)) return null;
+  const url = new URL(input);
+  url.hash = "";
+  const response = await fetch("https://r.jina.ai/" + url.href, {
+    redirect:"error",signal:AbortSignal.timeout(12000),headers:{"X-Respond-With":"html"},
+  });
+  if (!response.ok) return null;
+  const html = (await response.text()).slice(0,2_000_000);
+  let structured: Record<string,unknown> = {};
+  for (const [,raw] of html.matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)) {
+    try {
+      const data = JSON.parse(raw);
+      const entries = [data].flat().flatMap(value => [value,...(Array.isArray(value?.["@graph"]) ? value["@graph"] : [])]);
+      const article = entries.find(value => [value?.["@type"]].flat().some(type =>
+        typeof type === "string" && /Article$|^(?:BlogPosting|ReportageNewsArticle)$/.test(type)));
+      if (article) { structured = article; break; }
+    } catch { /* A matéria também pode estar no HTML. */ }
+  }
+  const body = contentDiv(html, /\b(?:entry-content|post-content|article-content|article-body|story-body|elementor-widget-theme-post-content)\b/i) ||
+    /<article\b[^>]*>([\s\S]*?)<\/article>/i.exec(html)?.[1] ||
+    /<main\b[^>]*>([\s\S]*?)<\/main>/i.exec(html)?.[1] || "";
+  const clean = body.replace(/<(script|style|nav|aside|footer)\b[^>]*>[\s\S]*?<\/\1>/gi,"");
+  const paragraphs = [...clean.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map(([,value])=>value);
+  const article = typeof structured.articleBody === "string" ? articleText(structured.articleBody) :
+    articleText(paragraphs.join("</p>"));
+  if (article.length < 160) return null;
+  const images: string[] = [];
+  const videos = pageVideos(clean,url);
+  const embedded = [structured.video].flat();
+  for (const value of embedded) {
+    if (!value || typeof value !== "object") continue;
+    const video = value.contentUrl || value.embedUrl;
+    if (typeof video === "string") videos.push(supportedMedia(video.replace("youtube-nocookie.com","youtube.com"),url));
+  }
+  const featured = contentDiv(html, /\belementor-widget-theme-post-featured-image\b/i);
+  for (const [tag] of (featured + clean).matchAll(/<img\b[^>]*>/gi)) {
+    const attrs = Object.fromEntries([...tag.matchAll(/([\w:-]+)\s*=\s*(["'])(.*?)\2/gs)]
+      .map(([,key,,value])=>[key.toLowerCase(),value]));
+    images.push(attrs["data-src"] || attrs.src || "");
+  }
+  if (!images.length) {
+    for (const item of [structured.image].flat()) {
+      const value = typeof item === "string" ? item : item?.contentUrl || item?.url;
+      if (typeof value === "string") images.push(value);
+    }
+    if (!images.length) images.push(meta(html,"og:image"));
+  }
+  const photos = [...new Set(images.filter(Boolean).map(value=>supportedMedia(value,url)).filter(Boolean))];
+  const films = [...new Map(videos.filter(Boolean).reverse().map(value => {
+    const media = mediaInfo([value]);
+    return [media.yt?.[0] || media.video || value,value];
+  })).values()].reverse().slice(0,20);
+  let media = [...films,...photos].slice(0,20);
+  if (media.length) {
+    try { mediaInfo(media); }
+    catch {
+      try { mediaInfo(films); media = films; }
+      catch { media = films.slice(0,1); }
+    }
+  }
+  const title = typeof structured.headline === "string" ? articleText(structured.headline) :
+    meta(html,"og:title") || articleText(/<title\b[^>]*>([\s\S]*?)<\/title>/i.exec(html)?.[1] || "");
+  const date = typeof structured.datePublished === "string" ? structured.datePublished :
+    meta(html,"article:published_time");
+  const agency = /^\s*(?:agência|agency|agencia)\s*:\s*([^\n]{1,100})/im.exec(article)?.[1]?.trim() || "";
+  return {url:url.href,title,article:article.slice(0,16000),date:date.slice(0,10),agency,media};
+}
+
 async function publicSource(input: URL): Promise<SourceEvidence | null> {
   const clubSlug = clubHost.test(input.hostname) && /^\/ultimas\/([a-z0-9-]+)\/?$/.exec(input.pathname)?.[1];
   if (clubSlug) return clubSource(input,clubSlug);
-  if (!publicHosts.test(input.hostname)) return null;
+  if (!publicHosts.test(input.hostname)) return newsSource(input);
   try {
     let url = input;
     const signal = AbortSignal.timeout(7500);
@@ -275,7 +360,7 @@ async function generate(url: URL, context: string) {
     body: JSON.stringify({
       systemInstruction: {parts: [{text: editorialInstructions}]},
       contents: [{role: "user", parts: [{text: JSON.stringify({url: url.href, context, source})}]}],
-      ...(!source || !clubHost.test(url.hostname) || !source.media.length ? {tools: [{urlContext: {}}]} : {}),
+      ...(!source?.media.length || (!clubHost.test(url.hostname) && publicHosts.test(url.hostname)) ? {tools: [{urlContext: {}}]} : {}),
     }),
   });
   if (!response.ok) {
