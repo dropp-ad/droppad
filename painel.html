@@ -274,7 +274,12 @@
           midia.title = "Prévia do vídeo";
           midia.allowFullscreen = true;
           midia.src = yt ? "https://www.youtube-nocookie.com/embed/" + yt : "https://player.vimeo.com/video/" + vimeo;
-        } else if (/\.mp4$/i.test(u.pathname)) {
+        } else if (host === "instagram.com" && /^\/(reel|reels|tv)\/[\w-]+\/?$/.test(u.pathname)) {
+          midia = el("iframe");
+          midia.title = "Prévia do Instagram";
+          midia.src = "https://www.instagram.com/" + u.pathname.split("/").filter(Boolean).join("/") + "/embed/";
+        } else if (/\.mp4$/i.test(u.pathname) ||
+            host === "dms.licdn.com" && /^\/playlist\/vid\/v2\/[^/]+\/mp4-/.test(u.pathname)) {
           midia = el("video");
           midia.controls = true;
           midia.preload = "metadata";
