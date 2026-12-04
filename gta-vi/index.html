@@ -7,25 +7,29 @@
 <meta name="description" content="Explore mais de 533 registros de campanhas, ativações e marcas ligadas a GTA VI.">
 <link rel="canonical" href="https://dropp.ad/gta-vi/">
 <link rel="icon" href="/favicon.svg">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="/christmas/style.css?v=4">
+<link rel="stylesheet" href="style.css?v=4">
 <script src="idiomas.js?v=2" defer></script>
-<script src="catalogo.js?v=3" defer></script>
+<script src="catalogo.js?v=4" defer></script>
 </head>
 <body>
 <div class="wrap">
-<header><a href="/"><img src="/logo-poster.jpg" alt="Dropp.ad"></a><span data-copy="edition">Especial · 2026</span></header>
+<header class="masthead"><a href="/"><img class="logo" src="/logo-poster.jpg" alt="Dropp.ad"></a><span class="eyebrow" data-copy="edition">Especial · 2026</span></header>
 <main>
 <section class="intro">
 <h1>GTA VI<span data-copy="heading">As marcas que entraram no jogo</span></h1>
 <p data-copy="subtitle">Mais de 533 registros de campanhas, ativações e marcas fictícias.</p>
-<a class="primary" href="#catalogo" data-copy="explore">Explorar o catálogo ↓</a>
+<div class="intro-links"><a class="primary" href="#catalogo" data-copy="explore">Explorar o catálogo ↓</a></div>
 </section>
 <section class="featured" aria-label="Campanhas em destaque">
-<a href="https://www.youtube.com/watch?v=54w1WR02vUw"><small>IKEA Colômbia · Sancho BBDO</small><strong>Teoría desarmada</strong><span data-copy="film">Ver filme ↗</span></a>
-<a href="https://lbbonline.com/work/187846"><small>Modelo · GUT Mexico City</small><strong>Real Life Has No Restart</strong><span data-copy="campaign">Ver campanha ↗</span></a>
-<a href="https://www.adsoftheworld.com/campaigns/the-wrong-gta"><small>Specsavers · Reino Unido</small><strong>The Wrong GTA</strong><span data-copy="campaign">Ver campanha ↗</span></a>
+<button type="button" data-record="uno-ikea-colombia-sancho-bbdo-teoria-desarmada" data-source="https://www.youtube.com/watch?v=54w1WR02vUw" data-title="Teoría desarmada" aria-label="IKEA Colômbia · Teoría desarmada"><strong>IKEA Colômbia</strong></button>
+<button type="button" data-record="uno-modelo-model0-real-life-has-no-restart" data-source="https://lbbonline.com/work/187846" data-title="Real Life Has No Restart" aria-label="Modelo · Real Life Has No Restart"><strong>Modelo</strong></button>
+<button type="button" data-record="uno-specsavers-sponsors-gta-transport-not-gta-vi" data-source="https://www.adsoftheworld.com/campaigns/the-wrong-gta" data-title="The Wrong GTA" aria-label="Specsavers · The Wrong GTA"><strong>Specsavers</strong></button>
+<button type="button" data-record="uno-clutch-gta-in-the-gta-toronto" data-source="https://lbbonline.com/news/clutch-brings-the-cars-of-gta-vi-to-the-streets-of-the-greater-toronto-area" data-title="Drive it in the GTA" aria-label="Clutch · Drive it in the GTA"><strong>Clutch</strong></button>
+<button type="button" data-record="uno-heineken-miami-vice-city-bar-crawl" data-source="https://lbbonline.com/work/187797" data-title="Not Available in Vice City" aria-label="Heineken · Not Available in Vice City"><strong>Heineken</strong></button>
+<button type="button" data-record="uno-huggies-protection-for-the-biggest-releases" data-source="https://lbbonline.com/work/187828" data-title="Protection for the Biggest Releases" aria-label="Huggies · Protection for the Biggest Releases"><strong>Huggies</strong></button>
 </section>
-<section id="catalogo">
+<section id="catalogo" class="archive">
 <h2 data-copy="catalog">Catálogo</h2>
 <div class="filters">
 <label><span data-copy="search">Buscar</span> <input type="search" id="search" placeholder="Marca, campanha ou mercado"></label>
@@ -34,7 +38,7 @@
 <label><span data-copy="market">Mercado ou local</span> <select id="market"><option value="">Todos</option></select></label>
 </div>
 <p id="status" role="status" aria-live="polite">Carregando catálogo…</p>
-<div class="results" id="results"></div>
+<div class="collection" id="results"></div>
 <button type="button" id="more" data-copy="more" hidden>Mostrar mais</button>
 <noscript><p>Ative o JavaScript para usar os filtros ou consulte a lista de origem.</p></noscript>
 </section>
@@ -43,7 +47,9 @@
 <form method="dialog"><button type="submit" id="preview-close">Fechar</button></form>
 <h2 id="preview-title"></h2>
 <div id="preview-media"></div>
+<p id="preview-story"></p>
 <p id="preview-credit"></p>
+<a id="preview-source" hidden target="_blank" rel="noopener"></a>
 </dialog>
 <footer><a href="/">Dropp.ad ↗</a><a href="https://www.gta6brands.com/data/" data-copy="credit">Dados: GTA 6 Brands · edição de 4 de dezembro de 2026 ↗</a></footer>
 </div>

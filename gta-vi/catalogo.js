@@ -1,5 +1,10 @@
 "use strict";
 
+const openSources = {
+  "uno-banco-do-brasil-launch-night-livestream": "https://livemarketing.com.br/banco-do-brasil-e-fluxo-w7m-lancam-live-commerce-inspirado-em-gta-6",
+  "uno-ifood-garanta-tudo-antes-de-dar-play": "https://livemarketing.com.br/ifood-gta-vi-curadoria-gamer-subway-pocah",
+};
+const sourceLabels = {pt:"Abrir fonte ↗",en:"Open source ↗",es:"Abrir fuente ↗",fr:"Ouvrir la source ↗",de:"Quelle öffnen ↗",it:"Apri fonte ↗"};
 const creativeCredits = { "uno-banco-do-brasil-launch-night-livestream": "Live MKT News", "uno-ifood-garanta-tudo-antes-de-dar-play": "Live MKT News" };
 const creativeVideos = { "uno-modelo-model0-real-life-has-no-restart": "https://d2clgeqocjw7k2.cloudfront.net/6b0029bd5572b52fa08520e2/high.mp4" };
 const dataUrl = "https://www.gta6brands.com/data/snapshots/2026-12-04/tracker.json";
@@ -49,6 +54,8 @@ function node(tag, text) {
 const preview = document.querySelector("#preview");
 const previewTitle = document.querySelector("#preview-title");
 const previewMedia = document.querySelector("#preview-media");
+const previewStory = document.querySelector("#preview-story");
+const previewSource = document.querySelector("#preview-source");
 const previewCredit = document.querySelector("#preview-credit");
 const previewClose = document.querySelector("#preview-close");
 const previewCopy = {
@@ -59,13 +66,25 @@ const previewCopy = {
   de:["Schließen","Kampagne ansehen","Bild aus der Quelle","Öffentliches Medium hier nicht verfügbar."],
   it:["Chiudi","Vedi la creatività","Immagine dalla fonte","Contenuto pubblico non disponibile qui."],
 };
-function showPreview(title, source, image, credit) {
+function showPreview(title, media, image, credit, story, source) {
   const labels = previewCopy[lang];
   previewTitle.textContent = title;
   previewCredit.textContent = credit || "";
+  previewStory.textContent = story || "";
+  previewStory.hidden = !story;
+  previewSource.hidden = true;
+  previewSource.removeAttribute("href");
+  try {
+    const destination = new URL(source);
+    if (destination.protocol === "https:" && !/(^|\.)folha\.uol\.com\.br$/.test(destination.hostname)) {
+      previewSource.href = destination.href;
+      previewSource.textContent = sourceLabels[lang];
+      previewSource.hidden = false;
+    }
+  } catch {}
   previewMedia.replaceChildren();
   let url;
-  try { url = new URL(source); } catch {}
+  try { url = new URL(media); } catch {}
   const unavailable = ()=>previewMedia.replaceChildren(node("p",labels[3]));
   const showImage = ()=>{
     if (!image) { unavailable(); return; }
@@ -118,6 +137,7 @@ function imageFor(card, brand, url) {
     thumb.append(image);
   }
   card.prepend(thumb);
+  return thumb;
 }
 function render() {
   if (!loaded) return;
@@ -129,14 +149,18 @@ function render() {
     words.every(word=>item.searchText.includes(word)));
   const cards = matches.slice(0,limit).map(item=>{
     const card = document.createElement("article");
+    card.className = "campaign";
     card.append(node("small", item.brand || copy[item.category]),
       node("strong", item.title || item.brand),
       node("p", [copy[item.category], formatLabels[item.type] || item.type, item.location, item.date].filter(Boolean).join(" · ")));
+    card.querySelector("small").className = "eyebrow";
     const button = node("button",previewCopy[lang][1]);
     button.type = "button";
     button.className = "preview-button";
-    button.addEventListener("click",()=>showPreview(item.title || item.brand,creativeVideos[item.id] || item.source_url,thumbs[item.id],creativeCredits[item.id] || item.source_name));
-    imageFor(card,item.brand || "GTA VI",thumbs[item.id]);
+    const open = ()=>showPreview(item.title || item.brand,creativeVideos[item.id] || item.source_url,
+      thumbs[item.id],creativeCredits[item.id] || item.source_name,item.summary,openSources[item.id] || item.source_url);
+    button.addEventListener("click",open);
+    imageFor(card,item.brand || "GTA VI",thumbs[item.id]).addEventListener("click",open);
     card.append(button);
     return card;
   });
@@ -192,30 +216,21 @@ Promise.all([tracker,images,region]).then(([data,photos])=>{
   source.href = "https://www.gta6brands.com/tracker/";
   status.append(source);
 });
-const featuredImages = [
-  "https://i.ytimg.com/vi/54w1WR02vUw/hqdefault.jpg",
-  null,
-  null,
-];
-document.querySelectorAll(".featured a").forEach((card,index)=>{
-  imageFor(card,card.querySelector("small").textContent,featuredImages[index]);
-  const source = index === 1 ? creativeVideos["uno-modelo-model0-real-life-has-no-restart"] : card.href;
-  card.removeAttribute("href");
-  card.setAttribute("role","button");
-  card.tabIndex = 0;
-  const open = ()=>showPreview(card.querySelector("strong").textContent,source,card.querySelector("img")?.src,card.querySelector("small").textContent);
-  card.addEventListener("click",open);
-  card.addEventListener("keydown",event=>{
-    if (event.key === "Enter" || event.key === " ") { event.preventDefault(); open(); }
-  });
-});
-images.then(photos=>{
-  for (const [index,match] of [[1,/modelo/],[2,/specsavers/]]) {
-    const url = Object.entries(photos).find(([id])=>match.test(id))?.[1];
-    const card = document.querySelectorAll(".featured a")[index];
-    if (url && card) {
+const featuredCards = [...document.querySelectorAll(".featured button")];
+for (const [index,card] of featuredCards.entries()) {
+  const brand = card.querySelector("strong").textContent;
+  const id = card.dataset.record;
+  const fallback = index === 0 ? "https://i.ytimg.com/vi/54w1WR02vUw/hqdefault.jpg" : "";
+  imageFor(card,brand,fallback);
+  images.then(photos=>{
+    if (!fallback && photos[id]) {
       card.querySelector(".thumbnail").remove();
-      imageFor(card,card.querySelector("small").textContent,url);
+      imageFor(card,brand,photos[id]);
     }
-  }
-});
+  });
+  card.addEventListener("click",()=>{
+    const item = entries.find(entry=>entry.id === id);
+    showPreview(card.dataset.title,creativeVideos[id] || card.dataset.source,
+      card.querySelector("img")?.src, item?.source_name || brand,item?.summary,card.dataset.source);
+  });
+}
