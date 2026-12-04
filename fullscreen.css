@@ -1,0 +1,42 @@
+.fsbtn.fsbtn-mobile { display: none; }
+.player-fullscreen-box { position: relative; }
+.player-fullscreen { display: none; }
+@media (max-width: 767px), (pointer: coarse) {
+  .player-fullscreen, .fsbtn.fsbtn-mobile, .fsbtn {
+    position: absolute;
+    inset: max(8px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right)) auto auto;
+    z-index: 12;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid #ffffff60;
+    border-radius: 6px;
+    background: #000c;
+    color: white;
+  }
+  .player-fullscreen svg { width: 21px; fill: none; stroke: currentColor; stroke-width: 2; }
+  .player-fullscreen-box:not(:has(> video, > iframe)) > .player-fullscreen,
+  .photo-carousel:has(> video[style*="display: none"]) > .player-fullscreen { display: none; }
+}
+.player-expanded-page, .player-expanded-page body { overflow: hidden !important; }
+.player-expanded.player-fullscreen-box {
+  position: fixed !important;
+  inset: 0;
+  z-index: 10000;
+  width: 100% !important;
+  height: 100% !important;
+  max-height: none !important;
+  margin: 0 !important;
+  background: #000;
+  display: grid;
+  place-items: center;
+}
+.player-expanded > :is(video, iframe) {
+  width: 100% !important;
+  height: 100% !important;
+  max-height: none !important;
+  object-fit: contain;
+}
+.player-expanded > .player-fullscreen { display: grid; }

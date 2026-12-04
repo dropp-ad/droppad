@@ -56,6 +56,8 @@
   .msg-txt { margin: 8px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
   .ult td.q { white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--mut); width: 1%; }
 </style>
+<link rel="stylesheet" href="/fullscreen.css">
+<script src="/fullscreen.js" defer></script>
 </head>
 <body>
 <main id="app"><p class="center mut">Carregando…</p></main>
@@ -351,7 +353,7 @@
       ["region","País ou região","text",true], ["source","Crédito da fonte","text",true],
       ["url","URL da fonte","url",true], ["media","Mídia em ordem, um link direto por linha","textarea",true]]
       .forEach(function (item) { campos[item[0]] = campo(edicao,item[1],item[2],item[3]); });
-    var previa = el("div");
+    var previa = el("div", "postar-previa");
     var navegar = el("div", "seg");
     var indice = 0;
     function midias() { return campos.media.value.split(/\s+/).filter(Boolean); }

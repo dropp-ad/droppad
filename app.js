@@ -885,15 +885,13 @@
       var bar = el("div", "bar");
       bar.appendChild(el("i"));
       media.appendChild(bar);
-      // tela cheia própria para filme que não é do YouTube (Vimeo, Instagram, TikTok): o YouTube já tem a dele
-      if (c.fl.some(function (f) { return f.kind !== "yt"; })) {
-        var fsb = el("button", "fsbtn");
-        fsb.type = "button";
-        fsb.setAttribute("aria-label", tr("Tela cheia"));
-        fsb.innerHTML = ICON_FS;
-        fsb.addEventListener("click", function (e) { e.stopPropagation(); fsb.blur(); alternarTelaCheia(art); });
-        media.appendChild(fsb);
-      }
+      // Nos celulares o botão próprio também fica disponível no YouTube.
+      var fsb = el("button", c.fl.every(function (f) { return f.kind === "yt"; }) ? "fsbtn fsbtn-mobile" : "fsbtn");
+      fsb.type = "button";
+      fsb.setAttribute("aria-label", tr("Tela cheia"));
+      fsb.innerHTML = ICON_FS;
+      fsb.addEventListener("click", function (e) { e.stopPropagation(); fsb.blur(); alternarTelaCheia(art); });
+      media.appendChild(fsb);
       if (c.fl.length > 1) {
         var dots = el("div", "fdots");
         c.fl.forEach(function (f, i) {
@@ -1755,7 +1753,7 @@
   // tela cheia, e por um instante depois de girar ou sair dela, ninguém troca nem para o filme.
   var travadoAte = 0;
   var fsArt = null; // post em tela cheia pelo botão próprio
-  function emTelaCheia() { return !!(fsArt || document.fullscreenElement || document.webkitFullscreenElement); }
+  function emTelaCheia() { return !!(fsArt || document.fullscreenElement || document.webkitFullscreenElement || document.documentElement.classList.contains("player-expanded-page")); }
   function alternarTelaCheia(art) {
     if (fsArt) { sairTelaCheia(); return; }
     fsArt = art;
