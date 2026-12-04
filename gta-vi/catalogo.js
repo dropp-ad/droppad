@@ -1,5 +1,6 @@
 "use strict";
 
+const creativeCredits = { "uno-banco-do-brasil-launch-night-livestream": "Live MKT News", "uno-ifood-garanta-tudo-antes-de-dar-play": "Live MKT News" };
 const creativeVideos = { "uno-modelo-model0-real-life-has-no-restart": "https://d2clgeqocjw7k2.cloudfront.net/6b0029bd5572b52fa08520e2/high.mp4" };
 const dataUrl = "https://www.gta6brands.com/data/snapshots/2026-12-04/tracker.json";
 let lang = browserLang;
@@ -134,7 +135,7 @@ function render() {
     const button = node("button",previewCopy[lang][1]);
     button.type = "button";
     button.className = "preview-button";
-    button.addEventListener("click",()=>showPreview(item.title || item.brand,creativeVideos[item.id] || item.source_url,thumbs[item.id],item.source_name));
+    button.addEventListener("click",()=>showPreview(item.title || item.brand,creativeVideos[item.id] || item.source_url,thumbs[item.id],creativeCredits[item.id] || item.source_name));
     imageFor(card,item.brand || "GTA VI",thumbs[item.id]);
     card.append(button);
     return card;
