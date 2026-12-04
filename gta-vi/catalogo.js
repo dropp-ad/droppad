@@ -6,7 +6,17 @@ const openSources = {
 };
 const sourceLabels = {pt:"Abrir fonte ↗",en:"Open source ↗",es:"Abrir fuente ↗",fr:"Ouvrir la source ↗",de:"Quelle öffnen ↗",it:"Apri fonte ↗"};
 const creativeCredits = { "uno-banco-do-brasil-launch-night-livestream": "Live MKT News", "uno-ifood-garanta-tudo-antes-de-dar-play": "Live MKT News" };
-const creativeVideos = { "uno-modelo-model0-real-life-has-no-restart": "https://d2clgeqocjw7k2.cloudfront.net/6b0029bd5572b52fa08520e2/high.mp4" };
+const agencyHighlights = {
+  "uno-ikea-colombia-sancho-bbdo-teoria-desarmada": "Sancho BBDO",
+  "uno-modelo-model0-real-life-has-no-restart": "GUT Mexico City",
+  "uno-vivo-the-last-mission-gta-cash-into-reais": "Africa Creative",
+};
+const creativeVideos = {
+  "uno-ikea-colombia-sancho-bbdo-teoria-desarmada": "https://www.youtube.com/watch?v=54w1WR02vUw",
+  "uno-modelo-model0-real-life-has-no-restart": "https://d2clgeqocjw7k2.cloudfront.net/6b0029bd5572b52fa08520e2/high.mp4",
+  "uno-vivo-the-last-mission-gta-cash-into-reais": "https://www.youtube.com/watch?v=_iVaP7CnJ_c",
+  "uno-allianz-direct-grosse-tarif-aktion": "https://vimeo.com/1248126958",
+};
 const dataUrl = "https://www.gta6brands.com/data/snapshots/2026-12-04/tracker.json";
 let lang = browserLang;
 let copy = gtaCopy(lang);
@@ -97,7 +107,7 @@ function feedPost(item) {
   const previewMedia = post.querySelector(".feed-media");
   const previewSource = post.querySelector(".feed-source");
   post.querySelector(".eyebrow").textContent = item.brand || "GTA VI";
-  post.querySelector(".feed-credit").textContent = [item.location,item.date,
+  post.querySelector(".feed-credit").textContent = [agencyHighlights[item.id],item.location,item.date,
     creativeCredits[item.id] || item.source_name].filter(Boolean).join(" · ");
   post.querySelector("h3").textContent = title;
   const story = post.querySelector(".feed-story");
@@ -250,10 +260,12 @@ Promise.all([tracker,images,region]).then(([data,photos])=>{
   entries = data.items.map(item=>{
     const media = publicMedia(creativeVideos[item.id] || item.source_url);
     const thumbnail = thumbs[item.id] || media.image;
-    return {...item, thumbnail, hasMedia:Boolean(thumbnail || media.embed || media.video),
+    const hasVideo = Boolean(media.embed || media.video);
+    const priority = hasVideo ? (agencyHighlights[item.id] ? 3 : 2) : (thumbnail ? 1 : 0);
+    return {...item, thumbnail, priority,
       searchText:normalized([item.brand,item.title,item.location,item.type,formatLabels[item.type],
         copy[item.category]].filter(Boolean).join(" "))};
-  }).sort((a,b)=>Number(b.hasMedia)-Number(a.hasMedia) || (b.date || "").localeCompare(a.date || ""));
+  }).sort((a,b)=>b.priority-a.priority || (b.date || "").localeCompare(a.date || ""));
   options(category, entries.map(item=>item.category), copy);
   options(format, entries.map(item=>item.type), formatLabels);
   options(market, entries.map(item=>item.location));
@@ -267,10 +279,10 @@ Promise.all([tracker,images,region]).then(([data,photos])=>{
   status.append(source);
 });
 const featuredCards = [...document.querySelectorAll(".featured button")];
-for (const [index,card] of featuredCards.entries()) {
+for (const card of featuredCards) {
   const brand = card.querySelector("strong").textContent;
   const id = card.dataset.record;
-  const fallback = index === 0 ? "https://i.ytimg.com/vi/54w1WR02vUw/hqdefault.jpg" : "";
+  const fallback = publicMedia(creativeVideos[id] || card.dataset.source).image;
   imageFor(card,brand,fallback);
   images.then(photos=>{
     if (!fallback && photos[id]) {
