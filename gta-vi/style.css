@@ -11,10 +11,10 @@ button {font: inherit; cursor: pointer}
 .filters {display:grid;grid-template-columns:2fr repeat(3,minmax(0,1fr));gap:12px}
 .filters label {display:grid;gap:5px;font-size:.88rem}
 .filters input,.filters select {width:100%;min-width:0;padding:10px 12px;border:1px solid var(--line);background:#151212;color:var(--paper);font:inherit}
-#status, #preview-credit {color:var(--muted)}
-.preview-button, #more, #preview-close, #preview-source {align-self:flex-start;border:1px solid var(--line);padding:7px 12px;background:#151212;color:var(--paper);font:inherit}
+#status, .feed-credit {color:var(--muted)}
+.preview-button, #more, #preview-close, .feed-source {align-self:flex-start;border:1px solid var(--line);padding:7px 12px;background:#151212;color:var(--paper);font:inherit}
 .preview-button {margin-top:auto}
-.preview-button:hover, #more:hover, #preview-source:hover {border-color:var(--red)}
+.preview-button:hover, #more:hover, .feed-source:hover {border-color:var(--red)}
 #more {margin-top:18px}
 dialog {width:min(840px,calc(100% - 24px));max-height:90vh;overflow:auto;background:#161313;color:var(--paper);border:1px solid var(--line);padding:20px}
 dialog::backdrop {background:#0a0909df}
@@ -22,7 +22,21 @@ dialog form {display:flex;justify-content:flex-end}
 dialog iframe,dialog video,dialog img {display:block;border:0;width:100%;max-height:65vh;object-fit:contain;background:#0a0909}
 dialog iframe {aspect-ratio:16/9}
 dialog small {display:block;margin-top:6px;color:var(--muted)}
-#preview-story {line-height:1.6}
-#preview-source {display:inline-block}
+.feed-story {line-height:1.6}
+.feed-source {display:inline-block}
 @media (max-width: 770px) { .filters {grid-template-columns:repeat(2,minmax(0,1fr))} }
 .campaign .thumbnail {cursor:pointer}
+dialog {padding:0; background:#0a0909}
+dialog form {position:sticky;top:0;z-index:2;align-items:center;justify-content:space-between;gap:16px;padding:12px 18px;background:#0a0909;border-bottom:1px solid var(--line)}
+dialog form h2 {margin:0;font-size:1.1rem}
+.feed-post {margin:16px;padding:20px;background:#161313;border:1px solid var(--line)}
+.feed-post header {display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.feed-post h3 {font-size:clamp(1.28rem,3vw,1.9rem);line-height:1.18;margin:12px 0}
+.feed-media {margin-inline:-20px}
+.feed-media small,.feed-media>p {padding-inline:20px}
+#feed-more {margin:0 16px 16px;border:1px solid var(--line);padding:7px 12px;background:#151212;color:var(--paper)}
+@media (max-width: 480px) {
+  dialog {width:calc(100% - 12px);max-height:94dvh}
+  .feed-post {margin:10px;padding:14px}
+  .feed-media {margin-inline:-14px}
+}

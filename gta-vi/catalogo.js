@@ -52,11 +52,17 @@ function node(tag, text) {
   return element;
 }
 const preview = document.querySelector("#preview");
-const previewTitle = document.querySelector("#preview-title");
-const previewMedia = document.querySelector("#preview-media");
-const previewStory = document.querySelector("#preview-story");
-const previewSource = document.querySelector("#preview-source");
-const previewCredit = document.querySelector("#preview-credit");
+const feed = document.querySelector("#preview-feed");
+const feedMore = document.querySelector("#feed-more");
+const postTemplate = document.querySelector("#feed-post");
+const feedBatch = 4;
+let feedItems = [];
+let nextPost = 0;
+const feedObserver = new IntersectionObserver(([entry])=>{
+  if (entry.isIntersecting && preview.open) appendPosts();
+},{root:preview,rootMargin:"280px"});
+feedObserver.observe(feedMore);
+feedMore.addEventListener("click",appendPosts);
 const previewClose = document.querySelector("#preview-close");
 const previewCopy = {
   pt:["Fechar","Ver peça","Imagem vinculada à fonte","Peça pública indisponível para exibição aqui."],
@@ -84,14 +90,20 @@ function publicMedia(value) {
   if (/\.(?:jpe?g|png|webp|avif|gif)$/i.test(url.pathname)) return {image:url.href};
   return {};
 }
-function showPreview(title, media, image, credit, story, source) {
+function feedPost(item) {
   const labels = previewCopy[lang];
-  previewTitle.textContent = title;
-  previewCredit.textContent = credit || "";
-  previewStory.textContent = story || "";
-  previewStory.hidden = !story;
-  previewSource.hidden = true;
-  previewSource.removeAttribute("href");
+  const post = postTemplate.content.firstElementChild.cloneNode(true);
+  const title = item.title || item.brand;
+  const previewMedia = post.querySelector(".feed-media");
+  const previewSource = post.querySelector(".feed-source");
+  post.querySelector(".eyebrow").textContent = item.brand || "GTA VI";
+  post.querySelector(".feed-credit").textContent = [item.location,item.date,
+    creativeCredits[item.id] || item.source_name].filter(Boolean).join(" · ");
+  post.querySelector("h3").textContent = title;
+  const story = post.querySelector(".feed-story");
+  story.textContent = item.summary || "";
+  story.hidden = !item.summary;
+  const source = openSources[item.id] || item.source_url;
   try {
     const destination = new URL(source);
     if (destination.protocol === "https:" && !/(^|\.)folha\.uol\.com\.br$/.test(destination.hostname)) {
@@ -101,13 +113,14 @@ function showPreview(title, media, image, credit, story, source) {
     }
   } catch {}
   previewMedia.replaceChildren();
-  const piece = publicMedia(media);
-  image ||= piece.image;
+  const piece = publicMedia(creativeVideos[item.id] || item.source_url);
+  const image = item.thumbnail || thumbs[item.id] || piece.image;
   const unavailable = ()=>previewMedia.replaceChildren(node("p",labels[3]));
   const showImage = ()=>{
     if (!image) { unavailable(); return; }
     const img = node("img","");
     img.alt = title;
+    img.loading = "lazy";
     img.referrerPolicy = "no-referrer";
     img.addEventListener("error", unavailable,{once:true});
     img.src = image;
@@ -116,12 +129,15 @@ function showPreview(title, media, image, credit, story, source) {
   if (piece.embed) {
     const frame = node("iframe","");
     frame.title = title;
+    frame.loading = "lazy";
     frame.allowFullscreen = true;
     frame.src = piece.embed;
     previewMedia.append(frame);
   } else if (piece.video) {
     const video = node("video","");
     video.controls = true;
+    video.preload = "none";
+    if (image) video.poster = image;
     video.playsInline = true;
     video.src = piece.video;
     video.addEventListener("error",showImage,{once:true});
@@ -129,9 +145,28 @@ function showPreview(title, media, image, credit, story, source) {
   } else {
     showImage();
   }
-  preview.showModal();
+  return post;
 }
-preview.addEventListener("close",()=>previewMedia.replaceChildren());
+function appendPosts() {
+  const next = feedItems.slice(nextPost,nextPost + feedBatch);
+  nextPost += next.length;
+  feed.append(...next.map(feedPost));
+  feedMore.hidden = nextPost >= feedItems.length;
+}
+function openFeed(item, ordered) {
+  const index = ordered.findIndex(entry=>entry.id === item.id);
+  feedItems = [item,...ordered.slice(index + 1)];
+  nextPost = 0;
+  feed.replaceChildren();
+  appendPosts();
+  preview.showModal();
+  preview.scrollTop = 0;
+}
+preview.addEventListener("close",()=>{
+  feed.replaceChildren();
+  feedItems = [];
+  feedMore.hidden = true;
+});
 preview.addEventListener("click",event=>{ if (event.target === preview) preview.close(); });
 function imageFor(card, brand, url) {
   const thumb = node("div", "");
@@ -169,8 +204,7 @@ function render() {
     const button = node("button",previewCopy[lang][1]);
     button.type = "button";
     button.className = "preview-button";
-    const open = ()=>showPreview(item.title || item.brand,creativeVideos[item.id] || item.source_url,
-      thumbs[item.id],creativeCredits[item.id] || item.source_name,item.summary,openSources[item.id] || item.source_url);
+    const open = ()=>openFeed(item,matches);
     button.addEventListener("click",open);
     imageFor(card,item.brand || "GTA VI",item.thumbnail).addEventListener("click",open);
     card.append(button);
@@ -245,8 +279,8 @@ for (const [index,card] of featuredCards.entries()) {
     }
   });
   card.addEventListener("click",()=>{
-    const item = entries.find(entry=>entry.id === id);
-    showPreview(card.dataset.title,creativeVideos[id] || card.dataset.source,
-      card.querySelector("img")?.src, item?.source_name || brand,item?.summary,card.dataset.source);
+    const entry = entries.find(item=>item.id === id);
+    openFeed({...entry,id,title:card.dataset.title,brand,
+      source_url:card.dataset.source,thumbnail:card.querySelector("img")?.src},entries);
   });
 }

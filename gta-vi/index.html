@@ -8,9 +8,9 @@
 <link rel="canonical" href="https://dropp.ad/gta-vi/">
 <link rel="icon" href="/favicon.svg">
 <link rel="stylesheet" href="/christmas/style.css?v=4">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 <script src="idiomas.js?v=2" defer></script>
-<script src="catalogo.js?v=5" defer></script>
+<script src="catalogo.js?v=6" defer></script>
 </head>
 <body>
 <div class="wrap">
@@ -43,14 +43,20 @@
 <noscript><p>Ative o JavaScript para usar os filtros ou consulte a lista de origem.</p></noscript>
 </section>
 </main>
-<dialog id="preview" aria-labelledby="preview-title">
-<form method="dialog"><button type="submit" id="preview-close">Fechar</button></form>
-<h2 id="preview-title"></h2>
-<div id="preview-media"></div>
-<p id="preview-story"></p>
-<p id="preview-credit"></p>
-<a id="preview-source" hidden target="_blank" rel="noopener"></a>
+<dialog id="preview" aria-labelledby="feed-title">
+<form method="dialog"><h2 id="feed-title" data-copy="catalog">Catálogo</h2><button type="submit" id="preview-close">Fechar</button></form>
+<div id="preview-feed"></div>
+<button type="button" id="feed-more" data-copy="more" hidden>Mostrar mais</button>
 </dialog>
+<template id="feed-post">
+<article class="feed-post">
+<header><span class="eyebrow"></span><small class="feed-credit"></small></header>
+<h3></h3>
+<div class="feed-media"></div>
+<p class="feed-story"></p>
+<a class="feed-source" hidden target="_blank" rel="noopener"></a>
+</article>
+</template>
 <footer><a href="/">Dropp.ad ↗</a><a href="https://www.gta6brands.com/data/" data-copy="credit">Dados: GTA 6 Brands · edição de 4 de dezembro de 2026 ↗</a></footer>
 </div>
 </body>
