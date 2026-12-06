@@ -1,6 +1,6 @@
 # dropp.ad · guia completo para continuar o projeto (em outra conta do Claude)
 
-Atualizado em 27/11/2026. Este arquivo explica **tudo** o que existe no projeto: o site, os robôs, as contas e serviços ligados, os segredos, as regras de conteúdo do Pedro, o que está pendente e como retomar o trabalho numa conta nova do Claude.
+Atualizado em 06/12/2026. Este arquivo explica **tudo** o que existe no projeto: o site, os robôs, as contas e serviços ligados, os segredos, as regras de conteúdo do Pedro, o que está pendente e como retomar o trabalho numa conta nova do Claude.
 
 ---
 
@@ -9,7 +9,8 @@ Atualizado em 27/11/2026. Este arquivo explica **tudo** o que existe no projeto:
 - **O que é:** https://dropp.ad, um feed das campanhas publicitárias que estrearam hoje no mundo. Cada campanha é um post com o filme tocando (YouTube, Vimeo, Instagram, TikTok), estilo rede social, com calendário para o arquivo.
 - **Onde mora:** repositório GitHub **dropp-ad/droppad** (organização `dropp-ad`, branch `main`), publicado pelo GitHub Pages no domínio `dropp.ad`.
 - **Quem atualiza:** robôs em Python que rodam sozinhos no GitHub Actions (a cada minuto e de hora em hora). **Não dependem do Claude nem de computador ligado.**
-- **Dono:** Pedro Rosas (conta pessoal do GitHub `pedrorosas`; o repositório antigo era `pedrorosas/estreou-hoje`). Nomes antigos do projeto: "Estreou Hoje", "AD Drop", "Adrop", "dropp Ad".
+- **Dono:** Pedro Rosas (conta pessoal do GitHub `pedrorosas`; o repositório antigo era `pedrorosas/estreou-hoje`). Nomes antigos do projeto: "Estreou Hoje", "AD Drop", "Adrop", "dropp Ad", "droppAd", "droppad".
+- **Nome oficial (decidido em 06/12/2026):** **dropp.ad**, sempre em minúsculas, no site, nos textos e nos perfis. Use "droppad" só onde não cabe ponto (ex.: nome do repositório).
 
 ---
 
@@ -26,6 +27,8 @@ Atualizado em 27/11/2026. Este arquivo explica **tudo** o que existe no projeto:
    ```
    Depois: recadastrar os segredos da seção 3, ligar o GitHub Pages (Settings → Pages → Source: GitHub Actions) e apontar o DNS do dropp.ad na Namecheap para o GitHub Pages.
 
+**Mudanças no código:** em 06/12 o trabalho foi feito por pull requests (PR #1 a #4, todos com merge). Se o push direto na `main` for bloqueado, abra um PR e peça para o Pedro aprovar. **Sempre que mudar `supabase/functions/postar/`, implante a função de novo no Supabase** (veja a seção 2): o merge sozinho não atualiza a função que está no ar.
+
 **Jeito de trabalhar com o Pedro:** ele manda prints do site com "não é pra mostrar post assim"; o Claude descobre o *tipo* de post e cria um filtro (nunca bloqueia a conta da agência), testa o filtro no feed inteiro para não pegar campanha de verdade, roda `python robo/limpar_feed.py` e publica. Quando ele diz "não publique ainda", o Claude só faz commit local e publica tudo junto quando ele pedir.
 
 ---
@@ -36,11 +39,11 @@ Atualizado em 27/11/2026. Este arquivo explica **tudo** o que existe no projeto:
 |---|---|---|
 | **GitHub** (org `dropp-ad`, repo `droppad`) | código, campanhas, robôs, hospedagem | Pages publica pelo workflow `publicar.yml`. Domínio no arquivo `CNAME` (dropp.ad). |
 | **Namecheap** | domínio `dropp.ad` e e-mail | E-mail **catch-all**: qualquer `@dropp.ad` (ex.: `contato@dropp.ad`) cai no Gmail do Pedro. DNS aponta para o GitHub Pages. |
-| **Supabase** (projeto `lwbqnvmagcplfheabcqp`) | comentários, login Google, contador de acessos, formulário de contato | URL e chave pública em `app.js` (`SUPABASE_URL`, `SUPABASE_KEY`; podem ficar no site). Tabelas: `comments` (`supabase/comentarios.sql`), `visits` e `admins` (`supabase/acessos.sql`), `contacts` (formulário "fale com a gente"). Login Apple desligado (`APPLE_LOGIN = false`). Os dados (comentários, acessos) **não** estão no backup: exporte em CSV pelo Table Editor se quiser cópia. |
-| **Painel** (`dropp.ad/painel.html`) | ver acessos do site | Só quem está na tabela `admins` vê. |
-| **Meta / Instagram Graph API** | ler o Instagram de ~700 agências | Conta **@addrop.feed** (Business), ligada à Página do Facebook "AD Drop". Segredos `IG_TOKEN` e `IG_USER_ID`. O token vence: quando o log do vigia mostrar "INSTAGRAM: token recusado", gere outro na Meta e troque o segredo. |
+| **Supabase** (projeto **"dropp.ad"**, ID `lwbqnvmagcplfheabcqp`, São Paulo; antes se chamava "ad-drop") | comentários, login Google, contador de acessos, formulário de contato, moderação e a função `postar` do painel | URL e chave pública em `app.js` (`SUPABASE_URL`, `SUPABASE_KEY`; podem ficar no site). Tabelas: `comments` (`supabase/comentarios.sql`), `visits` e `admins` (`supabase/acessos.sql`), `contacts` (formulário "fale com a gente"), `campanhas_ocultas` (`supabase/moderacao.sql`, posts escondidos pela aba Moderação). **Edge Function `postar`** (`supabase/functions/postar/index.ts`, um arquivo só, verificação de JWT **desligada** porque a própria função confere o login): gera o rascunho com o Gemini e grava a campanha no `campaigns.json` pelo GitHub. Segredos da função (no Supabase, não no GitHub): `GEMINI_API_KEY` e `DROPP_GITHUB_TOKEN`. **Para implantar de novo:** `supabase functions deploy postar --project-ref lwbqnvmagcplfheabcqp` ou, pelo Chrome, Supabase → Edge Functions → postar → Code → colar o `index.ts` da `main` → "Deploy updates" (última implantação: 06/12/2026, depois do PR #4). Login Apple desligado (`APPLE_LOGIN = false`). Os dados (comentários, acessos) **não** estão no backup: exporte em CSV pelo Table Editor se quiser cópia. |
+| **Painel** (`dropp.ad/painel.html`) | administrar o site | Só quem está na tabela `admins` vê. Três abas: **Acessos** (visitas, inclusive dos especiais de Natal e GTA VI), **Moderação** (esconde um post na hora, sem esperar publicação) e **Postar** (cola um link → a função `postar` gera o rascunho → o Pedro revisa e aprova → a campanha entra no feed). Importa matérias públicas de veículos, do Clube de Criação e galerias do LinkedIn; tem busca de pautas por tema e rascunho manual sem IA. |
+| **Meta / Instagram Graph API** | ler o Instagram de ~700 agências | Conta **@dropp.ad** (Business; antes @addrop.feed), nome exibido "dropp.ad", foto igual ao logo do LinkedIn (o "d" vermelho cromado), bio em PT e EN. Ligada à Página do Facebook "AD Drop" (ID 1556368284217435; a troca do nome para "dropp.ad" foi preparada em 06/12 e depende da senha do Pedro, veja Pendências). O robô usa o ID da conta, não o @, então a troca do @ não afetou nada. Segredos `IG_TOKEN` e `IG_USER_ID`. O token vence: quando o log do vigia mostrar "INSTAGRAM: token recusado", gere outro na Meta e troque o segredo. |
 | **Apify** (HarvestAPI) e **Coresignal** | posts do LinkedIn das agências e curadores (teste lado a lado, planos grátis) | Segredos `APIFY_TOKEN` e `CORESIGNAL_TOKEN`. Roda 2x por dia. Ainda não foi decidido qual dos dois fica. |
-| **LinkedIn – Página droppAd** | perfil "Estreou hoje" que posta as campanhas | Página criada em 26/11/2026, ID **145513658**, admin: Pedro. Logo: o "d" do site. |
+| **LinkedIn – Página droppAd** | perfil "Estreou hoje" que posta as campanhas | Página criada em 26/11/2026, ID **145513658**, admin: Pedro. Logo: o "d" vermelho cromado sobre fundo preto. O nome da Página no LinkedIn ainda é "droppAd". Postando sozinha pelo Make desde o início de dezembro. |
 | **LinkedIn – app de desenvolvedor "droppAd Publisher"** | (opcional) postar pela API oficial | App ID 265168150, Client ID `77dg5f3a8dtvxn`, verificado pela Página, e-mail comercial `contato@dropp.ad` confirmado. O acesso "Community Management API" **não foi pedido**: o LinkedIn só aprova para empresa registrada (seria pela Rosas Publicidade, com CNPJ e endereço). Por isso usamos o Make. |
 | **Make** (make.com, conta do Pedro via Google) | publicar na Página droppAd sem precisar de aprovação do LinkedIn | Cenário **"dropp.ad → LinkedIn (Estreou hoje)"** (ID 7205858): Webhook → HTTP baixa a capa → LinkedIn "Create a Company Text Post" (tipo Article: link + título + capa) na Página droppAd, com a conexão "Pedro's LinkedIn connection". Webhook: guardado no segredo `LINKEDIN_WEBHOOK` (não divulgar: quem tem o link posta na Página). Plano grátis: ~1.000 operações/mês, 3 por post → limite de 10 posts/dia no robô. |
 | **Google Search Console** | site no Google | Arquivo de verificação `google70ed4a174e58c73b.html`. Cada campanha tem página própria `/c/<id>/` e há `sitemap.xml` (gerados por `tools/paginas.py`). |
@@ -52,13 +55,15 @@ Atualizado em 27/11/2026. Este arquivo explica **tudo** o que existe no projeto:
 
 | Segredo | Usado por | De onde vem |
 |---|---|---|
-| `IG_TOKEN` | vigia, ig-retroativo, ig-diagnostico, testar-instagram | Meta for Developers (token da conta @addrop.feed) |
-| `IG_USER_ID` | mesmos | ID da conta @addrop.feed na Graph API |
+| `IG_TOKEN` | vigia, ig-retroativo, ig-diagnostico, testar-instagram | Meta for Developers (token da conta @dropp.ad, antiga @addrop.feed; vence em 23/01/2027) |
+| `IG_USER_ID` | mesmos | ID da conta @dropp.ad na Graph API (17841403864312908; não muda com a troca do @) |
 | `APIFY_TOKEN` | linkedin-teste | apify.com → Settings → Integrations |
 | `CORESIGNAL_TOKEN` | linkedin-teste | coresignal.com → API keys |
 | `LINKEDIN_WEBHOOK` | linkedin-postar | endereço do webhook do cenário no Make |
 
 Os segredos **não** vêm no backup e o Claude não consegue lê-los. Se o repositório continuar o mesmo, eles continuam lá.
+
+A função `postar` tem segredos próprios, guardados no Supabase (Edge Functions → Secrets): `GEMINI_API_KEY` (Google AI Studio, projeto sem faturamento; modelo `gemini-3.1-flash-lite`, trocável por `DROPP_GEMINI_MODEL`) e `DROPP_GITHUB_TOKEN` (token com escrita em Contents só no `dropp-ad/droppad`).
 
 ---
 
@@ -70,10 +75,14 @@ Os segredos **não** vêm no backup e o Claude não consegue lê-los. Se o repos
   - **Tela cheia:** o YouTube tem a dele. Vimeo, Instagram e TikTok têm um botão próprio (canto de cima); no iPhone o quadro cobre a tela.
   - **Instagram:** no celular, tocar no vídeo abre o post no Instagram, e há o botão "Abrir no Instagram ↗".
   - **Idioma:** detecta o país do visitante e mostra o site e as campanhas em PT, EN ou ES (traduções em cada campanha, campo `tr`).
-  - Comentários (Supabase), compartilhar com link `/c/<id>/`, calendário, modo 🔥 (views do YouTube), filtro Mundo/país.
+  - Comentários (Supabase), compartilhar com link `/c/<id>/`, calendário, modo 🔥 (views do YouTube), filtro Mundo/país, busca de campanhas no cabeçalho.
+  - `moderacao-publica.js`: lê os posts escondidos no Supabase a cada 60 s e tira da tela sem recarregar o feed.
+  - Tradutor automático só para texto que ainda não está na língua de quem lê.
+- **Especiais:** `christmas/` (Especial de Natal, ~140 campanhas, banner na timeline, gerado por `tools/especial_natal.py`) e `gta-vi/` (Especial GTA VI, peças em modal, idiomas em `idiomas.js`).
 - `campaigns.json`: todas as campanhas (os robôs escrevem aqui). `novidades.json`: o site confere a cada minuto e só baixa tudo de novo quando muda. `arquivo.json`: anos anteriores. `views.json`: visualizações para o modo 🔥.
 - `tools/feed.py` gera o `feed.json` enxuto; `tools/paginas.py` gera as páginas `/c/`, `/es/c/`, `/en/c/`, o `sitemap.xml` e o `robots.txt` (na publicação, não ficam no repositório).
 - `privacidade.html`: política de privacidade (usada também no app do LinkedIn).
+- `tools/moderacao.py`: na publicação, aplica a moderação do Supabase (3 tentativas; se o Supabase falhar, a publicação segue).
 
 ---
 
@@ -97,7 +106,7 @@ Os segredos **não** vêm no backup e o Claude não consegue lê-los. Se o repos
 
 Para desligar qualquer um: Actions → nome do workflow → ⋯ → Disable workflow.
 
-**Fontes** (`robo/fontes.json`): 60 feeds de imprensa (BR, LatAm, EUA, Europa, APAC, Oriente Médio), 308 sites, 373 agências (site, YouTube, Instagram), 704 contas de Instagram, **190 canais oficiais de marcas no YouTube** (GEICO, McDonald's, Coca-Cola, Itaú, Nubank, John Lewis, Telcel...; só entra vídeo com cara de comercial), 24 buscas de notícias, `ig_bloqueadas` (contas trocadas, ex.: `@crispin` é um músico, não a agência).
+**Fontes** (`robo/fontes.json`): 60 feeds de imprensa (BR, LatAm, EUA, Europa, APAC, Oriente Médio), 308 sites, 430 agências (site, YouTube, Instagram, LinkedIn; 43 entraram em 06/12, inclusive os escritórios com o nome novo da Leo: Leo UK, Leo Germany, Leo Hong Kong), 714 contas de Instagram, **190 canais oficiais de marcas no YouTube** (GEICO, McDonald's, Coca-Cola, Itaú, Nubank, John Lewis, Telcel...; só entra vídeo com cara de comercial), 24 buscas de notícias, `ig_bloqueadas` (contas trocadas, ex.: `@crispin` é um músico, não a agência).
 
 **Memória dos robôs** (não apagar): `robo/estado.json` (canais achados, descartadas), `robo/vigia.json` (rodízio, contas do Instagram achadas), `robo/midia.json`, `robo/clube.json`, `robo/creditos.json`, `robo/ig_retro.json`, `robo/linkedin_teste.json`, `robo/linkedin_postar.json`.
 
@@ -136,15 +145,19 @@ Para desligar qualquer um: Actions → nome do workflow → ⋯ → Disable work
 
 ## 7. Pendências
 
-1. **Ligar a postagem automática no LinkedIn:** ativar o cenário no Make (chave "Inactive" → ligado) e cadastrar o segredo `LINKEDIN_WEBHOOK` no GitHub (valor: o endereço do webhook do cenário, em Make → cenário → módulo Webhook). Depois disso o primeiro post sai sozinho no próximo :07 ou :37.
-2. Marcar agência e marca nos posts do LinkedIn (o Make aceita menção `@[Nome](urn:li:organization:ID)`; falta o ID da Página de cada agência/marca).
-3. Perfis automáticos no Instagram, Threads e X.
-4. Créditos clicáveis na página de cada campanha.
-5. Arquivo histórico de ~5 anos navegável pelo calendário.
-6. Decidir entre Apify e Coresignal no LinkedIn (e talvez subir para 4 leituras por dia).
-7. Achar o Instagram certo da agência Crispin (o robô procura sozinho).
-8. (Opcional) tela de entrada com botão "Entrar", para o som valer desde o primeiro filme.
-9. (Opcional) acesso oficial à API do LinkedIn pela Rosas Publicidade (CNPJ e endereço), dispensando o Make.
+1. **Nome da Página do Facebook:** a troca de "AD Drop" para "dropp.ad" ficou pronta em Configurações → Nome, esperando a senha do Pedro. Depois de confirmada, o Facebook analisa o nome e ele fica travado por 60 dias. Se recusar "dropp.ad" por parecer endereço, usar "droppad".
+2. **Link na bio do Instagram:** pelo navegador o Instagram não deixa pôr link. Adicionar `https://dropp.ad` pelo app no celular.
+3. Trocar o nome da Página do LinkedIn de "droppAd" para "dropp.ad".
+4. Campo "agência" com lixo em alguns posts ("Of", "Friends" de Scholz & Friends, "Partners", "YouTube"): o robô corta o nome no "&" ou pega palavra solta. Quebra os créditos e as marcações.
+5. (Ideia) Busca por hashtag na API oficial do Instagram (#newcampaign, #novacampanha…), que acha agências fora da lista; exige App Review da Meta. Outras ideias levantadas em 06/12: `yt-dlp` para baixar o filme dos posts e `videohash` para pegar campanha repetida pelo próprio vídeo.
+6. Marcar agência e marca nos posts do LinkedIn (o Make aceita menção `@[Nome](urn:li:organization:ID)`; falta o ID da Página de cada agência/marca).
+7. Perfis automáticos no Instagram, Threads e X.
+8. Créditos clicáveis na página de cada campanha.
+9. Arquivo histórico de ~5 anos navegável pelo calendário.
+10. Decidir entre Apify e Coresignal no LinkedIn (e talvez subir para 4 leituras por dia).
+11. Achar o Instagram certo da agência Crispin (o robô procura sozinho).
+12. (Opcional) tela de entrada com botão "Entrar", para o som valer desde o primeiro filme.
+13. (Opcional) acesso oficial à API do LinkedIn pela Rosas Publicidade (CNPJ e endereço), dispensando o Make.
 
 ---
 
@@ -153,3 +166,4 @@ Para desligar qualquer um: Actions → nome do workflow → ⋯ → Disable work
 - Site criado como "Estreou Hoje" no GitHub do Pedro, depois "AD Drop", e por fim **dropp.ad** com domínio dropp.ad e repositório na organização `dropp-ad`.
 - Robôs: feeds, buscas, sites e portfólios de agências, YouTube de agências, Instagram (Graph API), Clube de Criação, LinkedIn (Apify/Coresignal), traduções, créditos, views, filmes e imagens.
 - Nov/2026: vigia a cada minuto; feed estilo rede social com comentários (Supabase); idioma por país; páginas por campanha; ordem por entrada mais recente; filtros de não-campanha (vários tipos, seção 6); junção de repetidas; busca de filme antes da imagem; autoplay com som; tela cheia; 190 canais de marcas e 10 veículos novos; Página droppAd no LinkedIn + app de desenvolvedor + cenário no Make + robô de postagem.
+- Dez/2026: Especial de Natal (~140 campanhas) e Especial GTA VI; painel com abas de Moderação e Postar (rascunho com Gemini, aprovação e publicação pela função `postar`); busca no cabeçalho; legendas em inglês em filmes do acervo; mais filtros de não-campanha (convites, boletins, dicas de CRM, promoções). 06/12: PR #1 (menos CPU ao publicar pelo painel), PR #2 (post do Intermarché e menos chamadas do site), PR #3 (43 agências novas no radar e nomes novos da Leo), PR #4 (nome padronizado como dropp.ad); função `postar` implantada de novo; Supabase renomeado para "dropp.ad"; Instagram virou @dropp.ad com logo e bio novos. Catálogo: 5.188 campanhas.
