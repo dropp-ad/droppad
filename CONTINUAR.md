@@ -1,4 +1,4 @@
-# droppad · guia completo para continuar o projeto (em outra conta do Claude)
+# dropp.ad · guia completo para continuar o projeto (em outra conta do Claude)
 
 Atualizado em 27/11/2026. Este arquivo explica **tudo** o que existe no projeto: o site, os robôs, as contas e serviços ligados, os segredos, as regras de conteúdo do Pedro, o que está pendente e como retomar o trabalho numa conta nova do Claude.
 
@@ -42,7 +42,7 @@ Atualizado em 27/11/2026. Este arquivo explica **tudo** o que existe no projeto:
 | **Apify** (HarvestAPI) e **Coresignal** | posts do LinkedIn das agências e curadores (teste lado a lado, planos grátis) | Segredos `APIFY_TOKEN` e `CORESIGNAL_TOKEN`. Roda 2x por dia. Ainda não foi decidido qual dos dois fica. |
 | **LinkedIn – Página droppAd** | perfil "Estreou hoje" que posta as campanhas | Página criada em 26/11/2026, ID **145513658**, admin: Pedro. Logo: o "d" do site. |
 | **LinkedIn – app de desenvolvedor "droppAd Publisher"** | (opcional) postar pela API oficial | App ID 265168150, Client ID `77dg5f3a8dtvxn`, verificado pela Página, e-mail comercial `contato@dropp.ad` confirmado. O acesso "Community Management API" **não foi pedido**: o LinkedIn só aprova para empresa registrada (seria pela Rosas Publicidade, com CNPJ e endereço). Por isso usamos o Make. |
-| **Make** (make.com, conta do Pedro via Google) | publicar na Página droppAd sem precisar de aprovação do LinkedIn | Cenário **"droppad → LinkedIn (Estreou hoje)"** (ID 7205858): Webhook → HTTP baixa a capa → LinkedIn "Create a Company Text Post" (tipo Article: link + título + capa) na Página droppAd, com a conexão "Pedro's LinkedIn connection". Webhook: guardado no segredo `LINKEDIN_WEBHOOK` (não divulgar: quem tem o link posta na Página). Plano grátis: ~1.000 operações/mês, 3 por post → limite de 10 posts/dia no robô. |
+| **Make** (make.com, conta do Pedro via Google) | publicar na Página droppAd sem precisar de aprovação do LinkedIn | Cenário **"dropp.ad → LinkedIn (Estreou hoje)"** (ID 7205858): Webhook → HTTP baixa a capa → LinkedIn "Create a Company Text Post" (tipo Article: link + título + capa) na Página droppAd, com a conexão "Pedro's LinkedIn connection". Webhook: guardado no segredo `LINKEDIN_WEBHOOK` (não divulgar: quem tem o link posta na Página). Plano grátis: ~1.000 operações/mês, 3 por post → limite de 10 posts/dia no robô. |
 | **Google Search Console** | site no Google | Arquivo de verificação `google70ed4a174e58c73b.html`. Cada campanha tem página própria `/c/<id>/` e há `sitemap.xml` (gerados por `tools/paginas.py`). |
 | **Claude in Chrome** | o Claude mexer nesses sites pelo navegador do Pedro | Extensão do Chrome, logada na mesma conta/organização do Claude. |
 
@@ -92,7 +92,7 @@ Os segredos **não** vêm no backup e o Claude não consegue lê-los. Se o repos
 | `ig-medidas.yml` (`ig_medidas.py`) | de hora em hora (:07) | Mede o recorte do vídeo dentro do embed do Instagram. |
 | `ig-retroativo.yml` | a cada 6 h (reserva) | Puxa os últimos meses de cada conta de Instagram. |
 | `linkedin-teste.yml` (`linkedin_teste.py`) | 2x por dia (8h13 e 20h13) | Posts do LinkedIn de agências e curadores (Apify x Coresignal) que viram campanha. Sem filme/imagem real (só o card azul "Posted on LinkedIn"), não entra. |
-| `linkedin-postar.yml` (`linkedin_postar.py`) | :07 e :37 de cada hora | Manda 1 campanha do dia (filmes primeiro, até 10/dia, nunca repete) ao webhook do Make, que posta na Página droppAd. Texto: "Estreou hoje: “Nome”, de Marca, criada pela Agência. Veja o filme no droppad 👇 link #EstreouHoje #publicidade #Marca #Agência". Sem o segredo `LINKEDIN_WEBHOOK`, não faz nada. Estado em `robo/linkedin_postar.json`. |
+| `linkedin-postar.yml` (`linkedin_postar.py`) | :07 e :37 de cada hora | Manda 1 campanha do dia (filmes primeiro, até 10/dia, nunca repete) ao webhook do Make, que posta na Página droppAd. Texto: "Estreou hoje: “Nome”, de Marca, criada pela Agência. Veja o filme no dropp.ad 👇 link #EstreouHoje #publicidade #Marca #Agência". Sem o segredo `LINKEDIN_WEBHOOK`, não faz nada. Estado em `robo/linkedin_postar.json`. |
 | `ig-diagnostico`, `medir-ig`, `testar-instagram`, `prints` | manual | Diagnósticos. |
 
 Para desligar qualquer um: Actions → nome do workflow → ⋯ → Disable workflow.
@@ -150,6 +150,6 @@ Para desligar qualquer um: Actions → nome do workflow → ⋯ → Disable work
 
 ## 8. Histórico resumido do que foi feito
 
-- Site criado como "Estreou Hoje" no GitHub do Pedro, depois "AD Drop", e por fim **droppad** com domínio dropp.ad e repositório na organização `dropp-ad`.
+- Site criado como "Estreou Hoje" no GitHub do Pedro, depois "AD Drop", e por fim **dropp.ad** com domínio dropp.ad e repositório na organização `dropp-ad`.
 - Robôs: feeds, buscas, sites e portfólios de agências, YouTube de agências, Instagram (Graph API), Clube de Criação, LinkedIn (Apify/Coresignal), traduções, créditos, views, filmes e imagens.
 - Nov/2026: vigia a cada minuto; feed estilo rede social com comentários (Supabase); idioma por país; páginas por campanha; ordem por entrada mais recente; filtros de não-campanha (vários tipos, seção 6); junção de repetidas; busca de filme antes da imagem; autoplay com som; tela cheia; 190 canais de marcas e 10 veículos novos; Página droppAd no LinkedIn + app de desenvolvedor + cenário no Make + robô de postagem.

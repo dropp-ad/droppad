@@ -40,8 +40,8 @@ T = {
     "origem": {"pt": "Origem", "en": "Origin", "es": "Origen"},
     "fonte": {"pt": "Fonte", "en": "Source", "es": "Fuente"},
     "ler": {"pt": "Ler a matéria completa em {s} ↗", "en": "Read the full story on {s} ↗", "es": "Leer la nota completa en {s} ↗"},
-    "ver_feed": {"pt": "Ver no droppad, com as campanhas do dia", "en": "Watch on droppad with today's campaigns",
-                 "es": "Ver en droppad con las campañas del día"},
+    "ver_feed": {"pt": "Ver no dropp.ad, com as campanhas do dia", "en": "Watch on dropp.ad with today's campaigns",
+                 "es": "Ver en dropp.ad con las campañas del día"},
     "mais_marca": {"pt": "Mais campanhas de {b}", "en": "More {b} campaigns", "es": "Más campañas de {b}"},
     "mais_agencia": {"pt": "Mais campanhas de {a}", "en": "More work by {a}", "es": "Más campañas de {a}"},
     "mesmo_dia": {"pt": "Estrearam no mesmo dia", "en": "Also launched that day", "es": "Se estrenaron el mismo día"},
@@ -157,7 +157,7 @@ def titulo_seo(c, lg):
         base = T["titulo_so_marca"][lg].format(b=b) if b else t
     if a and chave(a) != chave(b) and chave(a) not in chave(base) and len(base) + len(a) <= 82:
         base += " · " + a
-    return corta(base, 90) + " | droppad"
+    return corta(base, 90) + " | dropp.ad"
 
 
 def descricao_seo(c, lg):
@@ -228,7 +228,7 @@ def dados_estruturados(c, lg, titulo, desc, url, imagem):
         "@context": "https://schema.org", "@type": "CreativeWork", "name": texto(c, "title", lg), "headline": titulo,
         "description": desc, "url": url, "inLanguage": HTML_LANG[lg], "datePublished": c.get("date"),
         "genre": "Advertising", "keywords": T["chave"][lg].format(b=c.get("brand") or "", a=c.get("agency") or ""),
-        "publisher": {"@type": "Organization", "name": "droppad", "url": SITE},
+        "publisher": {"@type": "Organization", "name": "dropp.ad", "url": SITE},
     }
     if c.get("brand"):
         obra["about"] = {"@type": "Brand", "name": c["brand"]}
@@ -246,7 +246,7 @@ def dados_estruturados(c, lg, titulo, desc, url, imagem):
         if tipo == "yt":
             obra["video"]["contentUrl"] = "https://www.youtube.com/watch?v=" + ref
     trilha = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "droppad", "item": SITE + PREFIXO[lg] + "/"},
+        {"@type": "ListItem", "position": 1, "name": "dropp.ad", "item": SITE + PREFIXO[lg] + "/"},
         {"@type": "ListItem", "position": 2, "name": c.get("brand") or texto(c, "title", lg), "item": url}]}
     return json.dumps([obra, trilha], ensure_ascii=False).replace("</", "<\\/")
 
@@ -326,7 +326,7 @@ def pagina(c, lg, relacionadas):
 <link rel="canonical" href="{url}">
 {alternos}
 <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1">
-<meta property="og:site_name" content="droppad">
+<meta property="og:site_name" content="dropp.ad">
 <meta property="og:type" content="{ogtipo}">
 <meta property="og:title" content="{ogtitulo}">
 <meta property="og:description" content="{desc}">
@@ -344,7 +344,7 @@ def pagina(c, lg, relacionadas):
 <link rel="stylesheet" href="/c.css">
 </head>
 <body>
-<header><a href="{home}">droppad</a><span>{lema}</span></header>
+<header><a href="{home}">dropp.ad</a><span>{lema}</span></header>
 <main>
 <p class="kick">{estreou}</p>
 <h1>{h1}</h1>
@@ -357,12 +357,12 @@ def pagina(c, lg, relacionadas):
 {ler}
 {rel}
 </main>
-<footer>droppad · <a href="{home}">dropp.ad</a></footer>
+<footer><a href="{home}">dropp.ad</a></footer>
 </body>
 </html>
 """.format(
         hl=HTML_LANG[lg], titulo=esc(titulo), desc=esc(desc), kw=esc(T["chave"][lg].format(b=c.get("brand") or "", a=c.get("agency") or "")),
-        url=esc(url), alternos=alternos, ogtipo="video.other" if tipo else "article", ogtitulo=esc(titulo.replace(" | droppad", "")),
+        url=esc(url), alternos=alternos, ogtipo="video.other" if tipo else "article", ogtitulo=esc(titulo.replace(" | dropp.ad", "")),
         imagem=esc(imagem), oglocale=OG_LOCALE[lg], data=esc(c.get("date") or ""), og_video=og_video,
         ld=dados_estruturados(c, lg, titulo, desc, url, imagem), home=esc(PREFIXO[lg] + "/" if lg != "pt" else "/"),
         lema=esc(T["lema"][lg]), estreou=esc(T["estreou"][lg].format(d=data_por_extenso(c.get("date"), lg))),
@@ -378,8 +378,8 @@ NAO_LIGA = re.compile(r"^(t[íi]tulo|title|campanha|campaign|campaña|produto|pr
 TITULO_FICHA = {"pt": "Ficha técnica", "en": "Credits", "es": "Ficha técnica"}
 T["campanhas_de"] = {"pt": "Campanhas com {n}", "en": "Campaigns with {n}", "es": "Campañas con {n}"}
 T["titulo_pessoa"] = {"pt": "{n}: campanhas e créditos", "en": "{n}: campaigns and credits", "es": "{n}: campañas y créditos"}
-T["desc_pessoa"] = {"pt": "Campanhas com crédito de {n} no droppad: {lista}.", "en": "Campaigns credited to {n} on droppad: {lista}.",
-                    "es": "Campañas con créditos de {n} en droppad: {lista}."}
+T["desc_pessoa"] = {"pt": "Campanhas com crédito de {n} no dropp.ad: {lista}.", "en": "Campaigns credited to {n} on dropp.ad: {lista}.",
+                    "es": "Campañas con créditos de {n} en dropp.ad: {lista}."}
 T["titulo_agencia"] = {"pt": "{n}: campanhas da agência", "en": "{n}: agency campaigns", "es": "{n}: campañas de la agencia"}
 T["como"] = {"pt": "como {r}", "en": "as {r}", "es": "como {r}"}
 
@@ -463,7 +463,7 @@ def pagina_entidade(tipo, nome, itens, lg):
     for c, _ in itens:
         if c.get("brand") and c["brand"] not in marcas:
             marcas.append(c["brand"])
-    titulo = (T["titulo_agencia"] if tipo == "a" else T["titulo_pessoa"])[lg].format(n=nome) + " | droppad"
+    titulo = (T["titulo_agencia"] if tipo == "a" else T["titulo_pessoa"])[lg].format(n=nome) + " | dropp.ad"
     desc = corta(T["desc_pessoa"][lg].format(n=nome, lista=", ".join(marcas[:8])), 158)
     lis = "".join('<li><a href="%s">%s</a><small>%s · %s</small></li>' % (
         esc(PREFIXO[lg] + "/c/" + urllib.parse.quote(c["id"]) + "/"),
@@ -478,8 +478,8 @@ def pagina_entidade(tipo, nome, itens, lg):
 <meta property="og:title" content="{titulo}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE}/compartilhar.png"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">{ld}</script><link rel="stylesheet" href="/c.css"></head>
-<body><header><a href="{home}">droppad</a><span>{lema}</span></header>
-<main><h1>{nome}</h1><h2>{sub}</h2><ul>{lis}</ul></main><footer>droppad · <a href="{home}">dropp.ad</a></footer></body></html>
+<body><header><a href="{home}">dropp.ad</a><span>{lema}</span></header>
+<main><h1>{nome}</h1><h2>{sub}</h2><ul>{lis}</ul></main><footer><a href="{home}">dropp.ad</a></footer></body></html>
 """.format(hl=HTML_LANG[lg], titulo=esc(titulo), desc=esc(desc), url=esc(url), alternos=alternos, SITE=SITE, ld=ld,
            home=esc(PREFIXO[lg] + "/" if lg != "pt" else "/"), lema=esc(T["lema"][lg]), nome=esc(nome),
            sub=esc(T["campanhas_de"][lg].format(n=nome)), lis=lis)

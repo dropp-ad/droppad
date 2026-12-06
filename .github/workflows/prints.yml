@@ -25,7 +25,7 @@ jobs:
       - run: |
           cd prints
           git init -q -b diagnostico
-          git config user.name "droppad robô"
+          git config user.name "dropp.ad robô"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A && git commit -qm "prints $(date -u +%FT%TZ)"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" diagnostico

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Painel · droppad</title>
+<title>Painel · dropp.ad</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
   :root { --bg: #f3f1ec; --ink: #141414; --mut: #77746d; --line: rgba(0,0,0,.09); --card: #fff; --acc: #e4572e; }
@@ -124,7 +124,7 @@
     });
     var controles = el("div");
     controles.append(form, b);
-    msg("Painel privado do droppad.", controles);
+    msg("Painel privado do dropp.ad.", controles);
   }
 
   // nomes das campanhas para a lista de mais acessadas
@@ -324,7 +324,7 @@
           item.append(fonte, el("small", "mut", " · " + url.hostname));
           var publicado = fontes.get(chaveFonte(url.href)) || titulos.get(chaveTitulo(resultado.title));
           if (publicado) {
-            var campanha = el("a", null, " · Já na Dropp.ad");
+            var campanha = el("a", null, " · Já no dropp.ad");
             campanha.href = "/c/" + encodeURIComponent(publicado) + "/";
             item.appendChild(campanha);
           } else {
@@ -417,7 +417,7 @@
       };
       edicao.appendChild(grupo);
     });
-    var publicar = botao(edicao,"Publicar na Dropp.ad","submit");
+    var publicar = botao(edicao,"Publicar no dropp.ad","submit");
     function preencher(draft) {
       Object.keys(campos).forEach(function (key) {
         campos[key].value = key === "media" ? (Array.isArray(draft.media) ? draft.media.join("\n") : "") : (draft[key] || "");
@@ -495,7 +495,7 @@
   function desenhar(d) {
     app.textContent = "";
     var h = el("header");
-    var t = el("div"); t.appendChild(el("h1", null, "Painel · droppad"));
+    var t = el("div"); t.appendChild(el("h1", null, "Painel · dropp.ad"));
     var sub = el("div", "mut small"); sub.textContent = "Só você vê esta página. "; var sair = el("a", null, "sair"); sair.href = "#";
     sair.addEventListener("click", function (e) { e.preventDefault(); sb.auth.signOut().then(function () { rascunhoPostar = null; entrar(); }); });
     sub.appendChild(sair); t.appendChild(sub);
@@ -634,7 +634,7 @@
         var topo = el("div", "msg-top");
         topo.appendChild(el("span", "msg-tipo", TIPO[m.kind] || m.kind));
         var a = el("a", null, m.email);
-        a.href = "mailto:" + m.email + "?subject=" + encodeURIComponent("Re: droppad · " + (TIPO[m.kind] || ""));
+        a.href = "mailto:" + m.email + "?subject=" + encodeURIComponent("Re: dropp.ad · " + (TIPO[m.kind] || ""));
         topo.appendChild(a);
         topo.appendChild(el("span", "mut", (m.country ? bandeira(m.country) + " " : "") +
           new Date(m.at).toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" })));
