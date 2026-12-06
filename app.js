@@ -390,7 +390,14 @@
     rodarTraducao();
     return tarefa;
   }
-  function localizarNo(no, lingua) {
+  // O catálogo é escrito em português e o robô de traduções já grava inglês e espanhol (c.tl):
+  // só vale chamar o tradutor quando o texto ainda não está na língua de quem lê.
+  function jaNaLingua(lingua, c) {
+    return lingua === "pt" || !!(c && c.tl);
+  }
+  // c: a campanha do post no feed; nas páginas de campanha (sem c) quem decide é localizarDetalhe
+  function localizarNo(no, lingua, c) {
+    if (c && jaNaLingua(lingua, c)) return;
     var texto = no.data || no.textContent;
     if (!texto || !texto.trim()) return;
     if (no._linguaTexto === lingua) return;
@@ -403,6 +410,9 @@
   function localizarDetalhe(cont) {
     if (!cont) return;
     var lingua = LANG;
+    // /en/c/… e /es/c/… já são a página traduzida; /c/… está em português
+    var linguaDaPagina = (location.pathname.match(/^\/(en|es)\//) || [0, "pt"])[1];
+    if (lingua === linguaDaPagina) return;
     cont.querySelectorAll(":scope > h1, :scope > h2, :scope > p, dt, li > a, li > small").forEach(function (e) {
       Array.prototype.forEach.call(e.childNodes, function (n) {
         if (n.nodeType === 3) localizarNo(n, lingua);
@@ -655,7 +665,7 @@
     box.style.setProperty("--i", 3);
     var tituloNoticia = el("h3", null, c.title);
     box.appendChild(tituloNoticia);
-    localizarNo(tituloNoticia, LANG);
+    localizarNo(tituloNoticia, LANG, c);
     var body = el("div", "news-body");
     box.appendChild(body);
     // começa mostrando pouco (umas 3 linhas); "Ver mais" abre o resto
@@ -682,7 +692,7 @@
         if (!t || t.slice(0, 60) === shown || LIXO.test(t)) return false;
         var paragrafo = el("p", null, t);
         body.appendChild(paragrafo);
-        localizarNo(paragrafo, LANG);
+        localizarNo(paragrafo, LANG, c);
         total += t.length;
         return body.children.length >= 6 || total > 1600;
       });
@@ -715,11 +725,11 @@
   function textoDoPost(c) {
     var p = el("p", "txt"), t = fraseDe(c);
     p.title = c.title;
-    if (!CORTE.test(t)) { p.textContent = t; localizarNo(p, LANG); return p; }
+    if (!CORTE.test(t)) { p.textContent = t; localizarNo(p, LANG, c); return p; }
     var inicio = t.replace(CORTE, "");
     var trecho = document.createTextNode(inicio);
     p.appendChild(trecho);
-    localizarNo(trecho, LANG);
+    localizarNo(trecho, LANG, c);
     var more = el("button", "txt-more", "…");
     more.type = "button";
     more.setAttribute("aria-label", tr("Ler o resto do texto"));
@@ -745,7 +755,7 @@
           if (k) { p.appendChild(el("br")); p.appendChild(el("br")); }
           var paragrafo = document.createTextNode(s);
           p.appendChild(paragrafo);
-          localizarNo(paragrafo, LANG);
+          localizarNo(paragrafo, LANG, c);
         });
         if (c.url) { p.appendChild(document.createTextNode(" ")); p.appendChild(link("news-more", tr("Ler a matéria completa ↗"), c.url)); }
       });
@@ -2112,6 +2122,20 @@
     return text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   }
   function campanhaOculta(id) { return !!window.droppModeracao?.oculta(id); }
+  // Uma campanha ocultada no painel sai da tela sem recarregar o feed: quem está lendo não perde
+  // o lugar nem o filme que está tocando. (Uma restaurada volta na próxima visita.)
+  function retirarOcultasDoFeed() {
+    if (!state.list.length) return;
+    var antes = state.list.slice(0, state.shown);
+    var removidasNaTela = antes.filter(function (c) { return campanhaOculta(c.id); }).length;
+    state.list = state.list.filter(function (c) { return !campanhaOculta(c.id); });
+    state.shown = Math.max(0, state.shown - removidasNaTela);
+    document.querySelectorAll("#feed .post").forEach(function (art) {
+      if (!campanhaOculta(art.dataset.id)) return;
+      if (active && active.art === art) deactivate();
+      art.remove();
+    });
+  }
   function filtrarLista() {
     var termos = state.query ? state.query.split(/\s+/) : [];
     state.list = state.items.filter(function (c) {
@@ -2449,7 +2473,7 @@
     }
     window.addEventListener("dropp:moderacao", function () {
       retirarDetalheOculto();
-      if (state.items.length) renderAll();
+      retirarOcultasDoFeed();
     });
   });
   aplicarLingua(linguaContato()); // primeiro palpite (país salvo ou língua do navegador)

@@ -6,8 +6,12 @@
   var ocultas = new Set();
   var requisicao;
 
-  function atualizar() {
+  var ultimaConsulta = 0;
+  // forcar: o painel acabou de mudar a moderação neste navegador (evento "storage")
+  function atualizar(forcar) {
     if (requisicao) return requisicao;
+    if (forcar !== true && Date.now() - ultimaConsulta < 30000) return Promise.resolve();
+    ultimaConsulta = Date.now();
     requisicao = fetch(endpoint, {
       headers: {apikey: apikey},
       cache: "no-store",
@@ -28,15 +32,15 @@
   }
 
   window.droppModeracao = {
-    inicio: atualizar(),
+    inicio: atualizar(true),
     oculta: function (id) { return ocultas.has(id); },
     idDaPagina: function (url) {
       var m = new URL(url, location.href).pathname.match(/^\/(?:en\/|es\/)?c\/([^/]+)\/?$/);
       return m ? m[1] : "";
     }
   };
-  window.addEventListener("storage", function (evento) { if (evento.key === chave) atualizar(); });
-  window.addEventListener("pageshow", atualizar);
+  window.addEventListener("storage", function (evento) { if (evento.key === chave) atualizar(true); });
+  window.addEventListener("pageshow", function () { atualizar(); });
   document.addEventListener("visibilitychange", function () { if (!document.hidden) atualizar(); });
-  setInterval(function () { if (!document.hidden) atualizar(); }, 10000);
+  setInterval(function () { if (!document.hidden) atualizar(); }, 60000);
 })();
