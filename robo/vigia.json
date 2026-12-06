@@ -12,7 +12,7 @@
       "mod": "Fri, 04 Dec 2026 21:54:00 GMT"
     },
     "https://marcaspelomundo.com.br/feed/": {
-      "mod": "Sun, 06 Dec 2026 22:21:49 GMT"
+      "mod": "Sun, 06 Dec 2026 23:15:20 GMT"
     },
     "https://www.informabtl.com/feed/": {
       "etag": "W/\"af0e05931d64de434e40b533ed628e67\"",
@@ -41,15 +41,15 @@
       "mod": "Fri, 04 Dec 2026 13:18:22 GMT"
     },
     "https://www.merca20.com/feed/": {
-      "etag": "W/\"c34165f53097e812a944d45dec4c2da4\"",
-      "mod": "Sun, 06 Dec 2026 22:56:43 GMT"
+      "etag": "W/\"28633a33e8c1ffae7b0e7a57b3fd1a3b\"",
+      "mod": "Sun, 06 Dec 2026 23:20:56 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Sun, 06 Dec 2026 22:57:51 GMT"
+      "mod": "Sun, 06 Dec 2026 23:28:22 GMT"
     },
     "https://mumbrella.com.au/feed/": {
-      "etag": "\"26c3d3ac372679d629cbd9fca3cb64bf\"",
-      "mod": "Sun, 06 Dec 2026 22:37:40 GMT"
+      "etag": "\"76de2a61880205117c0aa18e4dbf3d49\"",
+      "mod": "Sun, 06 Dec 2026 23:22:22 GMT"
     },
     "https://www.cbnews.fr/rss.xml": {
       "etag": "W/\"1796556600-gzip\"",
@@ -64,12 +64,12 @@
       "mod": "Sat, 05 Dec 2026 12:15:51 GMT"
     },
     "https://campaignbrief.com/feed/": {
-      "etag": "\"11dfefd4a9f145d9b3964f63099663d2\"",
-      "mod": "Sun, 06 Dec 2026 22:49:47 GMT"
+      "etag": "\"5b830b15c60f24e5bb6b5c37a005ffdc\"",
+      "mod": "Sun, 06 Dec 2026 23:19:52 GMT"
     },
     "https://campaignbrief.co.nz/feed/": {
-      "etag": "\"d91336314cb6bfcaa723a13bf4a6d9c0\"",
-      "mod": "Sun, 06 Dec 2026 22:55:26 GMT"
+      "etag": "\"bfb6fa667aebb562b189a05869a493b6\"",
+      "mod": "Sun, 06 Dec 2026 23:16:19 GMT"
     },
     "https://www.afaqs.com/rss": {
       "mod": "Sun, 06 Dec 2026 12:03:46 GMT"
@@ -91,7 +91,7 @@
       "mod": "Tue, 29 Sep 2026 19:55:48 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Sun, 06 Dec 2026 22:57:52 GMT"
+      "mod": "Sun, 06 Dec 2026 23:28:24 GMT"
     },
     "https://www.medianews4u.com/feed/": {
       "etag": "W/\"cecd30c0e35736c3ec6264a62a8b4677-gzip\"",
@@ -168,7 +168,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Sun, 06 Dec 2026 22:57:11 GMT"
+      "mod": "Sun, 06 Dec 2026 23:28:05 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"21bf3d60f42063f24300a8b240438eb4\"",
@@ -285,10 +285,10 @@
       "mod": "Fri, 04 Dec 2026 13:25:45 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Sun, 06 Dec 2026 22:57:53 GMT"
+      "mod": "Sun, 06 Dec 2026 23:27:25 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Sun, 06 Dec 2026 22:52:50 GMT"
+      "mod": "Sun, 06 Dec 2026 23:21:41 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Fri, 04 Dec 2026 10:30:19 GMT"
@@ -302,7 +302,7 @@
       "mod": "Fri, 04 Dec 2026 21:47:28 GMT"
     },
     "https://www.bandt.com.au/feed/": {
-      "mod": "Sun, 06 Dec 2026 22:54:09 GMT"
+      "mod": "Sun, 06 Dec 2026 23:12:01 GMT"
     },
     "https://thestable.com.au/feed/": {
       "etag": "\"93c10e4554025c452c1bb6198490ee96\"",
@@ -320,10 +320,10 @@
       "mod": "Sun, 06 Dec 2026 11:00:00 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Sun, 06 Dec 2026 22:51:55 GMT"
+      "mod": "Sun, 06 Dec 2026 23:23:27 GMT"
     }
   },
-  "yt_pos": 357,
+  "yt_pos": 64,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1183,12 +1183,14 @@
       "Quantum Jump": "quantumjumpnz",
       "Outreach Nepal": "outreachnepal",
       "Special NZ": "",
-      "Duuna": "",
-      "Felina": ""
+      "Duuna": ""
     },
     "tentadas": {
       "Umana": [
         "umana"
+      ],
+      "Felina": [
+        "felina"
       ]
     },
     "pos": 14933,
@@ -1703,9 +1705,10 @@
       "Provoke Art Studio",
       "LePub Amsterdam",
       "Special NZ",
-      "Duuna"
+      "Duuna",
+      "Felina"
     ],
-    "rodadas": 12861,
+    "rodadas": 12862,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4570,8 +4573,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-06T23:11:48.887577+00:00",
-    "erro_token": "2026-12-06T22:41:48.887577+00:00"
+    "pausa_ate": "2026-12-06T23:42:18.722153+00:00",
+    "erro_token": "2026-12-06T23:12:18.722153+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5303,8 +5306,12 @@
     "https://www.contentgrip.com/jet2-little-things-campaign",
     "https://www.marketingdirecto.com/creacion/campanas-de-marketing/llamativa-valla-publicitaria-brota-enjambre-avispas-gigantes",
     "https://campaignbrief.com/freedom-turns-its-sleep-range-into-couture-in-rest-obsessed-campaign-via-the-general-store",
-    "https://www.bandt.com.au/86-of-young-aussies-say-they-hate-ads"
+    "https://www.bandt.com.au/86-of-young-aussies-say-they-hate-ads",
+    "https://www.bandt.com.au/off-campus-stars-mika-abdalla-josh-heuston-get-cosy-in-abercrombie-fitch-campaign",
+    "https://www.bandt.com.au/heinz-in-brazil-helps-anyone-with-a-beard-eat-messy-burgers-with-bizarre-trim-campaign",
+    "https://campaignbrief.co.nz/2026/12/06/countdown-to-free-entry-to-campaign-brief-new-zealand-agency-of-the-year-hot-list-2027-deadline-friday-18-december",
+    "https://campaignbrief.com/countdown-to-free-entry-to-campaign-brief-agency-of-the-year-cb-hot-list-2027-deadline-friday-18-december"
   ],
-  "ultima_rodada": "2026-12-06T22:57:48.574870+00:00",
+  "ultima_rodada": "2026-12-06T23:28:18.844402+00:00",
   "ultima_novidade": "2026-12-06T21:00:48.085775+00:00"
 }
