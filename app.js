@@ -1,4 +1,4 @@
-/* droppad (dropp.ad): timeline de campanhas, uma por vez na tela (rolagem que para em cada uma).
+/* dropp.ad: timeline de campanhas, uma por vez na tela (rolagem que para em cada uma).
    O quadro 16:9 fica no centro; com filme, toca sozinho e o texto aparece ao passar o
    mouse; sem filme, vira um carrossel com as fotos da matéria contando a ideia.
    Os dados vêm de feed.json: uma versão enxuta de campaigns.json, gerada na publicação (publicar.yml). */
@@ -330,12 +330,12 @@
     "Não foi possível carregar as campanhas. Recarregue a página em alguns minutos.": ["Couldn't load the campaigns. Reload the page in a few minutes.", "No se pudieron cargar las campañas. Recarga la página en unos minutos.", "Impossible de charger les campagnes. Rechargez la page dans quelques minutes.", "Kampagnen konnten nicht geladen werden. Lade die Seite in ein paar Minuten neu.", "Impossibile caricare le campagne. Ricarica la pagina tra qualche minuto.", "Campagnes laden lukt niet. Herlaad de pagina over een paar minuten.", "キャンペーンを読み込めませんでした。数分後に再読み込みしてください。", "캠페인을 불러오지 못했어요. 잠시 후 새로고침해 주세요.", "无法加载广告，请几分钟后刷新页面。"],
     "Carregando campanhas…": ["Loading campaigns…", "Cargando campañas…", "Chargement des campagnes…", "Kampagnen werden geladen…", "Caricamento campagne…", "Campagnes laden…", "キャンペーンを読み込み中…", "캠페인을 불러오는 중…", "正在加载广告…"],
     "Região": ["Region", "Región", "Région", "Region", "Regione", "Regio", "地域", "지역", "地区"],
-    "droppad, voltar ao topo": ["droppad, back to top", "droppad, volver arriba", "droppad, retour en haut", "droppad, nach oben", "droppad, torna su", "droppad, terug naar boven", "droppad、トップへ", "droppad, 맨 위로", "droppad，回到顶部"],
+    "dropp.ad, voltar ao topo": ["dropp.ad, back to top", "dropp.ad, volver arriba", "dropp.ad, retour en haut", "dropp.ad, nach oben", "dropp.ad, torna su", "dropp.ad, terug naar boven", "dropp.ad、トップへ", "dropp.ad, 맨 위로", "dropp.ad，回到顶部"],
     "Escolher uma data": ["Pick a date", "Elegir una fecha", "Choisir une date", "Datum wählen", "Scegli una data", "Kies een datum", "日付を選ぶ", "날짜 선택", "选择日期"],
     "Ver campanhas a partir de uma data": ["See campaigns from a date", "Ver campañas desde una fecha", "Voir les campagnes à partir d'une date", "Kampagnen ab einem Datum ansehen", "Vedi le campagne da una data", "Bekijk campagnes vanaf een datum", "日付からキャンペーンを見る", "날짜부터 캠페인 보기", "查看某日期起的广告"],
     "Voltar para hoje": ["Back to today", "Volver a hoy", "Revenir à aujourd'hui", "Zurück zu heute", "Torna a oggi", "Terug naar vandaag", "今日に戻る", "오늘로 돌아가기", "回到今天"],
     "Som dos filmes": ["Film sound", "Sonido de los videos", "Son des films", "Ton der Filme", "Audio dei video", "Geluid van de films", "動画の音声", "영상 소리", "视频声音"],
-    "droppad · as campanhas que estrearam hoje no mundo": ["droppad · the campaigns that launched today around the world", "droppad · las campañas que se estrenaron hoy en el mundo", "droppad · les campagnes sorties aujourd'hui dans le monde", "droppad · die Kampagnen, die heute weltweit gestartet sind", "droppad · le campagne uscite oggi nel mondo", "droppad · de campagnes die vandaag wereldwijd lanceerden", "droppad · 今日世界で公開された広告", "droppad · 오늘 전 세계에 공개된 캠페인", "droppad · 今天全球上线的广告"],
+    "dropp.ad · as campanhas que estrearam hoje no mundo": ["dropp.ad · the campaigns that launched today around the world", "dropp.ad · las campañas que se estrenaron hoy en el mundo", "dropp.ad · les campagnes sorties aujourd'hui dans le monde", "dropp.ad · die Kampagnen, die heute weltweit gestartet sind", "dropp.ad · le campagne uscite oggi nel mondo", "dropp.ad · de campagnes die vandaag wereldwijd lanceerden", "dropp.ad · 今日世界で公開された広告", "dropp.ad · 오늘 전 세계에 공개된 캠페인", "dropp.ad · 今天全球上线的广告"],
     "Brasil": ["Brazil", "Brasil", "Brésil", "Brasilien", "Brasile", "Brazilië", "ブラジル", "브라질", "巴西"],
     "América Latina": ["Latin America", "América Latina", "Amérique latine", "Lateinamerika", "America Latina", "Latijns-Amerika", "ラテンアメリカ", "라틴아메리카", "拉丁美洲"],
     "EUA e Canadá": ["US & Canada", "EE. UU. y Canadá", "États-Unis et Canada", "USA und Kanada", "USA e Canada", "VS en Canada", "米国・カナダ", "미국·캐나다", "美国和加拿大"],
@@ -436,7 +436,7 @@
     MESES = mesesDe(LANG);
     try { dn = new Intl.DisplayNames([LOCALE[LANG] || "en"], { type: "region" }); } catch (e) { dn = null; }
     document.documentElement.lang = LOCALE[LANG] || "en";
-    var tit = tr("droppad · as campanhas que estrearam hoje no mundo");
+    var tit = tr("dropp.ad · as campanhas que estrearam hoje no mundo");
     if (detAberto) tituloFeed = tit; else document.title = tit; // com a página de uma campanha aberta, o título é o dela
     var fch = document.querySelector(".detalhe-fechar");
     if (fch) fch.textContent = rotuloVoltar();
@@ -444,7 +444,7 @@
     function txt(id, pt) { var e = $(id); if (e) e.textContent = tr(pt); }
     attr("#chips", "aria-label", "Região");
     attr("#reg-sel", "aria-label", "Região");
-    attr("#top", "aria-label", "droppad, voltar ao topo");
+    attr("#top", "aria-label", "dropp.ad, voltar ao topo");
     attr(".cal-btn", "title", "Escolher uma data");
     attr("#cal-in", "aria-label", "Ver campanhas a partir de uma data");
     attr("#cal-x", "aria-label", "Voltar para hoje");
@@ -1088,7 +1088,7 @@
     closeMenu();
     var url = linkOf(c);
     var title = (c.brand ? c.brand + ": " : "") + c.title;
-    var txt = title + " · droppad";
+    var txt = title + " · dropp.ad";
     menu = el("div", "sharemenu");
     menu._for = btn;
     menu.setAttribute("role", "menu");
@@ -1616,7 +1616,7 @@
     playCentralDetalhe();
     det.querySelector(".detalhe-fechar").textContent = rotuloVoltar();
     document.documentElement.classList.add("com-detalhe");
-    tituloFeed = tr("droppad · as campanhas que estrearam hoje no mundo");
+    tituloFeed = tr("dropp.ad · as campanhas que estrearam hoje no mundo");
     var m = location.pathname.match(/\/c\/([^/]+)\/?$/);
     return m ? decodeURIComponent(m[1]) : "";
   }
@@ -2026,7 +2026,7 @@
     arte.height = 942;
     arte.loading = "lazy";
     arte.decoding = "async";
-    arte.alt = "Dropp.ad Christmas Special 2026 — Explore 100+ Christmas campaigns";
+    arte.alt = "dropp.ad Christmas Special 2026 — Explore 100+ Christmas campaigns";
     banner.appendChild(arte);
     ajustarAlturaDoBanner(campanha, banner);
     feed.appendChild(banner);

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Robô do droppad: atualiza campaigns.json sozinho, sem IA.
+"""Robô do dropp.ad: atualiza campaigns.json sozinho, sem IA.
 
 Roda no GitHub Actions. A cada execução:
   1. Lê os feeds RSS das fontes (robo/fontes.json) e as notícias do Bing News

@@ -1,4 +1,4 @@
-# droppad
+# dropp.ad
 
 **https://dropp.ad** · feed diário das campanhas publicitárias que estrearam no mundo: cada campanha é um post, com o filme tocando enquanto você rola (YouTube, Vimeo, Instagram); campanhas sem filme contam a notícia com a foto da matéria.
 
@@ -9,7 +9,7 @@
 
 ## Como o site se atualiza sozinho (sem Claude)
 
-- **Vigia, a cada minuto** (`.github/workflows/vigia.yml` + `robo/vigia.sh`): roda o robô em modo rápido (`RAPIDO=1`) a cada 60 segundos e publica na hora quando entra campanha nova. Lê os feeds (só baixa o que mudou), uma fatia dos canais de YouTube das agências e o Instagram. Cada job vigia por 5h40 e chama o próximo ao terminar; um agendamento a cada 20 min é a reserva caso a corrente quebre. Para desligar: Actions → "Vigia droppad" → Disable workflow.
+- **Vigia, a cada minuto** (`.github/workflows/vigia.yml` + `robo/vigia.sh`): roda o robô em modo rápido (`RAPIDO=1`) a cada 60 segundos e publica na hora quando entra campanha nova. Lê os feeds (só baixa o que mudou), uma fatia dos canais de YouTube das agências e o Instagram. Cada job vigia por 5h40 e chama o próximo ao terminar; um agendamento a cada 20 min é a reserva caso a corrente quebre. Para desligar: Actions → "Vigia dropp.ad" → Disable workflow.
 - **De hora em hora** (`.github/workflows/atualizar.yml`): o trabalho pesado — arquivo histórico, buscas por sites novos, capas e carrosséis das campanhas antigas.
 
 Publicado pelo GitHub Pages a partir da branch `main`, pasta raiz.

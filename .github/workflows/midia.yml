@@ -31,7 +31,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git config user.name "droppad robô"
+          git config user.name "dropp.ad robô"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python robo/midia.py
           cp robo/midia.json /tmp/midia_estado.json
