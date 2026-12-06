@@ -439,21 +439,39 @@ async function publish(draft: Record<string, unknown>) {
   if (!meta.ok || !catalog.ok) throw new Failure(502,"O catálogo está indisponível.");
   const raw = await catalog.text();
   const entries = JSON.parse(raw);
-  const comparable = (value: unknown) => { try { return canonical(value); } catch { return ""; } };
+  const matchesUrl = (expected: string) => {
+    const host = new URL(expected).hostname;
+    return (candidate: unknown) => {
+      if (typeof candidate !== "string" || !candidate) return false;
+      if (candidate === expected) return true;
+      // Avoid constructing URL objects for unrelated hosts throughout the catalogue.
+      const plainHost = /^https:\/\/(?:www\.)?([a-z0-9.-]+)(?=[/?#]|$)/i.exec(candidate)?.[1];
+      if (plainHost && plainHost.toLowerCase() !== host) return false;
+      try { return canonical(candidate) === expected; } catch { return false; }
+    };
+  };
+  const sameSource = matchesUrl(url);
+  const sameVideo = media.mediaVideo ? matchesUrl(canonical(media.mediaVideo)) : null;
+  const sameImages = media.images?.map(image => matchesUrl(canonical(image)));
   if (entries.some((entry: {id:string;url:string;yt?:string[];mediaVideo?:string;images?:string[]}) =>
-    entry.id === id || comparable(entry.url) === url ||
+    entry.id === id || sameSource(entry.url) ||
     media.yt?.some(y => entry.yt?.includes(y)) ||
-    (media.mediaVideo && comparable(entry.mediaVideo) === media.mediaVideo) ||
-    media.images?.some(image => entry.images?.some(existing => comparable(existing) === image))))
+    sameVideo?.(entry.mediaVideo) ||
+    sameImages?.some(matches => entry.images?.some(matches))))
     throw new Failure(409,"Já existe uma publicação com a mesma fonte, mídia ou título.");
   const first = JSON.stringify([row],null,2).slice(1,-2);
   if (!raw.startsWith("[\n") || !entries.length) throw new Failure(502,"Formato inesperado do catálogo.");
-  const next = "[" + first + ",\n" + raw.slice(2);
-  const bytes = new TextEncoder().encode(next);
-  const chunks = [];
-  for (let i=0; i<bytes.length; i+=24_576) chunks.push(btoa(String.fromCharCode(...bytes.subarray(i,i+24_576))));
+  const bytes = new TextEncoder().encode("[" + first + ",\n" + raw.slice(2));
+  const nativeBytes = bytes as Uint8Array & {toBase64?: () => string};
+  let encoded: string;
+  if (nativeBytes.toBase64) encoded = nativeBytes.toBase64();
+  else {
+    const chunks = [];
+    for (let i=0; i<bytes.length; i+=24_576) chunks.push(btoa(String.fromCharCode(...bytes.subarray(i,i+24_576))));
+    encoded = chunks.join("");
+  }
   const saved = await github("contents/campaigns.json", {method:"PUT",body:JSON.stringify({
-    branch:"main", message:"Publica campanha revisada no painel", sha:(await meta.json()).sha, content:chunks.join(""),
+    branch:"main", message:"Publica campanha revisada no painel", sha:(await meta.json()).sha, content:encoded,
   })});
   if (saved.status === 409) throw new Failure(409,"O catálogo mudou durante a publicação. Revise e tente publicar novamente.");
   if (!saved.ok) throw new Failure(502,"O repositório recusou a publicação. Confira a permissão do token.");
