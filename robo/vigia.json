@@ -1,11 +1,11 @@
 {
   "cond": {
     "https://www.b9.com.br/feed/": {
-      "etag": "W/\"5bdc-dUzCSEkpyqiOJTQsq6SZeaPNidA\""
+      "etag": "W/\"5bfe-pGMJl1NZgATcLgZm16P3dOBo12Q\""
     },
     "https://grandesnomesdapropaganda.com.br/feed/": {
-      "etag": "\"c24d6e8b672d43f50f0cf81956a1865b\"",
-      "mod": "Mon, 07 Dec 2026 17:14:43 GMT"
+      "etag": "\"2c38d171718f04516812c4d061771626\"",
+      "mod": "Mon, 07 Dec 2026 17:34:23 GMT"
     },
     "https://creativosbr.com.br/feed/": {
       "etag": "W/\"3bb599f1d9c31267837e83d4dd856d5b\"",
@@ -41,19 +41,19 @@
       "mod": "Mon, 07 Dec 2026 15:35:48 GMT"
     },
     "https://www.merca20.com/feed/": {
-      "etag": "W/\"22a8e55436a5d712d847ce4a97e32198\"",
-      "mod": "Mon, 07 Dec 2026 17:29:55 GMT"
+      "etag": "W/\"83c7233c25a27d9ab9fd30c03b3cbe93\"",
+      "mod": "Mon, 07 Dec 2026 17:30:57 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Mon, 07 Dec 2026 17:30:00 GMT"
+      "mod": "Mon, 07 Dec 2026 17:34:43 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"adbbe99e002a6150688522811b7b3dc5\"",
       "mod": "Mon, 07 Dec 2026 06:13:26 GMT"
     },
     "https://www.cbnews.fr/rss.xml": {
-      "etag": "W/\"1796664547-gzip\"",
-      "mod": "Mon, 07 Dec 2026 17:29:07 GMT"
+      "etag": "W/\"1796664797-gzip\"",
+      "mod": "Mon, 07 Dec 2026 17:33:17 GMT"
     },
     "https://www.marketing-beat.co.uk/feed/": {
       "etag": "\"95df86aa933eb25b57c890f6631684e2\"",
@@ -79,8 +79,8 @@
       "mod": "Mon, 07 Dec 2026 09:45:24 GMT"
     },
     "https://www.adweek.com/feed/": {
-      "etag": "W/\"8a16915cfa67300626cbef88cfffae57\"",
-      "mod": "Mon, 07 Dec 2026 17:26:23 GMT"
+      "etag": "W/\"928189be7af29d3951a823dbf1955898\"",
+      "mod": "Mon, 07 Dec 2026 17:31:54 GMT"
     },
     "https://marketinginsiderreview.com/feed/": {
       "etag": "\"3cee06631aee0b6aa43bcd96100f84a6\"",
@@ -91,7 +91,7 @@
       "mod": "Tue, 29 Sep 2026 19:55:48 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Mon, 07 Dec 2026 17:30:02 GMT"
+      "mod": "Mon, 07 Dec 2026 17:35:02 GMT"
     },
     "https://www.medianews4u.com/feed/": {
       "etag": "W/\"c5f94803b920d4cb1d058ac96649144c-gzip\"",
@@ -168,7 +168,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Mon, 07 Dec 2026 17:30:02 GMT"
+      "mod": "Mon, 07 Dec 2026 17:34:54 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -285,10 +285,10 @@
       "mod": "Fri, 04 Dec 2026 13:25:45 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Mon, 07 Dec 2026 17:30:03 GMT"
+      "mod": "Mon, 07 Dec 2026 17:34:03 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Mon, 07 Dec 2026 17:27:02 GMT"
+      "mod": "Mon, 07 Dec 2026 17:31:50 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Mon, 07 Dec 2026 12:07:47 GMT"
@@ -323,7 +323,7 @@
       "mod": "Mon, 07 Dec 2026 17:07:19 GMT"
     }
   },
-  "yt_pos": 280,
+  "yt_pos": 281,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1197,7 +1197,8 @@
       "monkey-land": [
         "monkey_landsp",
         "monkeyland",
-        "monkeylandagency"
+        "monkeylandagency",
+        "monkeyland_"
       ]
     },
     "pos": 14933,
@@ -1720,7 +1721,7 @@
       "W3haus",
       "monkey-land"
     ],
-    "rodadas": 12897,
+    "rodadas": 12898,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4596,8 +4597,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-07T17:31:57.415122+00:00",
-    "erro_token": "2026-12-07T17:01:57.415122+00:00"
+    "pausa_ate": "2026-12-07T18:02:56.642899+00:00",
+    "erro_token": "2026-12-07T17:32:56.642899+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5374,8 +5375,9 @@
     "https://www.adweek.com/creativity/mindy-kaling-laughs-off-comments-about-her-glp-1-weight-loss-in-ros-new-campaign",
     "https://musebyclios.com/eurovisions/jordic-the-viking-and-all-of-our-favorite-european-ads-of-2026",
     "https://creativosbr.com.br/wepink-lanca-campanha-de-natal-com-sorteio-de-r-300-mil-para-consumidores",
-    "https://nossomeio.com.br/rede-uniforca-33-anos-campanha-comemore-novos-habitos"
+    "https://nossomeio.com.br/rede-uniforca-33-anos-campanha-comemore-novos-habitos",
+    "https://grandesnomesdapropaganda.com.br/anunciantes/bk-lanca-campanha-sem-cores-para-destacar-ausencia-de-corantes-artificiais"
   ],
-  "ultima_rodada": "2026-12-07T17:29:56.948627+00:00",
-  "ultima_novidade": "2026-12-07T17:27:57.209796+00:00"
+  "ultima_rodada": "2026-12-07T17:34:57.242636+00:00",
+  "ultima_novidade": "2026-12-07T17:34:57.242636+00:00"
 }
