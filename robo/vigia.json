@@ -45,7 +45,7 @@
       "mod": "Mon, 07 Dec 2026 07:00:42 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Mon, 07 Dec 2026 07:08:47 GMT"
+      "mod": "Mon, 07 Dec 2026 07:38:26 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"adbbe99e002a6150688522811b7b3dc5\"",
@@ -72,11 +72,11 @@
       "mod": "Mon, 07 Dec 2026 05:48:01 GMT"
     },
     "https://www.afaqs.com/rss": {
-      "mod": "Mon, 07 Dec 2026 06:56:48 GMT"
+      "mod": "Mon, 07 Dec 2026 07:37:48 GMT"
     },
     "https://campaignbriefasia.com/feed/": {
-      "etag": "\"76435d81571a4d6763d05e9f49fffd24\"",
-      "mod": "Mon, 07 Dec 2026 04:34:27 GMT"
+      "etag": "\"608e2dbe266d9a36ae20ffcbe73b7792\"",
+      "mod": "Mon, 07 Dec 2026 07:18:13 GMT"
     },
     "https://www.adweek.com/feed/": {
       "etag": "W/\"6d1d9bdabac1b98f3a9ecad326180640\"",
@@ -91,7 +91,7 @@
       "mod": "Tue, 29 Sep 2026 19:55:48 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Mon, 07 Dec 2026 07:08:49 GMT"
+      "mod": "Mon, 07 Dec 2026 07:37:42 GMT"
     },
     "https://www.medianews4u.com/feed/": {
       "etag": "W/\"1650af61ea39fd253864694483919789-gzip\"",
@@ -125,8 +125,8 @@
       "mod": "Fri, 04 Dec 2026 20:00:00 GMT"
     },
     "https://www.retailgazette.co.uk/feed/": {
-      "etag": "\"c8a080cbf04a5e387ccb75c5c58796e8\"",
-      "mod": "Mon, 07 Dec 2026 06:44:58 GMT"
+      "etag": "\"21c9eae572ff90f4b2aca2ad82b9a5b8\"",
+      "mod": "Mon, 07 Dec 2026 07:05:00 GMT"
     },
     "https://wearesocial.com/it/feed/": {
       "etag": "W/\"142edc7baade8a4b5bd0a2a67ab57ef5\"",
@@ -168,7 +168,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Mon, 07 Dec 2026 07:08:48 GMT"
+      "mod": "Mon, 07 Dec 2026 07:38:39 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"21bf3d60f42063f24300a8b240438eb4\"",
@@ -285,10 +285,10 @@
       "mod": "Fri, 04 Dec 2026 13:25:45 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Mon, 07 Dec 2026 07:07:49 GMT"
+      "mod": "Mon, 07 Dec 2026 07:37:49 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Mon, 07 Dec 2026 07:03:58 GMT"
+      "mod": "Mon, 07 Dec 2026 07:33:18 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Fri, 04 Dec 2026 10:30:19 GMT"
@@ -302,7 +302,7 @@
       "mod": "Fri, 04 Dec 2026 21:47:28 GMT"
     },
     "https://www.bandt.com.au/feed/": {
-      "mod": "Mon, 07 Dec 2026 07:08:43 GMT"
+      "mod": "Mon, 07 Dec 2026 07:38:48 GMT"
     },
     "https://thestable.com.au/feed/": {
       "etag": "\"4422d05bca12f50550f2f18cd2d771b2\"",
@@ -320,10 +320,10 @@
       "mod": "Sun, 06 Dec 2026 11:00:00 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Mon, 07 Dec 2026 06:58:51 GMT"
+      "mod": "Mon, 07 Dec 2026 07:30:51 GMT"
     }
   },
-  "yt_pos": 156,
+  "yt_pos": 162,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1191,7 +1191,8 @@
     "tentadas": {
       "Ilha Crossmídia": [
         "ilhacrossmidia",
-        "ilhacrossmdia"
+        "ilhacrossmdia",
+        "ilhacrossmdiaagency"
       ]
     },
     "pos": 14933,
@@ -1711,7 +1712,7 @@
       "Umana",
       "PaPoCo Ideas"
     ],
-    "rodadas": 12877,
+    "rodadas": 12878,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4580,8 +4581,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-07T07:19:45.171652+00:00",
-    "erro_token": "2026-12-07T06:49:45.171652+00:00"
+    "pausa_ate": "2026-12-07T07:50:45.033511+00:00",
+    "erro_token": "2026-12-07T07:20:45.033511+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5335,8 +5336,10 @@
     "https://www.contentgrip.com/freedom-rest-obsessed-campaign",
     "https://www.medianews4u.com/india-ad-market-to-grow-by-11-1-in-2026-to-22-9-billion-dollars-wpp-media",
     "https://www.contentgrip.com/duolingo-launches-ads-platform",
-    "https://www.afaqs.com/news/advertising/shah-rukh-khans-king-partners-with-everest-fleet-for-nationwide-campaign-12873082"
+    "https://www.afaqs.com/news/advertising/shah-rukh-khans-king-partners-with-everest-fleet-for-nationwide-campaign-12873082",
+    "https://www.afaqs.com/news/media/wpp-media-forecasts-indias-ad-market-to-grow-111-in-2026-134-in-2027-12873163",
+    "https://campaignme.com/kwaly-agency-arabian-suede-independent-film"
   ],
-  "ultima_rodada": "2026-12-07T07:08:44.756996+00:00",
+  "ultima_rodada": "2026-12-07T07:38:44.979521+00:00",
   "ultima_novidade": "2026-12-07T01:46:18.593945+00:00"
 }
