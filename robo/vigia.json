@@ -45,7 +45,7 @@
       "mod": "Mon, 07 Dec 2026 22:31:48 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Mon, 07 Dec 2026 22:37:25 GMT"
+      "mod": "Mon, 07 Dec 2026 22:40:26 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"7222bd551700e3a6e7264b36bb82ca52\"",
@@ -91,7 +91,7 @@
       "mod": "Tue, 29 Sep 2026 19:55:48 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Mon, 07 Dec 2026 22:37:27 GMT"
+      "mod": "Mon, 07 Dec 2026 22:40:27 GMT"
     },
     "https://www.medianews4u.com/feed/": {
       "etag": "W/\"c5f94803b920d4cb1d058ac96649144c-gzip\"",
@@ -168,7 +168,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Mon, 07 Dec 2026 22:36:56 GMT"
+      "mod": "Mon, 07 Dec 2026 22:40:01 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -285,7 +285,7 @@
       "mod": "Fri, 04 Dec 2026 13:25:45 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Mon, 07 Dec 2026 22:36:27 GMT"
+      "mod": "Mon, 07 Dec 2026 22:40:28 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
       "mod": "Mon, 07 Dec 2026 22:34:52 GMT"
@@ -302,7 +302,7 @@
       "mod": "Mon, 07 Dec 2026 22:35:16 GMT"
     },
     "https://www.bandt.com.au/feed/": {
-      "mod": "Mon, 07 Dec 2026 22:37:16 GMT"
+      "mod": "Mon, 07 Dec 2026 22:40:18 GMT"
     },
     "https://thestable.com.au/feed/": {
       "etag": "\"9761da6766f7eab9ecc27d90b2d7848e\"",
@@ -323,7 +323,7 @@
       "mod": "Mon, 07 Dec 2026 17:32:29 GMT"
     }
   },
-  "yt_pos": 162,
+  "yt_pos": 342,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1190,12 +1190,14 @@
       "Ilha Crossmídia": "",
       "W3haus": "",
       "monkey-land": "",
-      "Romance": "",
-      "BBDO Paris": ""
+      "Romance": ""
     },
     "tentadas": {
       "TBWA\\NEBOKO": [
         "tbwaneboko"
+      ],
+      "BBDO Paris": [
+        "bbdoparis"
       ]
     },
     "pos": 14933,
@@ -1717,9 +1719,10 @@
       "Ilha Crossmídia",
       "W3haus",
       "monkey-land",
-      "Romance"
+      "Romance",
+      "BBDO Paris"
     ],
-    "rodadas": 12907,
+    "rodadas": 12908,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4599,8 +4602,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-07T22:38:22.828197+00:00",
-    "erro_token": "2026-12-07T22:08:22.828197+00:00"
+    "pausa_ate": "2026-12-07T23:09:22.463708+00:00",
+    "erro_token": "2026-12-07T22:39:22.463708+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5399,6 +5402,6 @@
     "https://www.merca20.com/audiencias-sinteticas-el-nuevo-laboratorio-de-las-marcas-para-probar-campanas-y-precios",
     "https://campaignbrief.com/7-eleven-puts-seriousness-on-ice-in-less-thinky-more-slurpee-campaign-via-the-corner-shop"
   ],
-  "ultima_rodada": "2026-12-07T22:37:22.432350+00:00",
+  "ultima_rodada": "2026-12-07T22:40:23.133841+00:00",
   "ultima_novidade": "2026-12-07T22:37:22.432350+00:00"
 }
