@@ -8,8 +8,8 @@
       "mod": "Mon, 07 Dec 2026 17:40:19 GMT"
     },
     "https://creativosbr.com.br/feed/": {
-      "etag": "W/\"5c57b8a7f244b4373c1acb050973cfde\"",
-      "mod": "Mon, 07 Dec 2026 17:46:37 GMT"
+      "etag": "W/\"56d2c4032896ea414bb43002424f406e\"",
+      "mod": "Mon, 07 Dec 2026 18:02:51 GMT"
     },
     "https://marcaspelomundo.com.br/feed/": {
       "mod": "Mon, 07 Dec 2026 17:04:57 GMT"
@@ -45,15 +45,15 @@
       "mod": "Mon, 07 Dec 2026 17:51:57 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Mon, 07 Dec 2026 18:00:00 GMT"
+      "mod": "Mon, 07 Dec 2026 18:03:00 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"adbbe99e002a6150688522811b7b3dc5\"",
       "mod": "Mon, 07 Dec 2026 06:13:26 GMT"
     },
     "https://www.cbnews.fr/rss.xml": {
-      "etag": "W/\"1796666345-gzip\"",
-      "mod": "Mon, 07 Dec 2026 17:59:05 GMT"
+      "etag": "W/\"1796666455-gzip\"",
+      "mod": "Mon, 07 Dec 2026 18:00:55 GMT"
     },
     "https://www.marketing-beat.co.uk/feed/": {
       "etag": "\"95df86aa933eb25b57c890f6631684e2\"",
@@ -91,7 +91,7 @@
       "mod": "Tue, 29 Sep 2026 19:55:48 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Mon, 07 Dec 2026 18:00:03 GMT"
+      "mod": "Mon, 07 Dec 2026 18:03:02 GMT"
     },
     "https://www.medianews4u.com/feed/": {
       "etag": "W/\"c5f94803b920d4cb1d058ac96649144c-gzip\"",
@@ -118,7 +118,7 @@
       "mod": "Tue, 27 Oct 2026 17:16:13 GMT"
     },
     "https://www.meioemensagem.com.br/feed/": {
-      "mod": "Mon, 07 Dec 2026 17:57:31 GMT"
+      "mod": "Mon, 07 Dec 2026 18:00:36 GMT"
     },
     "https://www.abcdacomunicacao.com.br/feed": {
       "etag": "\"5c6cd270e00835802b2ee9cc8f26b96a\"",
@@ -168,7 +168,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Mon, 07 Dec 2026 18:00:02 GMT"
+      "mod": "Mon, 07 Dec 2026 18:02:03 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -285,10 +285,10 @@
       "mod": "Fri, 04 Dec 2026 13:25:45 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Mon, 07 Dec 2026 18:00:03 GMT"
+      "mod": "Mon, 07 Dec 2026 18:02:03 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Mon, 07 Dec 2026 17:54:49 GMT"
+      "mod": "Mon, 07 Dec 2026 17:58:32 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Mon, 07 Dec 2026 12:07:47 GMT"
@@ -323,7 +323,7 @@
       "mod": "Mon, 07 Dec 2026 17:07:19 GMT"
     }
   },
-  "yt_pos": 286,
+  "yt_pos": 167,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1188,17 +1188,13 @@
       "Umana": "",
       "PaPoCo Ideas": "",
       "Ilha Crossmídia": "",
-      "W3haus": ""
+      "W3haus": "",
+      "monkey-land": ""
     },
     "tentadas": {
       "Romance": [
-        "romance"
-      ],
-      "monkey-land": [
-        "monkey_landsp",
-        "monkeyland",
-        "monkeylandagency",
-        "monkeyland_"
+        "romance",
+        "romanceagency"
       ]
     },
     "pos": 14933,
@@ -1721,7 +1717,7 @@
       "W3haus",
       "monkey-land"
     ],
-    "rodadas": 12898,
+    "rodadas": 12899,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4597,8 +4593,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-07T18:02:56.642899+00:00",
-    "erro_token": "2026-12-07T17:32:56.642899+00:00"
+    "pausa_ate": "2026-12-07T18:32:57.375821+00:00",
+    "erro_token": "2026-12-07T18:02:57.375821+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5376,8 +5372,9 @@
     "https://musebyclios.com/eurovisions/jordic-the-viking-and-all-of-our-favorite-european-ads-of-2026",
     "https://creativosbr.com.br/wepink-lanca-campanha-de-natal-com-sorteio-de-r-300-mil-para-consumidores",
     "https://nossomeio.com.br/rede-uniforca-33-anos-campanha-comemore-novos-habitos",
-    "https://grandesnomesdapropaganda.com.br/anunciantes/bk-lanca-campanha-sem-cores-para-destacar-ausencia-de-corantes-artificiais"
+    "https://grandesnomesdapropaganda.com.br/anunciantes/bk-lanca-campanha-sem-cores-para-destacar-ausencia-de-corantes-artificiais",
+    "https://creativosbr.com.br/azul-promove-reencontros-e-celebra-o-poder-dos-abracos-em-campanha-de-final-de-ano"
   ],
-  "ultima_rodada": "2026-12-07T17:59:56.558692+00:00",
-  "ultima_novidade": "2026-12-07T17:34:57.242636+00:00"
+  "ultima_rodada": "2026-12-07T18:02:57.375821+00:00",
+  "ultima_novidade": "2026-12-07T18:02:57.375821+00:00"
 }
