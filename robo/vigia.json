@@ -41,15 +41,15 @@
       "mod": "Mon, 07 Dec 2026 15:35:48 GMT"
     },
     "https://www.merca20.com/feed/": {
-      "etag": "W/\"daf318280de1369237f2691cba804ed8\"",
-      "mod": "Tue, 08 Dec 2026 23:20:51 GMT"
+      "etag": "W/\"c9ff090c78a682a9d71a671bd5fecbd8\"",
+      "mod": "Tue, 08 Dec 2026 23:48:12 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Tue, 08 Dec 2026 23:30:26 GMT"
+      "mod": "Tue, 08 Dec 2026 23:51:27 GMT"
     },
     "https://mumbrella.com.au/feed/": {
-      "etag": "\"575efbf416352301a066af004daebd1b\"",
-      "mod": "Tue, 08 Dec 2026 23:30:00 GMT"
+      "etag": "\"52aa401d75fdaec4c7bd6f289311274a\"",
+      "mod": "Tue, 08 Dec 2026 23:31:26 GMT"
     },
     "https://www.cbnews.fr/rss.xml": {
       "etag": "W/\"1796755084-gzip\"",
@@ -72,11 +72,11 @@
       "mod": "Tue, 08 Dec 2026 22:56:33 GMT"
     },
     "https://www.afaqs.com/rss": {
-      "mod": "Tue, 08 Dec 2026 12:38:18 GMT"
+      "mod": "Tue, 08 Dec 2026 23:51:28 GMT"
     },
     "https://campaignbriefasia.com/feed/": {
-      "etag": "\"3aa5377b09caba22b9ac542db583c37b\"",
-      "mod": "Tue, 08 Dec 2026 23:00:35 GMT"
+      "etag": "\"7300d1dabb1744e7ef860975a37d6e34\"",
+      "mod": "Tue, 08 Dec 2026 23:43:55 GMT"
     },
     "https://www.adweek.com/feed/": {
       "etag": "W/\"efafd55bf2106d1736b19ebfe2c26a0a\"",
@@ -115,7 +115,7 @@
       "mod": "Tue, 27 Oct 2026 17:16:13 GMT"
     },
     "https://www.meioemensagem.com.br/feed/": {
-      "mod": "Tue, 08 Dec 2026 23:28:37 GMT"
+      "mod": "Tue, 08 Dec 2026 23:31:15 GMT"
     },
     "https://www.abcdacomunicacao.com.br/feed": {
       "etag": "\"c3104dafeff79fb9f539730dfb9d206d\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Tue, 08 Dec 2026 23:30:28 GMT"
+      "mod": "Tue, 08 Dec 2026 23:52:28 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -282,10 +282,10 @@
       "mod": "Tue, 08 Dec 2026 17:34:30 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Tue, 08 Dec 2026 23:29:29 GMT"
+      "mod": "Tue, 08 Dec 2026 23:51:30 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Tue, 08 Dec 2026 23:29:30 GMT"
+      "mod": "Tue, 08 Dec 2026 23:46:38 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Tue, 08 Dec 2026 12:30:19 GMT"
@@ -299,11 +299,11 @@
       "mod": "Tue, 08 Dec 2026 22:43:59 GMT"
     },
     "https://www.bandt.com.au/feed/": {
-      "mod": "Tue, 08 Dec 2026 23:28:51 GMT"
+      "mod": "Tue, 08 Dec 2026 23:42:20 GMT"
     },
     "https://thestable.com.au/feed/": {
-      "etag": "\"ed7f6a2af8f62e5e5713321b524f6fbc\"",
-      "mod": "Tue, 08 Dec 2026 23:27:59 GMT"
+      "etag": "\"2b355a76e8b6ff35df30689b57b44934\"",
+      "mod": "Tue, 08 Dec 2026 23:47:33 GMT"
     },
     "https://www.cohnandjansen.ro/feed/": {
       "etag": "\"ea5f6db108ae1cfc1ac4d2200809ccb4\"",
@@ -314,19 +314,19 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Tue, 08 Dec 2026 23:30:30 GMT"
+      "mod": "Tue, 08 Dec 2026 23:51:31 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Tue, 08 Dec 2026 11:00:00 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Tue, 08 Dec 2026 23:30:28 GMT"
+      "mod": "Tue, 08 Dec 2026 23:52:28 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"86d1177f2843b3211c22639d5fc19026\""
     }
   },
-  "yt_pos": 221,
+  "yt_pos": 345,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1201,13 +1201,12 @@
       "Glue Society": "",
       "Colony": "",
       "Scooter": "",
-      "Snaith": ""
+      "Snaith": "",
+      "Chapter": ""
     },
     "tentadas": {
-      "Chapter": [
-        "chapter",
-        "chapteragency",
-        "chapter_"
+      "Outside In": [
+        "outsidein"
       ]
     },
     "pos": 14933,
@@ -1739,7 +1738,7 @@
       "Scooter",
       "Snaith"
     ],
-    "rodadas": 12956,
+    "rodadas": 12957,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -3023,7 +3022,8 @@
       "Colony": [],
       "Scooter": [],
       "Snaith": [],
-      "Chapter": []
+      "Chapter": [],
+      "Outside In": []
     },
     "mortas": {
       "havasmedia": "2026-11-24T20:47:43.944196+00:00",
@@ -4630,8 +4630,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-08T23:36:22.630496+00:00",
-    "erro_token": "2026-12-08T23:06:22.630496+00:00"
+    "pausa_ate": "2026-12-09T00:07:23.113905+00:00",
+    "erro_token": "2026-12-08T23:37:23.113905+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5507,8 +5507,9 @@
     "https://www.bandt.com.au/kirin-ichiban-goes-big-with-surry-hills-beer-activation-via-vmo-essencemediacom",
     "https://www.thestable.com.au/the-newtons-laboratory-protergia-the-comedy-short-of-the-year-its-an-ad-extends-for-christmas",
     "https://www.meioemensagem.com.br/midia/receita-publicitaria-atingira-r-113-bi",
-    "https://www.mediaweek.com.au/agencies/lion-taps-vmo-and-essencemediacom-for-kirin-ichiban-activation"
+    "https://www.mediaweek.com.au/agencies/lion-taps-vmo-and-essencemediacom-for-kirin-ichiban-activation",
+    "https://www.afaqs.com/news/guest-article/the-end-of-miracle-ads-why-consumers-now-demand-receipts-over-claims-12878623"
   ],
-  "ultima_rodada": "2026-12-08T23:30:23.085193+00:00",
+  "ultima_rodada": "2026-12-08T23:52:22.718859+00:00",
   "ultima_novidade": "2026-12-08T23:30:23.085193+00:00"
 }
