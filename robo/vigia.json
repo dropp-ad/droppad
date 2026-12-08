@@ -41,11 +41,11 @@
       "mod": "Mon, 07 Dec 2026 15:35:48 GMT"
     },
     "https://www.merca20.com/feed/": {
-      "etag": "W/\"665c88f59a547bb2e8a16cad0c309fe7\"",
-      "mod": "Tue, 08 Dec 2026 07:40:11 GMT"
+      "etag": "W/\"ae888ddfccd75da395ffce68d6b78798\"",
+      "mod": "Tue, 08 Dec 2026 08:00:20 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Tue, 08 Dec 2026 07:50:14 GMT"
+      "mod": "Tue, 08 Dec 2026 08:20:15 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"c36c954bc17e55974e84ff8f2a3646e2\"",
@@ -72,15 +72,15 @@
       "mod": "Tue, 08 Dec 2026 04:21:14 GMT"
     },
     "https://www.afaqs.com/rss": {
-      "mod": "Tue, 08 Dec 2026 07:31:56 GMT"
+      "mod": "Tue, 08 Dec 2026 08:19:55 GMT"
     },
     "https://campaignbriefasia.com/feed/": {
-      "etag": "\"fdc628cc0e8c29bddbc0da3bc2a9bb25\"",
-      "mod": "Tue, 08 Dec 2026 06:12:20 GMT"
+      "etag": "\"3b15f5f8dc0256f2a9c0df7722c5365e\"",
+      "mod": "Tue, 08 Dec 2026 08:13:24 GMT"
     },
     "https://www.adweek.com/feed/": {
-      "etag": "W/\"90cab23d8e8933628cf5d83415f3b4a6\"",
-      "mod": "Tue, 08 Dec 2026 00:36:59 GMT"
+      "etag": "W/\"81663d7f79dcf51fac1b8708b289bd39\"",
+      "mod": "Tue, 08 Dec 2026 07:58:05 GMT"
     },
     "https://marketinginsiderreview.com/feed/": {
       "etag": "\"32715d4342d172bece98ba33f42d05ad\"",
@@ -153,8 +153,8 @@
       "mod": "Fri, 06 Nov 2026 09:29:17 GMT"
     },
     "https://vilvigroup.lt/feed/": {
-      "etag": "\"94d46b5e179f7ed7b0d452d681cdacc6\"",
-      "mod": "Mon, 07 Dec 2026 08:09:27 GMT"
+      "etag": "\"9436777fb84e36c20686f1c090069d5d\"",
+      "mod": "Tue, 08 Dec 2026 08:02:02 GMT"
     },
     "https://duncanchannon.com/feed/": {
       "etag": "W/\"c10616fbfceef7c5089c551e75a8822e\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Tue, 08 Dec 2026 07:50:10 GMT"
+      "mod": "Tue, 08 Dec 2026 08:20:05 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -282,13 +282,13 @@
       "mod": "Tue, 08 Dec 2026 07:10:12 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Tue, 08 Dec 2026 07:49:57 GMT"
+      "mod": "Tue, 08 Dec 2026 08:20:56 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Tue, 08 Dec 2026 07:49:23 GMT"
+      "mod": "Tue, 08 Dec 2026 08:18:48 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
-      "mod": "Tue, 08 Dec 2026 07:24:20 GMT"
+      "mod": "Tue, 08 Dec 2026 08:08:39 GMT"
     },
     "https://bruketa-zinic.com/feed/": {
       "etag": "\"0c337a80943b994ed26de3938fdb07d7\"",
@@ -314,7 +314,7 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Tue, 08 Dec 2026 07:43:58 GMT"
+      "mod": "Tue, 08 Dec 2026 08:15:57 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Tue, 08 Dec 2026 06:30:00 GMT"
@@ -323,10 +323,10 @@
       "etag": "\"ba30e43c54805155196d6d7fd97a351e\""
     },
     "https://clios.com/rss.xml": {
-      "mod": "Tue, 08 Dec 2026 07:50:56 GMT"
+      "mod": "Tue, 08 Dec 2026 08:20:56 GMT"
     }
   },
-  "yt_pos": 153,
+  "yt_pos": 159,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1196,13 +1196,12 @@
       "Romance": "",
       "BBDO Paris": "",
       "TBWA\\NEBOKO": "",
-      "Holy Fools": ""
+      "Holy Fools": "",
+      "Bureau of Everything": ""
     },
     "tentadas": {
-      "Bureau of Everything": [
-        "bureauofeverything",
-        "bureauofeverythingagency",
-        "bureauofeverything_"
+      "Glue Society": [
+        "gluesociety"
       ]
     },
     "pos": 14933,
@@ -1729,7 +1728,7 @@
       "TBWA\\NEBOKO",
       "Holy Fools"
     ],
-    "rodadas": 12926,
+    "rodadas": 12927,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -3006,7 +3005,10 @@
       "Holy Fools": [
         "holyfoolsnl"
       ],
-      "Bureau of Everything": []
+      "Bureau of Everything": [],
+      "Glue Society": [
+        "gluesociety"
+      ]
     },
     "mortas": {
       "havasmedia": "2026-11-24T20:47:43.944196+00:00",
@@ -4613,8 +4615,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-08T08:17:52.847773+00:00",
-    "erro_token": "2026-12-08T07:47:52.847773+00:00"
+    "pausa_ate": "2026-12-08T08:48:52.575374+00:00",
+    "erro_token": "2026-12-08T08:18:52.575374+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5444,8 +5446,11 @@
     "https://www.afaqs.com/news/advertising/zurich-kotak-spotlights-everyday-customer-needs-in-new-campaign-12876026",
     "https://www.contentgrip.com/google-ai-mode-ads-expansion",
     "https://www.marketingdirecto.com/anunciantes-general/publicaciones/parones-publicitarios-pagan-caros-condenan-marcas-perder-cuota-mercado",
-    "https://www.decisionmarketing.co.uk/news/high-court-rules-ad-body-unlawfully-pulled-finance-ad"
+    "https://www.decisionmarketing.co.uk/news/high-court-rules-ad-body-unlawfully-pulled-finance-ad",
+    "https://www.decisionmarketing.co.uk/news/publishers-offered-free-ay-chrome-ad-metrics-check",
+    "https://www.decisionmarketing.co.uk/top-story/high-court-rules-ad-body-unlawfully-pulled-finance-ad",
+    "https://www.horizont.net/marketing/dyn-geht-in-kampagne-zur-handball-wm-2027-all-in-671133"
   ],
-  "ultima_rodada": "2026-12-08T07:50:52.930852+00:00",
+  "ultima_rodada": "2026-12-08T08:20:52.767007+00:00",
   "ultima_novidade": "2026-12-08T05:01:52.955605+00:00"
 }
