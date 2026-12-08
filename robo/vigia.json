@@ -45,11 +45,11 @@
       "mod": "Tue, 08 Dec 2026 01:28:00 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Tue, 08 Dec 2026 03:59:56 GMT"
+      "mod": "Tue, 08 Dec 2026 04:20:29 GMT"
     },
     "https://mumbrella.com.au/feed/": {
-      "etag": "\"755a8322b069cba813fa8f275aec63b0\"",
-      "mod": "Tue, 08 Dec 2026 02:50:17 GMT"
+      "etag": "\"ac39e56eb806da0b9cb6b4eafac887b1\"",
+      "mod": "Tue, 08 Dec 2026 04:12:52 GMT"
     },
     "https://www.cbnews.fr/rss.xml": {
       "etag": "W/\"1796688912-gzip\"",
@@ -64,12 +64,12 @@
       "mod": "Mon, 07 Dec 2026 19:49:28 GMT"
     },
     "https://campaignbrief.com/feed/": {
-      "etag": "\"13d383cf707a8ebf039febc8c3403ff8\"",
-      "mod": "Tue, 08 Dec 2026 03:00:52 GMT"
+      "etag": "\"31a0232cbae2ffd89baa724528327491\"",
+      "mod": "Tue, 08 Dec 2026 04:17:03 GMT"
     },
     "https://campaignbrief.co.nz/feed/": {
-      "etag": "\"e7bbf4c25661d3fcf4d335db3d8e5922\"",
-      "mod": "Tue, 08 Dec 2026 03:06:46 GMT"
+      "etag": "\"41de580fc6f86aff75157dbf81836916\"",
+      "mod": "Tue, 08 Dec 2026 04:16:52 GMT"
     },
     "https://www.afaqs.com/rss": {
       "mod": "Tue, 08 Dec 2026 03:48:56 GMT"
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Tue, 08 Dec 2026 03:59:24 GMT"
+      "mod": "Tue, 08 Dec 2026 04:20:56 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -278,14 +278,14 @@
       "mod": "Thu, 26 Nov 2026 13:32:12 GMT"
     },
     "https://www.adobomagazine.com/feed/": {
-      "etag": "\"9dc1a7d1a55418d3eaff7696006e2fb1\"",
-      "mod": "Fri, 04 Dec 2026 13:25:45 GMT"
+      "etag": "\"db17f74747fb64f05089422c00d45382\"",
+      "mod": "Tue, 08 Dec 2026 03:43:03 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Tue, 08 Dec 2026 03:59:58 GMT"
+      "mod": "Tue, 08 Dec 2026 04:19:57 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Tue, 08 Dec 2026 03:56:29 GMT"
+      "mod": "Tue, 08 Dec 2026 04:15:42 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Mon, 07 Dec 2026 12:07:47 GMT"
@@ -314,7 +314,7 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Tue, 08 Dec 2026 03:59:59 GMT"
+      "mod": "Tue, 08 Dec 2026 04:20:58 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Mon, 07 Dec 2026 17:32:29 GMT"
@@ -323,10 +323,10 @@
       "etag": "\"ba30e43c54805155196d6d7fd97a351e\""
     },
     "https://clios.com/rss.xml": {
-      "mod": "Tue, 08 Dec 2026 03:59:58 GMT"
+      "mod": "Tue, 08 Dec 2026 04:20:56 GMT"
     }
   },
-  "yt_pos": 346,
+  "yt_pos": 111,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1201,7 +1201,8 @@
       "Holy Fools": [
         "holyfoolsnl",
         "holyfools",
-        "holyfoolsagency"
+        "holyfoolsagency",
+        "holyfools_"
       ]
     },
     "pos": 14933,
@@ -1727,7 +1728,7 @@
       "BBDO Paris",
       "TBWA\\NEBOKO"
     ],
-    "rodadas": 12918,
+    "rodadas": 12919,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4610,8 +4611,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-08T04:11:52.984872+00:00",
-    "erro_token": "2026-12-08T03:41:52.984872+00:00"
+    "pausa_ate": "2026-12-08T04:42:52.471777+00:00",
+    "erro_token": "2026-12-08T04:12:52.471777+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5434,6 +5435,6 @@
     "https://www.medianews4u.com/asci-releases-draft-fb-ad-guidelines-invites-stakeholder-feedback",
     "https://www.contentgrip.com/heathrow-bears-worlds-apart"
   ],
-  "ultima_rodada": "2026-12-08T03:59:53.630635+00:00",
+  "ultima_rodada": "2026-12-08T04:20:52.804154+00:00",
   "ultima_novidade": "2026-12-08T03:59:53.630635+00:00"
 }
