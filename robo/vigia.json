@@ -45,11 +45,11 @@
       "mod": "Tue, 08 Dec 2026 01:28:00 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Tue, 08 Dec 2026 02:39:27 GMT"
+      "mod": "Tue, 08 Dec 2026 03:09:27 GMT"
     },
     "https://mumbrella.com.au/feed/": {
-      "etag": "\"a2c5bf78d44b85410ea76d9346267b49\"",
-      "mod": "Tue, 08 Dec 2026 01:04:36 GMT"
+      "etag": "\"755a8322b069cba813fa8f275aec63b0\"",
+      "mod": "Tue, 08 Dec 2026 02:50:17 GMT"
     },
     "https://www.cbnews.fr/rss.xml": {
       "etag": "W/\"1796688912-gzip\"",
@@ -64,12 +64,12 @@
       "mod": "Mon, 07 Dec 2026 19:49:28 GMT"
     },
     "https://campaignbrief.com/feed/": {
-      "etag": "\"ab988cff482862151e136fee92a38aed\"",
-      "mod": "Tue, 08 Dec 2026 02:15:32 GMT"
+      "etag": "\"13d383cf707a8ebf039febc8c3403ff8\"",
+      "mod": "Tue, 08 Dec 2026 03:00:52 GMT"
     },
     "https://campaignbrief.co.nz/feed/": {
-      "etag": "\"4bbdce44aa2e9f99863dea889f70e745\"",
-      "mod": "Tue, 08 Dec 2026 02:15:35 GMT"
+      "etag": "\"e7bbf4c25661d3fcf4d335db3d8e5922\"",
+      "mod": "Tue, 08 Dec 2026 03:06:46 GMT"
     },
     "https://www.afaqs.com/rss": {
       "mod": "Tue, 08 Dec 2026 02:34:27 GMT"
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Tue, 08 Dec 2026 02:40:19 GMT"
+      "mod": "Tue, 08 Dec 2026 03:10:05 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -282,10 +282,10 @@
       "mod": "Fri, 04 Dec 2026 13:25:45 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Tue, 08 Dec 2026 02:39:29 GMT"
+      "mod": "Tue, 08 Dec 2026 03:10:29 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Tue, 08 Dec 2026 02:34:27 GMT"
+      "mod": "Tue, 08 Dec 2026 03:06:43 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Mon, 07 Dec 2026 12:07:47 GMT"
@@ -299,7 +299,7 @@
       "mod": "Mon, 07 Dec 2026 22:44:26 GMT"
     },
     "https://www.bandt.com.au/feed/": {
-      "mod": "Tue, 08 Dec 2026 02:32:38 GMT"
+      "mod": "Tue, 08 Dec 2026 03:05:58 GMT"
     },
     "https://thestable.com.au/feed/": {
       "etag": "\"5efa38526192cad5ff1c406f9ea54b08\"",
@@ -314,7 +314,7 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Tue, 08 Dec 2026 02:39:30 GMT"
+      "mod": "Tue, 08 Dec 2026 03:00:30 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Mon, 07 Dec 2026 17:32:29 GMT"
@@ -323,10 +323,10 @@
       "etag": "\"ba30e43c54805155196d6d7fd97a351e\""
     },
     "https://clios.com/rss.xml": {
-      "mod": "Tue, 08 Dec 2026 02:40:28 GMT"
+      "mod": "Tue, 08 Dec 2026 03:10:27 GMT"
     }
   },
-  "yt_pos": 91,
+  "yt_pos": 97,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1202,7 +1202,8 @@
       ],
       "TBWA\\NEBOKO": [
         "tbwaneboko",
-        "tbwanebokoagency"
+        "tbwanebokoagency",
+        "tbwaneboko_"
       ]
     },
     "pos": 14933,
@@ -1728,7 +1729,7 @@
       "BBDO Paris",
       "TBWA\\NEBOKO"
     ],
-    "rodadas": 12915,
+    "rodadas": 12916,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4611,8 +4612,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-08T02:40:24.177644+00:00",
-    "erro_token": "2026-12-08T02:10:24.177644+00:00"
+    "pausa_ate": "2026-12-08T03:11:23.577325+00:00",
+    "erro_token": "2026-12-08T02:41:23.577325+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5433,6 +5434,6 @@
     "https://www.bandt.com.au/casio-g-shock-launches-2500-social-first-campaign-via-two-palms-media",
     "https://www.afaqs.com/news/advertising/asci-proposes-new-evidence-requirements-for-health-claims-in-fb-ads-12875442"
   ],
-  "ultima_rodada": "2026-12-08T02:40:23.986177+00:00",
+  "ultima_rodada": "2026-12-08T03:10:23.729269+00:00",
   "ultima_novidade": "2026-12-08T00:03:22.665862+00:00"
 }
