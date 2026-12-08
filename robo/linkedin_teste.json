@@ -1025,9 +1025,9 @@
    "Liquorice": 1
   },
   "pos": {
-   "apify_empresas": 821,
-   "apify_buscas": 523,
-   "coresignal": 821
+   "apify_empresas": 971,
+   "apify_buscas": 583,
+   "coresignal": 971
   },
   "cs_filtro": {
    "company_post": "company_name",
@@ -7175,7 +7175,6 @@
     "campanhas": 0,
     "atraso_mediano_h": null
    },
-   "lidos": [],
    "so_apify": 0,
    "so_coresignal": 0,
    "nas_duas": 0,
@@ -7274,6 +7273,60 @@
      },
      "employee_post": {
       "company_name": "403 {'message': 'You cannot consume this service', 'request_id': '7f6b62670d93ff214dbbe84e2963b629'}"
+     }
+    },
+    "ids": 0,
+    "agencias": 150,
+    "status": "ok",
+    "creditos": 0,
+    "campanhas": 0,
+    "atraso_mediano_h": null
+   },
+   "lidos": [],
+   "so_apify": 0,
+   "so_coresignal": 0,
+   "nas_duas": 0,
+   "paginas_linkedin_achadas": 299
+  },
+  {
+   "quando": "2026-12-08T22:20:23Z",
+   "agencias_na_lista": 1080,
+   "apify": {
+    "empresas": {
+     "http": 403,
+     "paginas": 148,
+     "erro": "{'error': {'type': 'platform-feature-disabled', 'message': \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). T"
+    },
+    "citacoes_erro": "{'error': {'type': 'platform-feature-disabled', 'message': \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). T",
+    "citacoes": {
+     "http": 403,
+     "buscas": 60,
+     "posts": 0
+    },
+    "perfis_erro": "{'error': {'type': 'platform-feature-disabled', 'message': \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). T",
+    "perfis": {
+     "http": 403,
+     "posts": 0
+    },
+    "publicacoes_erro": "{'error': {'type': 'platform-feature-disabled', 'message': \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). T",
+    "publicacoes": {
+     "http": 403,
+     "paginas": 10,
+     "com_post": [],
+     "posts": 0
+    },
+    "status": "ok",
+    "custo_usd": 0.0,
+    "campanhas": 0,
+    "atraso_mediano_h": null
+   },
+   "coresignal": {
+    "recusas": {
+     "company_post": {
+      "company_name": "403 {'message': 'You cannot consume this service', 'request_id': 'ed77d02bc6669230a5f9e7346b42f830'}"
+     },
+     "employee_post": {
+      "company_name": "403 {'message': 'You cannot consume this service', 'request_id': 'e4e7c459df10d62cd85599374e70dc5f'}"
      }
     },
     "ids": 0,
