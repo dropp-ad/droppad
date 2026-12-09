@@ -30,7 +30,7 @@
       "mod": "Tue, 08 Dec 2026 20:43:57 GMT"
     },
     "https://www.contentgrip.com/feed/": {
-      "etag": "W/\"24fd9-oukVhx9s9VaiKUDoBEZKhdfuryw\""
+      "etag": "W/\"24ccc-sk1p0OBmgt87uhH2dAlvEnRMlRo\""
     },
     "https://www.nossomeio.com.br/feed/": {
       "etag": "\"207be-66224f298f9ff\"",
@@ -41,15 +41,15 @@
       "mod": "Mon, 07 Dec 2026 15:35:48 GMT"
     },
     "https://www.merca20.com/feed/": {
-      "etag": "W/\"362a84991f99c3638540420c3c5d7518\"",
-      "mod": "Wed, 09 Dec 2026 05:25:16 GMT"
+      "etag": "W/\"83b166414292ace8218e3fc2672f7438\"",
+      "mod": "Wed, 09 Dec 2026 05:57:58 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Wed, 09 Dec 2026 05:32:53 GMT"
+      "mod": "Wed, 09 Dec 2026 05:59:54 GMT"
     },
     "https://mumbrella.com.au/feed/": {
-      "etag": "\"ae0b3afa0b2fc7f4531a509dd61d2786\"",
-      "mod": "Wed, 09 Dec 2026 05:08:59 GMT"
+      "etag": "\"251be900d3be151227ed278ceea00c02\"",
+      "mod": "Wed, 09 Dec 2026 05:53:25 GMT"
     },
     "https://www.cbnews.fr/rss.xml": {
       "etag": "W/\"1796791508-gzip\"",
@@ -72,7 +72,7 @@
       "mod": "Wed, 09 Dec 2026 02:23:32 GMT"
     },
     "https://www.afaqs.com/rss": {
-      "mod": "Wed, 09 Dec 2026 05:19:54 GMT"
+      "mod": "Wed, 09 Dec 2026 05:44:54 GMT"
     },
     "https://campaignbriefasia.com/feed/": {
       "etag": "\"517f888cfcfabcf2334296d985ddfb32\"",
@@ -91,8 +91,8 @@
       "mod": "Tue, 29 Sep 2026 19:55:48 GMT"
     },
     "https://www.medianews4u.com/feed/": {
-      "etag": "W/\"e41b9165e8ef05e337c27a315b4bd18f-gzip\"",
-      "mod": "Wed, 09 Dec 2026 05:30:21 GMT"
+      "etag": "W/\"bf500c7e14a67b440c2637181b34efee-gzip\"",
+      "mod": "Wed, 09 Dec 2026 05:57:02 GMT"
     },
     "https://www.mccann.com/feed/": {
       "etag": "W/\"9cf0a61d7e5c322175827a4facbab471\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Wed, 09 Dec 2026 05:32:54 GMT"
+      "mod": "Wed, 09 Dec 2026 06:00:50 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -282,10 +282,10 @@
       "mod": "Wed, 09 Dec 2026 03:10:54 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Wed, 09 Dec 2026 05:32:55 GMT"
+      "mod": "Wed, 09 Dec 2026 05:59:56 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Wed, 09 Dec 2026 05:29:48 GMT"
+      "mod": "Wed, 09 Dec 2026 05:57:48 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Tue, 08 Dec 2026 12:30:19 GMT"
@@ -314,19 +314,19 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 05:32:56 GMT"
+      "mod": "Wed, 09 Dec 2026 05:53:56 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Tue, 08 Dec 2026 11:00:00 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 05:32:54 GMT"
+      "mod": "Wed, 09 Dec 2026 06:00:54 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"86d1177f2843b3211c22639d5fc19026\""
     }
   },
-  "yt_pos": 114,
+  "yt_pos": 299,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1203,13 +1203,12 @@
       "Scooter": "",
       "Snaith": "",
       "Chapter": "",
-      "Outside In": ""
+      "Outside In": "",
+      "Bastion": ""
     },
     "tentadas": {
-      "Bastion": [
-        "bastion",
-        "bastionagency",
-        "bastion_"
+      "BAM": [
+        "bam"
       ]
     },
     "pos": 14933,
@@ -1743,7 +1742,7 @@
       "Chapter",
       "Outside In"
     ],
-    "rodadas": 12968,
+    "rodadas": 12969,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -3029,7 +3028,8 @@
       "Snaith": [],
       "Chapter": [],
       "Outside In": [],
-      "Bastion": []
+      "Bastion": [],
+      "BAM": []
     },
     "mortas": {
       "havasmedia": "2026-11-24T20:47:43.944196+00:00",
@@ -4636,8 +4636,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-09T05:45:51.077311+00:00",
-    "erro_token": "2026-12-09T05:15:51.077311+00:00"
+    "pausa_ate": "2026-12-09T06:16:50.439150+00:00",
+    "erro_token": "2026-12-09T05:46:50.439150+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5526,8 +5526,9 @@
     "https://campaignbrief.com/westpac-puts-summer-safety-first-as-coastal-drowning-hotspots-are-revealed-in-latest-campaign-via-the-tuesday-club",
     "https://www.contentgrip.com/amazon-kai-cenat-deal",
     "https://www.medianews4u.com/omnicom-advertising-india-book-shows-how-enduring-partnerships-build-enduring-brands",
-    "https://www.medianews4u.com/magnite-to-acquire-yospace-to-strengthen-its-ctv-advertising-technology-offering"
+    "https://www.medianews4u.com/magnite-to-acquire-yospace-to-strengthen-its-ctv-advertising-technology-offering",
+    "https://www.contentgrip.com/expedia-emily-in-paris-campaign"
   ],
-  "ultima_rodada": "2026-12-09T05:32:50.723262+00:00",
-  "ultima_novidade": "2026-12-09T03:00:51.743454+00:00"
+  "ultima_rodada": "2026-12-09T06:00:50.808272+00:00",
+  "ultima_novidade": "2026-12-09T06:00:50.808272+00:00"
 }
