@@ -4,8 +4,8 @@
       "etag": "W/\"5da2-oD9iLDgxJsbdQCKCOumcQKnCn9k\""
     },
     "https://grandesnomesdapropaganda.com.br/feed/": {
-      "etag": "\"3a5b51818912b9501cadd7180ed8c28e\"",
-      "mod": "Wed, 09 Dec 2026 14:57:00 GMT"
+      "etag": "\"030095c107a22f654570305232536176\"",
+      "mod": "Wed, 09 Dec 2026 16:15:42 GMT"
     },
     "https://creativosbr.com.br/feed/": {
       "etag": "W/\"3dc2f2056d42ea362f398eff6c34867d\"",
@@ -19,8 +19,8 @@
       "mod": "Wed, 09 Dec 2026 13:40:13 GMT"
     },
     "https://propmark.com.br/feed/": {
-      "etag": "\"a94520e93e21cffcdcc4311ea3b22789\"",
-      "mod": "Wed, 09 Dec 2026 15:35:07 GMT"
+      "etag": "\"e973cbf6593515fc8cc4d4ba8722cce7\"",
+      "mod": "Wed, 09 Dec 2026 16:15:21 GMT"
     },
     "https://www.marketingdive.com/feeds/news/": {
       "mod": "Wed, 09 Dec 2026 14:49:00 GMT"
@@ -45,15 +45,15 @@
       "mod": "Wed, 09 Dec 2026 15:50:55 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Wed, 09 Dec 2026 15:52:48 GMT"
+      "mod": "Wed, 09 Dec 2026 16:15:05 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"251be900d3be151227ed278ceea00c02\"",
       "mod": "Wed, 09 Dec 2026 05:53:25 GMT"
     },
     "https://www.cbnews.fr/rss.xml": {
-      "etag": "W/\"1796831529-gzip\"",
-      "mod": "Wed, 09 Dec 2026 15:52:09 GMT"
+      "etag": "W/\"1796831646-gzip\"",
+      "mod": "Wed, 09 Dec 2026 15:54:06 GMT"
     },
     "https://www.marketing-beat.co.uk/feed/": {
       "etag": "\"95df86aa933eb25b57c890f6631684e2\"",
@@ -115,15 +115,15 @@
       "mod": "Tue, 27 Oct 2026 17:16:13 GMT"
     },
     "https://www.meioemensagem.com.br/feed/": {
-      "mod": "Wed, 09 Dec 2026 15:52:44 GMT"
+      "mod": "Wed, 09 Dec 2026 15:55:39 GMT"
     },
     "https://www.abcdacomunicacao.com.br/feed": {
       "etag": "\"69e1e33ef148f80ecf82071ff7fb2b8a\"",
       "mod": "Wed, 09 Dec 2026 13:19:12 GMT"
     },
     "https://www.retailgazette.co.uk/feed/": {
-      "etag": "\"b6c8262513166b702e774b7e612c6654\"",
-      "mod": "Wed, 09 Dec 2026 14:48:53 GMT"
+      "etag": "\"626c02db4343d69044ce2009730df729\"",
+      "mod": "Wed, 09 Dec 2026 16:13:05 GMT"
     },
     "https://wearesocial.com/it/feed/": {
       "etag": "W/\"142edc7baade8a4b5bd0a2a67ab57ef5\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Wed, 09 Dec 2026 15:53:12 GMT"
+      "mod": "Wed, 09 Dec 2026 16:14:56 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -282,10 +282,10 @@
       "mod": "Wed, 09 Dec 2026 03:10:54 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Wed, 09 Dec 2026 15:52:50 GMT"
+      "mod": "Wed, 09 Dec 2026 16:14:50 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Wed, 09 Dec 2026 15:50:20 GMT"
+      "mod": "Wed, 09 Dec 2026 16:10:21 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Wed, 09 Dec 2026 14:26:59 GMT"
@@ -314,19 +314,19 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 15:43:51 GMT"
+      "mod": "Wed, 09 Dec 2026 16:14:52 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Wed, 09 Dec 2026 13:55:37 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 15:53:49 GMT"
+      "mod": "Wed, 09 Dec 2026 16:15:50 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"86d1177f2843b3211c22639d5fc19026\""
     }
   },
-  "yt_pos": 238,
+  "yt_pos": 63,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1206,12 +1206,14 @@
       "Outside In": "",
       "Bastion": "",
       "BAM": "",
-      "Fireside": "",
-      "ATime&Place": ""
+      "Fireside": ""
     },
     "tentadas": {
       "Connecting Plots": [
         "connectingplots"
+      ],
+      "ATime&Place": [
+        "atimeplace"
       ]
     },
     "pos": 14933,
@@ -1746,9 +1748,10 @@
       "Outside In",
       "Bastion",
       "BAM",
-      "Fireside"
+      "Fireside",
+      "ATime&Place"
     ],
-    "rodadas": 12988,
+    "rodadas": 12989,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4645,8 +4648,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-09T15:56:44.821802+00:00",
-    "erro_token": "2026-12-09T15:26:44.821802+00:00"
+    "pausa_ate": "2026-12-09T16:27:44.764031+00:00",
+    "erro_token": "2026-12-09T15:57:44.764031+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5565,8 +5568,9 @@
     "https://grandesnomesdapropaganda.com.br/mercado-digital/ca-destaca-moda-em-campanha-de-natal",
     "https://propmark.com.br/anunciantes/geely-lanca-campanha-institucional-para-reforcar-presenca-no-brasil",
     "https://www.horizont.net/medien/meta-verliert-vor-eu-gericht-im-streit-um-daten-fuer-werbung-672663",
-    "https://roastbrief.com.mx/2026/12/gabriel-medina-es-la-imagen-de-la-nueva-campana-de-ovvi-la-marca-de-accesorios-de-vivo"
+    "https://roastbrief.com.mx/2026/12/gabriel-medina-es-la-imagen-de-la-nueva-campana-de-ovvi-la-marca-de-accesorios-de-vivo",
+    "https://propmark.com.br/anunciantes/bradesco-aposta-em-seu-jorge-e-sua-filha-para-campanha-de-fim-de-ano"
   ],
-  "ultima_rodada": "2026-12-09T15:53:44.889198+00:00",
-  "ultima_novidade": "2026-12-09T15:24:44.835385+00:00"
+  "ultima_rodada": "2026-12-09T16:15:44.775707+00:00",
+  "ultima_novidade": "2026-12-09T16:15:44.775707+00:00"
 }
