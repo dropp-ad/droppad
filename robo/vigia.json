@@ -45,7 +45,7 @@
       "mod": "Wed, 09 Dec 2026 08:00:56 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Wed, 09 Dec 2026 09:12:57 GMT"
+      "mod": "Wed, 09 Dec 2026 09:42:49 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"251be900d3be151227ed278ceea00c02\"",
@@ -72,7 +72,7 @@
       "mod": "Wed, 09 Dec 2026 02:23:32 GMT"
     },
     "https://www.afaqs.com/rss": {
-      "mod": "Wed, 09 Dec 2026 09:10:20 GMT"
+      "mod": "Wed, 09 Dec 2026 09:43:00 GMT"
     },
     "https://campaignbriefasia.com/feed/": {
       "etag": "\"517f888cfcfabcf2334296d985ddfb32\"",
@@ -91,8 +91,8 @@
       "mod": "Tue, 29 Sep 2026 19:55:48 GMT"
     },
     "https://www.medianews4u.com/feed/": {
-      "etag": "W/\"01e9263d5df200e4979db0d13b5f05a2-gzip\"",
-      "mod": "Wed, 09 Dec 2026 08:33:03 GMT"
+      "etag": "W/\"eb4d87e4c8ff73dbcc10111c420b5ac6-gzip\"",
+      "mod": "Wed, 09 Dec 2026 09:17:22 GMT"
     },
     "https://www.mccann.com/feed/": {
       "etag": "W/\"9cf0a61d7e5c322175827a4facbab471\"",
@@ -122,8 +122,8 @@
       "mod": "Tue, 08 Dec 2026 20:00:00 GMT"
     },
     "https://www.retailgazette.co.uk/feed/": {
-      "etag": "\"b9fcd7841d73cf5fdbc52f275e5fcbf4\"",
-      "mod": "Wed, 09 Dec 2026 08:57:02 GMT"
+      "etag": "\"d5971f38d8cc4d5b64534526c46e4f28\"",
+      "mod": "Wed, 09 Dec 2026 09:02:09 GMT"
     },
     "https://wearesocial.com/it/feed/": {
       "etag": "W/\"142edc7baade8a4b5bd0a2a67ab57ef5\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Wed, 09 Dec 2026 09:12:30 GMT"
+      "mod": "Wed, 09 Dec 2026 09:43:21 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -262,8 +262,8 @@
       "mod": "Tue, 08 Dec 2026 10:27:49 GMT"
     },
     "https://noblestudios.com/feed/": {
-      "etag": "\"dd574ebaf764dae73befc9e3d04c1737\"",
-      "mod": "Wed, 09 Dec 2026 00:23:05 GMT"
+      "etag": "\"ce65bcfe2b2e59d0f707c749b96cd90a\"",
+      "mod": "Wed, 09 Dec 2026 09:29:44 GMT"
     },
     "https://www.chatterbuzzmedia.com/blog/feed/": {
       "etag": "W/\"76ec827704565869bd58fb60517e972e\"",
@@ -282,10 +282,10 @@
       "mod": "Wed, 09 Dec 2026 03:10:54 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Wed, 09 Dec 2026 09:12:20 GMT"
+      "mod": "Wed, 09 Dec 2026 09:43:21 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Wed, 09 Dec 2026 09:10:15 GMT"
+      "mod": "Wed, 09 Dec 2026 09:39:14 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Wed, 09 Dec 2026 09:06:54 GMT"
@@ -314,19 +314,19 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 09:06:23 GMT"
+      "mod": "Wed, 09 Dec 2026 09:37:22 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
-      "mod": "Wed, 09 Dec 2026 08:35:31 GMT"
+      "mod": "Wed, 09 Dec 2026 09:01:39 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 09:13:20 GMT"
+      "mod": "Wed, 09 Dec 2026 09:43:21 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"86d1177f2843b3211c22639d5fc19026\""
     }
   },
-  "yt_pos": 158,
+  "yt_pos": 164,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1204,12 +1204,14 @@
       "Snaith": "",
       "Chapter": "",
       "Outside In": "",
-      "Bastion": "",
-      "BAM": ""
+      "Bastion": ""
     },
     "tentadas": {
       "Fireside": [
         "fireside"
+      ],
+      "BAM": [
+        "bam"
       ]
     },
     "pos": 14933,
@@ -1742,9 +1744,10 @@
       "Snaith",
       "Chapter",
       "Outside In",
-      "Bastion"
+      "Bastion",
+      "BAM"
     ],
-    "rodadas": 12975,
+    "rodadas": 12976,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4639,8 +4642,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-09T09:20:16.585109+00:00",
-    "erro_token": "2026-12-09T08:50:16.585109+00:00"
+    "pausa_ate": "2026-12-09T09:50:17.172712+00:00",
+    "erro_token": "2026-12-09T09:20:17.172712+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5534,8 +5537,9 @@
     "https://www.thestable.com.au/mother-new-york-uber-a-thank-you-film-for-women-that-doesnt-simply-ask-for-attention-but-earns-it",
     "https://www.afaqs.com/obituary/advertising-professional-sabu-paul-passes-away-12880014",
     "https://www.medianews4u.com/tanishq-highlights-diamond-transparency-with-sachin-tendulkar-in-latest-campaign",
-    "https://www.meioemensagem.com.br/midia/offgrid-conecta-conteudo-digital-e-publicidade-na-tv"
+    "https://www.meioemensagem.com.br/midia/offgrid-conecta-conteudo-digital-e-publicidade-na-tv",
+    "https://www.horizont.net/marketing/play-dirty-jung-von-matt-macht-fuer-den-mini-countryman-schmutz-zum-kampagnenkonzept-672207"
   ],
-  "ultima_rodada": "2026-12-09T09:13:16.587829+00:00",
+  "ultima_rodada": "2026-12-09T09:43:17.078015+00:00",
   "ultima_novidade": "2026-12-09T06:00:50.808272+00:00"
 }
