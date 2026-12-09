@@ -19,8 +19,8 @@
       "mod": "Wed, 09 Dec 2026 10:00:24 GMT"
     },
     "https://propmark.com.br/feed/": {
-      "etag": "\"3cb35a70bb8c39f3ed76289918e9aa1c\"",
-      "mod": "Wed, 09 Dec 2026 13:00:00 GMT"
+      "etag": "\"ec8f7c885b31db834b531802e7f911e2\"",
+      "mod": "Wed, 09 Dec 2026 13:20:59 GMT"
     },
     "https://www.marketingdive.com/feeds/news/": {
       "mod": "Tue, 08 Dec 2026 15:39:00 GMT"
@@ -41,19 +41,19 @@
       "mod": "Mon, 07 Dec 2026 15:35:48 GMT"
     },
     "https://www.merca20.com/feed/": {
-      "etag": "W/\"630bee5560e200b12f31d760d77f4282\"",
-      "mod": "Wed, 09 Dec 2026 12:41:21 GMT"
+      "etag": "W/\"f57493493fba27a73bce5210f6d91557\"",
+      "mod": "Wed, 09 Dec 2026 13:08:42 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Wed, 09 Dec 2026 13:12:21 GMT"
+      "mod": "Wed, 09 Dec 2026 13:22:47 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"251be900d3be151227ed278ceea00c02\"",
       "mod": "Wed, 09 Dec 2026 05:53:25 GMT"
     },
     "https://www.cbnews.fr/rss.xml": {
-      "etag": "W/\"1796821581-gzip\"",
-      "mod": "Wed, 09 Dec 2026 13:06:21 GMT"
+      "etag": "W/\"1796822109-gzip\"",
+      "mod": "Wed, 09 Dec 2026 13:15:09 GMT"
     },
     "https://www.marketing-beat.co.uk/feed/": {
       "etag": "\"95df86aa933eb25b57c890f6631684e2\"",
@@ -118,8 +118,8 @@
       "mod": "Wed, 09 Dec 2026 13:13:06 GMT"
     },
     "https://www.abcdacomunicacao.com.br/feed": {
-      "etag": "\"866aeaf493d36318e57d69a4422dbeda\"",
-      "mod": "Wed, 09 Dec 2026 13:12:11 GMT"
+      "etag": "\"69e1e33ef148f80ecf82071ff7fb2b8a\"",
+      "mod": "Wed, 09 Dec 2026 13:19:12 GMT"
     },
     "https://www.retailgazette.co.uk/feed/": {
       "etag": "\"84139237aaa4932368206621c486e28c\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Wed, 09 Dec 2026 13:12:55 GMT"
+      "mod": "Wed, 09 Dec 2026 13:23:12 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -282,10 +282,10 @@
       "mod": "Wed, 09 Dec 2026 03:10:54 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Wed, 09 Dec 2026 13:12:24 GMT"
+      "mod": "Wed, 09 Dec 2026 13:23:23 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Wed, 09 Dec 2026 13:08:19 GMT"
+      "mod": "Wed, 09 Dec 2026 13:21:03 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Wed, 09 Dec 2026 12:08:31 GMT"
@@ -314,19 +314,19 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 13:06:24 GMT"
+      "mod": "Wed, 09 Dec 2026 13:16:24 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Wed, 09 Dec 2026 12:20:11 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 13:13:23 GMT"
+      "mod": "Wed, 09 Dec 2026 13:23:22 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"86d1177f2843b3211c22639d5fc19026\""
     }
   },
-  "yt_pos": 206,
+  "yt_pos": 208,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1213,7 +1213,8 @@
       ],
       "Fireside": [
         "fireside",
-        "firesideagency"
+        "firesideagency",
+        "fireside_"
       ]
     },
     "pos": 14933,
@@ -1750,7 +1751,7 @@
       "BAM",
       "Fireside"
     ],
-    "rodadas": 12983,
+    "rodadas": 12984,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4646,8 +4647,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-09T13:23:18.164684+00:00",
-    "erro_token": "2026-12-09T12:53:18.164684+00:00"
+    "pausa_ate": "2026-12-09T13:53:18.702469+00:00",
+    "erro_token": "2026-12-09T13:23:18.702469+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5554,8 +5555,10 @@
     "https://nossomeio.com.br/cacau-show-lanca-campanha-de-natal-criada-pela-we-com-recursos-de-3d-e-inteligencia-artificial",
     "https://www.merca20.com/publicidad-en-buscadores-google-inteligencia-artificial-wpp-2027",
     "https://grandesnomesdapropaganda.com.br/veiculos/sbt-apresenta-pacote-comercial-de-the-bride-brasil",
-    "https://grandesnomesdapropaganda.com.br/anunciantes/mrm-brasil-assina-campanha-de-85-anos-de-elefante"
+    "https://grandesnomesdapropaganda.com.br/anunciantes/mrm-brasil-assina-campanha-de-85-anos-de-elefante",
+    "https://www.merca20.com/agencia-creativa-gut-global-del-ano-adweek-2026-campanas",
+    "https://www.abcdacomunicacao.com.br/food-to-save-salva-40-toneladas-de-alimentos-durante-campanha-de-black-friday"
   ],
-  "ultima_rodada": "2026-12-09T13:13:18.673155+00:00",
+  "ultima_rodada": "2026-12-09T13:23:18.702469+00:00",
   "ultima_novidade": "2026-12-09T11:55:17.711545+00:00"
 }
