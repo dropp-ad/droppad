@@ -45,15 +45,15 @@
       "mod": "Wed, 09 Dec 2026 02:46:57 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Wed, 09 Dec 2026 04:02:54 GMT"
+      "mod": "Wed, 09 Dec 2026 04:31:53 GMT"
     },
     "https://mumbrella.com.au/feed/": {
-      "etag": "\"d80188d17f46bc670fdfe3b7a2c9aec6\"",
-      "mod": "Wed, 09 Dec 2026 03:41:42 GMT"
+      "etag": "\"fccb63f999cbfaa11e507a5c11f9a212\"",
+      "mod": "Wed, 09 Dec 2026 04:25:34 GMT"
     },
     "https://www.cbnews.fr/rss.xml": {
-      "etag": "W/\"1796755084-gzip\"",
-      "mod": "Tue, 08 Dec 2026 18:38:04 GMT"
+      "etag": "W/\"1796790604-gzip\"",
+      "mod": "Wed, 09 Dec 2026 04:30:04 GMT"
     },
     "https://www.marketing-beat.co.uk/feed/": {
       "etag": "\"95df86aa933eb25b57c890f6631684e2\"",
@@ -75,8 +75,8 @@
       "mod": "Wed, 09 Dec 2026 00:11:04 GMT"
     },
     "https://campaignbriefasia.com/feed/": {
-      "etag": "\"e50cd664ea57d12f093369ad56b013cc\"",
-      "mod": "Wed, 09 Dec 2026 01:11:51 GMT"
+      "etag": "\"517f888cfcfabcf2334296d985ddfb32\"",
+      "mod": "Wed, 09 Dec 2026 04:12:52 GMT"
     },
     "https://www.adweek.com/feed/": {
       "etag": "W/\"7430c0fecb75249700f600b192661da4\"",
@@ -91,8 +91,8 @@
       "mod": "Tue, 29 Sep 2026 19:55:48 GMT"
     },
     "https://www.medianews4u.com/feed/": {
-      "etag": "W/\"96991ab0194c4e71a442ac9fdd3dba1c-gzip\"",
-      "mod": "Wed, 09 Dec 2026 03:55:58 GMT"
+      "etag": "W/\"e6f3d4da64c55a224dddb69ad4d8d79d-gzip\"",
+      "mod": "Wed, 09 Dec 2026 04:30:03 GMT"
     },
     "https://www.mccann.com/feed/": {
       "etag": "W/\"9cf0a61d7e5c322175827a4facbab471\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Wed, 09 Dec 2026 04:02:30 GMT"
+      "mod": "Wed, 09 Dec 2026 04:32:54 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -282,10 +282,10 @@
       "mod": "Wed, 09 Dec 2026 03:10:54 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Wed, 09 Dec 2026 04:01:55 GMT"
+      "mod": "Wed, 09 Dec 2026 04:31:55 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Wed, 09 Dec 2026 04:00:43 GMT"
+      "mod": "Wed, 09 Dec 2026 04:31:02 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Tue, 08 Dec 2026 12:30:19 GMT"
@@ -299,7 +299,7 @@
       "mod": "Tue, 08 Dec 2026 22:43:59 GMT"
     },
     "https://www.bandt.com.au/feed/": {
-      "mod": "Wed, 09 Dec 2026 03:46:48 GMT"
+      "mod": "Wed, 09 Dec 2026 04:08:05 GMT"
     },
     "https://thestable.com.au/feed/": {
       "etag": "\"60c3a946df8c188a15ac79d1959add58\"",
@@ -314,19 +314,19 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 03:55:56 GMT"
+      "mod": "Wed, 09 Dec 2026 04:28:56 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Tue, 08 Dec 2026 11:00:00 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 04:02:55 GMT"
+      "mod": "Wed, 09 Dec 2026 04:32:54 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"86d1177f2843b3211c22639d5fc19026\""
     }
   },
-  "yt_pos": 96,
+  "yt_pos": 102,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1210,7 +1210,8 @@
       ],
       "Outside In": [
         "outsidein",
-        "outsideinagency"
+        "outsideinagency",
+        "outsidein_"
       ]
     },
     "pos": 14933,
@@ -1744,7 +1745,7 @@
       "Chapter",
       "Outside In"
     ],
-    "rodadas": 12965,
+    "rodadas": 12966,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4637,8 +4638,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-09T04:12:50.981655+00:00",
-    "erro_token": "2026-12-09T03:42:50.981655+00:00"
+    "pausa_ate": "2026-12-09T04:43:50.783916+00:00",
+    "erro_token": "2026-12-09T04:13:50.783916+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5528,6 +5529,6 @@
     "https://www.contentgrip.com/amazon-kai-cenat-deal",
     "https://www.medianews4u.com/omnicom-advertising-india-book-shows-how-enduring-partnerships-build-enduring-brands"
   ],
-  "ultima_rodada": "2026-12-09T04:02:51.195146+00:00",
+  "ultima_rodada": "2026-12-09T04:32:50.608197+00:00",
   "ultima_novidade": "2026-12-09T03:00:51.743454+00:00"
 }
