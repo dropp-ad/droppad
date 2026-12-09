@@ -41,11 +41,11 @@
       "mod": "Mon, 07 Dec 2026 15:35:48 GMT"
     },
     "https://www.merca20.com/feed/": {
-      "etag": "W/\"d8611ccea1da17ca4f2f26e4bbb0fef0\"",
-      "mod": "Wed, 09 Dec 2026 07:00:52 GMT"
+      "etag": "W/\"3544db6e92c245bc0a709e982422ab2a\"",
+      "mod": "Wed, 09 Dec 2026 08:00:56 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Wed, 09 Dec 2026 07:41:53 GMT"
+      "mod": "Wed, 09 Dec 2026 08:12:19 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"251be900d3be151227ed278ceea00c02\"",
@@ -72,7 +72,7 @@
       "mod": "Wed, 09 Dec 2026 02:23:32 GMT"
     },
     "https://www.afaqs.com/rss": {
-      "mod": "Wed, 09 Dec 2026 07:33:54 GMT"
+      "mod": "Wed, 09 Dec 2026 08:00:02 GMT"
     },
     "https://campaignbriefasia.com/feed/": {
       "etag": "\"517f888cfcfabcf2334296d985ddfb32\"",
@@ -91,8 +91,8 @@
       "mod": "Tue, 29 Sep 2026 19:55:48 GMT"
     },
     "https://www.medianews4u.com/feed/": {
-      "etag": "W/\"f247729af3457b96a6fa75401e96ce23-gzip\"",
-      "mod": "Wed, 09 Dec 2026 07:28:11 GMT"
+      "etag": "W/\"c7c00a3d62750c5c48dfaa2fba89af32-gzip\"",
+      "mod": "Wed, 09 Dec 2026 08:11:10 GMT"
     },
     "https://www.mccann.com/feed/": {
       "etag": "W/\"9cf0a61d7e5c322175827a4facbab471\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Wed, 09 Dec 2026 07:42:45 GMT"
+      "mod": "Wed, 09 Dec 2026 08:12:52 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -282,13 +282,13 @@
       "mod": "Wed, 09 Dec 2026 03:10:54 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Wed, 09 Dec 2026 07:41:55 GMT"
+      "mod": "Wed, 09 Dec 2026 08:12:21 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Wed, 09 Dec 2026 07:39:11 GMT"
+      "mod": "Wed, 09 Dec 2026 08:08:28 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
-      "mod": "Tue, 08 Dec 2026 12:30:19 GMT"
+      "mod": "Wed, 09 Dec 2026 07:53:25 GMT"
     },
     "https://bruketa-zinic.com/feed/": {
       "etag": "\"0c337a80943b994ed26de3938fdb07d7\"",
@@ -314,19 +314,19 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 07:41:56 GMT"
+      "mod": "Wed, 09 Dec 2026 08:13:22 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Tue, 08 Dec 2026 11:00:00 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 07:42:54 GMT"
+      "mod": "Wed, 09 Dec 2026 08:13:20 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"86d1177f2843b3211c22639d5fc19026\""
     }
   },
-  "yt_pos": 140,
+  "yt_pos": 146,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1203,16 +1203,13 @@
       "Scooter": "",
       "Snaith": "",
       "Chapter": "",
-      "Outside In": ""
+      "Outside In": "",
+      "Bastion": ""
     },
     "tentadas": {
       "BAM": [
-        "bam"
-      ],
-      "Bastion": [
-        "bastion",
-        "bastionagency",
-        "bastion_"
+        "bam",
+        "bamagency"
       ]
     },
     "pos": 14933,
@@ -1747,7 +1744,7 @@
       "Outside In",
       "Bastion"
     ],
-    "rodadas": 12972,
+    "rodadas": 12973,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4641,8 +4638,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-09T07:47:50.992629+00:00",
-    "erro_token": "2026-12-09T07:17:50.992629+00:00"
+    "pausa_ate": "2026-12-09T08:18:17.184299+00:00",
+    "erro_token": "2026-12-09T07:48:17.184299+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5533,8 +5530,10 @@
     "https://www.medianews4u.com/omnicom-advertising-india-book-shows-how-enduring-partnerships-build-enduring-brands",
     "https://www.medianews4u.com/magnite-to-acquire-yospace-to-strengthen-its-ctv-advertising-technology-offering",
     "https://www.contentgrip.com/expedia-emily-in-paris-campaign",
-    "https://www.thestable.com.au/mother-new-york-uber-a-thank-you-film-for-women-that-doesnt-simply-ask-for-attention-but-earns-it"
+    "https://www.thestable.com.au/mother-new-york-uber-a-thank-you-film-for-women-that-doesnt-simply-ask-for-attention-but-earns-it",
+    "https://www.afaqs.com/obituary/advertising-professional-sabu-paul-passes-away-12880014",
+    "https://www.medianews4u.com/tanishq-highlights-diamond-transparency-with-sachin-tendulkar-in-latest-campaign"
   ],
-  "ultima_rodada": "2026-12-09T07:42:50.764893+00:00",
+  "ultima_rodada": "2026-12-09T08:13:17.027202+00:00",
   "ultima_novidade": "2026-12-09T06:00:50.808272+00:00"
 }
