@@ -45,11 +45,11 @@
       "mod": "Wed, 09 Dec 2026 00:51:13 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Wed, 09 Dec 2026 01:22:26 GMT"
+      "mod": "Wed, 09 Dec 2026 01:45:26 GMT"
     },
     "https://mumbrella.com.au/feed/": {
-      "etag": "\"b5f7c9ddfaa75e31f1e157c3a1a3a2ad\"",
-      "mod": "Wed, 09 Dec 2026 01:22:15 GMT"
+      "etag": "\"71f9caa7267c461bfe4bbcb1183ae171\"",
+      "mod": "Wed, 09 Dec 2026 01:44:43 GMT"
     },
     "https://www.cbnews.fr/rss.xml": {
       "etag": "W/\"1796755084-gzip\"",
@@ -64,8 +64,8 @@
       "mod": "Tue, 08 Dec 2026 16:59:13 GMT"
     },
     "https://campaignbrief.com/feed/": {
-      "etag": "\"7bc4a725c3c0462c7d3a43f77fa28dc0\"",
-      "mod": "Wed, 09 Dec 2026 00:44:21 GMT"
+      "etag": "\"1f07d82c4361da7116b0d51450bdb4e2\"",
+      "mod": "Wed, 09 Dec 2026 01:45:07 GMT"
     },
     "https://campaignbrief.co.nz/feed/": {
       "etag": "\"cf3bd93daa72f16f0d52a7b73f304148\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Wed, 09 Dec 2026 01:22:29 GMT"
+      "mod": "Wed, 09 Dec 2026 01:45:27 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -282,10 +282,10 @@
       "mod": "Tue, 08 Dec 2026 17:34:30 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Wed, 09 Dec 2026 01:22:29 GMT"
+      "mod": "Wed, 09 Dec 2026 01:44:28 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Wed, 09 Dec 2026 01:17:00 GMT"
+      "mod": "Wed, 09 Dec 2026 01:39:56 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Tue, 08 Dec 2026 12:30:19 GMT"
@@ -299,7 +299,7 @@
       "mod": "Tue, 08 Dec 2026 22:43:59 GMT"
     },
     "https://www.bandt.com.au/feed/": {
-      "mod": "Wed, 09 Dec 2026 01:20:58 GMT"
+      "mod": "Wed, 09 Dec 2026 01:44:07 GMT"
     },
     "https://thestable.com.au/feed/": {
       "etag": "\"d7e3bb31ce8b596b049e3c4b95982107\"",
@@ -314,19 +314,19 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 01:18:30 GMT"
+      "mod": "Wed, 09 Dec 2026 01:39:31 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Tue, 08 Dec 2026 11:00:00 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 01:22:28 GMT"
+      "mod": "Wed, 09 Dec 2026 01:45:28 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"86d1177f2843b3211c22639d5fc19026\""
     }
   },
-  "yt_pos": 64,
+  "yt_pos": 248,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1201,16 +1201,13 @@
       "Glue Society": "",
       "Colony": "",
       "Scooter": "",
-      "Snaith": ""
+      "Snaith": "",
+      "Chapter": ""
     },
     "tentadas": {
       "Outside In": [
-        "outsidein"
-      ],
-      "Chapter": [
-        "chapter",
-        "chapteragency",
-        "chapter_"
+        "outsidein",
+        "outsideinagency"
       ]
     },
     "pos": 14933,
@@ -1743,7 +1740,7 @@
       "Snaith",
       "Chapter"
     ],
-    "rodadas": 12960,
+    "rodadas": 12961,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4635,8 +4632,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-09T01:39:23.293977+00:00",
-    "erro_token": "2026-12-09T01:09:23.293977+00:00"
+    "pausa_ate": "2026-12-09T02:10:23.180037+00:00",
+    "erro_token": "2026-12-09T01:40:23.180037+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5517,8 +5514,11 @@
     "https://campaignbrief.co.nz/2026/12/08/campaign-brief-creative-circle-whats-hot-in-december-2026",
     "https://www.bandt.com.au/advertising-effectiveness-icon-orlando-wood-to-leave-system1-after-21-years",
     "https://campaignbriefasia.com/2026/12/09/omnicom-advertising-india-launches-new-book-on-tanishqs-30-year-creative-partnership",
-    "https://mumbrella.com.au/canva-claims-to-have-found-holy-grail-of-ai-powered-campaign-creation-947672"
+    "https://mumbrella.com.au/canva-claims-to-have-found-holy-grail-of-ai-powered-campaign-creation-947672",
+    "https://www.bandt.com.au/westpac-reveals-top-drowning-hotspots-in-new-summer-safety-campaign",
+    "https://www.bandt.com.au/lowes-returns-to-its-rugby-league-roots-with-funny-at-lowes-campaign",
+    "https://campaignbrief.com/lowes-goes-back-to-its-roots-with-major-summer-tv-campaign-created-in-house-with-freelance-creative-andrew-hankin-and-optikas-james-tyrell"
   ],
-  "ultima_rodada": "2026-12-09T01:22:22.376420+00:00",
-  "ultima_novidade": "2026-12-09T00:03:22.548530+00:00"
+  "ultima_rodada": "2026-12-09T01:45:22.710106+00:00",
+  "ultima_novidade": "2026-12-09T01:45:22.710106+00:00"
 }
