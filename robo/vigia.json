@@ -8,15 +8,15 @@
       "mod": "Wed, 09 Dec 2026 19:40:44 GMT"
     },
     "https://creativosbr.com.br/feed/": {
-      "etag": "W/\"e17a06a942ecaf891d9b0788eae8aa7c\"",
-      "mod": "Wed, 09 Dec 2026 20:30:07 GMT"
+      "etag": "W/\"73951540db10272eecacd4786383f709\"",
+      "mod": "Wed, 09 Dec 2026 20:55:40 GMT"
     },
     "https://marcaspelomundo.com.br/feed/": {
-      "mod": "Wed, 09 Dec 2026 20:25:20 GMT"
+      "mod": "Wed, 09 Dec 2026 21:00:20 GMT"
     },
     "https://www.informabtl.com/feed/": {
-      "etag": "W/\"d0e65ba6f3432c2dacd992d5badbb80a\"",
-      "mod": "Wed, 09 Dec 2026 20:31:41 GMT"
+      "etag": "W/\"904a3c68477a5b5aa3ba8e9cedeeb451\"",
+      "mod": "Wed, 09 Dec 2026 20:55:35 GMT"
     },
     "https://propmark.com.br/feed/": {
       "etag": "\"06ff2072f98291aed0bdade50ed719fa\"",
@@ -41,11 +41,11 @@
       "mod": "Mon, 07 Dec 2026 15:35:48 GMT"
     },
     "https://www.merca20.com/feed/": {
-      "etag": "W/\"1c5a5f956877b3f864c8437d8601f637\"",
-      "mod": "Wed, 09 Dec 2026 20:30:36 GMT"
+      "etag": "W/\"2ab0f77fe7f192d60d3d298b4bbc6422\"",
+      "mod": "Wed, 09 Dec 2026 20:39:59 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Wed, 09 Dec 2026 20:34:11 GMT"
+      "mod": "Wed, 09 Dec 2026 21:03:23 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"251be900d3be151227ed278ceea00c02\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Wed, 09 Dec 2026 20:34:04 GMT"
+      "mod": "Wed, 09 Dec 2026 21:03:26 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -282,10 +282,10 @@
       "mod": "Wed, 09 Dec 2026 03:10:54 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Wed, 09 Dec 2026 20:34:25 GMT"
+      "mod": "Wed, 09 Dec 2026 21:04:26 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Wed, 09 Dec 2026 20:30:25 GMT"
+      "mod": "Wed, 09 Dec 2026 21:00:23 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Wed, 09 Dec 2026 18:04:25 GMT"
@@ -314,16 +314,16 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 20:32:27 GMT"
+      "mod": "Wed, 09 Dec 2026 21:04:27 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
-      "mod": "Wed, 09 Dec 2026 16:41:46 GMT"
+      "mod": "Wed, 09 Dec 2026 19:30:24 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 20:34:24 GMT"
+      "mod": "Wed, 09 Dec 2026 21:04:25 GMT"
     }
   },
-  "yt_pos": 294,
+  "yt_pos": 300,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1204,16 +1204,13 @@
       "Bastion": "",
       "BAM": "",
       "Fireside": "",
-      "ATime&Place": ""
+      "ATime&Place": "",
+      "Connecting Plots": ""
     },
     "tentadas": {
       "The Gate London": [
-        "thegatelondon"
-      ],
-      "Connecting Plots": [
-        "connectingplots",
-        "connectingplotsagency",
-        "connectingplots_"
+        "thegatelondon",
+        "thegatelondonagency"
       ]
     },
     "pos": 14933,
@@ -1752,7 +1749,7 @@
       "ATime&Place",
       "Connecting Plots"
     ],
-    "rodadas": 12998,
+    "rodadas": 12999,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4650,8 +4647,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-09T21:02:20.229004+00:00",
-    "erro_token": "2026-12-09T20:32:20.229004+00:00"
+    "pausa_ate": "2026-12-09T21:33:20.416524+00:00",
+    "erro_token": "2026-12-09T21:03:20.416524+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5594,6 +5591,6 @@
     "https://www.abcdacomunicacao.com.br/ca-apresenta-campanha-de-natal-que-coloca-a-moda-no-centro-das-celebracoes",
     "https://creativosbr.com.br/messi-estreia-campanha-de-harry-potter-e-a-pedra-filosofal-da-hbo-max"
   ],
-  "ultima_rodada": "2026-12-09T20:34:19.631276+00:00",
+  "ultima_rodada": "2026-12-09T21:04:19.763828+00:00",
   "ultima_novidade": "2026-12-09T20:30:19.938352+00:00"
 }
