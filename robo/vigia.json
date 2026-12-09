@@ -33,8 +33,8 @@
       "etag": "W/\"25b90-qv4OgNVzD9tLmO8sd6uD1wJnpfo\""
     },
     "https://www.nossomeio.com.br/feed/": {
-      "etag": "\"207be-66224f298f9ff\"",
-      "mod": "Tue, 08 Dec 2026 20:11:28 GMT"
+      "etag": "\"207be-662321663dfb1\"",
+      "mod": "Wed, 09 Dec 2026 11:52:03 GMT"
     },
     "https://www.adworld.ie/feed/": {
       "etag": "\"3290b13c413b0966552fd51774adb042\"",
@@ -45,7 +45,7 @@
       "mod": "Wed, 09 Dec 2026 11:39:04 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Wed, 09 Dec 2026 11:43:19 GMT"
+      "mod": "Wed, 09 Dec 2026 11:55:20 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"251be900d3be151227ed278ceea00c02\"",
@@ -72,7 +72,7 @@
       "mod": "Wed, 09 Dec 2026 02:23:32 GMT"
     },
     "https://www.afaqs.com/rss": {
-      "mod": "Wed, 09 Dec 2026 11:35:21 GMT"
+      "mod": "Wed, 09 Dec 2026 11:55:05 GMT"
     },
     "https://campaignbriefasia.com/feed/": {
       "etag": "\"517f888cfcfabcf2334296d985ddfb32\"",
@@ -122,8 +122,8 @@
       "mod": "Tue, 08 Dec 2026 20:00:00 GMT"
     },
     "https://www.retailgazette.co.uk/feed/": {
-      "etag": "\"27ca1a4b3d4b11681241b8f95f535cd5\"",
-      "mod": "Wed, 09 Dec 2026 10:27:13 GMT"
+      "etag": "\"1c45fcb01a43141ecc1dba9692c12012\"",
+      "mod": "Wed, 09 Dec 2026 11:18:30 GMT"
     },
     "https://wearesocial.com/it/feed/": {
       "etag": "W/\"142edc7baade8a4b5bd0a2a67ab57ef5\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Wed, 09 Dec 2026 11:43:19 GMT"
+      "mod": "Wed, 09 Dec 2026 11:54:35 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -282,10 +282,10 @@
       "mod": "Wed, 09 Dec 2026 03:10:54 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Wed, 09 Dec 2026 11:43:21 GMT"
+      "mod": "Wed, 09 Dec 2026 11:54:22 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Wed, 09 Dec 2026 11:37:56 GMT"
+      "mod": "Wed, 09 Dec 2026 11:50:15 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Wed, 09 Dec 2026 11:18:38 GMT"
@@ -314,19 +314,19 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 11:43:22 GMT"
+      "mod": "Wed, 09 Dec 2026 11:53:23 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Wed, 09 Dec 2026 10:08:28 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 11:43:20 GMT"
+      "mod": "Wed, 09 Dec 2026 11:55:22 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"86d1177f2843b3211c22639d5fc19026\""
     }
   },
-  "yt_pos": 188,
+  "yt_pos": 310,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1205,13 +1205,12 @@
       "Chapter": "",
       "Outside In": "",
       "Bastion": "",
-      "BAM": ""
+      "BAM": "",
+      "Fireside": ""
     },
     "tentadas": {
-      "Fireside": [
-        "fireside",
-        "firesideagency",
-        "fireside_"
+      "ATime&Place": [
+        "atimeplace"
       ]
     },
     "pos": 14933,
@@ -1747,7 +1746,7 @@
       "Bastion",
       "BAM"
     ],
-    "rodadas": 12980,
+    "rodadas": 12981,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -3035,7 +3034,8 @@
       "Outside In": [],
       "Bastion": [],
       "BAM": [],
-      "Fireside": []
+      "Fireside": [],
+      "ATime&Place": []
     },
     "mortas": {
       "havasmedia": "2026-11-24T20:47:43.944196+00:00",
@@ -4642,8 +4642,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-09T11:52:17.390782+00:00",
-    "erro_token": "2026-12-09T11:22:17.390782+00:00"
+    "pausa_ate": "2026-12-09T12:22:17.393708+00:00",
+    "erro_token": "2026-12-09T11:52:17.393708+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5545,8 +5545,9 @@
     "https://www.horizont.net/medien/rtl-ad-alliance-holt-canal-an-bord-und-schmiedet-franzoesische-tv-allianz-672228",
     "https://www.afaqs.com/news/advertising/sipse-highlights-investment-hesitation-in-new-campaign-12880789",
     "https://www.medianews4u.com/zee5-taps-magnites-springserve-to-strengthen-streaming-ad-monetisation",
-    "https://www.merca20.com/campana-publicitaria-burger-king-magnum-mcdonalds-fotografia"
+    "https://www.merca20.com/campana-publicitaria-burger-king-magnum-mcdonalds-fotografia",
+    "https://www.afaqs.com/news/advertising/jsw-motors-launches-driving-naya-bharat-campaign-12880951"
   ],
-  "ultima_rodada": "2026-12-09T11:43:17.298199+00:00",
-  "ultima_novidade": "2026-12-09T11:36:17.466563+00:00"
+  "ultima_rodada": "2026-12-09T11:55:17.711545+00:00",
+  "ultima_novidade": "2026-12-09T11:55:17.711545+00:00"
 }
