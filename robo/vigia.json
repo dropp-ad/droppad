@@ -12,7 +12,7 @@
       "mod": "Tue, 08 Dec 2026 21:30:47 GMT"
     },
     "https://marcaspelomundo.com.br/feed/": {
-      "mod": "Tue, 08 Dec 2026 22:39:23 GMT"
+      "mod": "Tue, 08 Dec 2026 23:15:23 GMT"
     },
     "https://www.informabtl.com/feed/": {
       "etag": "W/\"79032541695c06382be9a18a4c49ee0b\"",
@@ -45,11 +45,11 @@
       "mod": "Wed, 09 Dec 2026 00:51:13 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Wed, 09 Dec 2026 02:02:26 GMT"
+      "mod": "Wed, 09 Dec 2026 02:32:54 GMT"
     },
     "https://mumbrella.com.au/feed/": {
-      "etag": "\"036f4d657fcdc27fa72a2b04db503682\"",
-      "mod": "Wed, 09 Dec 2026 01:52:26 GMT"
+      "etag": "\"2fd949618ed63f94b6b131fc201948a5\"",
+      "mod": "Wed, 09 Dec 2026 02:17:42 GMT"
     },
     "https://www.cbnews.fr/rss.xml": {
       "etag": "W/\"1796755084-gzip\"",
@@ -64,15 +64,15 @@
       "mod": "Tue, 08 Dec 2026 16:59:13 GMT"
     },
     "https://campaignbrief.com/feed/": {
-      "etag": "\"284994c45cc32b29a6fb027900fe209e\"",
-      "mod": "Wed, 09 Dec 2026 01:57:52 GMT"
+      "etag": "\"2417e18fea767893e3b953e0771fc3f0\"",
+      "mod": "Wed, 09 Dec 2026 02:13:56 GMT"
     },
     "https://campaignbrief.co.nz/feed/": {
-      "etag": "\"284994c45cc32b29a6fb027900fe209e\"",
-      "mod": "Wed, 09 Dec 2026 01:57:52 GMT"
+      "etag": "\"9a3b92d90f6b3847a83d761c3ab1be41\"",
+      "mod": "Wed, 09 Dec 2026 02:23:32 GMT"
     },
     "https://www.afaqs.com/rss": {
-      "mod": "Wed, 09 Dec 2026 00:01:28 GMT"
+      "mod": "Wed, 09 Dec 2026 00:11:04 GMT"
     },
     "https://campaignbriefasia.com/feed/": {
       "etag": "\"e50cd664ea57d12f093369ad56b013cc\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Wed, 09 Dec 2026 02:01:28 GMT"
+      "mod": "Wed, 09 Dec 2026 02:32:53 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -282,10 +282,10 @@
       "mod": "Tue, 08 Dec 2026 17:34:30 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Wed, 09 Dec 2026 02:01:29 GMT"
+      "mod": "Wed, 09 Dec 2026 02:32:56 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Wed, 09 Dec 2026 01:58:41 GMT"
+      "mod": "Wed, 09 Dec 2026 02:30:02 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Tue, 08 Dec 2026 12:30:19 GMT"
@@ -299,7 +299,7 @@
       "mod": "Tue, 08 Dec 2026 22:43:59 GMT"
     },
     "https://www.bandt.com.au/feed/": {
-      "mod": "Wed, 09 Dec 2026 02:02:15 GMT"
+      "mod": "Wed, 09 Dec 2026 02:32:48 GMT"
     },
     "https://thestable.com.au/feed/": {
       "etag": "\"60c3a946df8c188a15ac79d1959add58\"",
@@ -314,19 +314,19 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 02:00:31 GMT"
+      "mod": "Wed, 09 Dec 2026 02:31:56 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Tue, 08 Dec 2026 11:00:00 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 02:02:28 GMT"
+      "mod": "Wed, 09 Dec 2026 02:32:55 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"86d1177f2843b3211c22639d5fc19026\""
     }
   },
-  "yt_pos": 72,
+  "yt_pos": 78,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1207,7 +1207,8 @@
     "tentadas": {
       "Outside In": [
         "outsidein",
-        "outsideinagency"
+        "outsideinagency",
+        "outsidein_"
       ]
     },
     "pos": 14933,
@@ -1740,7 +1741,7 @@
       "Snaith",
       "Chapter"
     ],
-    "rodadas": 12961,
+    "rodadas": 12962,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4632,8 +4633,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-09T02:10:23.180037+00:00",
-    "erro_token": "2026-12-09T01:40:23.180037+00:00"
+    "pausa_ate": "2026-12-09T02:40:51.228181+00:00",
+    "erro_token": "2026-12-09T02:10:51.228181+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5518,8 +5519,9 @@
     "https://www.bandt.com.au/westpac-reveals-top-drowning-hotspots-in-new-summer-safety-campaign",
     "https://www.bandt.com.au/lowes-returns-to-its-rugby-league-roots-with-funny-at-lowes-campaign",
     "https://campaignbrief.com/lowes-goes-back-to-its-roots-with-major-summer-tv-campaign-created-in-house-with-freelance-creative-andrew-hankin-and-optikas-james-tyrell",
-    "https://campaignbrief.co.nz/2026/12/09/westpac-puts-summer-safety-first-as-coastal-drowning-hotspots-are-revealed-in-latest-campaign-via-the-tuesday-club"
+    "https://campaignbrief.co.nz/2026/12/09/westpac-puts-summer-safety-first-as-coastal-drowning-hotspots-are-revealed-in-latest-campaign-via-the-tuesday-club",
+    "https://campaignbrief.com/westpac-puts-summer-safety-first-as-coastal-drowning-hotspots-are-revealed-in-latest-campaign-via-the-tuesday-club"
   ],
-  "ultima_rodada": "2026-12-09T02:02:22.453807+00:00",
+  "ultima_rodada": "2026-12-09T02:32:51.208804+00:00",
   "ultima_novidade": "2026-12-09T01:57:23.247457+00:00"
 }
