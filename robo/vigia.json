@@ -15,8 +15,8 @@
       "mod": "Tue, 08 Dec 2026 22:39:23 GMT"
     },
     "https://www.informabtl.com/feed/": {
-      "etag": "W/\"df6386cc0c2954885f828d4809a3dfcb\"",
-      "mod": "Tue, 08 Dec 2026 23:13:28 GMT"
+      "etag": "W/\"79032541695c06382be9a18a4c49ee0b\"",
+      "mod": "Wed, 09 Dec 2026 01:00:27 GMT"
     },
     "https://propmark.com.br/feed/": {
       "etag": "\"86f41f56cc1b7aaba41fc742d14f1190\"",
@@ -45,11 +45,11 @@
       "mod": "Wed, 09 Dec 2026 00:51:13 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Wed, 09 Dec 2026 00:51:26 GMT"
+      "mod": "Wed, 09 Dec 2026 01:22:26 GMT"
     },
     "https://mumbrella.com.au/feed/": {
-      "etag": "\"478506a7e72f5f9239810a9c16ee450f\"",
-      "mod": "Wed, 09 Dec 2026 00:44:15 GMT"
+      "etag": "\"b5f7c9ddfaa75e31f1e157c3a1a3a2ad\"",
+      "mod": "Wed, 09 Dec 2026 01:22:15 GMT"
     },
     "https://www.cbnews.fr/rss.xml": {
       "etag": "W/\"1796755084-gzip\"",
@@ -75,8 +75,8 @@
       "mod": "Wed, 09 Dec 2026 00:01:28 GMT"
     },
     "https://campaignbriefasia.com/feed/": {
-      "etag": "\"85bf51869b7919cc086661dfe64e53ca\"",
-      "mod": "Wed, 09 Dec 2026 00:03:00 GMT"
+      "etag": "\"e50cd664ea57d12f093369ad56b013cc\"",
+      "mod": "Wed, 09 Dec 2026 01:11:51 GMT"
     },
     "https://www.adweek.com/feed/": {
       "etag": "W/\"7430c0fecb75249700f600b192661da4\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Wed, 09 Dec 2026 00:52:28 GMT"
+      "mod": "Wed, 09 Dec 2026 01:22:29 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -282,10 +282,10 @@
       "mod": "Tue, 08 Dec 2026 17:34:30 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Wed, 09 Dec 2026 00:51:28 GMT"
+      "mod": "Wed, 09 Dec 2026 01:22:29 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Wed, 09 Dec 2026 00:48:43 GMT"
+      "mod": "Wed, 09 Dec 2026 01:17:00 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Tue, 08 Dec 2026 12:30:19 GMT"
@@ -299,7 +299,7 @@
       "mod": "Tue, 08 Dec 2026 22:43:59 GMT"
     },
     "https://www.bandt.com.au/feed/": {
-      "mod": "Wed, 09 Dec 2026 00:48:20 GMT"
+      "mod": "Wed, 09 Dec 2026 01:20:58 GMT"
     },
     "https://thestable.com.au/feed/": {
       "etag": "\"d7e3bb31ce8b596b049e3c4b95982107\"",
@@ -314,19 +314,19 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 00:45:32 GMT"
+      "mod": "Wed, 09 Dec 2026 01:18:30 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Tue, 08 Dec 2026 11:00:00 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Wed, 09 Dec 2026 00:52:28 GMT"
+      "mod": "Wed, 09 Dec 2026 01:22:28 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"86d1177f2843b3211c22639d5fc19026\""
     }
   },
-  "yt_pos": 357,
+  "yt_pos": 64,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1209,7 +1209,8 @@
       ],
       "Chapter": [
         "chapter",
-        "chapteragency"
+        "chapteragency",
+        "chapter_"
       ]
     },
     "pos": 14933,
@@ -1742,7 +1743,7 @@
       "Snaith",
       "Chapter"
     ],
-    "rodadas": 12959,
+    "rodadas": 12960,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4634,8 +4635,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-09T01:08:23.242983+00:00",
-    "erro_token": "2026-12-09T00:38:23.242983+00:00"
+    "pausa_ate": "2026-12-09T01:39:23.293977+00:00",
+    "erro_token": "2026-12-09T01:09:23.293977+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5515,8 +5516,9 @@
     "https://www.afaqs.com/news/guest-article/the-end-of-miracle-ads-why-consumers-now-demand-receipts-over-claims-12878623",
     "https://campaignbrief.co.nz/2026/12/08/campaign-brief-creative-circle-whats-hot-in-december-2026",
     "https://www.bandt.com.au/advertising-effectiveness-icon-orlando-wood-to-leave-system1-after-21-years",
-    "https://campaignbriefasia.com/2026/12/09/omnicom-advertising-india-launches-new-book-on-tanishqs-30-year-creative-partnership"
+    "https://campaignbriefasia.com/2026/12/09/omnicom-advertising-india-launches-new-book-on-tanishqs-30-year-creative-partnership",
+    "https://mumbrella.com.au/canva-claims-to-have-found-holy-grail-of-ai-powered-campaign-creation-947672"
   ],
-  "ultima_rodada": "2026-12-09T00:52:22.932502+00:00",
+  "ultima_rodada": "2026-12-09T01:22:22.376420+00:00",
   "ultima_novidade": "2026-12-09T00:03:22.548530+00:00"
 }
