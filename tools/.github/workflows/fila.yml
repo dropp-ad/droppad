@@ -1,0 +1,46 @@
+name: Publicar do painel
+
+# A função "postar" grava a campanha aprovada em fila/; aqui ela entra no campaigns.json.
+on:
+  push:
+    branches: [main]
+    paths: ["fila/*.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: fila-painel
+  cancel-in-progress: false
+
+jobs:
+  fila:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Juntar ao catálogo e publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "dropp.ad robô"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for tentativa in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python3 tools/fila.py
+            git add -A campaigns.json novidades.json
+            git add -u fila 2>/dev/null || true
+            if git diff --cached --quiet; then echo "Fila vazia."; exit 0; fi
+            git commit -q -m "Inclui campanha do painel (robô)"
+            if git push -q origin HEAD:main; then
+              gh workflow run publicar.yml -R "${{ github.repository }}" --ref main
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1
