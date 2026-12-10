@@ -45,7 +45,7 @@
       "mod": "Thu, 10 Dec 2026 09:10:08 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Thu, 10 Dec 2026 09:12:23 GMT"
+      "mod": "Thu, 10 Dec 2026 09:24:20 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"6ea36b47491d8b751f0dbab9e1737d52\"",
@@ -72,15 +72,15 @@
       "mod": "Thu, 10 Dec 2026 05:09:22 GMT"
     },
     "https://www.afaqs.com/rss": {
-      "mod": "Thu, 10 Dec 2026 09:13:20 GMT"
+      "mod": "Thu, 10 Dec 2026 09:15:22 GMT"
     },
     "https://campaignbriefasia.com/feed/": {
       "etag": "\"50c7e1f1a5e89c8ba711a5b23b53ad5e\"",
       "mod": "Thu, 10 Dec 2026 01:25:25 GMT"
     },
     "https://www.adweek.com/feed/": {
-      "etag": "W/\"2ba3b8a2c46a565cab613adfcfe5742d\"",
-      "mod": "Wed, 09 Dec 2026 21:38:20 GMT"
+      "etag": "W/\"5d6b2b9874ef620a1de4db6cc557c3de\"",
+      "mod": "Thu, 10 Dec 2026 09:14:56 GMT"
     },
     "https://marketinginsiderreview.com/feed/": {
       "etag": "\"a86111641642ceac99abc9c54a6baa68\"",
@@ -91,8 +91,8 @@
       "mod": "Tue, 29 Sep 2026 19:55:48 GMT"
     },
     "https://www.medianews4u.com/feed/": {
-      "etag": "W/\"bf7b628404d249bb745b93b236d34e57-gzip\"",
-      "mod": "Thu, 10 Dec 2026 08:50:43 GMT"
+      "etag": "W/\"b6286bcd7c11e942b485d70e008ee5b3-gzip\"",
+      "mod": "Thu, 10 Dec 2026 09:24:21 GMT"
     },
     "https://www.mccann.com/feed/": {
       "etag": "W/\"9cf0a61d7e5c322175827a4facbab471\"",
@@ -115,15 +115,15 @@
       "mod": "Tue, 27 Oct 2026 17:16:13 GMT"
     },
     "https://www.meioemensagem.com.br/feed/": {
-      "mod": "Thu, 10 Dec 2026 09:03:34 GMT"
+      "mod": "Thu, 10 Dec 2026 09:23:08 GMT"
     },
     "https://www.abcdacomunicacao.com.br/feed": {
       "etag": "\"5258720698bc7adf981902d6f7631f59\"",
       "mod": "Wed, 09 Dec 2026 21:55:22 GMT"
     },
     "https://www.retailgazette.co.uk/feed/": {
-      "etag": "\"d6549ef15bfd85aa2471d097750346fa\"",
-      "mod": "Thu, 10 Dec 2026 08:18:40 GMT"
+      "etag": "\"951e4012ff01664eca206e1ccb8afee9\"",
+      "mod": "Thu, 10 Dec 2026 08:39:38 GMT"
     },
     "https://wearesocial.com/it/feed/": {
       "etag": "W/\"142edc7baade8a4b5bd0a2a67ab57ef5\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Thu, 10 Dec 2026 09:12:21 GMT"
+      "mod": "Thu, 10 Dec 2026 09:25:03 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -282,10 +282,10 @@
       "mod": "Wed, 09 Dec 2026 03:10:54 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Thu, 10 Dec 2026 09:12:22 GMT"
+      "mod": "Thu, 10 Dec 2026 09:25:23 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Thu, 10 Dec 2026 09:07:48 GMT"
+      "mod": "Thu, 10 Dec 2026 09:19:47 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Thu, 10 Dec 2026 09:03:11 GMT"
@@ -314,16 +314,16 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Thu, 10 Dec 2026 09:08:24 GMT"
+      "mod": "Thu, 10 Dec 2026 09:19:23 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Thu, 10 Dec 2026 07:30:00 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Thu, 10 Dec 2026 09:13:21 GMT"
+      "mod": "Thu, 10 Dec 2026 09:25:22 GMT"
     }
   },
-  "yt_pos": 326,
+  "yt_pos": 149,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1208,16 +1208,13 @@
       "Connecting Plots": "",
       "The Gate London": "",
       "BBC Creative": "",
-      "Leo UK": ""
+      "Leo UK": "",
+      "TBWA\\Ireland": ""
     },
     "tentadas": {
       "Bernbach": [
-        "bernbach"
-      ],
-      "TBWA\\Ireland": [
-        "tbwaireland",
-        "tbwairelandagency",
-        "tbwaireland_"
+        "bernbach",
+        "bernbachagency"
       ]
     },
     "pos": 14933,
@@ -1760,7 +1757,7 @@
       "Leo UK",
       "TBWA\\Ireland"
     ],
-    "rodadas": 13022,
+    "rodadas": 13023,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4662,8 +4659,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-10T09:16:17.057968+00:00",
-    "erro_token": "2026-12-10T08:46:17.057968+00:00"
+    "pausa_ate": "2026-12-10T09:47:17.106195+00:00",
+    "erro_token": "2026-12-10T09:17:17.106195+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5637,6 +5634,6 @@
     "https://www.meioemensagem.com.br/opiniao/a-publicidade-e-a-tautologia",
     "https://www.afaqs.com/news/mktg/lor%C3%A9al-paris-launches-campaign-with-alia-bhatt-for-women-entrepreneurs-12891425"
   ],
-  "ultima_rodada": "2026-12-10T09:13:16.930347+00:00",
+  "ultima_rodada": "2026-12-10T09:25:17.318894+00:00",
   "ultima_novidade": "2026-12-10T09:13:16.930347+00:00"
 }
