@@ -12,7 +12,7 @@
       "mod": "Wed, 09 Dec 2026 20:55:40 GMT"
     },
     "https://marcaspelomundo.com.br/feed/": {
-      "mod": "Thu, 10 Dec 2026 00:34:20 GMT"
+      "mod": "Thu, 10 Dec 2026 00:43:20 GMT"
     },
     "https://www.informabtl.com/feed/": {
       "etag": "W/\"9ba6f2f1f0bc264a4a815fd3cc1854d2\"",
@@ -45,11 +45,11 @@
       "mod": "Thu, 10 Dec 2026 00:24:49 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Thu, 10 Dec 2026 00:34:24 GMT"
+      "mod": "Thu, 10 Dec 2026 00:44:13 GMT"
     },
     "https://mumbrella.com.au/feed/": {
-      "etag": "\"eac66f4d7cfbf22dcc60aa61b89a188f\"",
-      "mod": "Thu, 10 Dec 2026 00:24:02 GMT"
+      "etag": "\"417b8b7aca6b515b7d603e8083a4a506\"",
+      "mod": "Thu, 10 Dec 2026 00:41:18 GMT"
     },
     "https://www.cbnews.fr/rss.xml": {
       "etag": "W/\"1796857928-gzip\"",
@@ -64,12 +64,12 @@
       "mod": "Wed, 09 Dec 2026 21:19:11 GMT"
     },
     "https://campaignbrief.com/feed/": {
-      "etag": "\"712ca4d7760b74aa256cab2e99b95cd1\"",
-      "mod": "Thu, 10 Dec 2026 00:17:31 GMT"
+      "etag": "\"a839c144977e6cfe142484ff3807076e\"",
+      "mod": "Thu, 10 Dec 2026 00:40:26 GMT"
     },
     "https://campaignbrief.co.nz/feed/": {
-      "etag": "\"712ca4d7760b74aa256cab2e99b95cd1\"",
-      "mod": "Thu, 10 Dec 2026 00:17:31 GMT"
+      "etag": "\"212094b34ffb18d3832837cf3be72729\"",
+      "mod": "Thu, 10 Dec 2026 00:40:00 GMT"
     },
     "https://www.afaqs.com/rss": {
       "mod": "Thu, 10 Dec 2026 00:01:47 GMT"
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Thu, 10 Dec 2026 00:34:25 GMT"
+      "mod": "Thu, 10 Dec 2026 00:43:25 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -282,10 +282,10 @@
       "mod": "Wed, 09 Dec 2026 03:10:54 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Thu, 10 Dec 2026 00:34:26 GMT"
+      "mod": "Thu, 10 Dec 2026 00:43:25 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Thu, 10 Dec 2026 00:29:20 GMT"
+      "mod": "Thu, 10 Dec 2026 00:39:40 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Wed, 09 Dec 2026 18:04:25 GMT"
@@ -299,7 +299,7 @@
       "mod": "Wed, 09 Dec 2026 22:29:33 GMT"
     },
     "https://www.bandt.com.au/feed/": {
-      "mod": "Thu, 10 Dec 2026 00:33:15 GMT"
+      "mod": "Thu, 10 Dec 2026 00:44:22 GMT"
     },
     "https://thestable.com.au/feed/": {
       "etag": "\"188aab7df7a76ce0ea9beab515810d42\"",
@@ -314,16 +314,16 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Thu, 10 Dec 2026 00:27:27 GMT"
+      "mod": "Thu, 10 Dec 2026 00:38:27 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Wed, 09 Dec 2026 19:30:24 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Thu, 10 Dec 2026 00:33:25 GMT"
+      "mod": "Thu, 10 Dec 2026 00:44:25 GMT"
     }
   },
-  "yt_pos": 342,
+  "yt_pos": 344,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1211,7 +1211,8 @@
     "tentadas": {
       "BBC Creative": [
         "bbccreative",
-        "bbccreativeagency"
+        "bbccreativeagency",
+        "bbccreative_"
       ]
     },
     "pos": 14933,
@@ -1751,7 +1752,7 @@
       "Connecting Plots",
       "The Gate London"
     ],
-    "rodadas": 13005,
+    "rodadas": 13006,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4650,8 +4651,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-10T00:36:20.327498+00:00",
-    "erro_token": "2026-12-10T00:06:20.327498+00:00"
+    "pausa_ate": "2026-12-10T01:07:19.841090+00:00",
+    "erro_token": "2026-12-10T00:37:19.841090+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5605,8 +5606,10 @@
     "https://www.bandt.com.au/uber-shines-a-light-on-women-working-through-christmas-in-new-festive-spot",
     "https://www.bandt.com.au/byds-denza-goes-from-city-streets-to-off-road-trails-in-new-campaign",
     "https://www.horizont.net/medien/horizont-geht-ins-kino-diese-filme-sollten-sie-im-fruehjahr-auf-dem-schirm-haben-661680",
-    "https://campaignbrief.co.nz/2026/12/10/denzas-b5-and-b8-switch-between-city-and-off-road-in-first-byd-campaign-via-hardie-grant-media"
+    "https://campaignbrief.co.nz/2026/12/10/denzas-b5-and-b8-switch-between-city-and-off-road-in-first-byd-campaign-via-hardie-grant-media",
+    "https://www.bandt.com.au/dry-july-campaign-ran-on-samsung-ads-records-186-uplift-in-website-visits",
+    "https://www.mediaweek.com.au/agencies/jacob-s-creek-serves-up-ao-campaign-with-hslr"
   ],
-  "ultima_rodada": "2026-12-10T00:34:20.119614+00:00",
+  "ultima_rodada": "2026-12-10T00:44:19.643576+00:00",
   "ultima_novidade": "2026-12-09T22:44:20.316957+00:00"
 }
