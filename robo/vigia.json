@@ -41,11 +41,11 @@
       "mod": "Mon, 07 Dec 2026 15:35:48 GMT"
     },
     "https://www.merca20.com/feed/": {
-      "etag": "W/\"cd323d3e8ea7c81aabcdf8ab1154aeaa\"",
-      "mod": "Thu, 10 Dec 2026 03:05:10 GMT"
+      "etag": "W/\"f7bbb791b9e6abc8303e68fe25095026\"",
+      "mod": "Thu, 10 Dec 2026 03:52:08 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Thu, 10 Dec 2026 03:44:10 GMT"
+      "mod": "Thu, 10 Dec 2026 04:14:29 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"6ea36b47491d8b751f0dbab9e1737d52\"",
@@ -64,8 +64,8 @@
       "mod": "Wed, 09 Dec 2026 21:19:11 GMT"
     },
     "https://campaignbrief.com/feed/": {
-      "etag": "\"f25c4ee3de1f093d638bda01d8a7267e\"",
-      "mod": "Thu, 10 Dec 2026 02:59:49 GMT"
+      "etag": "\"e8b2f1a083fa54f8bbbb8335c855526d\"",
+      "mod": "Thu, 10 Dec 2026 03:57:19 GMT"
     },
     "https://campaignbrief.co.nz/feed/": {
       "etag": "\"f7d6009f97b3df181d6c97ada423f499\"",
@@ -91,8 +91,8 @@
       "mod": "Tue, 29 Sep 2026 19:55:48 GMT"
     },
     "https://www.medianews4u.com/feed/": {
-      "etag": "W/\"d9c4f5e4e9b6243e18ca03d0b1bbd44b-gzip\"",
-      "mod": "Thu, 10 Dec 2026 03:19:35 GMT"
+      "etag": "W/\"81709294b0a1fbff0914885bcf433a79-gzip\"",
+      "mod": "Thu, 10 Dec 2026 04:13:58 GMT"
     },
     "https://www.mccann.com/feed/": {
       "etag": "W/\"9cf0a61d7e5c322175827a4facbab471\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Thu, 10 Dec 2026 03:44:56 GMT"
+      "mod": "Thu, 10 Dec 2026 04:14:55 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -282,10 +282,10 @@
       "mod": "Wed, 09 Dec 2026 03:10:54 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Thu, 10 Dec 2026 03:44:57 GMT"
+      "mod": "Thu, 10 Dec 2026 04:14:56 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Thu, 10 Dec 2026 03:41:04 GMT"
+      "mod": "Thu, 10 Dec 2026 04:09:26 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Wed, 09 Dec 2026 18:04:25 GMT"
@@ -302,8 +302,8 @@
       "mod": "Thu, 10 Dec 2026 01:55:03 GMT"
     },
     "https://thestable.com.au/feed/": {
-      "etag": "\"868de4e1365d321c09e45d245de94e8d\"",
-      "mod": "Thu, 10 Dec 2026 03:21:23 GMT"
+      "etag": "\"d097e629851a2fcba49892733f6acc3e\"",
+      "mod": "Thu, 10 Dec 2026 03:50:53 GMT"
     },
     "https://www.cohnandjansen.ro/feed/": {
       "etag": "\"ea5f6db108ae1cfc1ac4d2200809ccb4\"",
@@ -314,16 +314,16 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Thu, 10 Dec 2026 03:38:58 GMT"
+      "mod": "Thu, 10 Dec 2026 04:09:59 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Wed, 09 Dec 2026 19:30:24 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Thu, 10 Dec 2026 03:44:56 GMT"
+      "mod": "Thu, 10 Dec 2026 04:14:55 GMT"
     }
   },
-  "yt_pos": 81,
+  "yt_pos": 87,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1207,13 +1207,12 @@
       "ATime&Place": "",
       "Connecting Plots": "",
       "The Gate London": "",
-      "BBC Creative": ""
+      "BBC Creative": "",
+      "Leo UK": ""
     },
     "tentadas": {
-      "Leo UK": [
-        "leouk",
-        "leoukagency",
-        "leouk_"
+      "TBWA\\Ireland": [
+        "tbwaireland"
       ]
     },
     "pos": 14933,
@@ -1754,7 +1753,7 @@
       "The Gate London",
       "BBC Creative"
     ],
-    "rodadas": 13012,
+    "rodadas": 13013,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -3047,7 +3046,8 @@
       "Connecting Plots": [],
       "The Gate London": [],
       "BBC Creative": [],
-      "Leo UK": []
+      "Leo UK": [],
+      "TBWA\\Ireland": []
     },
     "mortas": {
       "havasmedia": "2026-11-24T20:47:43.944196+00:00",
@@ -4654,8 +4654,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-10T04:09:51.281036+00:00",
-    "erro_token": "2026-12-10T03:39:51.281036+00:00"
+    "pausa_ate": "2026-12-10T04:40:50.789294+00:00",
+    "erro_token": "2026-12-10T04:10:50.789294+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5615,8 +5615,9 @@
     "https://campaignbrief.co.nz/2026/12/09/countdown-to-free-entry-to-campaign-brief-new-zealand-agency-of-the-year-hot-list-2027-deadline-friday-18-december",
     "https://www.bandt.com.au/publicis-digs-at-wpp-in-hilarious-new-christmas-ad",
     "https://campaignbrief.com/green-industries-sa-launches-new-campaign-to-keep-batteries-out-of-bins-via-sauce",
-    "https://www.mediaweek.com.au/publishing/vinyl-media-among-five-publishers-to-join-pubx-ad-platform"
+    "https://www.mediaweek.com.au/publishing/vinyl-media-among-five-publishers-to-join-pubx-ad-platform",
+    "https://campaignbrief.com/wa-forest-alliance-enlists-afl-captain-alex-pearce-and-birds-of-tokyo-to-save-the-giants-in-new-campaign-via-berlin-and-robot-fights-monster"
   ],
-  "ultima_rodada": "2026-12-10T03:44:51.362300+00:00",
+  "ultima_rodada": "2026-12-10T04:14:50.520242+00:00",
   "ultima_novidade": "2026-12-10T02:29:50.794395+00:00"
 }
