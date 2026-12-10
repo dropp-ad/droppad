@@ -12,7 +12,7 @@
       "mod": "Thu, 10 Dec 2026 22:00:30 GMT"
     },
     "https://marcaspelomundo.com.br/feed/": {
-      "mod": "Thu, 10 Dec 2026 23:21:17 GMT"
+      "mod": "Thu, 10 Dec 2026 23:27:50 GMT"
     },
     "https://www.informabtl.com/feed/": {
       "etag": "W/\"7785e2ab30ef055e9332a31b4f64a44b\"",
@@ -41,11 +41,11 @@
       "mod": "Thu, 10 Dec 2026 16:42:15 GMT"
     },
     "https://www.merca20.com/feed/": {
-      "etag": "W/\"1d56402c144fbfc29f3831702b52d60b\"",
-      "mod": "Thu, 10 Dec 2026 23:05:14 GMT"
+      "etag": "W/\"cdf0861296ccfa157fda6f965b3720db\"",
+      "mod": "Thu, 10 Dec 2026 23:29:55 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Thu, 10 Dec 2026 23:25:21 GMT"
+      "mod": "Thu, 10 Dec 2026 23:30:51 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"e4f4b0b4c4ef976915d41be44c5a76df\"",
@@ -72,7 +72,7 @@
       "mod": "Thu, 10 Dec 2026 23:08:06 GMT"
     },
     "https://www.afaqs.com/rss": {
-      "mod": "Thu, 10 Dec 2026 23:20:53 GMT"
+      "mod": "Thu, 10 Dec 2026 23:30:52 GMT"
     },
     "https://campaignbriefasia.com/feed/": {
       "etag": "\"50c7e1f1a5e89c8ba711a5b23b53ad5e\"",
@@ -138,7 +138,7 @@
       "mod": "Tue, 27 Oct 2026 14:40:14 GMT"
     },
     "https://www.thjnk.ch/blog-feed.xml": {
-      "mod": "Thu, 10 Dec 2026 17:47:21 GMT"
+      "mod": "Thu, 10 Dec 2026 23:27:56 GMT"
     },
     "https://www.tbwa.it/feed/": {
       "etag": "W/\"91f3674c20f1273005edadd57d0800a9\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Thu, 10 Dec 2026 23:26:08 GMT"
+      "mod": "Thu, 10 Dec 2026 23:30:55 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -285,7 +285,7 @@
       "mod": "Thu, 10 Dec 2026 13:28:50 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Thu, 10 Dec 2026 23:19:26 GMT"
+      "mod": "Thu, 10 Dec 2026 23:27:56 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Thu, 10 Dec 2026 13:05:12 GMT"
@@ -299,7 +299,7 @@
       "mod": "Thu, 10 Dec 2026 22:34:10 GMT"
     },
     "https://www.bandt.com.au/feed/": {
-      "mod": "Thu, 10 Dec 2026 23:21:13 GMT"
+      "mod": "Thu, 10 Dec 2026 23:26:54 GMT"
     },
     "https://thestable.com.au/feed/": {
       "etag": "\"78d72313f94151aae65463f8b55c3a88\"",
@@ -314,19 +314,19 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Thu, 10 Dec 2026 23:24:24 GMT"
+      "mod": "Thu, 10 Dec 2026 23:27:58 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Thu, 10 Dec 2026 16:41:50 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Thu, 10 Dec 2026 23:26:22 GMT"
+      "mod": "Thu, 10 Dec 2026 23:30:53 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"7e866afdd96831bd7b59cf935a9e835f\""
     }
   },
-  "yt_pos": 317,
+  "yt_pos": 258,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1223,7 +1223,8 @@
         "121latam"
       ],
       "Bar Ogilvy": [
-        "barogilvy"
+        "barogilvy",
+        "barogilvyagency"
       ]
     },
     "pos": 14933,
@@ -1771,7 +1772,7 @@
       "Apple Tree",
       "Bar Ogilvy"
     ],
-    "rodadas": 13050,
+    "rodadas": 13051,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4678,8 +4679,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-10T23:30:16.909929+00:00",
-    "erro_token": "2026-12-10T23:00:16.909929+00:00"
+    "pausa_ate": "2026-12-11T00:00:47.749903+00:00",
+    "erro_token": "2026-12-10T23:30:47.749903+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5696,8 +5697,9 @@
     "https://www.mediaweek.com.au/opinion/dear-santa-define-authentic-christmas-advertising-in-the-age-of-ai",
     "https://campaignbrief.com/nt-governments-department-of-children-and-families-helps-territorians-recognise-coercive-control-in-campaign-via-kwppartners-darwin",
     "https://www.bandt.com.au/gps-fitness-tracking-app-rolls-out-strava-for-business-into-australia-spearheaded-by-first-local-hire",
-    "https://www.bandt.com.au/territorians-urged-to-recognise-coercive-control-in-new-campaign-by-nt-government"
+    "https://www.bandt.com.au/territorians-urged-to-recognise-coercive-control-in-new-campaign-by-nt-government",
+    "https://www.afaqs.com/news/advertising/indias-got-latent-contestants-find-a-new-stage-in-mcdowells-soda-ad-12895890"
   ],
-  "ultima_rodada": "2026-12-10T23:26:17.939068+00:00",
-  "ultima_novidade": "2026-12-10T19:09:14.874943+00:00"
+  "ultima_rodada": "2026-12-10T23:30:47.749903+00:00",
+  "ultima_novidade": "2026-12-10T23:30:47.749903+00:00"
 }
