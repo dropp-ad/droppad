@@ -19,8 +19,8 @@
       "mod": "Wed, 09 Dec 2026 22:58:46 GMT"
     },
     "https://propmark.com.br/feed/": {
-      "etag": "\"1527264966589fc21959698372fff405\"",
-      "mod": "Thu, 10 Dec 2026 00:32:49 GMT"
+      "etag": "\"b3e2dd01e557a20f54852af4eb0dc5c0\"",
+      "mod": "Thu, 10 Dec 2026 04:26:07 GMT"
     },
     "https://www.marketingdive.com/feeds/news/": {
       "mod": "Wed, 09 Dec 2026 19:40:00 GMT"
@@ -41,11 +41,11 @@
       "mod": "Mon, 07 Dec 2026 15:35:48 GMT"
     },
     "https://www.merca20.com/feed/": {
-      "etag": "W/\"f7bbb791b9e6abc8303e68fe25095026\"",
-      "mod": "Thu, 10 Dec 2026 03:52:08 GMT"
+      "etag": "W/\"63dfcf696875b70410d695911fb38f5d\"",
+      "mod": "Thu, 10 Dec 2026 04:42:49 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Thu, 10 Dec 2026 04:14:29 GMT"
+      "mod": "Thu, 10 Dec 2026 04:44:54 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"6ea36b47491d8b751f0dbab9e1737d52\"",
@@ -64,15 +64,15 @@
       "mod": "Wed, 09 Dec 2026 21:19:11 GMT"
     },
     "https://campaignbrief.com/feed/": {
-      "etag": "\"e8b2f1a083fa54f8bbbb8335c855526d\"",
-      "mod": "Thu, 10 Dec 2026 03:57:19 GMT"
+      "etag": "\"591408cacb19dc4e26cbcf6ed62522bf\"",
+      "mod": "Thu, 10 Dec 2026 04:41:39 GMT"
     },
     "https://campaignbrief.co.nz/feed/": {
       "etag": "\"f7d6009f97b3df181d6c97ada423f499\"",
       "mod": "Thu, 10 Dec 2026 03:08:48 GMT"
     },
     "https://www.afaqs.com/rss": {
-      "mod": "Thu, 10 Dec 2026 03:30:43 GMT"
+      "mod": "Thu, 10 Dec 2026 04:30:55 GMT"
     },
     "https://campaignbriefasia.com/feed/": {
       "etag": "\"50c7e1f1a5e89c8ba711a5b23b53ad5e\"",
@@ -91,8 +91,8 @@
       "mod": "Tue, 29 Sep 2026 19:55:48 GMT"
     },
     "https://www.medianews4u.com/feed/": {
-      "etag": "W/\"81709294b0a1fbff0914885bcf433a79-gzip\"",
-      "mod": "Thu, 10 Dec 2026 04:13:58 GMT"
+      "etag": "W/\"12806d88ef7168c687aacd88358eeff4-gzip\"",
+      "mod": "Thu, 10 Dec 2026 04:36:52 GMT"
     },
     "https://www.mccann.com/feed/": {
       "etag": "W/\"9cf0a61d7e5c322175827a4facbab471\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Thu, 10 Dec 2026 04:14:55 GMT"
+      "mod": "Thu, 10 Dec 2026 04:44:55 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -282,10 +282,10 @@
       "mod": "Wed, 09 Dec 2026 03:10:54 GMT"
     },
     "https://www.strategies.fr/feed": {
-      "mod": "Thu, 10 Dec 2026 04:14:56 GMT"
+      "mod": "Thu, 10 Dec 2026 04:43:56 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Thu, 10 Dec 2026 04:09:26 GMT"
+      "mod": "Thu, 10 Dec 2026 04:35:44 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Wed, 09 Dec 2026 18:04:25 GMT"
@@ -314,16 +314,16 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Thu, 10 Dec 2026 04:09:59 GMT"
+      "mod": "Thu, 10 Dec 2026 04:41:58 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Wed, 09 Dec 2026 19:30:24 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Thu, 10 Dec 2026 04:14:55 GMT"
+      "mod": "Thu, 10 Dec 2026 04:44:56 GMT"
     }
   },
-  "yt_pos": 87,
+  "yt_pos": 93,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1207,12 +1207,14 @@
       "ATime&Place": "",
       "Connecting Plots": "",
       "The Gate London": "",
-      "BBC Creative": "",
-      "Leo UK": ""
+      "BBC Creative": ""
     },
     "tentadas": {
       "TBWA\\Ireland": [
         "tbwaireland"
+      ],
+      "Leo UK": [
+        "leouk"
       ]
     },
     "pos": 14933,
@@ -1751,9 +1753,10 @@
       "ATime&Place",
       "Connecting Plots",
       "The Gate London",
-      "BBC Creative"
+      "BBC Creative",
+      "Leo UK"
     ],
-    "rodadas": 13013,
+    "rodadas": 13014,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4654,8 +4657,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-10T04:40:50.789294+00:00",
-    "erro_token": "2026-12-10T04:10:50.789294+00:00"
+    "pausa_ate": "2026-12-10T05:10:51.373635+00:00",
+    "erro_token": "2026-12-10T04:40:51.373635+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5618,6 +5621,6 @@
     "https://www.mediaweek.com.au/publishing/vinyl-media-among-five-publishers-to-join-pubx-ad-platform",
     "https://campaignbrief.com/wa-forest-alliance-enlists-afl-captain-alex-pearce-and-birds-of-tokyo-to-save-the-giants-in-new-campaign-via-berlin-and-robot-fights-monster"
   ],
-  "ultima_rodada": "2026-12-10T04:14:50.520242+00:00",
+  "ultima_rodada": "2026-12-10T04:44:51.155248+00:00",
   "ultima_novidade": "2026-12-10T02:29:50.794395+00:00"
 }
