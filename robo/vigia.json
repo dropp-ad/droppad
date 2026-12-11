@@ -30,7 +30,7 @@
       "mod": "Fri, 11 Dec 2026 01:58:16 GMT"
     },
     "https://www.contentgrip.com/feed/": {
-      "etag": "W/\"20106-M1FB1nlkOzMUydAiqlrCk0kBG/M\""
+      "etag": "W/\"21250-r6n4mQSUYWmTzwiY/BvE1vbvpuA\""
     },
     "https://www.nossomeio.com.br/feed/": {
       "etag": "\"1d681-6624d5892789d\"",
@@ -45,23 +45,23 @@
       "mod": "Fri, 11 Dec 2026 11:12:05 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Fri, 11 Dec 2026 11:26:34 GMT"
+      "mod": "Fri, 11 Dec 2026 11:47:34 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"195dd4360e3cf44a22bf21e87ca662db\"",
       "mod": "Fri, 11 Dec 2026 07:33:37 GMT"
     },
     "https://www.cbnews.fr/rss.xml": {
-      "etag": "W/\"1796987704-gzip\"",
-      "mod": "Fri, 11 Dec 2026 11:15:04 GMT"
+      "etag": "W/\"1796989506-gzip\"",
+      "mod": "Fri, 11 Dec 2026 11:45:06 GMT"
     },
     "https://www.marketing-beat.co.uk/feed/": {
       "etag": "\"95df86aa933eb25b57c890f6631684e2\"",
       "mod": "Thu, 07 May 2026 12:47:56 GMT"
     },
     "https://www.jai-un-pote-dans-la.com/feed/": {
-      "etag": "\"cf0933537740b7f2d58cbd45f59d54d5\"",
-      "mod": "Fri, 11 Dec 2026 11:18:54 GMT"
+      "etag": "\"70f882d1796581c0f89ecd7c43e424bf\"",
+      "mod": "Fri, 11 Dec 2026 11:46:57 GMT"
     },
     "https://campaignbrief.com/feed/": {
       "etag": "\"043fba3ffd831c1bd43c48381aed8059\"",
@@ -72,7 +72,7 @@
       "mod": "Fri, 11 Dec 2026 03:34:49 GMT"
     },
     "https://www.afaqs.com/rss": {
-      "mod": "Fri, 11 Dec 2026 11:23:35 GMT"
+      "mod": "Fri, 11 Dec 2026 11:39:35 GMT"
     },
     "https://campaignbriefasia.com/feed/": {
       "etag": "\"b1ea3a7f2caa19372dd480ab3abd5399\"",
@@ -91,8 +91,8 @@
       "mod": "Tue, 29 Sep 2026 19:55:48 GMT"
     },
     "https://www.medianews4u.com/feed/": {
-      "etag": "W/\"58130244486a337493e8cb31a3d6d904-gzip\"",
-      "mod": "Fri, 11 Dec 2026 11:21:36 GMT"
+      "etag": "W/\"f17b5b19d92a9d41ad04525565dcc019-gzip\"",
+      "mod": "Fri, 11 Dec 2026 11:42:47 GMT"
     },
     "https://www.mccann.com/feed/": {
       "etag": "W/\"9cf0a61d7e5c322175827a4facbab471\"",
@@ -115,7 +115,7 @@
       "mod": "Tue, 27 Oct 2026 17:16:13 GMT"
     },
     "https://www.meioemensagem.com.br/feed/": {
-      "mod": "Fri, 11 Dec 2026 11:16:18 GMT"
+      "mod": "Fri, 11 Dec 2026 11:47:18 GMT"
     },
     "https://www.abcdacomunicacao.com.br/feed": {
       "etag": "\"aadc35b1bba00c53de544816441d9ca7\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Fri, 11 Dec 2026 11:26:37 GMT"
+      "mod": "Fri, 11 Dec 2026 11:47:37 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -285,7 +285,7 @@
       "mod": "Thu, 10 Dec 2026 13:28:50 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Fri, 11 Dec 2026 11:22:43 GMT"
+      "mod": "Fri, 11 Dec 2026 11:42:44 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Fri, 11 Dec 2026 10:55:26 GMT"
@@ -314,16 +314,16 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Fri, 11 Dec 2026 11:18:38 GMT"
+      "mod": "Fri, 11 Dec 2026 11:39:38 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Fri, 11 Dec 2026 11:26:36 GMT"
+      "mod": "Fri, 11 Dec 2026 11:47:36 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"7e866afdd96831bd7b59cf935a9e835f\""
     }
   },
-  "yt_pos": 102,
+  "yt_pos": 166,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1224,7 +1224,8 @@
         "vmlthailand"
       ],
       "VML Argentina": [
-        "vmlargentina"
+        "vmlargentina",
+        "vmlargentinaagency"
       ]
     },
     "pos": 14933,
@@ -1776,7 +1777,7 @@
       "Brutal Collective",
       "VML Argentina"
     ],
-    "rodadas": 13074,
+    "rodadas": 13075,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4687,8 +4688,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-11T11:43:31.045891+00:00",
-    "erro_token": "2026-12-11T11:13:31.045891+00:00"
+    "pausa_ate": "2026-12-11T12:14:30.791396+00:00",
+    "erro_token": "2026-12-11T11:44:30.791396+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5739,6 +5740,6 @@
     "https://grandesnomesdapropaganda.com.br/anunciantes/lukscolor-aposta-em-rodrigo-hilbert-em-nova-campanha-multiplataforma",
     "https://marketinginsiderreview.com/abanca-estrena-campana-de-navidad-2026-la-amiga-invisible"
   ],
-  "ultima_rodada": "2026-12-11T11:26:30.607576+00:00",
+  "ultima_rodada": "2026-12-11T11:47:31.145762+00:00",
   "ultima_novidade": "2026-12-11T11:26:30.607576+00:00"
 }
