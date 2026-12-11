@@ -15,8 +15,8 @@
       "mod": "Fri, 11 Dec 2026 03:50:29 GMT"
     },
     "https://www.informabtl.com/feed/": {
-      "etag": "W/\"b16237d72c608d9db09571a0eb2a1bac\"",
-      "mod": "Fri, 11 Dec 2026 00:06:37 GMT"
+      "etag": "W/\"ac175df79bece45c40e7ecdf15923c34\"",
+      "mod": "Fri, 11 Dec 2026 05:02:41 GMT"
     },
     "https://propmark.com.br/feed/": {
       "etag": "\"585a08460fc7418626ffaac43a0d2f8f\"",
@@ -45,7 +45,7 @@
       "mod": "Fri, 11 Dec 2026 04:39:59 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Fri, 11 Dec 2026 04:56:51 GMT"
+      "mod": "Fri, 11 Dec 2026 05:06:51 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"a82583e6bb7929adf988464289801bf6\"",
@@ -72,7 +72,7 @@
       "mod": "Fri, 11 Dec 2026 03:34:49 GMT"
     },
     "https://www.afaqs.com/rss": {
-      "mod": "Fri, 11 Dec 2026 04:56:53 GMT"
+      "mod": "Fri, 11 Dec 2026 05:05:53 GMT"
     },
     "https://campaignbriefasia.com/feed/": {
       "etag": "\"b1ea3a7f2caa19372dd480ab3abd5399\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Fri, 11 Dec 2026 04:56:31 GMT"
+      "mod": "Fri, 11 Dec 2026 05:05:54 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -285,7 +285,7 @@
       "mod": "Thu, 10 Dec 2026 13:28:50 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Fri, 11 Dec 2026 04:50:52 GMT"
+      "mod": "Fri, 11 Dec 2026 05:03:51 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Thu, 10 Dec 2026 13:05:12 GMT"
@@ -320,13 +320,13 @@
       "mod": "Thu, 10 Dec 2026 16:41:50 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Fri, 11 Dec 2026 04:56:54 GMT"
+      "mod": "Fri, 11 Dec 2026 05:06:52 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"7e866afdd96831bd7b59cf935a9e835f\""
     }
   },
-  "yt_pos": 84,
+  "yt_pos": 86,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1218,12 +1218,14 @@
       "Manifiesto": "",
       "Apple Tree": "",
       "Bar Ogilvy": "",
-      "121 Latam": "",
-      "From_": ""
+      "121 Latam": ""
     },
     "tentadas": {
       "Brutal Collective": [
         "brutalcollective"
+      ],
+      "From_": [
+        "from_"
       ]
     },
     "pos": 14933,
@@ -1770,9 +1772,10 @@
       "Manifiesto",
       "Apple Tree",
       "Bar Ogilvy",
-      "121 Latam"
+      "121 Latam",
+      "From_"
     ],
-    "rodadas": 13061,
+    "rodadas": 13062,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4681,8 +4684,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-11T05:05:47.553386+00:00",
-    "erro_token": "2026-12-11T04:35:47.553386+00:00"
+    "pausa_ate": "2026-12-11T05:36:47.390574+00:00",
+    "erro_token": "2026-12-11T05:06:47.390574+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5714,6 +5717,6 @@
     "https://www.merca20.com/sydney-sweeneys-marketing-playbook-5-strategies-and-how-one-campaign-generated-37-million-views-in-four-days",
     "https://www.merca20.com/expedia-and-netflix-launch-campaign-starring-lily-collins-after-emily-in-paris-drives-a-200-surge-in-paris-travel-searches"
   ],
-  "ultima_rodada": "2026-12-11T04:56:47.393731+00:00",
+  "ultima_rodada": "2026-12-11T05:06:47.390574+00:00",
   "ultima_novidade": "2026-12-10T23:40:48.315572+00:00"
 }
