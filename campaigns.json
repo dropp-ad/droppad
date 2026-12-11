@@ -1,5 +1,38 @@
 [
   {
+    "id": "2026-12-11-google-google-brings-direct-checkout-to-you",
+    "date": "2026-12-11",
+    "brand": "Google",
+    "title": "Google brings direct checkout to YouTube ads in the US",
+    "agency": "Merchant Center",
+    "source": "ContentGrip",
+    "url": "https://www.contentgrip.com/google-youtube-direct-checkout/",
+    "region": "EUA",
+    "cc": "US",
+    "image": "https://contentgrip-media.b-cdn.net/featured/YouTube-direct-checkout-changes-video-advertising.webp",
+    "images": [
+      "https://contentgrip-media.b-cdn.net/featured/YouTube-direct-checkout-changes-video-advertising.webp",
+      "https://contentgrip-media.b-cdn.net/featured/Google-puts-Business-Agent-inside-YouTube-ads.webp"
+    ],
+    "story": [
+      "Retailers can connect video advertising to native purchases through Google Pay, but should test incremental sales and catalogue readiness.",
+      "Google is making direct checkout available in eligible YouTube ads in the US, bringing a commerce standard developed for AI-assisted shopping to video advertising on mobile devices and connected televisions.",
+      "In its December 10 announcement , the company said checkout using the Universal Commerce Protocol (UCP) and Google Pay is rolling out to general availability this week.",
+      "The update creates a new buying path for retailers, but also makes catalogue quality, eligibility and transaction measurement more consequential for video advertisers.",
+      "Google's advertiser guidance places the new purchase flow inside eligible Demand Gen and Performance Max campaigns, including campaigns managed through Display & Video 360. Product information comes from Merchant Center, rather than a separate catalogue assembled for the video campaign.",
+      "For a shopper watching on a television, that means a product can be purchased on the same device without a QR code or a separate phone. There are important boundaries: Google says the connected-TV feature requires a merchant to be onboarded to UCP and have an active product feed.",
+      "It currently supports standalone physical goods, not subscriptions or products with size or colour variants. That last restriction should shape product selection before media planning starts.",
+      "An advertiser with a broad apparel catalogue, for example, should not assume that a campaign featuring selectable sizes can use the same checkout mechanics as one featuring a standalone appliance. The conventional assumption is that a video ad creates interest and a retailer's website converts it.",
+      "With a native purchase path, those roles are less neatly separated. The quality of the product feed becomes part of the quality of the advertising experience. Google is also expanding merchant onboarding options.",
+      "Its announcement identifies integrations involving BigCommerce, Salesforce and Stripe, with PayPal and WooCommerce onboarding to follow. Shopify is widening access to eligible merchants across the US, Canada and Australia."
+    ],
+    "summary": "Retailers can connect video advertising to native purchases through Google Pay, but should test incremental sales and catalogue readiness.",
+    "addedAt": "2026-12-11T06:17:08Z",
+    "yt": [
+      "5cOH2aWRyVs"
+    ]
+  },
+  {
     "id": "2026-12-10-gwm-gwm-apresenta-tank-400-em-campanha-q",
     "date": "2026-12-10",
     "brand": "GWM",
