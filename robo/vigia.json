@@ -12,15 +12,15 @@
       "mod": "Fri, 11 Dec 2026 17:19:36 GMT"
     },
     "https://marcaspelomundo.com.br/feed/": {
-      "mod": "Fri, 11 Dec 2026 17:10:49 GMT"
+      "mod": "Fri, 11 Dec 2026 17:20:49 GMT"
     },
     "https://www.informabtl.com/feed/": {
-      "etag": "W/\"2cb3fcf7c8370792ad8f637144f1c002\"",
-      "mod": "Fri, 11 Dec 2026 16:20:38 GMT"
+      "etag": "W/\"acccea5f25a949691781c2ba8bae5c3b\"",
+      "mod": "Fri, 11 Dec 2026 17:24:51 GMT"
     },
     "https://propmark.com.br/feed/": {
-      "etag": "\"d37ade632924e2704967efefb0fe48b2\"",
-      "mod": "Fri, 11 Dec 2026 17:14:22 GMT"
+      "etag": "\"95c06e395ae01594bfd529eb1ef40d8a\"",
+      "mod": "Fri, 11 Dec 2026 17:23:12 GMT"
     },
     "https://www.marketingdive.com/feeds/news/": {
       "mod": "Fri, 11 Dec 2026 15:41:00 GMT"
@@ -41,11 +41,11 @@
       "mod": "Fri, 11 Dec 2026 14:48:28 GMT"
     },
     "https://www.merca20.com/feed/": {
-      "etag": "W/\"8bd915c0066a33aa87057f85de879dc4\"",
-      "mod": "Fri, 11 Dec 2026 17:11:31 GMT"
+      "etag": "W/\"aa2cda41ade95e2c8e699fe08df9e5d0\"",
+      "mod": "Fri, 11 Dec 2026 17:19:56 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Fri, 11 Dec 2026 17:19:51 GMT"
+      "mod": "Fri, 11 Dec 2026 17:26:52 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"195dd4360e3cf44a22bf21e87ca662db\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Fri, 11 Dec 2026 17:19:24 GMT"
+      "mod": "Fri, 11 Dec 2026 17:27:36 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -285,7 +285,7 @@
       "mod": "Thu, 10 Dec 2026 13:28:50 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Fri, 11 Dec 2026 17:18:14 GMT"
+      "mod": "Fri, 11 Dec 2026 17:21:34 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Fri, 11 Dec 2026 10:55:26 GMT"
@@ -314,10 +314,10 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Fri, 11 Dec 2026 17:10:55 GMT"
+      "mod": "Fri, 11 Dec 2026 17:21:55 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Fri, 11 Dec 2026 17:19:52 GMT"
+      "mod": "Fri, 11 Dec 2026 17:27:53 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"7e866afdd96831bd7b59cf935a9e835f\""
@@ -326,7 +326,7 @@
       "mod": "Fri, 11 Dec 2026 13:50:32 GMT"
     }
   },
-  "yt_pos": 352,
+  "yt_pos": 234,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1222,12 +1222,14 @@
       "From_": "",
       "Brutal Collective": "",
       "VML Argentina": "",
-      "VML Thailand": "",
-      "Leo Hong Kong": ""
+      "VML Thailand": ""
     },
     "tentadas": {
       "Virtue": [
         "virtue"
+      ],
+      "Leo Hong Kong": [
+        "leohongkong"
       ]
     },
     "pos": 14933,
@@ -1778,9 +1780,10 @@
       "From_",
       "Brutal Collective",
       "VML Argentina",
-      "VML Thailand"
+      "VML Thailand",
+      "Leo Hong Kong"
     ],
-    "rodadas": 13085,
+    "rodadas": 13086,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4693,8 +4696,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-11T17:19:48.780771+00:00",
-    "erro_token": "2026-12-11T16:49:48.780771+00:00"
+    "pausa_ate": "2026-12-11T17:50:48.654965+00:00",
+    "erro_token": "2026-12-11T17:20:48.654965+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5754,6 +5757,6 @@
     "https://exame.com/brasil/camara-aprova-texto-base-da-pec-do-ajuste-fiscal-em-2o-turno",
     "https://creativosbr.com.br/move-institute-lanca-campanha-de-natal-contra-abandono-de-animais"
   ],
-  "ultima_rodada": "2026-12-11T17:19:48.592607+00:00",
+  "ultima_rodada": "2026-12-11T17:27:48.848630+00:00",
   "ultima_novidade": "2026-12-11T17:19:48.592607+00:00"
 }
