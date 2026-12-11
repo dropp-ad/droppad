@@ -12,7 +12,7 @@
       "mod": "Thu, 10 Dec 2026 22:00:30 GMT"
     },
     "https://marcaspelomundo.com.br/feed/": {
-      "mod": "Fri, 11 Dec 2026 03:48:48 GMT"
+      "mod": "Fri, 11 Dec 2026 03:50:29 GMT"
     },
     "https://www.informabtl.com/feed/": {
       "etag": "W/\"b16237d72c608d9db09571a0eb2a1bac\"",
@@ -41,15 +41,15 @@
       "mod": "Thu, 10 Dec 2026 16:42:15 GMT"
     },
     "https://www.merca20.com/feed/": {
-      "etag": "W/\"7476290585fcaf12f55955e6434cab4a\"",
-      "mod": "Fri, 11 Dec 2026 03:05:19 GMT"
+      "etag": "W/\"6471c1c103b4dc81d9e46ccf446ad692\"",
+      "mod": "Fri, 11 Dec 2026 04:05:51 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Fri, 11 Dec 2026 03:56:08 GMT"
+      "mod": "Fri, 11 Dec 2026 04:25:57 GMT"
     },
     "https://mumbrella.com.au/feed/": {
-      "etag": "\"f11280a1aa81b65dd9b6b429bab69b0d\"",
-      "mod": "Fri, 11 Dec 2026 02:35:19 GMT"
+      "etag": "\"a82583e6bb7929adf988464289801bf6\"",
+      "mod": "Fri, 11 Dec 2026 04:18:07 GMT"
     },
     "https://www.cbnews.fr/rss.xml": {
       "etag": "W/\"1796932397-gzip\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Fri, 11 Dec 2026 03:56:50 GMT"
+      "mod": "Fri, 11 Dec 2026 04:26:54 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -285,7 +285,7 @@
       "mod": "Thu, 10 Dec 2026 13:28:50 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Fri, 11 Dec 2026 03:52:56 GMT"
+      "mod": "Fri, 11 Dec 2026 04:20:36 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Thu, 10 Dec 2026 13:05:12 GMT"
@@ -314,19 +314,19 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Fri, 11 Dec 2026 03:52:55 GMT"
+      "mod": "Fri, 11 Dec 2026 04:24:55 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Thu, 10 Dec 2026 16:41:50 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Fri, 11 Dec 2026 03:56:53 GMT"
+      "mod": "Fri, 11 Dec 2026 04:26:53 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"7e866afdd96831bd7b59cf935a9e835f\""
     }
   },
-  "yt_pos": 72,
+  "yt_pos": 78,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1223,7 +1223,8 @@
     "tentadas": {
       "From_": [
         "from_",
-        "from"
+        "from",
+        "fromagency"
       ]
     },
     "pos": 14933,
@@ -1772,7 +1773,7 @@
       "Bar Ogilvy",
       "121 Latam"
     ],
-    "rodadas": 13059,
+    "rodadas": 13060,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4680,8 +4681,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-11T04:04:48.023697+00:00",
-    "erro_token": "2026-12-11T03:34:48.023697+00:00"
+    "pausa_ate": "2026-12-11T04:34:48.362859+00:00",
+    "erro_token": "2026-12-11T04:04:48.362859+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5710,8 +5711,9 @@
     "https://mumbrella.com.au/lowes-revives-classic-tv-campaign-featuring-rugby-league-stars-948073",
     "https://mumbrella.com.au/apple-gives-advertisers-and-publishers-until-december-17-to-ditch-gambling-ads-947994",
     "https://mumbrella.com.au/campaign-limbo-re-routed-spend-and-christmas-party-cancelled-cartology-suffering-from-woolies-attack-947992",
-    "https://www.merca20.com/sydney-sweeneys-marketing-playbook-5-strategies-and-how-one-campaign-generated-37-million-views-in-four-days"
+    "https://www.merca20.com/sydney-sweeneys-marketing-playbook-5-strategies-and-how-one-campaign-generated-37-million-views-in-four-days",
+    "https://www.merca20.com/expedia-and-netflix-launch-campaign-starring-lily-collins-after-emily-in-paris-drives-a-200-surge-in-paris-travel-searches"
   ],
-  "ultima_rodada": "2026-12-11T03:56:47.627535+00:00",
+  "ultima_rodada": "2026-12-11T04:26:48.005857+00:00",
   "ultima_novidade": "2026-12-10T23:40:48.315572+00:00"
 }
