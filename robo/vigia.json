@@ -12,7 +12,7 @@
       "mod": "Fri, 11 Dec 2026 20:56:42 GMT"
     },
     "https://marcaspelomundo.com.br/feed/": {
-      "mod": "Sat, 12 Dec 2026 02:10:07 GMT"
+      "mod": "Sat, 12 Dec 2026 05:43:27 GMT"
     },
     "https://www.informabtl.com/feed/": {
       "etag": "W/\"3f286926d0ca492b760683d7ddde8f21\"",
@@ -45,7 +45,7 @@
       "mod": "Sat, 12 Dec 2026 04:49:46 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Sat, 12 Dec 2026 05:30:32 GMT"
+      "mod": "Sat, 12 Dec 2026 05:47:29 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"195dd4360e3cf44a22bf21e87ca662db\"",
@@ -91,8 +91,8 @@
       "mod": "Tue, 29 Sep 2026 19:55:48 GMT"
     },
     "https://www.medianews4u.com/feed/": {
-      "etag": "W/\"fbb4e9b9f784e90cc142d10c73393feb-gzip\"",
-      "mod": "Sat, 12 Dec 2026 05:30:50 GMT"
+      "etag": "W/\"7cec6e746be3a51f73e7dd869271e9ef-gzip\"",
+      "mod": "Sat, 12 Dec 2026 05:43:23 GMT"
     },
     "https://www.mccann.com/feed/": {
       "etag": "W/\"9cf0a61d7e5c322175827a4facbab471\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Sat, 12 Dec 2026 05:30:42 GMT"
+      "mod": "Sat, 12 Dec 2026 05:48:12 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -281,19 +281,19 @@
       "mod": "Thu, 10 Dec 2026 13:28:50 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Sat, 12 Dec 2026 05:28:15 GMT"
+      "mod": "Sat, 12 Dec 2026 05:41:59 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Sat, 12 Dec 2026 05:31:30 GMT"
+      "mod": "Sat, 12 Dec 2026 05:48:29 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"d8c929ca7c9b78237be7511f7d959902\""
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Sat, 12 Dec 2026 05:22:31 GMT"
+      "mod": "Sat, 12 Dec 2026 05:43:31 GMT"
     }
   },
-  "yt_pos": 259,
+  "yt_pos": 83,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1193,12 +1193,14 @@
       "Leo Hong Kong": "",
       "Virtue": "",
       "Posterscope India": "",
-      "BC Web Wise": "",
-      "ZeroFifty Mediaworks": ""
+      "BC Web Wise": ""
     },
     "tentadas": {
       "Salt XC": [
         "saltxc"
+      ],
+      "ZeroFifty Mediaworks": [
+        "zerofiftymediaworks"
       ]
     },
     "pos": 14933,
@@ -1753,9 +1755,10 @@
       "Leo Hong Kong",
       "Virtue",
       "Posterscope India",
-      "BC Web Wise"
+      "BC Web Wise",
+      "ZeroFifty Mediaworks"
     ],
-    "rodadas": 13109,
+    "rodadas": 13110,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4672,8 +4675,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-12T05:32:26.583483+00:00",
-    "erro_token": "2026-12-12T05:02:26.583483+00:00"
+    "pausa_ate": "2026-12-12T06:02:26.994603+00:00",
+    "erro_token": "2026-12-12T05:32:26.994603+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5740,8 +5743,10 @@
     "https://www.meioemensagem.com.br/marketing/idec-aciona-mpf",
     "https://creativosbr.com.br/rodrigo-hilbert-estrela-nova-campanha-da-lukscolor",
     "https://www.medianews4u.com/shree-launches-yeh-shaadi-shree-waali-wedding-campaign-celebrating-bridesmaids-and-friends",
-    "https://www.medianews4u.com/crompton-brings-technology-that-cares-to-life-through-new-water-heaters-campaign"
+    "https://www.medianews4u.com/crompton-brings-technology-that-cares-to-life-through-new-water-heaters-campaign",
+    "https://www.medianews4u.com/the-singleton-social-x-nicobar-unveils-new-campaign-film-featuring-shruti-haasan",
+    "https://www.medianews4u.com/vittam-launches-chai-pe-charcha-vittam-ke-saath-campaign-across-50-tea-stalls-in-mumbai"
   ],
-  "ultima_rodada": "2026-12-12T05:31:26.477342+00:00",
+  "ultima_rodada": "2026-12-12T05:48:26.278635+00:00",
   "ultima_novidade": "2026-12-12T05:31:26.477342+00:00"
 }
