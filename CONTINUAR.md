@@ -145,6 +145,7 @@ Para desligar qualquer um: Actions → nome do workflow → ⋯ → Disable work
 
 ## 7. Pendências
 
+0. **Rodar `supabase/banners.sql` no Supabase** (SQL Editor → New query → colar → Run). Cria a tabela `banner_events` e a função `painel_banners`, que alimentam a aba **Banners** do painel (impressões e cliques do banner portfinder.work, depois do 5º post, e do Especial de Natal, depois do 10º). Até rodar, nada é contado.
 1. **Nome da Página do Facebook:** a troca de "AD Drop" para "dropp.ad" ficou pronta em Configurações → Nome, esperando a senha do Pedro. Depois de confirmada, o Facebook analisa o nome e ele fica travado por 60 dias. Se recusar "dropp.ad" por parecer endereço, usar "droppad".
 2. **Link na bio do Instagram:** pelo navegador o Instagram não deixa pôr link. Adicionar `https://dropp.ad` pelo app no celular.
 3. Trocar o nome da Página do LinkedIn de "droppAd" para "dropp.ad".
