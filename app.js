@@ -2011,22 +2011,30 @@
   var tamanhoBanner = window.ResizeObserver ? new ResizeObserver(function (entries) {
     entries.forEach(function (entry) {
       var banner = entry.target.nextElementSibling;
-      if (banner && banner.classList.contains("christmas-feed-banner")) ajustarAlturaDoBanner(entry.target, banner);
+      if (banner && banner.classList.contains("feed-banner")) ajustarAlturaDoBanner(entry.target, banner);
     });
   }) : null;
-  function inserirEspecialDeNatal(feed, campanha) {
-    if (++postsExibidos !== 10) return;
-    var banner = el("a", "christmas-feed-banner");
-    banner.href = "/christmas/";
+  /* Banners no meio do feed: depois do post N, entra o banner. */
+  var BANNERS_DO_FEED = {
+    5: { classe: "portfinder-feed-banner", href: "https://portfinder.work", src: "/especiais/portfinder.webp",
+         w: 1200, h: 800, alt: "Find work to envy and people to hire — portfinder.work" },
+    10: { classe: "christmas-feed-banner", href: "/christmas/", src: "/christmas/feed-banner.webp",
+          w: 1672, h: 942, alt: "dropp.ad Christmas Special 2026 — Explore 100+ Christmas campaigns" }
+  };
+  function inserirBannerDoFeed(feed, campanha) {
+    var b = BANNERS_DO_FEED[++postsExibidos];
+    if (!b) return;
+    var banner = el("a", "feed-banner " + b.classe);
+    banner.href = b.href;
     banner.target = "_blank";
     banner.rel = "noopener";
     var arte = el("img");
-    arte.src = "/christmas/feed-banner.webp";
-    arte.width = 1672;
-    arte.height = 942;
+    arte.src = b.src;
+    arte.width = b.w;
+    arte.height = b.h;
     arte.loading = "lazy";
     arte.decoding = "async";
-    arte.alt = "dropp.ad Christmas Special 2026 — Explore 100+ Christmas campaigns";
+    arte.alt = b.alt;
     banner.appendChild(arte);
     ajustarAlturaDoBanner(campanha, banner);
     feed.appendChild(banner);
@@ -2038,7 +2046,7 @@
     slice.forEach(function (c) {
       var campanha = post(c, c._k || 0);
       feed.appendChild(campanha);
-      inserirEspecialDeNatal(feed, campanha);
+      inserirBannerDoFeed(feed, campanha);
     });
     state.shown += slice.length;
     loadCounts(slice);
