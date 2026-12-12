@@ -12,7 +12,7 @@
       "mod": "Fri, 11 Dec 2026 20:56:42 GMT"
     },
     "https://marcaspelomundo.com.br/feed/": {
-      "mod": "Fri, 11 Dec 2026 22:09:09 GMT"
+      "mod": "Sat, 12 Dec 2026 02:10:07 GMT"
     },
     "https://www.informabtl.com/feed/": {
       "etag": "W/\"3f286926d0ca492b760683d7ddde8f21\"",
@@ -45,7 +45,7 @@
       "mod": "Fri, 11 Dec 2026 23:08:06 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Sat, 12 Dec 2026 02:07:10 GMT"
+      "mod": "Sat, 12 Dec 2026 02:38:10 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"195dd4360e3cf44a22bf21e87ca662db\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Sat, 12 Dec 2026 02:08:11 GMT"
+      "mod": "Sat, 12 Dec 2026 02:38:12 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -285,7 +285,7 @@
       "mod": "Thu, 10 Dec 2026 13:28:50 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Sat, 12 Dec 2026 02:02:16 GMT"
+      "mod": "Sat, 12 Dec 2026 02:33:18 GMT"
     },
     "https://www.decisionmarketing.co.uk/feed/": {
       "mod": "Fri, 11 Dec 2026 10:55:26 GMT"
@@ -314,10 +314,10 @@
       "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Sat, 12 Dec 2026 02:07:14 GMT"
+      "mod": "Sat, 12 Dec 2026 02:38:14 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Sat, 12 Dec 2026 02:08:11 GMT"
+      "mod": "Sat, 12 Dec 2026 02:38:12 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Fri, 11 Dec 2026 13:50:32 GMT"
@@ -326,7 +326,7 @@
       "etag": "\"d8c929ca7c9b78237be7511f7d959902\""
     }
   },
-  "yt_pos": 338,
+  "yt_pos": 344,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1225,12 +1225,14 @@
       "VML Thailand": "",
       "Leo Hong Kong": "",
       "Virtue": "",
-      "Posterscope India": "",
-      "BC Web Wise": ""
+      "Posterscope India": ""
     },
     "tentadas": {
       "ZeroFifty Mediaworks": [
         "zerofiftymediaworks"
+      ],
+      "BC Web Wise": [
+        "bcwebwise"
       ]
     },
     "pos": 14933,
@@ -1784,9 +1786,10 @@
       "VML Thailand",
       "Leo Hong Kong",
       "Virtue",
-      "Posterscope India"
+      "Posterscope India",
+      "BC Web Wise"
     ],
-    "rodadas": 13103,
+    "rodadas": 13104,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4702,8 +4705,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-12T02:28:07.297031+00:00",
-    "erro_token": "2026-12-12T01:58:07.297031+00:00"
+    "pausa_ate": "2026-12-12T02:59:07.045442+00:00",
+    "erro_token": "2026-12-12T02:29:07.045442+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5770,6 +5773,6 @@
     "https://www.meioemensagem.com.br/marketing/idec-aciona-mpf",
     "https://creativosbr.com.br/rodrigo-hilbert-estrela-nova-campanha-da-lukscolor"
   ],
-  "ultima_rodada": "2026-12-12T02:08:06.620656+00:00",
+  "ultima_rodada": "2026-12-12T02:38:07.281425+00:00",
   "ultima_novidade": "2026-12-11T17:19:48.592607+00:00"
 }
