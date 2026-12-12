@@ -2016,11 +2016,53 @@
   }) : null;
   /* Banners no meio do feed: depois do post N, entra o banner. */
   var BANNERS_DO_FEED = {
-    5: { classe: "portfinder-feed-banner", href: "https://portfinder.work", src: "/especiais/portfinder.webp",
+    5: { id: "portfinder", classe: "portfinder-feed-banner", href: "https://portfinder.work", src: "/especiais/portfinder.webp",
          w: 1200, h: 800, alt: "Find work to envy and people to hire — portfinder.work" },
-    10: { classe: "christmas-feed-banner", href: "/christmas/", src: "/christmas/feed-banner.webp",
+    10: { id: "natal", classe: "christmas-feed-banner", href: "/christmas/", src: "/christmas/feed-banner.webp",
           w: 1672, h: 942, alt: "dropp.ad Christmas Special 2026 — Explore 100+ Christmas campaigns" }
   };
+  /* Impressões e cliques dos banners (tabela "banner_events"; só o painel lê). */
+  function idDoVisitante() {
+    try {
+      var vid = localStorage.getItem("ddrop-vid") || "";
+      if (!/^[a-z0-9]{16}$/.test(vid)) {
+        vid = Array.from(crypto.getRandomValues(new Uint8Array(16)), function (b) { return "abcdefghijklmnopqrstuvwxyz0123456789"[b % 36]; }).join("");
+        localStorage.setItem("ddrop-vid", vid);
+      }
+      return vid;
+    } catch (e) { return "s" + Math.random().toString(36).slice(2, 17).padEnd(15, "0"); }
+  }
+  function registrarEventoDoBanner(banner, tipo) {
+    try { if (localStorage.getItem("ddrop-ignorar-visitas") === "1") return; } catch (e) { /* sem armazenamento */ }
+    try {
+      fetch(SUPABASE_URL + "/rest/v1/banner_events", {
+        method: "POST", keepalive: true,
+        headers: { apikey: SUPABASE_KEY, "Content-Type": "application/json", Prefer: "return=minimal" },
+        body: JSON.stringify({
+          banner: banner, tipo: tipo, visitor: idDoVisitante(),
+          device: matchMedia("(max-width: 760px)").matches ? "mobile" : "desktop",
+          country: /^[A-Z]{2}$/.test(paisVisita || "") ? paisVisita : null
+        })
+      }).catch(function () { /* sem rede: não conta */ });
+    } catch (e) { /* nada */ }
+  }
+  // impressão = pelo menos metade do banner na tela por 1 s, uma vez por carregamento da página
+  var bannersVistos = {};
+  var vistaDoBanner = window.IntersectionObserver ? new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      var b = entry.target, id = b.dataset.banner;
+      if (entry.isIntersecting) {
+        if (bannersVistos[id] || b._timerVisto) return;
+        b._timerVisto = setTimeout(function () {
+          b._timerVisto = null;
+          if (bannersVistos[id]) return;
+          bannersVistos[id] = true;
+          registrarEventoDoBanner(id, "impressao");
+          vistaDoBanner.unobserve(b);
+        }, 1000);
+      } else if (b._timerVisto) { clearTimeout(b._timerVisto); b._timerVisto = null; }
+    });
+  }, { threshold: 0.5 }) : null;
   function inserirBannerDoFeed(feed, campanha) {
     var b = BANNERS_DO_FEED[++postsExibidos];
     if (!b) return;
@@ -2036,6 +2078,10 @@
     arte.decoding = "async";
     arte.alt = b.alt;
     banner.appendChild(arte);
+    banner.dataset.banner = b.id;
+    banner.addEventListener("click", function () { registrarEventoDoBanner(b.id, "clique"); });
+    banner.addEventListener("auxclick", function (e) { if (e.button === 1) registrarEventoDoBanner(b.id, "clique"); });
+    if (vistaDoBanner) vistaDoBanner.observe(banner);
     ajustarAlturaDoBanner(campanha, banner);
     feed.appendChild(banner);
     if (tamanhoBanner) tamanhoBanner.observe(campanha, { box: "border-box" });

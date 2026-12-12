@@ -150,6 +150,69 @@
     return tb;
   }
 
+  var diasBanners = 30;
+  var NOMES_BANNERS = {
+    portfinder: { nome: "portfinder.work", onde: "depois do 5º post", link: "https://portfinder.work" },
+    natal: { nome: "Especial de Natal", onde: "depois do 10º post", link: "/christmas/" }
+  };
+  function pct(a, b) { return b ? (a / b * 100).toLocaleString("pt-BR", { maximumFractionDigits: 2 }) + "%" : "—"; }
+  function banners() {
+    var caixa = el("section");
+    var seg = el("div", "seg");
+    [[1, "Hoje"], [7, "7 dias"], [30, "30 dias"], [90, "90 dias"]].forEach(function (o) {
+      var b = el("button", null, o[1]); b.type = "button"; b.setAttribute("aria-pressed", o[0] === diasBanners ? "true" : "false");
+      b.addEventListener("click", function () { diasBanners = o[0]; app.removeChild(caixa); banners(); });
+      seg.appendChild(b);
+    });
+    caixa.appendChild(seg);
+    var corpo = el("div"); corpo.appendChild(el("p", "mut", "Carregando…"));
+    caixa.appendChild(corpo);
+    app.appendChild(caixa);
+    sb.rpc("painel_banners", { dias: diasBanners }).then(function (r) {
+      corpo.textContent = "";
+      if (r.error) {
+        corpo.appendChild(el("p", "mut", /does not exist|not find the function|schema cache/i.test(r.error.message)
+          ? "O contador dos banners ainda não foi ligado no Supabase (falta rodar supabase/banners.sql)."
+          : "Não deu para carregar agora: " + r.error.message));
+        return;
+      }
+      var d = r.data || {}, porId = {};
+      (d.banners || []).forEach(function (b) { porId[b.banner] = b; });
+      Object.keys(NOMES_BANNERS).forEach(function (id) {
+        var info = NOMES_BANNERS[id], b = porId[id] || {};
+        var h = el("h2"); var lk = el("a", null, info.nome); lk.href = info.link; lk.target = "_blank"; h.appendChild(lk);
+        h.appendChild(document.createTextNode(" · " + info.onde));
+        corpo.appendChild(h);
+        var tiles = el("div", "tiles");
+        tiles.appendChild(tile("Impressões", n(b.impressoes), n(b.pessoas_viram) + " pessoas viram"));
+        tiles.appendChild(tile("Cliques", n(b.cliques), n(b.pessoas_clicaram) + " pessoas clicaram"));
+        tiles.appendChild(tile("Taxa de clique (CTR)", pct(b.cliques || 0, b.impressoes || 0), pct(b.pessoas_clicaram || 0, b.pessoas_viram || 0) + " das pessoas"));
+        tiles.appendChild(tile("Hoje", n(b.impressoes_hoje) + " impr.", n(b.cliques_hoje) + " cliques"));
+        corpo.appendChild(tiles);
+        var dias = (d.por_dia || []).filter(function (x) { return x.banner === id; }).reverse().slice(0, 14);
+        if (dias.length) {
+          var tb = el("table", "ult");
+          var cab = el("tr"); ["Dia", "Impressões", "Cliques", "CTR"].forEach(function (t, i) { cab.appendChild(el("td", i ? "n mut" : "mut", t)); });
+          tb.appendChild(cab);
+          dias.forEach(function (x) {
+            var tr = el("tr");
+            tr.appendChild(el("td", null, x.dia.slice(8) + "/" + x.dia.slice(5, 7)));
+            tr.appendChild(el("td", "n", n(x.impressoes)));
+            tr.appendChild(el("td", "n", n(x.cliques)));
+            tr.appendChild(el("td", "n", pct(x.cliques, x.impressoes)));
+            tb.appendChild(tr);
+          });
+          corpo.appendChild(el("div", "small")).appendChild(tb).parentNode.style.marginTop = "10px";
+        }
+        var paises = (d.paises || []).filter(function (x) { return x.banner === id; });
+        if (paises.length) {
+          corpo.appendChild(el("p", "mut small", "Cliques por país: " + paises.map(function (p) { return (p.cc === "?" ? "?" : bandeira(p.cc) + " " + p.cc) + " " + n(p.cliques); }).join(" · ")));
+        }
+      });
+      corpo.appendChild(el("p", "mut small", "Impressão = metade do banner na tela por pelo menos 1 segundo, uma vez a cada vez que a pessoa abre o site. Visitas deste navegador não contam."));
+    });
+  }
+
   function moderacao() {
     var caixa = el("section");
     var busca = el("input");
@@ -505,7 +568,7 @@
 
     var abas = el("nav", "seg painel-abas");
     abas.setAttribute("aria-label", "Seções do painel");
-    [["acessos", "Acessos"], ["moderacao", "Moderação"], ["postar", "Postar"]].forEach(function (aba) {
+    [["acessos", "Acessos"], ["banners", "Banners"], ["moderacao", "Moderação"], ["postar", "Postar"]].forEach(function (aba) {
       var botao = el("button", null, aba[1]);
       botao.type = "button";
       botao.id = "painel-aba-" + aba[0];
@@ -527,6 +590,11 @@
 
     if (abaAtual === "postar") {
       postar();
+      return;
+    }
+
+    if (abaAtual === "banners") {
+      banners();
       return;
     }
 
