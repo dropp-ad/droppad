@@ -30,7 +30,7 @@
       "mod": "Fri, 11 Dec 2026 23:07:31 GMT"
     },
     "https://www.contentgrip.com/feed/": {
-      "etag": "W/\"30759-u75Fc131JBbu3mzogtMDav+6WpY\""
+      "etag": "W/\"30339-TTaiz1EXJq9TYauQKx615hhl2gk\""
     },
     "https://www.nossomeio.com.br/feed/": {
       "etag": "\"0fc6cad87945196255c426b99b36edf8\"",
@@ -45,7 +45,7 @@
       "mod": "Sat, 12 Dec 2026 03:00:25 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Sat, 12 Dec 2026 03:48:10 GMT"
+      "mod": "Sat, 12 Dec 2026 04:17:29 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"195dd4360e3cf44a22bf21e87ca662db\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Sat, 12 Dec 2026 03:48:12 GMT"
+      "mod": "Sat, 12 Dec 2026 04:17:49 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -194,10 +194,6 @@
     "https://abelsontaylor.com/feed/": {
       "etag": "W/\"382cbf610eb97c8c36d21ac6a1fb8137\"",
       "mod": "Mon, 28 Sep 2026 21:29:38 GMT"
-    },
-    "https://www.bakery.agency/feed/": {
-      "etag": "\"02585312da39b0f3cf64f9cc2ca5bfbb\"",
-      "mod": "Tue, 17 Nov 2026 09:29:25 GMT"
     },
     "https://theinfiniteagency.com/feed/": {
       "etag": "W/\"decf920f014b47848f158bf1df436e03\"",
@@ -285,48 +281,19 @@
       "mod": "Thu, 10 Dec 2026 13:28:50 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Sat, 12 Dec 2026 03:45:00 GMT"
-    },
-    "https://www.decisionmarketing.co.uk/feed/": {
-      "mod": "Fri, 11 Dec 2026 10:55:26 GMT"
-    },
-    "https://bruketa-zinic.com/feed/": {
-      "etag": "\"c18899bf3692b3ec236c6cba59bc12ea\"",
-      "mod": "Wed, 09 Dec 2026 15:10:00 GMT"
-    },
-    "https://roastbrief.com.mx/rss": {
-      "etag": "\"d0ab2fb7dc4142bc86ce3eca9aa7e510\"",
-      "mod": "Fri, 11 Dec 2026 21:49:54 GMT"
-    },
-    "https://www.bandt.com.au/feed/": {
-      "mod": "Fri, 11 Dec 2026 06:05:33 GMT"
-    },
-    "https://thestable.com.au/feed/": {
-      "etag": "\"a4af031040a5d4f3eef2cdc70f389e7b\"",
-      "mod": "Fri, 11 Dec 2026 22:49:12 GMT"
-    },
-    "https://www.cohnandjansen.ro/feed/": {
-      "etag": "\"ea5f6db108ae1cfc1ac4d2200809ccb4\"",
-      "mod": "Thu, 27 Jun 2024 15:55:37 GMT"
-    },
-    "https://ansonstoner.com/feed/": {
-      "etag": "\"3d1dfd4ec40c364ee8f3707791fc87dc\"",
-      "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
+      "mod": "Sat, 12 Dec 2026 04:15:01 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Sat, 12 Dec 2026 03:48:12 GMT"
-    },
-    "https://www.marketingdirecto.com/feed/": {
-      "mod": "Fri, 11 Dec 2026 13:50:32 GMT"
+      "mod": "Sat, 12 Dec 2026 04:18:29 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"d8c929ca7c9b78237be7511f7d959902\""
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Sat, 12 Dec 2026 03:46:15 GMT"
+      "mod": "Sat, 12 Dec 2026 04:17:32 GMT"
     }
   },
-  "yt_pos": 358,
+  "yt_pos": 65,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1225,16 +1192,13 @@
       "VML Thailand": "",
       "Leo Hong Kong": "",
       "Virtue": "",
-      "Posterscope India": ""
+      "Posterscope India": "",
+      "BC Web Wise": ""
     },
     "tentadas": {
       "ZeroFifty Mediaworks": [
-        "zerofiftymediaworks"
-      ],
-      "BC Web Wise": [
-        "bcwebwise",
-        "bcwebwiseagency",
-        "bcwebwise_"
+        "zerofiftymediaworks",
+        "zerofiftymediaworksagency"
       ]
     },
     "pos": 14933,
@@ -1791,7 +1755,7 @@
       "Posterscope India",
       "BC Web Wise"
     ],
-    "rodadas": 13106,
+    "rodadas": 13107,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4707,8 +4671,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-12T04:00:07.324123+00:00",
-    "erro_token": "2026-12-12T03:30:07.324123+00:00"
+    "pausa_ate": "2026-12-12T04:30:26.693668+00:00",
+    "erro_token": "2026-12-12T04:00:26.693668+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5775,6 +5739,6 @@
     "https://www.meioemensagem.com.br/marketing/idec-aciona-mpf",
     "https://creativosbr.com.br/rodrigo-hilbert-estrela-nova-campanha-da-lukscolor"
   ],
-  "ultima_rodada": "2026-12-12T03:48:07.563197+00:00",
+  "ultima_rodada": "2026-12-12T04:18:26.544567+00:00",
   "ultima_novidade": "2026-12-11T17:19:48.592607+00:00"
 }
