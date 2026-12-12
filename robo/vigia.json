@@ -45,7 +45,7 @@
       "mod": "Sat, 12 Dec 2026 06:03:00 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Sat, 12 Dec 2026 08:17:29 GMT"
+      "mod": "Sat, 12 Dec 2026 08:48:29 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"195dd4360e3cf44a22bf21e87ca662db\"",
@@ -72,7 +72,7 @@
       "mod": "Fri, 11 Dec 2026 03:34:49 GMT"
     },
     "https://www.afaqs.com/rss": {
-      "mod": "Sat, 12 Dec 2026 07:56:30 GMT"
+      "mod": "Sat, 12 Dec 2026 08:34:30 GMT"
     },
     "https://campaignbriefasia.com/feed/": {
       "etag": "\"b1ea3a7f2caa19372dd480ab3abd5399\"",
@@ -91,8 +91,8 @@
       "mod": "Tue, 29 Sep 2026 19:55:48 GMT"
     },
     "https://www.medianews4u.com/feed/": {
-      "etag": "W/\"272a7837bf758dd63bd658cda748b438-gzip\"",
-      "mod": "Sat, 12 Dec 2026 08:02:22 GMT"
+      "etag": "W/\"5e908a93959bba6a02f86e2aa60f61a2-gzip\"",
+      "mod": "Sat, 12 Dec 2026 08:43:10 GMT"
     },
     "https://www.mccann.com/feed/": {
       "etag": "W/\"9cf0a61d7e5c322175827a4facbab471\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Sat, 12 Dec 2026 08:18:23 GMT"
+      "mod": "Sat, 12 Dec 2026 08:48:17 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -281,22 +281,22 @@
       "mod": "Thu, 10 Dec 2026 13:28:50 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Sat, 12 Dec 2026 08:14:15 GMT"
+      "mod": "Sat, 12 Dec 2026 08:46:00 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Sat, 12 Dec 2026 08:18:29 GMT"
+      "mod": "Sat, 12 Dec 2026 08:48:30 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"d8c929ca7c9b78237be7511f7d959902\""
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Sat, 12 Dec 2026 08:11:31 GMT"
+      "mod": "Sat, 12 Dec 2026 08:43:31 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Sat, 12 Dec 2026 06:30:00 GMT"
     }
   },
-  "yt_pos": 113,
+  "yt_pos": 119,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1197,10 +1197,13 @@
       "Virtue": "",
       "Posterscope India": "",
       "BC Web Wise": "",
-      "ZeroFifty Mediaworks": "",
-      "Salt XC": ""
+      "ZeroFifty Mediaworks": ""
     },
-    "tentadas": {},
+    "tentadas": {
+      "Salt XC": [
+        "saltxc"
+      ]
+    },
     "pos": 14933,
     "revistas": [
       "DPZ",
@@ -1754,9 +1757,10 @@
       "Virtue",
       "Posterscope India",
       "BC Web Wise",
-      "ZeroFifty Mediaworks"
+      "ZeroFifty Mediaworks",
+      "Salt XC"
     ],
-    "rodadas": 13115,
+    "rodadas": 13116,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -4673,8 +4677,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-12T08:35:27.155525+00:00",
-    "erro_token": "2026-12-12T08:05:27.155525+00:00"
+    "pausa_ate": "2026-12-12T09:06:26.343974+00:00",
+    "erro_token": "2026-12-12T08:36:26.343974+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5752,8 +5756,10 @@
     "https://www.medianews4u.com/jsw-motors-unveils-driving-naya-bharat-campaign-showcasing-its-vision-for-indias-mobility-future",
     "https://www.medianews4u.com/senco-gold-diamonds-launches-her-vivaah-her-way-campaign-featuring-kiara-advani",
     "https://www.medianews4u.com/generali-central-life-insurance-partners-with-posterscope-india-for-interactive-the-bada-socho-cube-ooh-campaign-in-mumbai",
-    "https://www.medianews4u.com/apollo-clinic-makes-preventive-healthcare-a-family-priority-through-new-campaign"
+    "https://www.medianews4u.com/apollo-clinic-makes-preventive-healthcare-a-family-priority-through-new-campaign",
+    "https://www.medianews4u.com/policybazaar-partners-with-the-great-khali-for-new-motor-insurance-campaign",
+    "https://www.medianews4u.com/vehicle-info-makes-brand-film-debut-with-ai-powered-campaign-on-responsible-driving"
   ],
-  "ultima_rodada": "2026-12-12T08:18:26.232794+00:00",
+  "ultima_rodada": "2026-12-12T08:48:26.880033+00:00",
   "ultima_novidade": "2026-12-12T08:00:26.536245+00:00"
 }
