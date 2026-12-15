@@ -41,15 +41,15 @@
       "mod": "Mon, 14 Dec 2026 14:36:30 GMT"
     },
     "https://www.merca20.com/feed/": {
-      "etag": "W/\"10d87fa1aa63fbe923be118e25785104\"",
-      "mod": "Tue, 15 Dec 2026 20:50:47 GMT"
+      "etag": "W/\"0a564ebd950a01732ba5092a3f1fc29b\"",
+      "mod": "Tue, 15 Dec 2026 21:18:03 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Tue, 15 Dec 2026 20:57:19 GMT"
+      "mod": "Tue, 15 Dec 2026 21:23:08 GMT"
     },
     "https://mumbrella.com.au/feed/": {
-      "etag": "\"05b606c61988a837fb71518e5342a2e4\"",
-      "mod": "Tue, 15 Dec 2026 20:54:16 GMT"
+      "etag": "\"37fceef196575b9a46b8575853c301ed\"",
+      "mod": "Tue, 15 Dec 2026 20:59:07 GMT"
     },
     "https://www.cbnews.fr/rss.xml": {
       "etag": "W/\"1797360964-gzip\"",
@@ -64,8 +64,8 @@
       "mod": "Tue, 15 Dec 2026 16:14:42 GMT"
     },
     "https://campaignbrief.com/feed/": {
-      "etag": "\"344e374f4914cc29d640e06845667ad7\"",
-      "mod": "Tue, 15 Dec 2026 20:22:02 GMT"
+      "etag": "\"5d0d18ba14465d8e0f37684f98bff90e\"",
+      "mod": "Tue, 15 Dec 2026 21:02:58 GMT"
     },
     "https://campaignbrief.co.nz/feed/": {
       "etag": "\"eaa2ad5ac0d9cb0d2ee4d7075814d83c\"",
@@ -115,7 +115,7 @@
       "mod": "Tue, 27 Oct 2026 17:16:13 GMT"
     },
     "https://www.meioemensagem.com.br/feed/": {
-      "mod": "Tue, 15 Dec 2026 20:37:04 GMT"
+      "mod": "Tue, 15 Dec 2026 21:15:15 GMT"
     },
     "https://www.abcdacomunicacao.com.br/feed": {
       "etag": "\"e5ef9bb1b2df99ffbcb3828c745ca3ba\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Tue, 15 Dec 2026 20:57:21 GMT"
+      "mod": "Tue, 15 Dec 2026 21:23:22 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"affb335013ef9f13029905160e281596\"",
@@ -281,19 +281,22 @@
       "mod": "Thu, 10 Dec 2026 13:28:50 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Tue, 15 Dec 2026 20:53:11 GMT"
+      "mod": "Tue, 15 Dec 2026 21:19:01 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Tue, 15 Dec 2026 20:57:21 GMT"
+      "mod": "Tue, 15 Dec 2026 21:23:21 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"d8c929ca7c9b78237be7511f7d959902\""
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Tue, 15 Dec 2026 20:56:23 GMT"
+      "mod": "Tue, 15 Dec 2026 21:18:23 GMT"
+    },
+    "https://www.marketingdirecto.com/feed/": {
+      "mod": "Tue, 15 Dec 2026 19:30:00 GMT"
     }
   },
-  "yt_pos": 171,
+  "yt_pos": 236,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1754,7 +1757,7 @@
       "ZeroFifty Mediaworks",
       "Salt XC"
     ],
-    "rodadas": 13281,
+    "rodadas": 13282,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -3613,7 +3616,7 @@
       "outreachnepal2022": "2026-12-01T16:38:13.303161+00:00",
       "fahrenheitddb": "2026-12-03T13:18:41.597923+00:00"
     },
-    "pos_quente": 10212,
+    "pos_quente": 10213,
     "lida": {
       "droga5sp": "2026-12-03T13:53:41.843998+00:00",
       "mboothagency": "2026-12-03T07:41:18.408654+00:00",
@@ -4671,8 +4674,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-15T21:09:15.441398+00:00",
-    "erro_token": "2026-12-15T20:39:15.441398+00:00"
+    "pausa_ate": "2026-12-15T21:39:15.817749+00:00",
+    "erro_token": "2026-12-15T21:09:15.817749+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -5891,8 +5894,9 @@
     "https://nossomeio.com.br/ana-hickmann-somapay-campanha-revolucione",
     "https://campaignbrief.com/taco-bell-launches-value-detour-seeing-bands-detour-from-national-tours-for-just-5-95-in-latest-campaign-via-supermassive",
     "https://www.meioemensagem.com.br/comunicacao/jade-picon-estrela-campanha-global-da-adidas",
-    "https://nossomeio.com.br/fkd-creators-lanca-creator-sync-tecnologia-selecao-creators"
+    "https://nossomeio.com.br/fkd-creators-lanca-creator-sync-tecnologia-selecao-creators",
+    "https://exame.com/casual/feito-pipa-fica-fora-da-pre-lista-do-oscar-e-brasil-deixa-a-disputa-de-filme-internacional"
   ],
-  "ultima_rodada": "2026-12-15T20:57:16.097397+00:00",
+  "ultima_rodada": "2026-12-15T21:23:15.423510+00:00",
   "ultima_novidade": "2026-12-15T20:57:16.097397+00:00"
 }
