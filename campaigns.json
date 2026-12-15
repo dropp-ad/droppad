@@ -13,7 +13,19 @@
       "0wd0nWYLOIY"
     ],
     "summary": "A Loft, empresa de tecnologia e serviços financeiros para o setor imobiliário, estreia neste mês nova fase da campanha “Vai com quem entende”, estrelada por Luciano Huck e Angélica, sócios e embaixadores da marca.",
-    "addedAt": "2026-12-15T16:39:55Z"
+    "addedAt": "2026-12-15T16:39:55Z",
+    "tr": {
+      "en": {
+        "title": "Loft lança nova fase de campanha com Luciano Huck e Angélica",
+        "summary": "A Loft, empresa de tecnologia e serviços financeiros para o setor imobiliário, estreia neste mês nova fase da campanha “Vai com quem entende”, estrelada por Luciano Huck e Angélica, sócios e embaixadores da marca.",
+        "ok": 2
+      },
+      "es": {
+        "title": "Loft lança nova fase de campanha com Luciano Huck e Angélica",
+        "summary": "A Loft, empresa de tecnologia e serviços financeiros para o setor imobiliário, estreia neste mês nova fase da campanha “Vai com quem entende”, estrelada por Luciano Huck e Angélica, sócios e embaixadores da marca.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2026-12-15-iberia-iberia-presenta-su-campana-de-navida",
@@ -99,7 +111,19 @@
         "role": "Adaptaciones campaña",
         "name": "120”, 60”, 30”"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "Iberia presenta su campaña de Navidad 2026: ‘Desembarque Prioritario’",
+        "summary": "A Iberia apresenta a sua campanha de Natal 2026: ‘Desembarque Prioritário’.",
+        "ok": 2
+      },
+      "es": {
+        "title": "Iberia presenta su campaña de Navidad 2026: ‘Desembarque Prioritario’",
+        "summary": "A Iberia apresenta a sua campanha de Natal 2026: ‘Desembarque Prioritário’.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2026-12-15-acumbamail-acumbamail-lanza-un-asistente-de-ia",
@@ -125,7 +149,35 @@
       "A chegada do MCP ao email marketing segue uma tendência clara: as plataformas deixam de ser apenas um painel que se acessa e passam a ser ferramentas que outros assistentes de IA podem manipular."
     ],
     "summary": "A plataforma espanhola incorpora AI Studio, que prepara campanhas em três passos, e permite que assistentes como Claude, ChatGPT ou Cursor se conectem à conta do usuário. A entrada Acumbamail lança um assistente de IA e um servidor MCP para…",
-    "addedAt": "2026-12-15T14:17:55Z"
+    "addedAt": "2026-12-15T14:17:55Z",
+    "tr": {
+      "en": {
+        "title": "Acumbamail lanza un asistente de IA y un servidor MCP para crear campañas de email",
+        "summary": "A plataforma espanhola incorpora AI Studio, que prepara campanhas em três passos, e permite que assistentes como Claude, ChatGPT ou Cursor se conectem à conta do usuário. A entrada Acumbamail lança um assistente de IA e um servidor MCP para…",
+        "ok": 2,
+        "story": [
+          "Acumbamail, o software de email marketing com sede em Ciudad Real, reforça a sua aposta na inteligência artificial com um novo assistente de IA para email marketing e um servidor MCP. Ambos visam agilizar a criação e análise de campanhas e não exigem movimentação entre ferramentas.",
+          "A novidade chega em um momento em que as equipes de marketing buscam economizar tempo em tarefas repetitivas, como redigir rascunhos, revisar métricas ou segmentar listas. Acumbamail responde com duas ferramentas complementares.",
+          "O primeiro é o AI Studio, que ajuda a preparar campanhas a partir de uma descrição simples. O segundo é um servidor MCP, que permite ao usuário gerenciar sua conta a partir do assistente de IA que já utiliza, com permissões somente leitura ou leitura e gravação conforme sua preferência.",
+          "O usuário descreve do que se trata a campanha e o assistente prepara um rascunho com o assunto. O rascunho é então ajustado no editor. A ferramenta, chamada AI Studio, aparece no site da empresa como uma novidade e promete campanhas “em 3 etapas”.",
+          "AI Studio está disponível apenas nas tarifas Pro e Enterprise. A plataforma também inclui um AI Assistant, um chat dentro do painel. É utilizado para consultar os resultados da campanha sem sair da conta.",
+          "A própria empresa faz a diferença: o AI Studio cria novas campanhas e o AI Assistant responde perguntas sobre a conta. MCP significa Model Context Protocol, um padrão que permite que um assistente de IA se conecte a um aplicativo para consultar e operar seus dados."
+        ]
+      },
+      "es": {
+        "title": "Acumbamail lanza un asistente de IA y un servidor MCP para crear campañas de email",
+        "summary": "A plataforma espanhola incorpora AI Studio, que prepara campanhas em três passos, e permite que assistentes como Claude, ChatGPT ou Cursor se conectem à conta do usuário. A entrada Acumbamail lança um assistente de IA e um servidor MCP para…",
+        "ok": 2,
+        "story": [
+          "Acumbamail, o software de email marketing com sede em Ciudad Real, reforça a sua aposta na inteligência artificial com um novo assistente de IA para email marketing e um servidor MCP. Ambos visam agilizar a criação e análise de campanhas e não exigem movimentação entre ferramentas.",
+          "A novidade chega em um momento em que as equipes de marketing buscam economizar tempo em tarefas repetitivas, como redigir rascunhos, revisar métricas ou segmentar listas. Acumbamail responde com duas ferramentas complementares.",
+          "O primeiro é o AI Studio, que ajuda a preparar campanhas a partir de uma descrição simples. O segundo é um servidor MCP, que permite ao usuário gerenciar sua conta a partir do assistente de IA que já utiliza, com permissões somente leitura ou leitura e gravação conforme sua preferência.",
+          "O usuário descreve do que se trata a campanha e o assistente prepara um rascunho com o assunto. O rascunho é então ajustado no editor. A ferramenta, chamada AI Studio, aparece no site da empresa como uma novidade e promete campanhas “em 3 etapas”.",
+          "AI Studio está disponível apenas nas tarifas Pro e Enterprise. A plataforma também inclui um AI Assistant, um chat dentro do painel. É utilizado para consultar os resultados da campanha sem sair da conta.",
+          "A própria empresa faz a diferença: o AI Studio cria novas campanhas e o AI Assistant responde perguntas sobre a conta. MCP significa Model Context Protocol, um padrão que permite que um assistente de IA se conecte a um aplicativo para consultar e operar seus dados."
+        ]
+      }
+    }
   },
   {
     "id": "2026-12-15-sky-media-chefs-doppelrollen-fur-sky-media-chefs-ad",
@@ -156,7 +208,35 @@
       "Nesta função, é responsável pela infraestrutura tecnológica, bem como pela gestão dos processos de campanhas e serviços."
     ],
     "summary": "A ligação entre a Sky Media e a Ad Alliance está a tomar forma.",
-    "addedAt": "2026-12-15T13:57:55Z"
+    "addedAt": "2026-12-15T13:57:55Z",
+    "tr": {
+      "en": {
+        "title": "Doppelrollen für Sky-Media-Chefs: Ad Alliance stellt Führung neu auf",
+        "summary": "A ligação entre a Sky Media e a Ad Alliance está a tomar forma.",
+        "ok": 2,
+        "story": [
+          "A ligação entre a Sky Media e a Ad Alliance está a tomar forma. Iris Plach e Matthias Trott assumem tarefas adicionais de gestão. As responsabilidades também estão sendo redistribuídas internamente.",
+          "Quatro funcionários, um objetivo estratégico: A Ad Alliance está reorganizando sua equipe de gestão e, assim, impulsionando a integração da Sky Media em suas estruturas de marketing. Isto é particularmente claro em Iris Plach e Matthias Trott.",
+          "Os dois diretores-gerentes da Sky Media também assumem funções de gestão central na Ad Alliance. Ao mesmo tempo, Hanna Maack e Michael Burst são promovidos para cargos de gestão novos ou ampliados. As alterações estão em vigor desde 1º de dezembro de 2026.",
+          "Com a nova estrutura de gestão, a aproximação entre a Sky Media e a Ad Alliance torna-se cada vez mais visível a nível organizacional. Desde este ano, a responsabilidade geral pela Sky Media está com o chefe da Ad Alliance, Frank Vogel. Agora a gestão operacional também está se aproximando.",
+          "A partir de 2027, tarefas adicionais de marketing também passarão da Sky Media para a Ad Alliance. Nas vendas, Iris Plach, Diretora Geral da Sky Media desde 2026, também assumirá o cargo de Diretora Geral de Agência e Cliente da Ad Alliance.",
+          "O gerente trabalha para a Sky Media desde 2014 e, mais recentemente, foi responsável por todo o negócio de vendas e marketing como vice-presidente de vendas e marketing. Ela desempenhará sua nova função na Ad Alliance paralelamente à sua função anterior."
+        ]
+      },
+      "es": {
+        "title": "Doppelrollen für Sky-Media-Chefs: Ad Alliance stellt Führung neu auf",
+        "summary": "A ligação entre a Sky Media e a Ad Alliance está a tomar forma.",
+        "ok": 2,
+        "story": [
+          "A ligação entre a Sky Media e a Ad Alliance está a tomar forma. Iris Plach e Matthias Trott assumem tarefas adicionais de gestão. As responsabilidades também estão sendo redistribuídas internamente.",
+          "Quatro funcionários, um objetivo estratégico: A Ad Alliance está reorganizando sua equipe de gestão e, assim, impulsionando a integração da Sky Media em suas estruturas de marketing. Isto é particularmente claro em Iris Plach e Matthias Trott.",
+          "Os dois diretores-gerentes da Sky Media também assumem funções de gestão central na Ad Alliance. Ao mesmo tempo, Hanna Maack e Michael Burst são promovidos para cargos de gestão novos ou ampliados. As alterações estão em vigor desde 1º de dezembro de 2026.",
+          "Com a nova estrutura de gestão, a aproximação entre a Sky Media e a Ad Alliance torna-se cada vez mais visível a nível organizacional. Desde este ano, a responsabilidade geral pela Sky Media está com o chefe da Ad Alliance, Frank Vogel. Agora a gestão operacional também está se aproximando.",
+          "A partir de 2027, tarefas adicionais de marketing também passarão da Sky Media para a Ad Alliance. Nas vendas, Iris Plach, Diretora Geral da Sky Media desde 2026, também assumirá o cargo de Diretora Geral de Agência e Cliente da Ad Alliance.",
+          "O gerente trabalha para a Sky Media desde 2014 e, mais recentemente, foi responsável por todo o negócio de vendas e marketing como vice-presidente de vendas e marketing. Ela desempenhará sua nova função na Ad Alliance paralelamente à sua função anterior."
+        ]
+      }
+    }
   },
   {
     "id": "2026-12-15-tigre-tigre-reune-atletas-olimpicos-em-nov",
@@ -172,7 +252,19 @@
       "6_1fedrjMOo"
     ],
     "summary": "A Tigre lança, nesta segunda-feira (14), um novo filme da campanha “Onde tem água, tem jogo”, reunindo os três integrantes do Squad Tigre: a surfista Tatiana Weston-Webb, a nadadora Mafe Costa e o canoísta Isaquias Queiroz.",
-    "addedAt": "2026-12-15T13:11:54Z"
+    "addedAt": "2026-12-15T13:11:54Z",
+    "tr": {
+      "en": {
+        "title": "Tigre reúne atletas olímpicos em nova campanha “Onde tem água, tem jogo”",
+        "summary": "A Tigre lança, nesta segunda-feira (14), um novo filme da campanha “Onde tem água, tem jogo”, reunindo os três integrantes do Squad Tigre: a surfista Tatiana Weston-Webb, a nadadora Mafe Costa e o canoísta Isaquias Queiroz.",
+        "ok": 2
+      },
+      "es": {
+        "title": "Tigre reúne atletas olímpicos em nova campanha “Onde tem água, tem jogo”",
+        "summary": "A Tigre lança, nesta segunda-feira (14), um novo filme da campanha “Onde tem água, tem jogo”, reunindo os três integrantes do Squad Tigre: a surfista Tatiana Weston-Webb, a nadadora Mafe Costa e o canoísta Isaquias Queiroz.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2026-12-15-lacta-lacta-lanca-campanha-de-fim-de-ano",
@@ -188,7 +280,19 @@
       "gytIBfg3tas"
     ],
     "summary": "Existem pessoas que fazem parte da rotina de um jeito tão natural e constante que, em meio à correria do dia a dia, nem sempre há uma pausa para reconhecer o quanto essa presença faz diferença.",
-    "addedAt": "2026-12-15T12:52:55Z"
+    "addedAt": "2026-12-15T12:52:55Z",
+    "tr": {
+      "en": {
+        "title": "Lacta lança campanha de fim de ano",
+        "summary": "Existem pessoas que fazem parte da rotina de um jeito tão natural e constante que, em meio à correria do dia a dia, nem sempre há uma pausa para reconhecer o quanto essa presença faz diferença.",
+        "ok": 2
+      },
+      "es": {
+        "title": "Lacta lança campanha de fim de ano",
+        "summary": "Existem pessoas que fazem parte da rotina de um jeito tão natural e constante que, em meio à correria do dia a dia, nem sempre há uma pausa para reconhecer o quanto essa presença faz diferença.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2026-12-15-walmart-walmart-apuesta-por-vizio-y-vibe-par",
@@ -217,7 +321,35 @@
       "Este crecimiento permite ampliar la base de televisores conectados mediante los cuales los anunciantes pueden llegar a los consumidores."
     ],
     "summary": "La estrategia de Walmart consiste en aprovechar VIZIO no solamente como una marca de televisores, sino también como una plataforma para ofrecer publicidad digital vinculada con la experiencia de entretenimiento en los hogares",
-    "addedAt": "2026-12-15T12:05:54Z"
+    "addedAt": "2026-12-15T12:05:54Z",
+    "tr": {
+      "en": {
+        "title": "Walmart apuesta por VIZIO y Vibe para ampliar su negocio publicitario: la televisión conectada entra en su estrategia comercial",
+        "summary": "La estrategia de Walmart consiste en aprovechar VIZIO no solamente como una marca de televisores, sino también como una plataforma para ofrecer publicidad digital vinculada con la experiencia de entretenimiento en los hogares",
+        "ok": 2,
+        "story": [
+          "Walmart está ampliando su negocio publicitario más allá de los supermercados y el comercio electrónico mediante VIZIO y Vibe, dos plataformas con las que busca fortalecer su presencia en la televisión conectada y ofrecer nuevas herramientas de marketing a las marcas.",
+          "La estrategia forma parte de la transformación del gigante minorista estadounidense, que está diversificando sus ingresos mediante publicidad digital, servicios tecnológicos y membresías. LEE TAMBIÉN.",
+          "Mientras Sam’s apuesta por su Rosca de Reyes de pan brioche, con queso crema y Lechera, Walmart lanza rosca con chocolate Hershey’s",
+          "De acuerdo con sus resultados financieros del tercer trimestre fiscal de 2027, publicados el 19 de noviembre de 2026, el negocio publicitario global de Walmart creció 25%, mientras que en Estados Unidos aumentó 37% , incluyendo las operaciones de VIZIO y Vibe.",
+          "Este desempeño coincide con ingresos trimestrales por 188,835 millones de dólares, un crecimiento anual de 5.2%, y una utilidad operativa que aumentó 16%, hasta alcanzar los 7,770 millones de dólares.",
+          "La compañía considera que la publicidad representa una oportunidad para mejorar sus márgenes y aprovechar la relación comercial que mantiene con millones de consumidores. LEE TAMBIÉN."
+        ]
+      },
+      "es": {
+        "title": "Walmart apuesta por VIZIO y Vibe para ampliar su negocio publicitario: la televisión conectada entra en su estrategia comercial",
+        "summary": "La estrategia de Walmart consiste en aprovechar VIZIO no solamente como una marca de televisores, sino también como una plataforma para ofrecer publicidad digital vinculada con la experiencia de entretenimiento en los hogares",
+        "ok": 2,
+        "story": [
+          "Walmart está ampliando su negocio publicitario más allá de los supermercados y el comercio electrónico mediante VIZIO y Vibe, dos plataformas con las que busca fortalecer su presencia en la televisión conectada y ofrecer nuevas herramientas de marketing a las marcas.",
+          "La estrategia forma parte de la transformación del gigante minorista estadounidense, que está diversificando sus ingresos mediante publicidad digital, servicios tecnológicos y membresías. LEE TAMBIÉN.",
+          "Mientras Sam’s apuesta por su Rosca de Reyes de pan brioche, con queso crema y Lechera, Walmart lanza rosca con chocolate Hershey’s",
+          "De acuerdo con sus resultados financieros del tercer trimestre fiscal de 2027, publicados el 19 de noviembre de 2026, el negocio publicitario global de Walmart creció 25%, mientras que en Estados Unidos aumentó 37% , incluyendo las operaciones de VIZIO y Vibe.",
+          "Este desempeño coincide con ingresos trimestrales por 188,835 millones de dólares, un crecimiento anual de 5.2%, y una utilidad operativa que aumentó 16%, hasta alcanzar los 7,770 millones de dólares.",
+          "La compañía considera que la publicidad representa una oportunidad para mejorar sus márgenes y aprovechar la relación comercial que mantiene con millones de consumidores. LEE TAMBIÉN."
+        ]
+      }
+    }
   },
   {
     "id": "2026-12-15-ouigo-ouigo-coloca-criancas-da-franca-e-da-belgica-em-campo-para-promover-passagem-de-trem",
@@ -440,7 +572,19 @@
         "role": "DoP",
         "name": "Ángel Iguacel"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "Mutua Madrileña estrena su campaña de Navidad 2026 como continuación de su territorio estratégico",
+        "summary": "Mutua Madrileña estrena su campaña de Navidad 2026 como continuación de su territorio estratégico.",
+        "ok": 2
+      },
+      "es": {
+        "title": "Mutua Madrileña estrena su campaña de Navidad 2026 como continuación de su territorio estratégico",
+        "summary": "Mutua Madrileña estrena su campaña de Navidad 2026 como continuación de su territorio estratégico.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2026-12-15-uber-mariah-carey-en-este-spot-de-uber-mariah-carey-co",
@@ -456,7 +600,19 @@
       "rVVe-nNlYu8"
     ],
     "summary": "Em um novo anúncio do Uber, Mariah Carey ajuda o Papai Noel a lidar com o estresse do Natal com a ajuda do Uber Courier.",
-    "addedAt": "2026-12-15T07:58:32Z"
+    "addedAt": "2026-12-15T07:58:32Z",
+    "tr": {
+      "en": {
+        "title": "En este spot de Uber Mariah Carey comparte confidencias con Papá Noel (y aflora un embarazoso secreto)",
+        "summary": "Em um novo anúncio do Uber, Mariah Carey ajuda o Papai Noel a lidar com o estresse do Natal com a ajuda do Uber Courier.",
+        "ok": 2
+      },
+      "es": {
+        "title": "En este spot de Uber Mariah Carey comparte confidencias con Papá Noel (y aflora un embarazoso secreto)",
+        "summary": "Em um novo anúncio do Uber, Mariah Carey ajuda o Papai Noel a lidar com o estresse do Natal com a ajuda do Uber Courier.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2026-12-15-xyxx-xyxx-puts-jackets-before-romance-in",
@@ -475,7 +631,19 @@
     "igm": [
       54,
       500
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "XYXX puts jackets before romance in new campaign",
+        "summary": "XYXX lançou sua última campanha de inverno com o criador de conteúdo Vir Saini e seus amigos.",
+        "ok": 2
+      },
+      "es": {
+        "title": "XYXX puts jackets before romance in new campaign",
+        "summary": "XYXX lançou sua última campanha de inverno com o criador de conteúdo Vir Saini e seus amigos.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2026-12-15-aspect-sports-aspect-sports-brings-its-sporting-fr",
@@ -491,7 +659,19 @@
       "aU-IVPKwk6U"
     ],
     "summary": "Aspect Sports, the sports division of Aspect Global Ventures, has released its first brand film, titled 'We Build It'.",
-    "addedAt": "2026-12-15T06:26:32Z"
+    "addedAt": "2026-12-15T06:26:32Z",
+    "tr": {
+      "en": {
+        "title": "Aspect Sports brings its sporting franchises together in first brand film",
+        "summary": "Aspect Sports, the sports division of Aspect Global Ventures, has released its first brand film, titled 'We Build It'.",
+        "ok": 2
+      },
+      "es": {
+        "title": "Aspect Sports brings its sporting franchises together in first brand film",
+        "summary": "Aspect Sports, the sports division of Aspect Global Ventures, has released its first brand film, titled 'We Build It'.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2026-12-14-toyota-hilux-pronta-para-novas-historias",
@@ -558,7 +738,35 @@
       "“Quando o UV é 3 ou mais, você precisa se proteger dos UV, por isso queremos lembrar os melburnianos de permanecerem protegidos do sol durante o verão australiano."
     ],
     "summary": "A La Roche-Posay lançou uma campanha apresentando criativos anamórficos 3D combinados com dados UV ao vivo em um outdoor digital em Melbourne.",
-    "addedAt": "2026-12-15T02:31:15Z"
+    "addedAt": "2026-12-15T02:31:15Z",
+    "tr": {
+      "en": {
+        "title": "La Roche-Posay launches 3D anamorphic campaign with live UV data",
+        "summary": "A La Roche-Posay lançou uma campanha apresentando criativos anamórficos 3D combinados com dados UV ao vivo em um outdoor digital em Melbourne.",
+        "ok": 2,
+        "story": [
+          "A La Roche-Posay lançou uma campanha apresentando criativos anamórficos 3D combinados com dados UV ao vivo em um outdoor digital em Melbourne. Esta execução insere-se numa campanha mais ampla que visa promover a proteção solar durante o verão.",
+          "Pela primeira vez no OOH australiano, a La Roche-Posay combinou criativo anamórfico 3D em movimento total com dados UV ao vivo para uma campanha veiculada no outdoor digital premium The Bourke da oOh!",
+          "A La Roche-Posay está adotando uma nova abordagem para Out of Home (OOH) neste verão, revelando uma execução inédita na Austrália como parte de sua campanha ‘Shape your summer’.",
+          "Combinando criativo anamórfico 3D em movimento total com dados UV ao vivo, a campanha aparece no outdoor digital premium da oOh!media, The Bourke, em um dos locais de pedestres mais movimentados de Melbourne.",
+          "A execução de 15 segundos apresenta uma versão 3D grandiosa do icônico frasco Anthelios UVMUNE 400 SPF50+ da La Roche-Posay e é mostrada movendo-se da sombra para a luz do sol.",
+          "Abaixo do frasco, um painel de dados dinâmico exibe previsões dos níveis de UV em tempo real, dando aos Melburnianos uma visão rápida da exposição aos UV ao longo do dia."
+        ]
+      },
+      "es": {
+        "title": "La Roche-Posay launches 3D anamorphic campaign with live UV data",
+        "summary": "A La Roche-Posay lançou uma campanha apresentando criativos anamórficos 3D combinados com dados UV ao vivo em um outdoor digital em Melbourne.",
+        "ok": 2,
+        "story": [
+          "A La Roche-Posay lançou uma campanha apresentando criativos anamórficos 3D combinados com dados UV ao vivo em um outdoor digital em Melbourne. Esta execução insere-se numa campanha mais ampla que visa promover a proteção solar durante o verão.",
+          "Pela primeira vez no OOH australiano, a La Roche-Posay combinou criativo anamórfico 3D em movimento total com dados UV ao vivo para uma campanha veiculada no outdoor digital premium The Bourke da oOh!",
+          "A La Roche-Posay está adotando uma nova abordagem para Out of Home (OOH) neste verão, revelando uma execução inédita na Austrália como parte de sua campanha ‘Shape your summer’.",
+          "Combinando criativo anamórfico 3D em movimento total com dados UV ao vivo, a campanha aparece no outdoor digital premium da oOh!media, The Bourke, em um dos locais de pedestres mais movimentados de Melbourne.",
+          "A execução de 15 segundos apresenta uma versão 3D grandiosa do icônico frasco Anthelios UVMUNE 400 SPF50+ da La Roche-Posay e é mostrada movendo-se da sombra para a luz do sol.",
+          "Abaixo do frasco, um painel de dados dinâmico exibe previsões dos níveis de UV em tempo real, dando aos Melburnianos uma visão rápida da exposição aos UV ao longo do dia."
+        ]
+      }
+    }
   },
   {
     "id": "2026-12-14-altenburg-altenburg-lanca-campanha-de-natal-co",
@@ -574,7 +782,19 @@
       "B9SO6Ae3VF4"
     ],
     "summary": "Uma das maiores indústrias têxteis do Brasil e varejista do segmento de cama, banho e decoração para o lar, a Altenburg fez da troca de presentes o ponto de partida de sua campanha de Natal de 2026.",
-    "addedAt": "2026-12-15T02:00:36Z"
+    "addedAt": "2026-12-15T02:00:36Z",
+    "tr": {
+      "en": {
+        "title": "Altenburg lança campanha de Natal com foco na importância do sono",
+        "summary": "Uma das maiores indústrias têxteis do Brasil e varejista do segmento de cama, banho e decoração para o lar, a Altenburg fez da troca de presentes o ponto de partida de sua campanha de Natal de 2026.",
+        "ok": 2
+      },
+      "es": {
+        "title": "Altenburg lança campanha de Natal com foco na importância do sono",
+        "summary": "Uma das maiores indústrias têxteis do Brasil e varejista do segmento de cama, banho e decoração para o lar, a Altenburg fez da troca de presentes o ponto de partida de sua campanha de Natal de 2026.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2026-12-14-mitsubishi-mitsubishi-celebrates-the-return-of",
@@ -653,7 +873,35 @@
         "role": "VFX Supervisor",
         "name": "Mikey Brown"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "Mitsubishi celebrates the return of the iconic Pajero in new campaign via Richards Rose",
+        "summary": "O campeão está de volta. A Mitsubishi Motors Australia, juntamente com o parceiro criativo Richards Rose, comemora o retorno do...",
+        "ok": 2,
+        "story": [
+          "Mas embora a sua lendária capacidade esteja em plena exibição, é evidente que esta nova geração do Pajero foi remasterizada com mais estilo, espaço, conforto e tecnologia – algo com que os antigos vencedores do Dakar só poderiam ter sonhado.",
+          "Dirigido por Joel Harmsworth do MOFA, o filme de lançamento justapõe de forma divertida o drama de um rali Dakar com a serenidade dentro da cabine, onde descobrimos uma família desfrutando de uma aventura totalmente mais descontraída, atravessando sem esforço terrenos acidentados e imponentes dunas de areia antes de entrar na cidade e chegar ao seu destino final.",
+          "Diz Sam Wight, Gerente Geral de Marketing e Assuntos Corporativos da Mitsubishi Motors Australia: “A Pajero tem um legado incrível na Austrália e sabíamos que seu retorno precisava ser algo especial.",
+          "Queríamos celebrar a incrível herança do Pajero e ao mesmo tempo mostrar como o Pajero foi remasterizado com mais estilo, tecnologia e conforto. O grande interesse que vimos antes do lançamento mostra o entusiasmo que existe pelo seu regresso.”",
+          "Diz Adam Rose, diretor de criação da Richards Rose: \"Todos nós vimos aquelas imagens icônicas das lendas do Dakar conquistando terrenos épicos com helicópteros de TV em sua perseguição - é uma coisa Pajero. Adoramos a ideia de recriar essa energia e drama, apenas para revelar uma experiência totalmente descontraída no interior.",
+          "Muito obrigado e parabéns à ‘Team Mitsubishi’, Joel, MOFA, FIN e todos os nossos talentosos parceiros de produção por dar vida a este.”"
+        ]
+      },
+      "es": {
+        "title": "Mitsubishi celebrates the return of the iconic Pajero in new campaign via Richards Rose",
+        "summary": "O campeão está de volta. A Mitsubishi Motors Australia, juntamente com o parceiro criativo Richards Rose, comemora o retorno do...",
+        "ok": 2,
+        "story": [
+          "Mas embora a sua lendária capacidade esteja em plena exibição, é evidente que esta nova geração do Pajero foi remasterizada com mais estilo, espaço, conforto e tecnologia – algo com que os antigos vencedores do Dakar só poderiam ter sonhado.",
+          "Dirigido por Joel Harmsworth do MOFA, o filme de lançamento justapõe de forma divertida o drama de um rali Dakar com a serenidade dentro da cabine, onde descobrimos uma família desfrutando de uma aventura totalmente mais descontraída, atravessando sem esforço terrenos acidentados e imponentes dunas de areia antes de entrar na cidade e chegar ao seu destino final.",
+          "Diz Sam Wight, Gerente Geral de Marketing e Assuntos Corporativos da Mitsubishi Motors Australia: “A Pajero tem um legado incrível na Austrália e sabíamos que seu retorno precisava ser algo especial.",
+          "Queríamos celebrar a incrível herança do Pajero e ao mesmo tempo mostrar como o Pajero foi remasterizado com mais estilo, tecnologia e conforto. O grande interesse que vimos antes do lançamento mostra o entusiasmo que existe pelo seu regresso.”",
+          "Diz Adam Rose, diretor de criação da Richards Rose: \"Todos nós vimos aquelas imagens icônicas das lendas do Dakar conquistando terrenos épicos com helicópteros de TV em sua perseguição - é uma coisa Pajero. Adoramos a ideia de recriar essa energia e drama, apenas para revelar uma experiência totalmente descontraída no interior.",
+          "Muito obrigado e parabéns à ‘Team Mitsubishi’, Joel, MOFA, FIN e todos os nossos talentosos parceiros de produção por dar vida a este.”"
+        ]
+      }
+    }
   },
   {
     "id": "2026-12-14-ausgrid-inside-the-making-of-ausgrid-s-new-h",
@@ -674,7 +922,27 @@
       "Δ document.getElementById( \"ak_js_1\" ).setAttribute( \"valor\", ( new Date() ).getTime() ); Δ document.getElementById( \"ak_js_2\" ).setAttribute( \"valor\", ( new Date() ).getTime() );"
     ],
     "summary": "Ausgrid has launched a new campaign via indie AI-native creative company MC&V, aimed at curbing the harassment and abuse of its frontline workers.",
-    "addedAt": "2026-12-14T23:58:13Z"
+    "addedAt": "2026-12-14T23:58:13Z",
+    "tr": {
+      "en": {
+        "title": "Inside the making of Ausgrid’s new hybrid AI campaign",
+        "summary": "Ausgrid has launched a new campaign via indie AI-native creative company MC&V, aimed at curbing the harassment and abuse of its frontline workers.",
+        "ok": 2,
+        "story": [
+          "Zac Nikolovski é repórter da Mumbrella. Ele se formou na UTS com bacharelado em Comunicação (Jornalismo/Negócios de Mídia) em 2025. Durante seus estudos, completou estágios na 2SER, na Central News da UTS e no ABC.",
+          "Δ document.getElementById( \"ak_js_1\" ).setAttribute( \"valor\", ( new Date() ).getTime() ); Δ document.getElementById( \"ak_js_2\" ).setAttribute( \"valor\", ( new Date() ).getTime() );"
+        ]
+      },
+      "es": {
+        "title": "Inside the making of Ausgrid’s new hybrid AI campaign",
+        "summary": "Ausgrid has launched a new campaign via indie AI-native creative company MC&V, aimed at curbing the harassment and abuse of its frontline workers.",
+        "ok": 2,
+        "story": [
+          "Zac Nikolovski é repórter da Mumbrella. Ele se formou na UTS com bacharelado em Comunicação (Jornalismo/Negócios de Mídia) em 2025. Durante seus estudos, completou estágios na 2SER, na Central News da UTS e no ABC.",
+          "Δ document.getElementById( \"ak_js_1\" ).setAttribute( \"valor\", ( new Date() ).getTime() ); Δ document.getElementById( \"ak_js_2\" ).setAttribute( \"valor\", ( new Date() ).getTime() );"
+        ]
+      }
+    }
   },
   {
     "id": "2026-12-14-nutren-nutren-in-paris",
@@ -807,12 +1075,28 @@
       "en": {
         "title": "Ripples Paddle Out for Unity turns tide on division in debut campaign via Out Of Order",
         "summary": "Built around the platform ‘United we float’, the initiative gives Australians a simple but powerful way to respond t...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "Trabalhando com a The Dor Foundation e o organizador David Solsky, o estúdio ajudou a desenvolver Ripples: The Aussie Paddle Out for Unity, com um ambicioso objetivo criativo – transformar um momento de tragédia nacional numa tradição nacional.",
+          "Construída em torno da plataforma “United we float”, a iniciativa oferece aos australianos uma forma simples mas poderosa de responder à crescente divisão, reunindo-se nas suas próprias comunidades e defendendo-se uns aos outros.",
+          "Na sexta-feira, 11 de dezembro, milhares de australianos em milhares de quilómetros fizeram exatamente isso.",
+          "De Bondi Beach a Byron Bay, St Kilda, Burleigh Heads, Trigg Beach e até ao extremo norte do Estreito de Torres, as comunidades uniram-se para homenagear as vítimas do ataque terrorista de Bondi, reconhecer a extraordinária coragem dos socorristas, ficar ao lado da comunidade judaica e enviar uma mensagem poderosa ao mundo: somos mais fortes juntos do que separados.",
+          "RIPPLES chega em um momento crítico para a Austrália.",
+          "Uma investigação encomendada pela Fundação Dor revela que a pontuação de tolerância do país caiu de 6,09 para 5,97 em 10 desde 2024, enquanto o Relatório de Mapeamento da Coesão Social de 2026 da Fundação Scanlon concluiu que 62 por cento dos australianos acreditam que o país se tornou menos coeso nos últimos três a quatro anos."
+        ]
       },
       "es": {
         "title": "Ripples Paddle Out for Unity turns tide on division in debut campaign via Out Of Order",
         "summary": "Built around the platform ‘United we float’, the initiative gives Australians a simple but powerful way to respond t...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "Trabalhando com a The Dor Foundation e o organizador David Solsky, o estúdio ajudou a desenvolver Ripples: The Aussie Paddle Out for Unity, com um ambicioso objetivo criativo – transformar um momento de tragédia nacional numa tradição nacional.",
+          "Construída em torno da plataforma “United we float”, a iniciativa oferece aos australianos uma forma simples mas poderosa de responder à crescente divisão, reunindo-se nas suas próprias comunidades e defendendo-se uns aos outros.",
+          "Na sexta-feira, 11 de dezembro, milhares de australianos em milhares de quilómetros fizeram exatamente isso.",
+          "De Bondi Beach a Byron Bay, St Kilda, Burleigh Heads, Trigg Beach e até ao extremo norte do Estreito de Torres, as comunidades uniram-se para homenagear as vítimas do ataque terrorista de Bondi, reconhecer a extraordinária coragem dos socorristas, ficar ao lado da comunidade judaica e enviar uma mensagem poderosa ao mundo: somos mais fortes juntos do que separados.",
+          "RIPPLES chega em um momento crítico para a Austrália.",
+          "Uma investigação encomendada pela Fundação Dor revela que a pontuação de tolerância do país caiu de 6,09 para 5,97 em 10 desde 2024, enquanto o Relatório de Mapeamento da Coesão Social de 2026 da Fundação Scanlon concluiu que 62 por cento dos australianos acreditam que o país se tornou menos coeso nos últimos três a quatro anos."
+        ]
       }
     },
     "story": [
@@ -103679,7 +103963,35 @@
     "addedAt": "2026-12-15T02:00:36Z",
     "yt": [
       "FXnvE8pgd1w"
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "Bruno Padilha é o novo gerente comercial da Eletromídia",
+        "summary": "Executivo chega à companhia com mais de 20 anos de experiência no mercado de mídia e atuação em OOH, TV e projetos integrados",
+        "ok": 2,
+        "story": [
+          "A Eletromidia anuncia Bruno Padilha como novo gerente comercial para o mercado do Rio de Janeiro.",
+          "Com mais de 20 anos de experiência no setor de mídia e passagens por empresas como Kallas Mídia OOH, JCDecaux e SBT, o executivo chega à companhia para reforçar a estrutura comercial de Enterprise e apoiar a expansão dos negócios da empresa na capital fluminense.",
+          "A contratação integra um movimento estratégico da Eletromidia para fortalecer sua operação comercial no Rio de Janeiro.",
+          "Padilha assume a posição anteriormente ocupada por Flôr Lopez, que passa a liderar a operação regional do Aqui Ads, unidade de negócio e plataforma unificada de publicidade da companhia voltada a pequenas e médias empresas (SMBs), que reúne soluções de mídia da Eletromidia e do Grupo Globo.",
+          "À frente do Aqui Ads no Rio de Janeiro, Flôr Lopez será responsável pela operação regional e por um time comercial dedicado ao desenvolvimento de negócios e à expansão da iniciativa no mercado local.",
+          "Antes de chegar à Eletromidia, o publicitário atuou por três anos no SBT como executivo comercial, trabalhando no desenvolvimento de estratégias envolvendo TV, Digital e projetos comerciais integrados."
+        ]
+      },
+      "es": {
+        "title": "Bruno Padilha é o novo gerente comercial da Eletromídia",
+        "summary": "Executivo chega à companhia com mais de 20 anos de experiência no mercado de mídia e atuação em OOH, TV e projetos integrados",
+        "ok": 2,
+        "story": [
+          "A Eletromidia anuncia Bruno Padilha como novo gerente comercial para o mercado do Rio de Janeiro.",
+          "Com mais de 20 anos de experiência no setor de mídia e passagens por empresas como Kallas Mídia OOH, JCDecaux e SBT, o executivo chega à companhia para reforçar a estrutura comercial de Enterprise e apoiar a expansão dos negócios da empresa na capital fluminense.",
+          "A contratação integra um movimento estratégico da Eletromidia para fortalecer sua operação comercial no Rio de Janeiro.",
+          "Padilha assume a posição anteriormente ocupada por Flôr Lopez, que passa a liderar a operação regional do Aqui Ads, unidade de negócio e plataforma unificada de publicidade da companhia voltada a pequenas e médias empresas (SMBs), que reúne soluções de mídia da Eletromidia e do Grupo Globo.",
+          "À frente do Aqui Ads no Rio de Janeiro, Flôr Lopez será responsável pela operação regional e por um time comercial dedicado ao desenvolvimento de negócios e à expansão da iniciativa no mercado local.",
+          "Antes de chegar à Eletromidia, o publicitário atuou por três anos no SBT como executivo comercial, trabalhando no desenvolvimento de estratégias envolvendo TV, Digital e projetos comerciais integrados."
+        ]
+      }
+    }
   },
   {
     "id": "2026-07-27-invisalign-cultura-da-geracao-z-inspira-nova-ca",
@@ -180723,7 +181035,19 @@
       "8PDMq0OR_3I"
     ],
     "summary": "A Fundação Prodis lança a campanha ‘Líderes da Mudança’ para falar sobre “a falta de líderes com deficiência intelectual em cargos de liderança”.",
-    "addedAt": "2026-12-15T02:00:36Z"
+    "addedAt": "2026-12-15T02:00:36Z",
+    "tr": {
+      "en": {
+        "title": "La Fundación Prodis estrena la campaña ‘Líderes del Cambio’ para conversar sobre «la falta de referentes con discapacidad intelectual en posiciones de liderazgo»",
+        "summary": "A Fundação Prodis lança a campanha ‘Líderes da Mudança’ para falar sobre “a falta de líderes com deficiência intelectual em cargos de liderança”.",
+        "ok": 2
+      },
+      "es": {
+        "title": "La Fundación Prodis estrena la campaña ‘Líderes del Cambio’ para conversar sobre «la falta de referentes con discapacidad intelectual en posiciones de liderazgo»",
+        "summary": "A Fundação Prodis lança a campanha ‘Líderes da Mudança’ para falar sobre “a falta de líderes com deficiência intelectual em cargos de liderança”.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2026-02-04-toyota-toyota-puts-quality-durability-and-r",
@@ -181239,7 +181563,19 @@
         "role": "Producer",
         "name": "Leire Erro"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "‘Love Stories’ es el anuncio del Sorteo Extraordinario de San Valentín 2026 de Lotería Nacional",
+        "summary": "‘Histórias de Amor’ é o anúncio do Sorteio Extraordinário do Dia dos Namorados 2026 da Loteria Nacional.",
+        "ok": 2
+      },
+      "es": {
+        "title": "‘Love Stories’ es el anuncio del Sorteo Extraordinario de San Valentín 2026 de Lotería Nacional",
+        "summary": "‘Histórias de Amor’ é o anúncio do Sorteio Extraordinário do Dia dos Namorados 2026 da Loteria Nacional.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2026-02-03-vips-vips-estrena-la-campana-los-10-minut",
@@ -181321,7 +181657,19 @@
         "role": "Directora de Cuentas",
         "name": "María Casado"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "VIPS estrena la campaña ‘Los 10 minutos más en la cama’ para «reforzar los desayunos de rutina» y sus restaurantes como «un espacio acogedor»",
+        "summary": "A VIPS lança a campanha ‘Mais 10 minutos na cama’ para “reforçar os pequenos-almoços rotineiros” e os seus restaurantes como “um espaço acolhedor”.",
+        "ok": 2
+      },
+      "es": {
+        "title": "VIPS estrena la campaña ‘Los 10 minutos más en la cama’ para «reforzar los desayunos de rutina» y sus restaurantes como «un espacio acogedor»",
+        "summary": "A VIPS lança a campanha ‘Mais 10 minutos na cama’ para “reforçar os pequenos-almoços rotineiros” e os seus restaurantes como “um espaço acolhedor”.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2026-02-03-ing-ing-estrena-la-campana-desubicados-p",
@@ -181337,7 +181685,19 @@
       "L7_f7rIUizM"
     ],
     "summary": "O ING lança a campanha 'Desubicados' para promover a sua gama de Hipotecas ORANGE junto de um público entre os 36 e os 55 anos.",
-    "addedAt": "2026-12-15T02:00:36Z"
+    "addedAt": "2026-12-15T02:00:36Z",
+    "tr": {
+      "en": {
+        "title": "ING estrena la campaña ‘Desubicados’ para promocionar su gama de Hipotecas NARANJA a un público de 36 a 55 años",
+        "summary": "O ING lança a campanha 'Desubicados' para promover a sua gama de Hipotecas ORANGE junto de um público entre os 36 e os 55 anos.",
+        "ok": 2
+      },
+      "es": {
+        "title": "ING estrena la campaña ‘Desubicados’ para promocionar su gama de Hipotecas NARANJA a un público de 36 a 55 años",
+        "summary": "O ING lança a campanha 'Desubicados' para promover a sua gama de Hipotecas ORANGE junto de um público entre os 36 e os 55 anos.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2026-02-03-oz-lotto-oz-lotto-celebrates-the-quirks-that",
@@ -181760,7 +182120,19 @@
         "role": "Producer",
         "name": "Natalia Puras"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "Opticalia estrena la campaña ‘Combinados, dos maneras de ser tú’ para reivindicar que «todos convivimos con múltiples facetas que se alternan»",
+        "summary": "A Opticalia lança a campanha 'Combinadas, duas formas de ser você' para afirmar que “todos vivemos com múltiplas facetas que se alternam”.",
+        "ok": 2
+      },
+      "es": {
+        "title": "Opticalia estrena la campaña ‘Combinados, dos maneras de ser tú’ para reivindicar que «todos convivimos con múltiples facetas que se alternan»",
+        "summary": "A Opticalia lança a campanha 'Combinadas, duas formas de ser você' para afirmar que “todos vivemos com múltiplas facetas que se alternam”.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2026-02-02-toyota-toyota-estrena-la-campana-no-tienes",
@@ -181842,7 +182214,19 @@
         "role": "Producer",
         "name": "Ignacio Medina y Tanit Nieto"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "Toyota estrena la campaña ‘No tienes que entenderlo. Atrévete a sentirlo’ para el lanzamiento del Toyota C-HR Hybrid",
+        "summary": "Toyota lança campanha 'Você não precisa entender.",
+        "ok": 2
+      },
+      "es": {
+        "title": "Toyota estrena la campaña ‘No tienes que entenderlo. Atrévete a sentirlo’ para el lanzamiento del Toyota C-HR Hybrid",
+        "summary": "Toyota lança campanha 'Você não precisa entender.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2026-02-02-nab-nab-unveils-business-banking-campaig",
@@ -218034,7 +218418,19 @@
       "lqJpe5ICnCo"
     ],
     "summary": "Num contexto em que os talentos procuram mais do que nunca significado, impacto e perspectivas de carreira, o grupo Bouygues manifesta-se com uma campanha sem precedentes em grande escala.",
-    "addedAt": "2026-12-15T02:00:36Z"
+    "addedAt": "2026-12-15T02:00:36Z",
+    "tr": {
+      "en": {
+        "title": "Bouygues lance sa première campagne Promesse Employeur mondiale",
+        "summary": "Num contexto em que os talentos procuram mais do que nunca significado, impacto e perspectivas de carreira, o grupo Bouygues manifesta-se com uma campanha sem precedentes em grande escala.",
+        "ok": 2
+      },
+      "es": {
+        "title": "Bouygues lance sa première campagne Promesse Employeur mondiale",
+        "summary": "Num contexto em que os talentos procuram mais do que nunca significado, impacto e perspectivas de carreira, o grupo Bouygues manifesta-se com uma campanha sem precedentes em grande escala.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2025-09-30-mutti-mutti-launches-new-integrated-campai",
@@ -233494,12 +233890,28 @@
       "en": {
         "title": "Ampla assina campanha para Prefeitura do Recife e transforma quitação de dívidas em gesto de leveza e autoestima",
         "summary": "Com linguagem leve e inspirada no brega, campanha “Fique em Dia”, protagonizada por Conde Só Brega, incentiva contribuintes a negociar dívidas Quitar dívidas deixa de ser fardo e passa a […]",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "Com linguagem leve e inspirada no brega, campanha “Fique em Dia”, protagonizada por Conde Só Brega, incentiva contribuintes a negociar dívidas Quitar dívidas deixa de ser fardo e passa a ser gesto de leveza e autoestima na nova abordagem adotada no Recife.",
+          "A proposta incentiva a regularização financeira como ato de cuidado pessoal e valorização da cidadania, reconhecendo as dificuldades enfrentadas por muitos contribuintes.",
+          "Para tornar isso possível, a Prefeitura do Recife , por meio da Secretaria de Finanças , lançou o programa “Fique em Dia”, que oferece até 90% de desconto em juros e multas para quem possui débitos como IPTU, ISS e taxas diversas .",
+          "Para divulgar a iniciativa, a Ampla criou campanha com linguagem acessível e tom positivo, protagonizada pelo cantor e ícone recifense Conde Só Brega .",
+          "“Não devo nada a ninguém” é o refrão que embala o filme principal da campanha, cantado pelo próprio Conde , em cenário glamouroso e bem-humorado, cheio de referências ao universo do brega.",
+          "No vídeo, ele aparece se preparando no camarim, cantando e interagindo com personagens que dançam e celebram a chance de renegociar suas dívidas, com descontos que chegam a até 90% para pagamentos à vista e até 70% para negociações parceladas ."
+        ]
       },
       "es": {
         "title": "Ampla assina campanha para Prefeitura do Recife e transforma quitação de dívidas em gesto de leveza e autoestima",
         "summary": "Com linguagem leve e inspirada no brega, campanha “Fique em Dia”, protagonizada por Conde Só Brega, incentiva contribuintes a negociar dívidas Quitar dívidas deixa de ser fardo e passa a […]",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "Com linguagem leve e inspirada no brega, campanha “Fique em Dia”, protagonizada por Conde Só Brega, incentiva contribuintes a negociar dívidas Quitar dívidas deixa de ser fardo e passa a ser gesto de leveza e autoestima na nova abordagem adotada no Recife.",
+          "A proposta incentiva a regularização financeira como ato de cuidado pessoal e valorização da cidadania, reconhecendo as dificuldades enfrentadas por muitos contribuintes.",
+          "Para tornar isso possível, a Prefeitura do Recife , por meio da Secretaria de Finanças , lançou o programa “Fique em Dia”, que oferece até 90% de desconto em juros e multas para quem possui débitos como IPTU, ISS e taxas diversas .",
+          "Para divulgar a iniciativa, a Ampla criou campanha com linguagem acessível e tom positivo, protagonizada pelo cantor e ícone recifense Conde Só Brega .",
+          "“Não devo nada a ninguém” é o refrão que embala o filme principal da campanha, cantado pelo próprio Conde , em cenário glamouroso e bem-humorado, cheio de referências ao universo do brega.",
+          "No vídeo, ele aparece se preparando no camarim, cantando e interagindo com personagens que dançam e celebram a chance de renegociar suas dívidas, com descontos que chegam a até 90% para pagamentos à vista e até 70% para negociações parceladas ."
+        ]
       }
     },
     "story": [
@@ -234715,12 +235127,28 @@
       "en": {
         "title": "99Pay aposta no Nordeste como região-chave para o lançamento da campanha “Vida Remunerada”",
         "summary": "Nova campanha destaca ao utilizar a 99Pay, os clientes sempre fazem seu dinheiro valer mais A 99Pay, conta digital da 99, lança a campanha “Vida Remunerada”, sua primeira campanha posicional […]",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "Nova campanha destaca ao utilizar a 99Pay, os clientes sempre fazem seu dinheiro valer mais A 99Pay , conta digital da 99 , lança a campanha “Vida Remunerada” , sua primeira campanha posicional de 2025.",
+          "Com foco de mídia nas cidades de Fortaleza, Recife e Salvador, a iniciativa reforça a ideia de que quem usa a conta digital sempre sai ganhando.",
+          "O principal objetivo da campanha é ampliar o reconhecimento e a consideração da marca, destacando seus diferenciais financeiros e fortalecendo a conexão com o cotidiano das classes B e C.",
+          "Em junho, a 99Pay marcou presença no São João de Pernambuco com a campanha “São João na conta da 99Pay ”, que que distribuiu mais de 9 milhões de cupons entre 6 e 29 de junho, com foco nas cidades de Recife, Caruaru e Gravatá, conhecidas por concentrar alguns dos maiores festivais de São João do Brasil.",
+          "Como resultado das ativações, a conta digital registrou 60% de crescimento nessas cidades, em comparação ao ano anterior. “O Nordeste representa o nosso segundo maior mercado, e é justamente por isso que buscamos estar cada vez mais próximos desse público.",
+          "Queremos que as pessoas percebam que, ao usarem os nossos produtos, sempre têm alguma vantagem, seja pagando uma corrida com saldo, deixando o dinheiro valorizando na conta remunerada ou até mesmo quando faz pagamentos no app” , destaca Marina Beer , Diretora de Marketing da 99Pay."
+        ]
       },
       "es": {
         "title": "99Pay aposta no Nordeste como região-chave para o lançamento da campanha “Vida Remunerada”",
         "summary": "Nova campanha destaca ao utilizar a 99Pay, os clientes sempre fazem seu dinheiro valer mais A 99Pay, conta digital da 99, lança a campanha “Vida Remunerada”, sua primeira campanha posicional […]",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "Nova campanha destaca ao utilizar a 99Pay, os clientes sempre fazem seu dinheiro valer mais A 99Pay , conta digital da 99 , lança a campanha “Vida Remunerada” , sua primeira campanha posicional de 2025.",
+          "Com foco de mídia nas cidades de Fortaleza, Recife e Salvador, a iniciativa reforça a ideia de que quem usa a conta digital sempre sai ganhando.",
+          "O principal objetivo da campanha é ampliar o reconhecimento e a consideração da marca, destacando seus diferenciais financeiros e fortalecendo a conexão com o cotidiano das classes B e C.",
+          "Em junho, a 99Pay marcou presença no São João de Pernambuco com a campanha “São João na conta da 99Pay ”, que que distribuiu mais de 9 milhões de cupons entre 6 e 29 de junho, com foco nas cidades de Recife, Caruaru e Gravatá, conhecidas por concentrar alguns dos maiores festivais de São João do Brasil.",
+          "Como resultado das ativações, a conta digital registrou 60% de crescimento nessas cidades, em comparação ao ano anterior. “O Nordeste representa o nosso segundo maior mercado, e é justamente por isso que buscamos estar cada vez mais próximos desse público.",
+          "Queremos que as pessoas percebam que, ao usarem os nossos produtos, sempre têm alguma vantagem, seja pagando uma corrida com saldo, deixando o dinheiro valorizando na conta remunerada ou até mesmo quando faz pagamentos no app” , destaca Marina Beer , Diretora de Marketing da 99Pay."
+        ]
       }
     },
     "story": [
@@ -234942,12 +235370,28 @@
       "en": {
         "title": "Made assina nova campanha para Prudential do Brasil e da voz a clientes reais",
         "summary": "A campanha reforça a proteção financeira como peça-chave para segurança e tranquilidade diante de imprevisto A Prudential do Brasil, acaba de lançar sua mais nova campanha institucional intitulada “Com a palavra, […]",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "A campanha reforça a proteção financeira como peça-chave para segurança e tranquilidade diante de imprevisto A Prudential do Brasil , acaba de lançar sua mais nova campanha institucional intitulada “Com a palavra, cliente Prudential” .",
+          "Criada pela agência Made , a ação reforça o papel essencial da proteção oferecida pela Prudential , que assegura estabilidade financeira e tranquilidade emocional diante dos imprevistos da vida.",
+          "Em 14 episódios, clientes reais de diferentes regiões do País relatam de forma inspiradora suas experiências com o seguro de vida Prudential e como essa escolha impactou positivamente suas famílias e seus negócios.",
+          "Os depoimentos vão desde clientes que já contaram com o seguro em momentos decisivos até aqueles que enxergam nele uma forma de garantir segurança e tranquilidade no longo prazo.",
+          "A campanha convida o público a conhecer histórias reais que revelam como o seguro de vida pode ser um aliado para proteger sonhos, preservar legados e cuidar de quem mais importa. “Nada é mais poderoso do que ouvir quem vive, na prática, os benefícios de um bom planejamento financeiro.",
+          "Ao dar voz aos nossos clientes, mostramos como o seguro de vida vai além da proteção, ao proporcionar segurança, tranquilidade e paz de espírito para o presente e o futuro."
+        ]
       },
       "es": {
         "title": "Made assina nova campanha para Prudential do Brasil e da voz a clientes reais",
         "summary": "A campanha reforça a proteção financeira como peça-chave para segurança e tranquilidade diante de imprevisto A Prudential do Brasil, acaba de lançar sua mais nova campanha institucional intitulada “Com a palavra, […]",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "A campanha reforça a proteção financeira como peça-chave para segurança e tranquilidade diante de imprevisto A Prudential do Brasil , acaba de lançar sua mais nova campanha institucional intitulada “Com a palavra, cliente Prudential” .",
+          "Criada pela agência Made , a ação reforça o papel essencial da proteção oferecida pela Prudential , que assegura estabilidade financeira e tranquilidade emocional diante dos imprevistos da vida.",
+          "Em 14 episódios, clientes reais de diferentes regiões do País relatam de forma inspiradora suas experiências com o seguro de vida Prudential e como essa escolha impactou positivamente suas famílias e seus negócios.",
+          "Os depoimentos vão desde clientes que já contaram com o seguro em momentos decisivos até aqueles que enxergam nele uma forma de garantir segurança e tranquilidade no longo prazo.",
+          "A campanha convida o público a conhecer histórias reais que revelam como o seguro de vida pode ser um aliado para proteger sonhos, preservar legados e cuidar de quem mais importa. “Nada é mais poderoso do que ouvir quem vive, na prática, os benefícios de um bom planejamento financeiro.",
+          "Ao dar voz aos nossos clientes, mostramos como o seguro de vida vai além da proteção, ao proporcionar segurança, tranquilidade e paz de espírito para o presente e o futuro."
+        ]
       }
     },
     "story": [
@@ -235249,12 +235693,28 @@
       "en": {
         "title": "Agência Rastro traz Ingrid Guimarães em nova campanha da Onfly",
         "summary": "A campanha tem como foco reconhecer a autoridade da marca no mercado B2B A Onfly, acaba de lançar uma importante campanha publicitária de reconhecimento e autoridade de marca voltada ao mercado […]",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "A campanha tem como foco reconhecer a autoridade da marca no mercado B2B A Onfly , acaba de lançar uma importante campanha publicitária de reconhecimento e autoridade de marca voltada ao mercado B2B.",
+          "Com o mote “Viagem a trabalho não precisa dar trabalho” e a participação das atrizes e humoristas Ingrid Guimarães e Marianna Armellini , os comerciais foram produzidos pela Agência Rastro e contam com um forte plano de mídia.",
+          "Com duração de seis meses, a campanha engloba três filmes, cada um explorando brincadeiras de criança para retratar, através do humor, situações cotidianas na vida das empresas que não usam a solução da Onfly, de modo a gerar identificação e constrangimento por usarem sistemas tão ultrapassados e ineficientes.",
+          "Os filmes serão veiculados em TV aberta e fechada a nível nacional, mídias online, como redes sociais e Google, mídias OOH, com destaque para aeroportos, que são um dos principais pontos de contato com o público que viaja a trabalho, e, ainda, contarão com divulgações com influenciadores e páginas de humor de grande impacto .",
+          "A estratégia considera fases com diferentes níveis de intensidade e prioriza as regiões Sudeste e Sul, onde está a maior concentração do público-alvo. A expectativa é ultrapassar 270 milhões de impressões ao longo de todo o período.",
+          "“Queremos ampliar o alcance e a relevância da Onfly como a principal solução para gestão de viagens e despesas corporativas. Não é muito comum empresas B2B apostarem em grandes campanhas em massa, como veiculação em TV aberta, por exemplo."
+        ]
       },
       "es": {
         "title": "Agência Rastro traz Ingrid Guimarães em nova campanha da Onfly",
         "summary": "A campanha tem como foco reconhecer a autoridade da marca no mercado B2B A Onfly, acaba de lançar uma importante campanha publicitária de reconhecimento e autoridade de marca voltada ao mercado […]",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "A campanha tem como foco reconhecer a autoridade da marca no mercado B2B A Onfly , acaba de lançar uma importante campanha publicitária de reconhecimento e autoridade de marca voltada ao mercado B2B.",
+          "Com o mote “Viagem a trabalho não precisa dar trabalho” e a participação das atrizes e humoristas Ingrid Guimarães e Marianna Armellini , os comerciais foram produzidos pela Agência Rastro e contam com um forte plano de mídia.",
+          "Com duração de seis meses, a campanha engloba três filmes, cada um explorando brincadeiras de criança para retratar, através do humor, situações cotidianas na vida das empresas que não usam a solução da Onfly, de modo a gerar identificação e constrangimento por usarem sistemas tão ultrapassados e ineficientes.",
+          "Os filmes serão veiculados em TV aberta e fechada a nível nacional, mídias online, como redes sociais e Google, mídias OOH, com destaque para aeroportos, que são um dos principais pontos de contato com o público que viaja a trabalho, e, ainda, contarão com divulgações com influenciadores e páginas de humor de grande impacto .",
+          "A estratégia considera fases com diferentes níveis de intensidade e prioriza as regiões Sudeste e Sul, onde está a maior concentração do público-alvo. A expectativa é ultrapassar 270 milhões de impressões ao longo de todo o período.",
+          "“Queremos ampliar o alcance e a relevância da Onfly como a principal solução para gestão de viagens e despesas corporativas. Não é muito comum empresas B2B apostarem em grandes campanhas em massa, como veiculação em TV aberta, por exemplo."
+        ]
       }
     },
     "story": [
@@ -268976,12 +269436,22 @@
       "en": {
         "title": "Bundy Bear returns in Bundaberg Rum’s latest ‘Forever Classic’ spots via Leo Australia",
         "summary": "Following a successful comeback at the 2024 NRL Grand Final, Bundy Bear is back in three new TVCs as Bundaberg Rum conti...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "Dirigidos por Nash Edgerton através do Collider, os anúncios apresentam um urso de 2,10 metros totalmente animatrônico criado pela casa de próteses ganhadora do Oscar Odd Studio. Uma campanha nacional de OOH será lançada nos próximos meses em NSW e QLD. Veja mais do trabalho comercial de Nash Edgerton em seu perfil Bestads.",
+          "Quer deixar um comentário? Compartilhe suas idéias abaixo, certificando-se de incluir seu nome completo e endereço de e-mail. Se você tiver uma dica de notícia ou ideia para uma história, sinta-se à vontade para enviar um e-mail para [email protegido]. Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha.",
+          "Digite seu endereço de e-mail no espaço abaixo. Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha. Digite seu endereço de e-mail no espaço abaixo."
+        ]
       },
       "es": {
         "title": "Bundy Bear returns in Bundaberg Rum’s latest ‘Forever Classic’ spots via Leo Australia",
         "summary": "Following a successful comeback at the 2024 NRL Grand Final, Bundy Bear is back in three new TVCs as Bundaberg Rum conti...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "Dirigidos por Nash Edgerton através do Collider, os anúncios apresentam um urso de 2,10 metros totalmente animatrônico criado pela casa de próteses ganhadora do Oscar Odd Studio. Uma campanha nacional de OOH será lançada nos próximos meses em NSW e QLD. Veja mais do trabalho comercial de Nash Edgerton em seu perfil Bestads.",
+          "Quer deixar um comentário? Compartilhe suas idéias abaixo, certificando-se de incluir seu nome completo e endereço de e-mail. Se você tiver uma dica de notícia ou ideia para uma história, sinta-se à vontade para enviar um e-mail para [email protegido]. Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha.",
+          "Digite seu endereço de e-mail no espaço abaixo. Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha. Digite seu endereço de e-mail no espaço abaixo."
+        ]
       }
     },
     "story": [
@@ -269844,12 +270314,26 @@
       "en": {
         "title": "Dan Murphy’s becomes ‘Dan Murphé’ for Daniel Ricciardo x St Hugo campaign via Emotive",
         "summary": "Daniel Ricciardo has launched Enchanté Rosé, his latest collaboration with St Hugo, following the success of DR3 x St ...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "A campanha, filmada pelo diretor freelancer Zane Pearson, foi projetada para plataformas sociais e digitais, destacando a personalidade lúdica de Ricciardo e abraçando seu novo capítulo além da Fórmula 1.",
+          "Os fãs podem experimentar o Enchanté Rosé em um bar pop-up exclusivo durante o Grande Prêmio da Austrália de Fórmula 1 Louis Vuitton 2025, apresentando elementos interativos como uma cabine telefônica ‘Dial for Dan’ e um estúdio de tatuagem temporário inspirado em Ricciardo.",
+          "Veja mais do trabalho comercial de Zane Pearson em seu perfil Bestads. Quer deixar um comentário? Compartilhe suas idéias abaixo, certificando-se de incluir seu nome completo e endereço de e-mail. Se você tiver uma dica de notícia ou ideia para uma história, sinta-se à vontade para enviar um e-mail para [email protegido]. Adorei o anúncio. Gênio absoluto.",
+          "Definitivamente vou experimentar a bebida Atualmente escondido em Brisbane esperando a passagem do ciclone Alfred Deseje-me sorte Seu fã para sempre Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha. Digite seu endereço de e-mail no espaço abaixo. Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha.",
+          "Digite seu endereço de e-mail no espaço abaixo."
+        ]
       },
       "es": {
         "title": "Dan Murphy’s becomes ‘Dan Murphé’ for Daniel Ricciardo x St Hugo campaign via Emotive",
         "summary": "Daniel Ricciardo has launched Enchanté Rosé, his latest collaboration with St Hugo, following the success of DR3 x St ...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "A campanha, filmada pelo diretor freelancer Zane Pearson, foi projetada para plataformas sociais e digitais, destacando a personalidade lúdica de Ricciardo e abraçando seu novo capítulo além da Fórmula 1.",
+          "Os fãs podem experimentar o Enchanté Rosé em um bar pop-up exclusivo durante o Grande Prêmio da Austrália de Fórmula 1 Louis Vuitton 2025, apresentando elementos interativos como uma cabine telefônica ‘Dial for Dan’ e um estúdio de tatuagem temporário inspirado em Ricciardo.",
+          "Veja mais do trabalho comercial de Zane Pearson em seu perfil Bestads. Quer deixar um comentário? Compartilhe suas idéias abaixo, certificando-se de incluir seu nome completo e endereço de e-mail. Se você tiver uma dica de notícia ou ideia para uma história, sinta-se à vontade para enviar um e-mail para [email protegido]. Adorei o anúncio. Gênio absoluto.",
+          "Definitivamente vou experimentar a bebida Atualmente escondido em Brisbane esperando a passagem do ciclone Alfred Deseje-me sorte Seu fã para sempre Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha. Digite seu endereço de e-mail no espaço abaixo. Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha.",
+          "Digite seu endereço de e-mail no espaço abaixo."
+        ]
       }
     },
     "story": [
@@ -270077,7 +270561,27 @@
     "addedAt": "2026-12-15T02:00:36Z",
     "yt": [
       "qjGWnG-BzHM"
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "Sporting legends come together for Kia’s new Tasman Ute campaign via Innocean Australia",
+        "summary": "A Kia lançou a continuação de Getting a Ute da Kia, apresentando o Kia Tasman Ute antes de seu lançamento australiano...",
+        "ok": 2,
+        "story": [
+          "Desta vez, a ação gira em torno de um cavalo em fuga – Buck, o mascote do Brisbane Broncos – que foge para o pico mais alto do Parque Nacional Tasman, iniciando uma ousada missão de resgate.",
+          "Dirigido por Ariel Martin, o filme segue Alexander Volkanovski, Dylan Alcott e Lance Franklin enquanto eles saltam em seus Kia Tasmans e enfrentam terreno acidentado para resgatar Buck. Veja mais do trabalho comercial de Ariel em seu perfil Bestads."
+        ]
+      },
+      "es": {
+        "title": "Sporting legends come together for Kia’s new Tasman Ute campaign via Innocean Australia",
+        "summary": "A Kia lançou a continuação de Getting a Ute da Kia, apresentando o Kia Tasman Ute antes de seu lançamento australiano...",
+        "ok": 2,
+        "story": [
+          "Desta vez, a ação gira em torno de um cavalo em fuga – Buck, o mascote do Brisbane Broncos – que foge para o pico mais alto do Parque Nacional Tasman, iniciando uma ousada missão de resgate.",
+          "Dirigido por Ariel Martin, o filme segue Alexander Volkanovski, Dylan Alcott e Lance Franklin enquanto eles saltam em seus Kia Tasmans e enfrentam terreno acidentado para resgatar Buck. Veja mais do trabalho comercial de Ariel em seu perfil Bestads."
+        ]
+      }
+    }
   },
   {
     "id": "2025-03-03-news-com-au-news-com-au-launches-new-if-it-matte",
@@ -270109,7 +270613,35 @@
     "addedAt": "2026-12-15T02:00:36Z",
     "yt": [
       "X8yGdJ8xhsY"
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "News.com.au launches new “If it matters to you, it matters to News.com.au” campaign via Roller",
+        "summary": "A marca de notícias news.com.au revelou uma nova campanha de consumo 'Se é importante para você, é importante para news.com.au'...",
+        "ok": 2,
+        "story": [
+          "Se for importante para você mostra como o news.com.au entende e se conecta com os australianos em todas as partes de suas vidas, explorando o que realmente importa para as pessoas através das diversas necessidades, interesses e desafios que moldam a nação – as coisas que informam, entretêm e unem os australianos.",
+          "A campanha aproveita a força da marca e identidade visual distintas do news.com.au, apresentando criativos rápidos, dinâmicos e visualmente impressionantes, trazidos à vida por meio de animação e gráficos em movimento.",
+          "O editor-chefe do Free News and Lifestyle, Mick Carroll, diz: “A campanha foi projetada para manter o news.com.au na mente dos australianos que estão equilibrando vidas ocupadas, enquanto tentam ficar por dentro do que está acontecendo localmente e ao redor do mundo.",
+          "Quer se trate de notícias de grande impacto ou do melhor em entretenimento e esporte, queremos que os australianos saibam que podem recorrer a nós para se manterem atualizados sobre o que é mais importante para eles.” O editor do News.com.au, Kerry Warren, disse: “Temos um público altamente engajado de mais de 11 milhões de australianos.",
+          "Nossa nova campanha reflete o compromisso do news.com.au em manter os australianos informados e entretidos com as notícias que são importantes para eles e seus interesses únicos com um feed de notícias equilibrado.",
+          "Desde os preços das casas australianas ou as últimas notícias da Casa Branca, toda a ação do futebol dentro e fora do campo, ou os vencedores da temporada de premiações, se é importante para os australianos, é importante para o news.com.au."
+        ]
+      },
+      "es": {
+        "title": "News.com.au launches new “If it matters to you, it matters to News.com.au” campaign via Roller",
+        "summary": "A marca de notícias news.com.au revelou uma nova campanha de consumo 'Se é importante para você, é importante para news.com.au'...",
+        "ok": 2,
+        "story": [
+          "Se for importante para você mostra como o news.com.au entende e se conecta com os australianos em todas as partes de suas vidas, explorando o que realmente importa para as pessoas através das diversas necessidades, interesses e desafios que moldam a nação – as coisas que informam, entretêm e unem os australianos.",
+          "A campanha aproveita a força da marca e identidade visual distintas do news.com.au, apresentando criativos rápidos, dinâmicos e visualmente impressionantes, trazidos à vida por meio de animação e gráficos em movimento.",
+          "O editor-chefe do Free News and Lifestyle, Mick Carroll, diz: “A campanha foi projetada para manter o news.com.au na mente dos australianos que estão equilibrando vidas ocupadas, enquanto tentam ficar por dentro do que está acontecendo localmente e ao redor do mundo.",
+          "Quer se trate de notícias de grande impacto ou do melhor em entretenimento e esporte, queremos que os australianos saibam que podem recorrer a nós para se manterem atualizados sobre o que é mais importante para eles.” O editor do News.com.au, Kerry Warren, disse: “Temos um público altamente engajado de mais de 11 milhões de australianos.",
+          "Nossa nova campanha reflete o compromisso do news.com.au em manter os australianos informados e entretidos com as notícias que são importantes para eles e seus interesses únicos com um feed de notícias equilibrado.",
+          "Desde os preços das casas australianas ou as últimas notícias da Casa Branca, toda a ação do futebol dentro e fora do campo, ou os vencedores da temporada de premiações, se é importante para os australianos, é importante para o news.com.au."
+        ]
+      }
+    }
   },
   {
     "id": "2025-03-03-bic-bic-introduces-aussies-to-the-easyri",
@@ -270518,7 +271050,19 @@
       "tEFs19UukZA"
     ],
     "summary": "A Universidade de Adelaide lançou sua primeira campanha 'LAUNCH YOU' desenvolvida por Richards Rose....",
-    "addedAt": "2026-12-15T02:00:36Z"
+    "addedAt": "2026-12-15T02:00:36Z",
+    "tr": {
+      "en": {
+        "title": "Adelaide University launches bright futures for all in new campaign via Richards Rose",
+        "summary": "A Universidade de Adelaide lançou sua primeira campanha 'LAUNCH YOU' desenvolvida por Richards Rose....",
+        "ok": 2
+      },
+      "es": {
+        "title": "Adelaide University launches bright futures for all in new campaign via Richards Rose",
+        "summary": "A Universidade de Adelaide lançou sua primeira campanha 'LAUNCH YOU' desenvolvida por Richards Rose....",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2025-02-27-prudential-hong-kong-prudential-hong-kong-launches-2025-e",
@@ -270718,7 +271262,35 @@
       "A captura convincente de dados fornece a base de como os profissionais de marketing podem aproveitar a IA para uma personalização mais eficaz, e estamos tornando mais fácil do que nunca para eles integrarem essa ferramenta eficaz em suas estratégias.”"
     ],
     "summary": "Global Brief – Intuit Inc., a plataforma global de tecnologia financeira que torna Intuit TurboTax, Credit Karma, Qui...",
-    "addedAt": "2026-12-15T02:00:36Z"
+    "addedAt": "2026-12-15T02:00:36Z",
+    "tr": {
+      "en": {
+        "title": "Mailchimp celebrates revamped Popup Forms in ‘Popup Like It’s Hot’ campaign via WINK Creative",
+        "summary": "Global Brief – Intuit Inc., a plataforma global de tecnologia financeira que torna Intuit TurboTax, Credit Karma, Qui...",
+        "ok": 2,
+        "story": [
+          "Para comemorar a atualização dos formulários pop-up, a agência criativa interna do Mailchimp, Wink Creative, está aumentando o volume com sua mais recente campanha de marca, “Popup Like It’s Hot”. A equipe remixou uma faixa icônica de hip-hop para criar um hino de marketing de alta energia que destaca como os profissionais de marketing podem aumentar seu público de maneira integrada com formulários pop-up.",
+          "Com letras cativantes e voltadas para a campanha, a faixa estabelece o ritmo para os profissionais de marketing que buscam fortalecer sua base de clientes e impulsionar o crescimento da receita. O anúncio será apresentado em vários canais, incluindo podcasts, mídias sociais e muito mais.",
+          "Diz Jeremy Jones, executivo criativo, Wink Creative da Mailchimp: “Dar vida a esta campanha com a icônica batida do hip-hop do início dos anos 2000 foi um desafio emocionante que ultrapassou nossos limites criativos.",
+          "Nossa equipe, em colaboração com Breakfast for Dinner, aproveitou uma mistura de imagens estáticas e tecnologias emergentes de IA para produzir algo verdadeiramente único.",
+          "Essa abordagem não apenas aumentou a flexibilidade e a eficiência em nosso processo criativo, mas também reinventou a forma como levamos os formulários pop-up do Mailchimp ao mercado, entregando uma campanha inovadora que entusiasma os profissionais de marketing com essa poderosa reinvenção.”",
+          "Com formulários pop-up, os profissionais de marketing podem aumentar seus clientes usando designs personalizáveis ​​e voltados para dispositivos móveis, para uma segmentação mais profunda do público e coleta de dados de terceiros sem interrupções."
+        ]
+      },
+      "es": {
+        "title": "Mailchimp celebrates revamped Popup Forms in ‘Popup Like It’s Hot’ campaign via WINK Creative",
+        "summary": "Global Brief – Intuit Inc., a plataforma global de tecnologia financeira que torna Intuit TurboTax, Credit Karma, Qui...",
+        "ok": 2,
+        "story": [
+          "Para comemorar a atualização dos formulários pop-up, a agência criativa interna do Mailchimp, Wink Creative, está aumentando o volume com sua mais recente campanha de marca, “Popup Like It’s Hot”. A equipe remixou uma faixa icônica de hip-hop para criar um hino de marketing de alta energia que destaca como os profissionais de marketing podem aumentar seu público de maneira integrada com formulários pop-up.",
+          "Com letras cativantes e voltadas para a campanha, a faixa estabelece o ritmo para os profissionais de marketing que buscam fortalecer sua base de clientes e impulsionar o crescimento da receita. O anúncio será apresentado em vários canais, incluindo podcasts, mídias sociais e muito mais.",
+          "Diz Jeremy Jones, executivo criativo, Wink Creative da Mailchimp: “Dar vida a esta campanha com a icônica batida do hip-hop do início dos anos 2000 foi um desafio emocionante que ultrapassou nossos limites criativos.",
+          "Nossa equipe, em colaboração com Breakfast for Dinner, aproveitou uma mistura de imagens estáticas e tecnologias emergentes de IA para produzir algo verdadeiramente único.",
+          "Essa abordagem não apenas aumentou a flexibilidade e a eficiência em nosso processo criativo, mas também reinventou a forma como levamos os formulários pop-up do Mailchimp ao mercado, entregando uma campanha inovadora que entusiasma os profissionais de marketing com essa poderosa reinvenção.”",
+          "Com formulários pop-up, os profissionais de marketing podem aumentar seus clientes usando designs personalizáveis ​​e voltados para dispositivos móveis, para uma segmentação mais profunda do público e coleta de dados de terceiros sem interrupções."
+        ]
+      }
+    }
   },
   {
     "id": "2025-02-25-blood-vml-singapore-destigmatizes-menstrua",
@@ -337375,7 +337947,35 @@
         "role": "Sound Design & Mix",
         "name": "Blast Audio, Will Farrell"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "The Public House Asks Ireland Not to Leave Children in the Dark in Christmas Campaign for Barnardos",
+        "summary": "A Public House lançou uma nova campanha de arrecadação de fundos de Natal para Barnardos Ireland.",
+        "ok": 2,
+        "story": [
+          "A Public House lançou uma nova campanha de arrecadação de fundos de Natal para Barnardos Ireland. A campanha será veiculada em mídia impressa, social, digital e rádio. Barnardos trabalha com e para crianças vulneráveis ​​e suas famílias em toda a Irlanda.",
+          "Os seus serviços são particularmente necessários durante o período do Natal, ainda mais num ano em que a pobreza alimentar, a pobreza térmica, as contas de electricidade e os sem-abrigo estão todos a aumentar. A abordagem estratégica da campanha partiu da crença de Barnardos de que a infância dura a vida toda.",
+          "Enquanto a categoria de caridade se concentra em atender às necessidades imediatas com apelos de crise, Barnardos adota uma abordagem mais ampla, equipando melhor as crianças e suas famílias para o resto de suas vidas.",
+          "Acredita que o que nos acontece na infância tem impacto no resto das nossas vidas, é quando a resiliência é formada e a capacidade de recuperação é criada. As lembranças da infância (boas ou ruins) ficam ainda mais fortes no Natal.",
+          "De acordo com o The Public House, a estratégia criativa queria mostrar simultaneamente cenas mágicas de Natal que todas as crianças vivenciariam em um mundo ideal e a dura realidade enfrentada por muitas famílias na Irlanda este ano.",
+          "Descobriu-se que um globo de neve era o melhor veículo para encerrar a grande metáfora de Barnardos, proporcionando um espaço seguro. A ilustradora infantil polaca, Martyna Nejman, deu vida a estas ilustrações. Seu estilo evoca uma nostalgia lúdica geralmente associada a histórias para dormir."
+        ]
+      },
+      "es": {
+        "title": "The Public House Asks Ireland Not to Leave Children in the Dark in Christmas Campaign for Barnardos",
+        "summary": "A Public House lançou uma nova campanha de arrecadação de fundos de Natal para Barnardos Ireland.",
+        "ok": 2,
+        "story": [
+          "A Public House lançou uma nova campanha de arrecadação de fundos de Natal para Barnardos Ireland. A campanha será veiculada em mídia impressa, social, digital e rádio. Barnardos trabalha com e para crianças vulneráveis ​​e suas famílias em toda a Irlanda.",
+          "Os seus serviços são particularmente necessários durante o período do Natal, ainda mais num ano em que a pobreza alimentar, a pobreza térmica, as contas de electricidade e os sem-abrigo estão todos a aumentar. A abordagem estratégica da campanha partiu da crença de Barnardos de que a infância dura a vida toda.",
+          "Enquanto a categoria de caridade se concentra em atender às necessidades imediatas com apelos de crise, Barnardos adota uma abordagem mais ampla, equipando melhor as crianças e suas famílias para o resto de suas vidas.",
+          "Acredita que o que nos acontece na infância tem impacto no resto das nossas vidas, é quando a resiliência é formada e a capacidade de recuperação é criada. As lembranças da infância (boas ou ruins) ficam ainda mais fortes no Natal.",
+          "De acordo com o The Public House, a estratégia criativa queria mostrar simultaneamente cenas mágicas de Natal que todas as crianças vivenciariam em um mundo ideal e a dura realidade enfrentada por muitas famílias na Irlanda este ano.",
+          "Descobriu-se que um globo de neve era o melhor veículo para encerrar a grande metáfora de Barnardos, proporcionando um espaço seguro. A ilustradora infantil polaca, Martyna Nejman, deu vida a estas ilustrações. Seu estilo evoca uma nostalgia lúdica geralmente associada a histórias para dormir."
+        ]
+      }
+    }
   },
   {
     "id": "2023-11-10-jameson-irish-whiske-ogilvy-rolls-out-new-global-campaign",
@@ -337396,12 +337996,28 @@
       "en": {
         "title": "Ogilvy Rolls Out New Global Campaign for Jameson Irish Whiskey",
         "summary": "The Irish Distillers-owned Jameson Irish Whiskey has launched a new global advertising campaign called “Must be a Jameson.” Narrated by Peaky Blinders and Oppenheimer actor Cillian Murphy and directed by two-time Oscar-nominated…",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "A Jameson Irish Whiskey, de propriedade da Irish Distillers, lançou uma nova campanha publicitária global chamada “Deve ser um Jameson”.",
+          "Narrada pelo ator Cillian Murphy de Peaky Blinders e Oppenheimer e dirigida pelo roteirista e diretor duas vezes indicado ao Oscar, Bryan Buckley, esta é a primeira campanha da marca criada pela Ogilvy, que conquistou a conta global em julho de 2023 após um pitch supervisionado por R3.",
+          "A Ogilvy, de propriedade da WPP, ganhou a conta depois de se comprometer a operar uma “equipe sem fronteiras abrangendo a rede criativa global da agência” com a missão de se concentrar em “deveres estratégicos e criativos globais para a marca”.",
+          "A nova campanha foi inicialmente lançada no mercado dos EUA através de TV, áudio, redes sociais, OOH e digital antes do seu lançamento global em 2024. A campanha pretende ligar um mundo cheio de pessoas com ideias semelhantes que não se levam demasiado a sério.",
+          "O primeiro herói TVC nos apresenta José, um cara carismático e descolado que nunca se intimida e sempre opta por beber whisky Jameson triplo destilado. O segundo anúncio de herói também promove Jameson Orange, que foi lançado em janeiro de 2022.",
+          "Com uma participação de 67% no mercado global de uísque irlandês, Jameson vendeu mais de 10 milhões de caixas de uísque em 2022. O uísque é destilado e amadurecido na mundialmente famosa Destilaria Midleton em County Cork, Irlanda. A Irish Distillers emprega mais de 800 pessoas em suas operações em Cork e Dublin."
+        ]
       },
       "es": {
         "title": "Ogilvy Rolls Out New Global Campaign for Jameson Irish Whiskey",
         "summary": "The Irish Distillers-owned Jameson Irish Whiskey has launched a new global advertising campaign called “Must be a Jameson.” Narrated by Peaky Blinders and Oppenheimer actor Cillian Murphy and directed by two-time Oscar-nominated…",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "A Jameson Irish Whiskey, de propriedade da Irish Distillers, lançou uma nova campanha publicitária global chamada “Deve ser um Jameson”.",
+          "Narrada pelo ator Cillian Murphy de Peaky Blinders e Oppenheimer e dirigida pelo roteirista e diretor duas vezes indicado ao Oscar, Bryan Buckley, esta é a primeira campanha da marca criada pela Ogilvy, que conquistou a conta global em julho de 2023 após um pitch supervisionado por R3.",
+          "A Ogilvy, de propriedade da WPP, ganhou a conta depois de se comprometer a operar uma “equipe sem fronteiras abrangendo a rede criativa global da agência” com a missão de se concentrar em “deveres estratégicos e criativos globais para a marca”.",
+          "A nova campanha foi inicialmente lançada no mercado dos EUA através de TV, áudio, redes sociais, OOH e digital antes do seu lançamento global em 2024. A campanha pretende ligar um mundo cheio de pessoas com ideias semelhantes que não se levam demasiado a sério.",
+          "O primeiro herói TVC nos apresenta José, um cara carismático e descolado que nunca se intimida e sempre opta por beber whisky Jameson triplo destilado. O segundo anúncio de herói também promove Jameson Orange, que foi lançado em janeiro de 2022.",
+          "Com uma participação de 67% no mercado global de uísque irlandês, Jameson vendeu mais de 10 milhões de caixas de uísque em 2022. O uísque é destilado e amadurecido na mundialmente famosa Destilaria Midleton em County Cork, Irlanda. A Irish Distillers emprega mais de 800 pessoas em suas operações em Cork e Dublin."
+        ]
       }
     },
     "story": [
@@ -339370,7 +339986,35 @@
       "Embora 66% tenham notado que dependem de publicidade para ofertas da Black Friday, Out of Home torna-se um ponto de contato crítico ao longo da jornada do consumidor."
     ],
     "summary": "Aaron Poole, executivo de marketing do PML Group com Out \\ Look on Out of Home desta semana 66% dos compradores da Black Friday confiam na publicidade para ofertas Varejistas e consumidores estão se preparando para um dos eventos de compras mais esperados de…",
-    "addedAt": "2026-12-15T02:00:36Z"
+    "addedAt": "2026-12-15T02:00:36Z",
+    "tr": {
+      "en": {
+        "title": "Out \\ Look: 66% of Black Friday Shoppers Rely on Advertising for Offers",
+        "summary": "Aaron Poole, executivo de marketing do PML Group com Out \\ Look on Out of Home desta semana 66% dos compradores da Black Friday confiam na publicidade para ofertas Varejistas e consumidores estão se preparando para um dos eventos de compras mais esperados de…",
+        "ok": 2,
+        "story": [
+          "Aaron Poole, executivo de marketing do PML Group com o Out \\ Look on Out of Home desta semana. 66% dos compradores da Black Friday confiam na publicidade para obter ofertas",
+          "Varejistas e consumidores estão se preparando para um dos eventos de compras mais esperados do ano com o Black Friday Weekend, que começa em 24 de novembro. No lançamento mais recente do Kantar TGI, 38% de todos os adultos irlandeses marcaram sua intenção de fazer uma compra no fim de semana da Black Friday.",
+          "Na nossa mais recente pesquisa iQ, em parceria com a Ipsos B&A, queríamos esclarecer os padrões e preferências que moldam o cenário da Black Friday para os consumidores e como eles pretendem gastar. A pesquisa foi realizada entre 300 habitantes de Dublin, com idades entre 16 e 54 anos, durante o mês de outubro.",
+          "A pesquisa destaca a necessidade dos anunciantes eliminarem o ruído para destacar suas ofertas antes do Black Friday Weekend. Mais de 66% dos consumidores concordam que dependem da publicidade para os lembrar da Black Friday, número que ascende a 70% dos homens e a 77% dos jovens entre os 25 e os 34 anos.",
+          "Os dados também revelam uma tendência para atrasos nas compras, com uma grande proporção de consumidores optando por esperar pelo fim de semana da Black Friday para aproveitar as ofertas: 78% da faixa etária de 16 a 24 anos, 76% de pessoas de 25 a 34 anos e 70% de pessoas de 35 a 44 anos notaram sua inclinação para adiar a compra de itens até o fim de semana com desconto, na esperança de conseguir um acordo.",
+          "Esta tendência diminui entre aqueles com idades compreendidas entre os 45 e os 54 anos, com menos de metade (49%) à espera da Black Friday. A Black Friday não é apenas um momento para fazer uma pechincha. Para muitos, é o gatilho sazonal para dar início à mentalidade de compras de Natal que continuará até 25 de dezembro."
+        ]
+      },
+      "es": {
+        "title": "Out \\ Look: 66% of Black Friday Shoppers Rely on Advertising for Offers",
+        "summary": "Aaron Poole, executivo de marketing do PML Group com Out \\ Look on Out of Home desta semana 66% dos compradores da Black Friday confiam na publicidade para ofertas Varejistas e consumidores estão se preparando para um dos eventos de compras mais esperados de…",
+        "ok": 2,
+        "story": [
+          "Aaron Poole, executivo de marketing do PML Group com o Out \\ Look on Out of Home desta semana. 66% dos compradores da Black Friday confiam na publicidade para obter ofertas",
+          "Varejistas e consumidores estão se preparando para um dos eventos de compras mais esperados do ano com o Black Friday Weekend, que começa em 24 de novembro. No lançamento mais recente do Kantar TGI, 38% de todos os adultos irlandeses marcaram sua intenção de fazer uma compra no fim de semana da Black Friday.",
+          "Na nossa mais recente pesquisa iQ, em parceria com a Ipsos B&A, queríamos esclarecer os padrões e preferências que moldam o cenário da Black Friday para os consumidores e como eles pretendem gastar. A pesquisa foi realizada entre 300 habitantes de Dublin, com idades entre 16 e 54 anos, durante o mês de outubro.",
+          "A pesquisa destaca a necessidade dos anunciantes eliminarem o ruído para destacar suas ofertas antes do Black Friday Weekend. Mais de 66% dos consumidores concordam que dependem da publicidade para os lembrar da Black Friday, número que ascende a 70% dos homens e a 77% dos jovens entre os 25 e os 34 anos.",
+          "Os dados também revelam uma tendência para atrasos nas compras, com uma grande proporção de consumidores optando por esperar pelo fim de semana da Black Friday para aproveitar as ofertas: 78% da faixa etária de 16 a 24 anos, 76% de pessoas de 25 a 34 anos e 70% de pessoas de 35 a 44 anos notaram sua inclinação para adiar a compra de itens até o fim de semana com desconto, na esperança de conseguir um acordo.",
+          "Esta tendência diminui entre aqueles com idades compreendidas entre os 45 e os 54 anos, com menos de metade (49%) à espera da Black Friday. A Black Friday não é apenas um momento para fazer uma pechincha. Para muitos, é o gatilho sazonal para dar início à mentalidade de compras de Natal que continuará até 25 de dezembro."
+        ]
+      }
+    }
   },
   {
     "id": "2023-11-03-lego-droga5-dublin-gets-festive-with-new",
@@ -339498,7 +340142,35 @@
         "role": "Service Production Company",
         "name": "Unit & Sofa"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "Droga5 Dublin Gets Festive with New Christmas Campaign for LEGO",
+        "summary": "A Droga5 Dublin, parte da Accenture Song, e a Our LEGO Agency (OLA) colaboraram mais uma vez para lançar uma nova campanha global para o LEGO Group como parte da contagem regressiva da marca para a importante época de Natal.",
+        "ok": 2,
+        "story": [
+          "A Droga5 Dublin, parte da Accenture Song, e a Our LEGO Agency (OLA) colaboraram mais uma vez para lançar uma nova campanha global para o LEGO Group como parte da contagem regressiva da marca para a importante época de Natal.",
+          "Esta é a segunda parte da campanha de três partes da marca “Play Is Your Superpower”, que defende o importante papel que a brincadeira tem no dia-a-dia das crianças e incentiva os adultos a dar prioridade às brincadeiras na vida dos seus filhos.",
+          "A campanha global totalmente integrada será veiculada em vários canais, incluindo TV, digital, out of home, cinema, relações públicas, influenciadores, redes sociais e comércio eletrônico.",
+          "A primeira parte foi lançada em setembro e contou a história de “como o mundo corporativo se tornou esclarecido sobre os méritos da brincadeira ao ver seu impacto através dos olhos de seis crianças aventureiras”. Na segunda edição, as “super crianças” voltam à missão de libertar a criatividade e espalhar alegria através da brincadeira nesta época festiva.",
+          "“Quando conhecemos nossos Superkids, eles tinham um grande trabalho a fazer... mostrar ao mundo inteiro que brincar é um superpoder”, diz Jen Speirs, diretora de criação da Droga5 Dublin. “Agora eles podem se soltar em uma celebração completa e coberta de bolas de neve de jogo LEGO superalimentado.",
+          "Numa série de filmes épicos e cheios de ação, eles estão aqui para nos mostrar que LEGO é o melhor presente para escolher nesta época de festas, porque une pessoas de todas as idades, estimula a criatividade, alimenta paixões – e traz um nível totalmente novo de diversão e surpresa. Uma superpotência, de fato.”"
+        ]
+      },
+      "es": {
+        "title": "Droga5 Dublin Gets Festive with New Christmas Campaign for LEGO",
+        "summary": "A Droga5 Dublin, parte da Accenture Song, e a Our LEGO Agency (OLA) colaboraram mais uma vez para lançar uma nova campanha global para o LEGO Group como parte da contagem regressiva da marca para a importante época de Natal.",
+        "ok": 2,
+        "story": [
+          "A Droga5 Dublin, parte da Accenture Song, e a Our LEGO Agency (OLA) colaboraram mais uma vez para lançar uma nova campanha global para o LEGO Group como parte da contagem regressiva da marca para a importante época de Natal.",
+          "Esta é a segunda parte da campanha de três partes da marca “Play Is Your Superpower”, que defende o importante papel que a brincadeira tem no dia-a-dia das crianças e incentiva os adultos a dar prioridade às brincadeiras na vida dos seus filhos.",
+          "A campanha global totalmente integrada será veiculada em vários canais, incluindo TV, digital, out of home, cinema, relações públicas, influenciadores, redes sociais e comércio eletrônico.",
+          "A primeira parte foi lançada em setembro e contou a história de “como o mundo corporativo se tornou esclarecido sobre os méritos da brincadeira ao ver seu impacto através dos olhos de seis crianças aventureiras”. Na segunda edição, as “super crianças” voltam à missão de libertar a criatividade e espalhar alegria através da brincadeira nesta época festiva.",
+          "“Quando conhecemos nossos Superkids, eles tinham um grande trabalho a fazer... mostrar ao mundo inteiro que brincar é um superpoder”, diz Jen Speirs, diretora de criação da Droga5 Dublin. “Agora eles podem se soltar em uma celebração completa e coberta de bolas de neve de jogo LEGO superalimentado.",
+          "Numa série de filmes épicos e cheios de ação, eles estão aqui para nos mostrar que LEGO é o melhor presente para escolher nesta época de festas, porque une pessoas de todas as idades, estimula a criatividade, alimenta paixões – e traz um nível totalmente novo de diversão e surpresa. Uma superpotência, de fato.”"
+        ]
+      }
+    }
   },
   {
     "id": "2023-11-03-irish-advertisers-christmas-fm-back-on-air-with-new-co",
@@ -339526,7 +340198,35 @@
       "As músicas festivas e as histórias emocionantes enchem-nos de alegria, lembrando-nos do que é mais importante durante esta época especial do ano”, afirmou Maighréad Lynch, gestor de marca da Cadbury Ireland."
     ],
     "summary": "Christmas FM, a popular estação de rádio que ‘Switches Christmas On’ todos os anos estará de volta ao ar no final de novembro e a estação sazonal garantiu Cadbury, Coca Cola e An Post como seus principais patrocinadores.",
-    "addedAt": "2026-12-15T02:00:36Z"
+    "addedAt": "2026-12-15T02:00:36Z",
+    "tr": {
+      "en": {
+        "title": "Christmas FM Back on Air With New Competition for Irish Advertisers",
+        "summary": "Christmas FM, a popular estação de rádio que ‘Switches Christmas On’ todos os anos estará de volta ao ar no final de novembro e a estação sazonal garantiu Cadbury, Coca Cola e An Post como seus principais patrocinadores.",
+        "ok": 2,
+        "story": [
+          "Christmas FM, a popular estação de rádio que ‘Switches Christmas On’ todos os anos estará de volta ao ar no final de novembro e a estação sazonal garantiu Cadbury, Coca Cola e An Post como seus principais patrocinadores.",
+          "Em funcionamento há 16 anos, a estação lançou um novo concurso promocional para empresas irlandesas para ajudá-las a destacar-se da multidão nesta época festiva. Aberto a empresas grandes e pequenas, a competição é fácil de participar, bastando as empresas preencherem os seus dados aqui.",
+          "A data de encerramento é segunda-feira, 6 de novembro, às 13h. O prémio é uma campanha publicitária digital de 5.000€ na Christmas FM.",
+          "Este ano, a Christmas FM também continuará com o bem-sucedido apelo de arrecadação de fundos Magic of Christmas, arrecadando dinheiro para três das principais instituições de caridade infantis da Irlanda – Barnardos, Barretstown, Make-A-Wish Ireland e uma série de instituições de caridade infantis em toda a Irlanda, fazendo a diferença nas comunidades locais através da Community Foundation Ireland.",
+          "A Magia do Natal foi lançada em 2022, com o objetivo de angariar 1 milhão de euros ao longo de um período de três anos para instituições de caridade. “Cadbury, Coca-Cola e An Post serão os principais patrocinadores da FM em 2023 e estamos muito satisfeitos por tê-los a bordo”, disse Garvan Rigby, cofundador da Christmas FM.",
+          "“Estamos comemorando o 16º ano da Christmas FM no ar nesta época festiva, que foi possível graças aos nossos incríveis patrocinadores, ouvintes e voluntários."
+        ]
+      },
+      "es": {
+        "title": "Christmas FM Back on Air With New Competition for Irish Advertisers",
+        "summary": "Christmas FM, a popular estação de rádio que ‘Switches Christmas On’ todos os anos estará de volta ao ar no final de novembro e a estação sazonal garantiu Cadbury, Coca Cola e An Post como seus principais patrocinadores.",
+        "ok": 2,
+        "story": [
+          "Christmas FM, a popular estação de rádio que ‘Switches Christmas On’ todos os anos estará de volta ao ar no final de novembro e a estação sazonal garantiu Cadbury, Coca Cola e An Post como seus principais patrocinadores.",
+          "Em funcionamento há 16 anos, a estação lançou um novo concurso promocional para empresas irlandesas para ajudá-las a destacar-se da multidão nesta época festiva. Aberto a empresas grandes e pequenas, a competição é fácil de participar, bastando as empresas preencherem os seus dados aqui.",
+          "A data de encerramento é segunda-feira, 6 de novembro, às 13h. O prémio é uma campanha publicitária digital de 5.000€ na Christmas FM.",
+          "Este ano, a Christmas FM também continuará com o bem-sucedido apelo de arrecadação de fundos Magic of Christmas, arrecadando dinheiro para três das principais instituições de caridade infantis da Irlanda – Barnardos, Barretstown, Make-A-Wish Ireland e uma série de instituições de caridade infantis em toda a Irlanda, fazendo a diferença nas comunidades locais através da Community Foundation Ireland.",
+          "A Magia do Natal foi lançada em 2022, com o objetivo de angariar 1 milhão de euros ao longo de um período de três anos para instituições de caridade. “Cadbury, Coca-Cola e An Post serão os principais patrocinadores da FM em 2023 e estamos muito satisfeitos por tê-los a bordo”, disse Garvan Rigby, cofundador da Christmas FM.",
+          "“Estamos comemorando o 16º ano da Christmas FM no ar nesta época festiva, que foi possível graças aos nossos incríveis patrocinadores, ouvintes e voluntários."
+        ]
+      }
+    }
   },
   {
     "id": "2023-11-02-anchor-anchor-shows-kiwis-you-can-taste-the",
@@ -341135,7 +341835,35 @@
       "A orientação leva em conta os desenvolvimentos no marketing de influenciadores e fornece orientações claras e diretas para influenciadores e marcas com quem trabalham, sobre como rotular e divulgar de forma correta e clara o conteúdo publicitário em seus canais de mídia social, para garantir que os consumidores não sejam enganados”, acrescenta Orla Twomey, diretora executiva da ASAI."
     ],
     "summary": "A Comissão de Concorrência e Proteção ao Consumidor (CCPC) e a Autoridade de Padrões de Publicidade da Irlanda (ASAI) emitiram novas orientações direcionadas aos influenciadores irlandeses e como eles rotulam as promoções pagas em suas mídias sociais…",
-    "addedAt": "2026-12-15T02:00:36Z"
+    "addedAt": "2026-12-15T02:00:36Z",
+    "tr": {
+      "en": {
+        "title": "CCPC and ASAI Issue New Advertising Guidance for Influencers",
+        "summary": "A Comissão de Concorrência e Proteção ao Consumidor (CCPC) e a Autoridade de Padrões de Publicidade da Irlanda (ASAI) emitiram novas orientações direcionadas aos influenciadores irlandeses e como eles rotulam as promoções pagas em suas mídias sociais…",
+        "ok": 2,
+        "story": [
+          "A Comissão de Concorrência e Proteção ao Consumidor (CCPC) e a Autoridade de Padrões de Publicidade da Irlanda (ASAI) emitiram novas orientações direcionadas aos influenciadores irlandeses e à forma como eles rotulam as promoções pagas em suas postagens nas redes sociais.",
+          "A orientação abrangente aborda promoção paga, itens “presenteados” por marcas ou agências de relações públicas e publicidade de produtos e serviços de marca própria.",
+          "A orientação conjunta foi desenvolvida após extensa pesquisa, incluindo experiências com tecnologia de rastreamento ocular e uma pesquisa com 500 usuários de redes sociais. Vários influenciadores também foram solicitados a revisar as novas orientações e fornecer feedback à CCPC.",
+          "Também surge num momento em que as agências de defesa do consumidor em toda a Europa iniciaram uma varredura coordenada de contas de influenciadores para avaliar a sua conformidade com as regras de publicidade e marketing.",
+          "De acordo com Kevin O’Brien, membro da Comissão de Concorrência e Proteção ao Consumidor: “Nossa pesquisa descobriu que os consumidores superestimaram consistentemente sua capacidade de identificar influenciadores publicitários.",
+          "Esta orientação apoiará os influenciadores a cumprirem as suas obrigações nos termos da lei, para que os consumidores saibam quando estão a ser anunciados. É do interesse de todos que os influenciadores sejam honestos com o seu público e transparentes sobre a sua publicidade."
+        ]
+      },
+      "es": {
+        "title": "CCPC and ASAI Issue New Advertising Guidance for Influencers",
+        "summary": "A Comissão de Concorrência e Proteção ao Consumidor (CCPC) e a Autoridade de Padrões de Publicidade da Irlanda (ASAI) emitiram novas orientações direcionadas aos influenciadores irlandeses e como eles rotulam as promoções pagas em suas mídias sociais…",
+        "ok": 2,
+        "story": [
+          "A Comissão de Concorrência e Proteção ao Consumidor (CCPC) e a Autoridade de Padrões de Publicidade da Irlanda (ASAI) emitiram novas orientações direcionadas aos influenciadores irlandeses e à forma como eles rotulam as promoções pagas em suas postagens nas redes sociais.",
+          "A orientação abrangente aborda promoção paga, itens “presenteados” por marcas ou agências de relações públicas e publicidade de produtos e serviços de marca própria.",
+          "A orientação conjunta foi desenvolvida após extensa pesquisa, incluindo experiências com tecnologia de rastreamento ocular e uma pesquisa com 500 usuários de redes sociais. Vários influenciadores também foram solicitados a revisar as novas orientações e fornecer feedback à CCPC.",
+          "Também surge num momento em que as agências de defesa do consumidor em toda a Europa iniciaram uma varredura coordenada de contas de influenciadores para avaliar a sua conformidade com as regras de publicidade e marketing.",
+          "De acordo com Kevin O’Brien, membro da Comissão de Concorrência e Proteção ao Consumidor: “Nossa pesquisa descobriu que os consumidores superestimaram consistentemente sua capacidade de identificar influenciadores publicitários.",
+          "Esta orientação apoiará os influenciadores a cumprirem as suas obrigações nos termos da lei, para que os consumidores saibam quando estão a ser anunciados. É do interesse de todos que os influenciadores sejam honestos com o seu público e transparentes sobre a sua publicidade."
+        ]
+      }
+    }
   },
   {
     "id": "2023-10-27-johnson-hana-lucky-beard-seeks-happy-lawyers-in-n",
@@ -341184,7 +341912,35 @@
         "role": "Creative Strategist",
         "name": "James Dunne/Hyphen"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "Lucky Beard Seeks Happy Lawyers in New Campaign for Johnson Hana",
+        "summary": "A consultoria criativa Lucky Beard, com sede em Dublin, criou uma nova campanha multiplataforma para Johnson Hana, o primeiro fornecedor de soluções jurídicas alternativas da Irlanda.",
+        "ok": 2,
+        "story": [
+          "A consultoria criativa Lucky Beard, com sede em Dublin, criou uma nova campanha multiplataforma para Johnson Hana, o primeiro fornecedor de soluções jurídicas alternativas da Irlanda.",
+          "A campanha que está sendo transmitida ao ar livre, digital, rádio e vídeo é direcionada a profissionais jurídicos e destaca o “compromisso de Johnson Hana em mudar a forma como o mundo jurídico funciona”. Johnson Hana é especializada em processos jurídicos e não em consultoria jurídica.",
+          "Isso permite que a empresa reduza os gastos jurídicos do cliente em mais de 50%, ao mesmo tempo que melhora a qualidade do resultado e a transparência do processo. Johnson Hana está liberando departamentos jurídicos ocupados do trabalho pesado de processos e, ao fazer isso, está ajudando os profissionais jurídicos a ‘encontrarem sua felicidade’!",
+          "\"Johnson Hana é um cliente incrível e tem a missão de revolucionar positivamente o setor jurídico, fornecendo tecnologia, talento e sistemas de entrega que liberem os profissionais jurídicos. Nossa colaboração visa destacar essa jornada transformadora, convidando os advogados a 'encontrar sua felicidade'.",
+          "Fique de olho em Johnson Hana; eles estão realmente redefinindo a forma como as empresas abordam os serviços jurídicos”, diz Elaine Devereux, MD da Lucky Beard. De acordo com Caroline Kelly, vice-presidente de marketing da Johnson Hana: “Eu não tinha trabalhado com Lucky Beard antes desta campanha e fiquei maravilhada!",
+          "Eles são o grupo de indivíduos mais criativos e enérgicos e adoro que o que você vê é o que você obtém. Você está lidando com pessoas que têm anos de experiência, mas que ainda estão entusiasmadas com o trabalho e realmente dispostas a ir além por seus clientes."
+        ]
+      },
+      "es": {
+        "title": "Lucky Beard Seeks Happy Lawyers in New Campaign for Johnson Hana",
+        "summary": "A consultoria criativa Lucky Beard, com sede em Dublin, criou uma nova campanha multiplataforma para Johnson Hana, o primeiro fornecedor de soluções jurídicas alternativas da Irlanda.",
+        "ok": 2,
+        "story": [
+          "A consultoria criativa Lucky Beard, com sede em Dublin, criou uma nova campanha multiplataforma para Johnson Hana, o primeiro fornecedor de soluções jurídicas alternativas da Irlanda.",
+          "A campanha que está sendo transmitida ao ar livre, digital, rádio e vídeo é direcionada a profissionais jurídicos e destaca o “compromisso de Johnson Hana em mudar a forma como o mundo jurídico funciona”. Johnson Hana é especializada em processos jurídicos e não em consultoria jurídica.",
+          "Isso permite que a empresa reduza os gastos jurídicos do cliente em mais de 50%, ao mesmo tempo que melhora a qualidade do resultado e a transparência do processo. Johnson Hana está liberando departamentos jurídicos ocupados do trabalho pesado de processos e, ao fazer isso, está ajudando os profissionais jurídicos a ‘encontrarem sua felicidade’!",
+          "\"Johnson Hana é um cliente incrível e tem a missão de revolucionar positivamente o setor jurídico, fornecendo tecnologia, talento e sistemas de entrega que liberem os profissionais jurídicos. Nossa colaboração visa destacar essa jornada transformadora, convidando os advogados a 'encontrar sua felicidade'.",
+          "Fique de olho em Johnson Hana; eles estão realmente redefinindo a forma como as empresas abordam os serviços jurídicos”, diz Elaine Devereux, MD da Lucky Beard. De acordo com Caroline Kelly, vice-presidente de marketing da Johnson Hana: “Eu não tinha trabalhado com Lucky Beard antes desta campanha e fiquei maravilhada!",
+          "Eles são o grupo de indivíduos mais criativos e enérgicos e adoro que o que você vê é o que você obtém. Você está lidando com pessoas que têm anos de experiência, mas que ainda estão entusiasmadas com o trabalho e realmente dispostas a ir além por seus clientes."
+        ]
+      }
+    }
   },
   {
     "id": "2023-10-27-nta-highlights-fair-connelly-partners-campaign-for-nta-h",
@@ -341198,7 +341954,19 @@
     "cc": "IE",
     "video": "https://vimeo.com/878656052",
     "summary": "A Connelly Partners lançou uma nova campanha para a Autoridade Nacional de Transportes (NTA) para destacar as novas tarifas especiais de 90 minutos disponíveis para titulares do cartão TFI Leap.",
-    "addedAt": "2026-12-15T02:00:36Z"
+    "addedAt": "2026-12-15T02:00:36Z",
+    "tr": {
+      "en": {
+        "title": "Connelly Partners Campaign for NTA Highlights Fair Fare for Leap Card Holders",
+        "summary": "A Connelly Partners lançou uma nova campanha para a Autoridade Nacional de Transportes (NTA) para destacar as novas tarifas especiais de 90 minutos disponíveis para titulares do cartão TFI Leap.",
+        "ok": 2
+      },
+      "es": {
+        "title": "Connelly Partners Campaign for NTA Highlights Fair Fare for Leap Card Holders",
+        "summary": "A Connelly Partners lançou uma nova campanha para a Autoridade Nacional de Transportes (NTA) para destacar as novas tarifas especiais de 90 minutos disponíveis para titulares do cartão TFI Leap.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2023-10-26-sicredi-centro-sul-m-resolvedores-de-pipoco",
@@ -342149,7 +342917,35 @@
       "Ele combina com formatos OOH clássicos que incluem Metropoles e 6 Sheets na beira da estrada e no varejo para oferecer toda a escala e impacto do OOH tradicional, mas com uma comunicação inovadora e mais refinada quando apropriado para as necessidades do anunciante."
     ],
     "summary": "James Byrne, gerente de marketing do PML Group com o Out \\ Look on Out of Home desta semana Cadbury mostra seu espírito generoso por meio do OOH dinâmico Nos últimos cinco anos, a Cadbury Dairy Milk tem destacado a generosidade inata das pessoas…",
-    "addedAt": "2026-12-15T02:00:36Z"
+    "addedAt": "2026-12-15T02:00:36Z",
+    "tr": {
+      "en": {
+        "title": "Out \\ Look: Cadbury shows its Generous Spirit through Dynamic OOH",
+        "summary": "James Byrne, gerente de marketing do PML Group com o Out \\ Look on Out of Home desta semana Cadbury mostra seu espírito generoso por meio do OOH dinâmico Nos últimos cinco anos, a Cadbury Dairy Milk tem destacado a generosidade inata das pessoas…",
+        "ok": 2,
+        "story": [
+          "James Byrne, gerente de marketing do PML Group com o Out \\ Look on Out of Home desta semana, a Cadbury mostra seu espírito generoso por meio do OOH dinâmico",
+          "Nos últimos cinco anos, a Cadbury Dairy Milk destacou a generosidade inata das pessoas por meio de sua adorada série “Há um copo e meio em todos”.",
+          "Assim, mantendo-se fiel à sua fórmula narrativa, a Cadbury Dairy Milk lançou uma campanha que dá vida a esta crença; com histórias simples que retratam atos cotidianos modernos de generosidade em ação, executados por meio de cenas ilustradas simples.",
+          "Afasta-se do grande ecrã para comunicar a plataforma da sua marca com uma nova abordagem criativa. Criada em parceria com a VCCP, a Cadbury trabalhou com Minji Moon, ilustradora de Seul, na Coreia do Sul, para retratar diferentes momentos de generosidade.",
+          "Executadas no estilo de sua marca registrada, usando visuais arrojados, unindo formas coloridas e simplificadas, as ilustrações OOH retratam momentos que mostram como ser gentil e generoso uns com os outros aproxima os humanos.",
+          "Essas cenas incluem um guarda-chuva sendo oferecido para proteger um transeunte da chuva, um estranho pulando para ligar o carro de outro e um passageiro em um trajeto permitindo que alguém cochile em seu ombro quando adormece - entre outros."
+        ]
+      },
+      "es": {
+        "title": "Out \\ Look: Cadbury shows its Generous Spirit through Dynamic OOH",
+        "summary": "James Byrne, gerente de marketing do PML Group com o Out \\ Look on Out of Home desta semana Cadbury mostra seu espírito generoso por meio do OOH dinâmico Nos últimos cinco anos, a Cadbury Dairy Milk tem destacado a generosidade inata das pessoas…",
+        "ok": 2,
+        "story": [
+          "James Byrne, gerente de marketing do PML Group com o Out \\ Look on Out of Home desta semana, a Cadbury mostra seu espírito generoso por meio do OOH dinâmico",
+          "Nos últimos cinco anos, a Cadbury Dairy Milk destacou a generosidade inata das pessoas por meio de sua adorada série “Há um copo e meio em todos”.",
+          "Assim, mantendo-se fiel à sua fórmula narrativa, a Cadbury Dairy Milk lançou uma campanha que dá vida a esta crença; com histórias simples que retratam atos cotidianos modernos de generosidade em ação, executados por meio de cenas ilustradas simples.",
+          "Afasta-se do grande ecrã para comunicar a plataforma da sua marca com uma nova abordagem criativa. Criada em parceria com a VCCP, a Cadbury trabalhou com Minji Moon, ilustradora de Seul, na Coreia do Sul, para retratar diferentes momentos de generosidade.",
+          "Executadas no estilo de sua marca registrada, usando visuais arrojados, unindo formas coloridas e simplificadas, as ilustrações OOH retratam momentos que mostram como ser gentil e generoso uns com os outros aproxima os humanos.",
+          "Essas cenas incluem um guarda-chuva sendo oferecido para proteger um transeunte da chuva, um estranho pulando para ligar o carro de outro e um passageiro em um trajeto permitindo que alguém cochile em seu ombro quando adormece - entre outros."
+        ]
+      }
+    }
   },
   {
     "id": "2023-10-20-oxxo-oxxo-traz-batalha-de-rappers-para-ma",
@@ -349859,12 +350655,28 @@
       "en": {
         "title": "Real life meets entertainment via MullenLowe Singapore’s hilarious campaign for PRISM+",
         "summary": "Award-winning director Wuthisak “Un” Anarnkaporn from FACTORY01 and MullenLowe Singapore have teamed up to c...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "Em cada filme, seguimos um elenco diferente de personagens inspirados nos hábitos de assistir TV que muitos de nós compartilhamos, à medida que são involuntariamente atraídos para o universo do entretenimento através dos sistemas de televisão de alta definição e do sistema de entretenimento completo do PRISM+.",
+          "Os filmes viram de cabeça para baixo os tropos comuns da TV para comunicar o nível de imersão audiovisual proporcionado pelo conjunto completo de produtos do PRISM+.",
+          "Daniel Kee, ECD da MullenLowe Singapura, disse: “O Diretor Khun ‘Un’ é o homem mais procurado da Tailândia e, após as interrupções causadas pela pandemia, estamos aliviados por finalmente podermos trabalhar com ele para trazer o frescor necessário ao produto publicitário de Cingapura, especialmente em apoio a uma das marcas locais de crescimento mais rápido de Cingapura.",
+          "O humor é um assunto delicado e muitas vezes cai em mãos erradas. Estamos especialmente gratos ao PRISM+ por se arriscar a expandir o seu repertório de marketing para além dos seus esforços orientados por influenciadores – isso fala de uma marca ousadamente optimista e em crescimento.”",
+          "\"Como uma empresa em rápido crescimento, estamos constantemente à procura de formas de nos conectarmos com o nosso público. Os filmes representam as nossas ambições criativas e são um marco significativo nos nossos esforços para construir uma identidade de marca que ressoe com os nossos fãs.",
+          "Estamos entusiasmados por finalmente poder apresentar o brilhante trabalho de MullenLowe e do Diretor Khun ‘Un’, que deram vida às nossas mensagens da maneira impactante e alegre que imaginamos”, disse Jonathan Tan, Diretor Geral do PRISM+."
+        ]
       },
       "es": {
         "title": "Real life meets entertainment via MullenLowe Singapore’s hilarious campaign for PRISM+",
         "summary": "Award-winning director Wuthisak “Un” Anarnkaporn from FACTORY01 and MullenLowe Singapore have teamed up to c...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "Em cada filme, seguimos um elenco diferente de personagens inspirados nos hábitos de assistir TV que muitos de nós compartilhamos, à medida que são involuntariamente atraídos para o universo do entretenimento através dos sistemas de televisão de alta definição e do sistema de entretenimento completo do PRISM+.",
+          "Os filmes viram de cabeça para baixo os tropos comuns da TV para comunicar o nível de imersão audiovisual proporcionado pelo conjunto completo de produtos do PRISM+.",
+          "Daniel Kee, ECD da MullenLowe Singapura, disse: “O Diretor Khun ‘Un’ é o homem mais procurado da Tailândia e, após as interrupções causadas pela pandemia, estamos aliviados por finalmente podermos trabalhar com ele para trazer o frescor necessário ao produto publicitário de Cingapura, especialmente em apoio a uma das marcas locais de crescimento mais rápido de Cingapura.",
+          "O humor é um assunto delicado e muitas vezes cai em mãos erradas. Estamos especialmente gratos ao PRISM+ por se arriscar a expandir o seu repertório de marketing para além dos seus esforços orientados por influenciadores – isso fala de uma marca ousadamente optimista e em crescimento.”",
+          "\"Como uma empresa em rápido crescimento, estamos constantemente à procura de formas de nos conectarmos com o nosso público. Os filmes representam as nossas ambições criativas e são um marco significativo nos nossos esforços para construir uma identidade de marca que ressoe com os nossos fãs.",
+          "Estamos entusiasmados por finalmente poder apresentar o brilhante trabalho de MullenLowe e do Diretor Khun ‘Un’, que deram vida às nossas mensagens da maneira impactante e alegre que imaginamos”, disse Jonathan Tan, Diretor Geral do PRISM+."
+        ]
       }
     },
     "story": [
@@ -350000,12 +350812,28 @@
       "en": {
         "title": "HSBC challenges perceptions on loans and lending via MSL Hong Kong’s latest campaign",
         "summary": "Despite credit cards, mortgages and student loans being an extremely common occurrence, Hong Kong’s people have a gene...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "Contrair um empréstimo há muito é visto como um tabu pela população de Hong Kong em geral.",
+          "Como instituição financeira pioneira em Hong Kong, o HSBC viu uma oportunidade de liderar uma mudança comportamental no sentido de desestigmatizar empréstimos e empréstimos com cartões de crédito, e expandir progressivamente a nossa base de clientes, dissociando o empréstimo, ou “dinheiro futuro (未來錢)” na cultura local, da sua reputação pré-existente.",
+          "O banco decidiu mudar a percepção do levantamento de crédito, não através de taxas de juro baixas ou descontos em dinheiro, mas através de conversas espontâneas e orgânicas.",
+          "Embora os jovens com idades compreendidas entre os 20 e os 35 anos tenham sido identificados como o principal grupo demográfico devido ao seu potencial para obter uma maior compreensão dos produtos de crédito e da flexibilidade financeira que proporcionam, o HSBC oferece uma gama diversificada de produtos que cobrem as necessidades financeiras em todo o espectro das fases da vida.",
+          "A campanha HSBC Loans and Lending começou em agosto de 2023. Na fase de teaser, o tema foi espalhado por comunidades online, instigando discussões entre YouTubers, influenciadores e internautas.",
+          "Online, nas ruas e nos meios digitais, levantou-se uma questão simples: deveríamos gastar o nosso “dinheiro futuro”? A polarização das respostas, como esperado, gerou amplas discussões, cobertura da imprensa e até memes virais sobre o tema, abrindo caminho para a fase de lançamento."
+        ]
       },
       "es": {
         "title": "HSBC challenges perceptions on loans and lending via MSL Hong Kong’s latest campaign",
         "summary": "Despite credit cards, mortgages and student loans being an extremely common occurrence, Hong Kong’s people have a gene...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "Contrair um empréstimo há muito é visto como um tabu pela população de Hong Kong em geral.",
+          "Como instituição financeira pioneira em Hong Kong, o HSBC viu uma oportunidade de liderar uma mudança comportamental no sentido de desestigmatizar empréstimos e empréstimos com cartões de crédito, e expandir progressivamente a nossa base de clientes, dissociando o empréstimo, ou “dinheiro futuro (未來錢)” na cultura local, da sua reputação pré-existente.",
+          "O banco decidiu mudar a percepção do levantamento de crédito, não através de taxas de juro baixas ou descontos em dinheiro, mas através de conversas espontâneas e orgânicas.",
+          "Embora os jovens com idades compreendidas entre os 20 e os 35 anos tenham sido identificados como o principal grupo demográfico devido ao seu potencial para obter uma maior compreensão dos produtos de crédito e da flexibilidade financeira que proporcionam, o HSBC oferece uma gama diversificada de produtos que cobrem as necessidades financeiras em todo o espectro das fases da vida.",
+          "A campanha HSBC Loans and Lending começou em agosto de 2023. Na fase de teaser, o tema foi espalhado por comunidades online, instigando discussões entre YouTubers, influenciadores e internautas.",
+          "Online, nas ruas e nos meios digitais, levantou-se uma questão simples: deveríamos gastar o nosso “dinheiro futuro”? A polarização das respostas, como esperado, gerou amplas discussões, cobertura da imprensa e até memes virais sobre o tema, abrindo caminho para a fase de lançamento."
+        ]
       }
     },
     "story": [
@@ -350439,12 +351267,28 @@
       "en": {
         "title": "Ogilvy India celebrates the bond between siblings via new Cadbury Celebrations campaign",
         "summary": "Ogilvy India has released this new campaign for Cadbury Celebrations, celebrating the bond between brothers and sisters....",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "Lançada bem a tempo para Raksha Bandhan, a maior celebração do amor entre irmãos no mundo, a campanha traz de volta ao foco o vínculo testado pelo tempo, convidando irmãos de todo o país a mostrarem seu apreço por suas irmãs de uma forma única e comovente.",
+          "Nitin Saini, vice-presidente de marketing da Mondelez Índia, disse: “Os relacionamentos românticos muitas vezes desviam os holofotes de outros relacionamentos profundos, como aquele entre irmãos.",
+          "Construídos sobre uma vida inteira de memória partilhada, crescimento mútuo, apoio e amor, estes laços constituem os alicerces de quem somos e merecem os seus próprios momentos onde o cuidado e a apreciação são expressos através de gestos conscientes.",
+          "Com a campanha #BrothersWhoCare, queremos incentivar os irmãos a expressarem seu afeto pelas irmãs, assim como fazem em seus relacionamentos amorosos.",
+          "Com a aproximação de Raksha Bandhan, é uma oportunidade para lembrar a todos os irmãos que os momentos que compartilham com suas irmãs são igualmente preciosos e convidá-los a reacender a conexão atemporal que compartilham com seus irmãos através de um tempo de qualidade que passam juntos.",
+          "Neste Rakhi, pretendemos redefinir o amor entre irmãos – onde a força encontra o sentimento e o carinho não tem limites.” Sukesh Nayak, diretor de criação da Ogilvy Índia, disse: “Nosso ponto de partida foi destacar a realidade da dinâmica irmão-irmã que ocorre durante o Rakhi."
+        ]
       },
       "es": {
         "title": "Ogilvy India celebrates the bond between siblings via new Cadbury Celebrations campaign",
         "summary": "Ogilvy India has released this new campaign for Cadbury Celebrations, celebrating the bond between brothers and sisters....",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "Lançada bem a tempo para Raksha Bandhan, a maior celebração do amor entre irmãos no mundo, a campanha traz de volta ao foco o vínculo testado pelo tempo, convidando irmãos de todo o país a mostrarem seu apreço por suas irmãs de uma forma única e comovente.",
+          "Nitin Saini, vice-presidente de marketing da Mondelez Índia, disse: “Os relacionamentos românticos muitas vezes desviam os holofotes de outros relacionamentos profundos, como aquele entre irmãos.",
+          "Construídos sobre uma vida inteira de memória partilhada, crescimento mútuo, apoio e amor, estes laços constituem os alicerces de quem somos e merecem os seus próprios momentos onde o cuidado e a apreciação são expressos através de gestos conscientes.",
+          "Com a campanha #BrothersWhoCare, queremos incentivar os irmãos a expressarem seu afeto pelas irmãs, assim como fazem em seus relacionamentos amorosos.",
+          "Com a aproximação de Raksha Bandhan, é uma oportunidade para lembrar a todos os irmãos que os momentos que compartilham com suas irmãs são igualmente preciosos e convidá-los a reacender a conexão atemporal que compartilham com seus irmãos através de um tempo de qualidade que passam juntos.",
+          "Neste Rakhi, pretendemos redefinir o amor entre irmãos – onde a força encontra o sentimento e o carinho não tem limites.” Sukesh Nayak, diretor de criação da Ogilvy Índia, disse: “Nosso ponto de partida foi destacar a realidade da dinâmica irmão-irmã que ocorre durante o Rakhi."
+        ]
       }
     },
     "story": [
@@ -350479,12 +351323,28 @@
       "en": {
         "title": "PayU brings people together in their latest AI-led campaign from Chimp&z Inc India",
         "summary": "PayU, one of the leading payment and business solutions companies, has launched this Independence Day campaign #FreedomO...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "A campanha #FreedomOfPayment do Dia da Independência da PayU apresenta recursos visuais criados por IA que ressaltam com elegância como, em meio ao cenário cultural diversificado da Índia, o fio dos pagamentos digitais atravessa regiões geográficas, culturas e etnias.",
+          "Esta sinfonia de transações online preenche as lacunas que a variedade linguística pode trazer, promovendo a unidade e alimentando um sentido partilhado de identidade entre diferentes culturas e pessoas.",
+          "Sudhir Sehgal, diretor de negócios da PayU, disse: \"Neste Dia da Independência, a PayU celebra a liberdade de pagamento para todos os indianos. Nossa campanha #FreedomOfPayment destaca como os pagamentos digitais podem unir indivíduos em todo o país, independentemente de seu idioma, cultura ou geografia.",
+          "Acreditamos que são a chave para uma Índia mais inclusiva e próspera e estamos empenhados em torná-los acessíveis a todos. Os pagamentos digitais são a linguagem de uma nova Índia, uma linguagem que nos une a todos. Com PayU, qualquer pessoa pode fazer ou receber pagamentos de qualquer lugar, a qualquer hora.”",
+          "Angad Singh Manchanda, CEO e cofundador da Chimp&z Inc, disse: \"Estamos orgulhosos da parceria com a PayU em sua campanha #FreedomOfPayment. É uma celebração poderosa do papel que os pagamentos digitais podem desempenhar na união da Índia como um todo.",
+          "Não só capta lindamente a diversidade da Índia, mas também destaca o fio condutor que nos une. Esperamos que esta campanha inspire mais indianos a adotar os pagamentos digitais e a aderir à economia digital.”"
+        ]
       },
       "es": {
         "title": "PayU brings people together in their latest AI-led campaign from Chimp&z Inc India",
         "summary": "PayU, one of the leading payment and business solutions companies, has launched this Independence Day campaign #FreedomO...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "A campanha #FreedomOfPayment do Dia da Independência da PayU apresenta recursos visuais criados por IA que ressaltam com elegância como, em meio ao cenário cultural diversificado da Índia, o fio dos pagamentos digitais atravessa regiões geográficas, culturas e etnias.",
+          "Esta sinfonia de transações online preenche as lacunas que a variedade linguística pode trazer, promovendo a unidade e alimentando um sentido partilhado de identidade entre diferentes culturas e pessoas.",
+          "Sudhir Sehgal, diretor de negócios da PayU, disse: \"Neste Dia da Independência, a PayU celebra a liberdade de pagamento para todos os indianos. Nossa campanha #FreedomOfPayment destaca como os pagamentos digitais podem unir indivíduos em todo o país, independentemente de seu idioma, cultura ou geografia.",
+          "Acreditamos que são a chave para uma Índia mais inclusiva e próspera e estamos empenhados em torná-los acessíveis a todos. Os pagamentos digitais são a linguagem de uma nova Índia, uma linguagem que nos une a todos. Com PayU, qualquer pessoa pode fazer ou receber pagamentos de qualquer lugar, a qualquer hora.”",
+          "Angad Singh Manchanda, CEO e cofundador da Chimp&z Inc, disse: \"Estamos orgulhosos da parceria com a PayU em sua campanha #FreedomOfPayment. É uma celebração poderosa do papel que os pagamentos digitais podem desempenhar na união da Índia como um todo.",
+          "Não só capta lindamente a diversidade da Índia, mas também destaca o fio condutor que nos une. Esperamos que esta campanha inspire mais indianos a adotar os pagamentos digitais e a aderir à economia digital.”"
+        ]
       }
     },
     "story": [
@@ -352228,7 +353088,35 @@
     "yt": [
       "l-2B4i11qwQ",
       "zy8DsK_mDXY"
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "Campaign Brief Q&A with Leo Burnett Australia: “What helps people, helps business”",
+        "summary": "Uma agência enraizada na solução de problemas humanos para ajudar as empresas a crescer, Campaign Brief conversa com Leo Burnett Australia'...",
+        "ok": 2,
+        "story": [
+          "Resumo da campanha: Leo Burnett completa 88 anos este ano. Que relevância tem uma marca de 88 anos no cenário publicitário atual? James Walker-Smith: Se você já pesquisou citações de 'Leo Burnett' no Google, perceberá como Leo estava à frente de seu tempo.",
+          "Ou talvez ele apenas tenha explorado algumas das verdades atemporais que ainda se mantêm hoje. O mantra central de Leo era “O que ajuda as pessoas ajuda os negócios”, e isso é algo que aplicamos a todos os nossos clientes; sejam eles uma seguradora com 100 anos ou um provedor de Internet com 9 anos.",
+          "Isso libera você para usar as melhores ferramentas à sua disposição para resolver o problema das pessoas, seja um filme, um chatbot de IA ou até mesmo uma casa. Andy Fergusson: Acho que é por isso que a LB Australia tem uma história tão forte na realização de trabalhos inovadores.",
+          "Desde projetos anteriores como ‘Earth Hour’, ‘Reword’ e ‘Brainband’, até ideias mais recentes como ‘One House’, ‘Honda Harvey’ e ‘Bundy Mixer’. E isso não está acontecendo apenas na Austrália.",
+          "Estamos vendo um pensamento incrivelmente progressista vindo dos escritórios do LB em todo o mundo, especialmente na região da APAC. CB: Numa indústria local obcecada por independentes, as grandes redes de agências ainda têm lugar?",
+          "Kate Silver: Adoro o trabalho que vem sendo feito por alguns dos independentes no momento, e isso está forçando todos a melhorar o jogo. Mas, em última análise, um grande trabalho depende das pessoas. Se houver fome, paixão e talento, você fará um ótimo trabalho. Não importa quem é o dono da empresa."
+        ]
+      },
+      "es": {
+        "title": "Campaign Brief Q&A with Leo Burnett Australia: “What helps people, helps business”",
+        "summary": "Uma agência enraizada na solução de problemas humanos para ajudar as empresas a crescer, Campaign Brief conversa com Leo Burnett Australia'...",
+        "ok": 2,
+        "story": [
+          "Resumo da campanha: Leo Burnett completa 88 anos este ano. Que relevância tem uma marca de 88 anos no cenário publicitário atual? James Walker-Smith: Se você já pesquisou citações de 'Leo Burnett' no Google, perceberá como Leo estava à frente de seu tempo.",
+          "Ou talvez ele apenas tenha explorado algumas das verdades atemporais que ainda se mantêm hoje. O mantra central de Leo era “O que ajuda as pessoas ajuda os negócios”, e isso é algo que aplicamos a todos os nossos clientes; sejam eles uma seguradora com 100 anos ou um provedor de Internet com 9 anos.",
+          "Isso libera você para usar as melhores ferramentas à sua disposição para resolver o problema das pessoas, seja um filme, um chatbot de IA ou até mesmo uma casa. Andy Fergusson: Acho que é por isso que a LB Australia tem uma história tão forte na realização de trabalhos inovadores.",
+          "Desde projetos anteriores como ‘Earth Hour’, ‘Reword’ e ‘Brainband’, até ideias mais recentes como ‘One House’, ‘Honda Harvey’ e ‘Bundy Mixer’. E isso não está acontecendo apenas na Austrália.",
+          "Estamos vendo um pensamento incrivelmente progressista vindo dos escritórios do LB em todo o mundo, especialmente na região da APAC. CB: Numa indústria local obcecada por independentes, as grandes redes de agências ainda têm lugar?",
+          "Kate Silver: Adoro o trabalho que vem sendo feito por alguns dos independentes no momento, e isso está forçando todos a melhorar o jogo. Mas, em última análise, um grande trabalho depende das pessoas. Se houver fome, paixão e talento, você fará um ótimo trabalho. Não importa quem é o dono da empresa."
+        ]
+      }
+    }
   },
   {
     "id": "2023-08-01-colegio-bandeirantes-quando-eu-crescer",
@@ -352439,7 +353327,35 @@
       "Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha. Digite seu endereço de e-mail no espaço abaixo."
     ],
     "summary": "AirAsia lança uma campanha de ativação por voz na tela digital do Clear Channel Singapore, PlayLive!",
-    "addedAt": "2026-12-15T02:00:36Z"
+    "addedAt": "2026-12-15T02:00:36Z",
+    "tr": {
+      "en": {
+        "title": "AirAsia launches OOH “YASSS to Holiday Quickies” voice-activation campaign",
+        "summary": "AirAsia lança uma campanha de ativação por voz na tela digital do Clear Channel Singapore, PlayLive!",
+        "ok": 2,
+        "story": [
+          "A campanha “Holiday Quickies” da AirAsia, inicialmente lançada em 2019, está de volta, convidando os cingapurianos a dizerem “YASSS to Holiday Quickies”. A campanha visa oferecer facilidade e conveniência aos viajantes que buscam viagens rápidas, ao mesmo tempo que se mantêm fiéis à visão da AirAsia de “Agora todos podem voar”. O objetivo é garantir que todos os cingapurianos possam experimentar a emoção de uma “rapidinha de férias”.",
+          "A ativação ocorreu no sábado, 29 de julho de 2023, no ponto de ônibus localizado nos arredores do Plaza Singapura, entre 11h00 e 19h30. Houve também atividades, incluindo um jogo de bingo e perguntas e respostas sobre curiosidades.",
+          "Os vencedores do bingo podem girar a roda e reivindicar produtos exclusivos da AirAsia, enquanto os vencedores do Trivia Q&A ganham ingressos para o tão aguardado show de David Foster and Friends.",
+          "Amanda Woo, diretora de desenvolvimento da Clear Channel Singapore, disse: “As ativações que incluem elementos de gamificação em nossas telas digitais podem dar vida a espaços externos estáticos, transformando observadores em participantes ativos.",
+          "Este nível de envolvimento deixa um impacto duradouro, incorporando profundamente a mensagem da AirAsia nas mentes dos consumidores, o que pode influenciar a percepção da marca e as decisões de compra.”",
+          "Logan Velaitham, CEO da AirAsia Singapore, disse: “Estamos entusiasmados em relançar esta campanha de sucesso em Cingapura com o retorno de nosso popular “YASSS to Holiday Quickies”. Que melhor maneira de reintroduzi-lo do que fazer parceria com a Clear Channel com uma tela digital de ativação por voz inédita, não apenas para fazer nossos hóspedes gritarem a plenos pulmões por voos gratuitos, mas também…"
+        ]
+      },
+      "es": {
+        "title": "AirAsia launches OOH “YASSS to Holiday Quickies” voice-activation campaign",
+        "summary": "AirAsia lança uma campanha de ativação por voz na tela digital do Clear Channel Singapore, PlayLive!",
+        "ok": 2,
+        "story": [
+          "A campanha “Holiday Quickies” da AirAsia, inicialmente lançada em 2019, está de volta, convidando os cingapurianos a dizerem “YASSS to Holiday Quickies”. A campanha visa oferecer facilidade e conveniência aos viajantes que buscam viagens rápidas, ao mesmo tempo que se mantêm fiéis à visão da AirAsia de “Agora todos podem voar”. O objetivo é garantir que todos os cingapurianos possam experimentar a emoção de uma “rapidinha de férias”.",
+          "A ativação ocorreu no sábado, 29 de julho de 2023, no ponto de ônibus localizado nos arredores do Plaza Singapura, entre 11h00 e 19h30. Houve também atividades, incluindo um jogo de bingo e perguntas e respostas sobre curiosidades.",
+          "Os vencedores do bingo podem girar a roda e reivindicar produtos exclusivos da AirAsia, enquanto os vencedores do Trivia Q&A ganham ingressos para o tão aguardado show de David Foster and Friends.",
+          "Amanda Woo, diretora de desenvolvimento da Clear Channel Singapore, disse: “As ativações que incluem elementos de gamificação em nossas telas digitais podem dar vida a espaços externos estáticos, transformando observadores em participantes ativos.",
+          "Este nível de envolvimento deixa um impacto duradouro, incorporando profundamente a mensagem da AirAsia nas mentes dos consumidores, o que pode influenciar a percepção da marca e as decisões de compra.”",
+          "Logan Velaitham, CEO da AirAsia Singapore, disse: “Estamos entusiasmados em relançar esta campanha de sucesso em Cingapura com o retorno de nosso popular “YASSS to Holiday Quickies”. Que melhor maneira de reintroduzi-lo do que fazer parceria com a Clear Channel com uma tela digital de ativação por voz inédita, não apenas para fazer nossos hóspedes gritarem a plenos pulmões por voos gratuitos, mas também…"
+        ]
+      }
+    }
   },
   {
     "id": "2023-07-28-americanas-quem-esta-ai-por-voce-merece-present",
@@ -352673,7 +353589,19 @@
       "uvzX71ff2pg"
     ],
     "summary": "A Cadbury Celebrations está tornando os aniversários ainda mais especiais com sua última campanha via Ogilvy India.",
-    "addedAt": "2026-12-15T02:00:36Z"
+    "addedAt": "2026-12-15T02:00:36Z",
+    "tr": {
+      "en": {
+        "title": "Cadbury Celebrations’ makes birthday’s special through #MyBirthdaySong campaign",
+        "summary": "A Cadbury Celebrations está tornando os aniversários ainda mais especiais com sua última campanha via Ogilvy India.",
+        "ok": 2
+      },
+      "es": {
+        "title": "Cadbury Celebrations’ makes birthday’s special through #MyBirthdaySong campaign",
+        "summary": "A Cadbury Celebrations está tornando os aniversários ainda mais especiais com sua última campanha via Ogilvy India.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2023-07-27-governo-do-estado-do-programas-sociais",
@@ -352967,7 +353895,35 @@
         "role": "Agency",
         "name": "The Secret Little Agency"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "FairPrice Group rolls out new campaign via The Secret Little Agency celebrating its 50th birthday",
+        "summary": "Ao longo de muitas décadas, o FairPrice Group tem sido um ícone dos lares de Singapura, tanto em momentos bons como difíceis...",
+        "ok": 2,
+        "story": [
+          "A campanha integrada, desenvolvida em parceria com a The Secret Little Agency, funciona em pontos de contato sociais, digitais, fora de casa e na loja.",
+          "Um componente-chave da campanha é um conjunto de filmes que investigam a vida das pessoas por trás do FairPrice, estrelando funcionários e funcionários reais de supermercados, logística e até mesmo aqueles que atendem em Kopitiam.",
+          "Os filmes, apresentando um jogo social nacional, questionam os cingapurianos sobre os bastidores do FairPrice Group e prestam homenagem aos muitos rostos que trabalham incansavelmente desde a sua fundação em 1973 para dar vida aos seus produtos e serviços.",
+          "Alvin Neo, Diretor de Clientes e Marketing, disse: \"Esta é uma ocasião importante - 50 anos de dedicação contínua para sustentar a nação nos bons e maus momentos. É um momento não apenas para celebrar a nossa história, mas, principalmente, para homenagear todas as pessoas que fizeram isso acontecer.",
+          "Esta campanha é a nossa carta de amor a todos em Singapura; que estamos aqui para servir sempre a nossa nação – moderando o custo de vida para manter os itens essenciais ao nosso alcance e prontamente disponíveis.”",
+          "“Queríamos trazer todo o trabalho duro e as pessoas que estavam nos bastidores para a frente de uma forma divertida e inesperada."
+        ]
+      },
+      "es": {
+        "title": "FairPrice Group rolls out new campaign via The Secret Little Agency celebrating its 50th birthday",
+        "summary": "Ao longo de muitas décadas, o FairPrice Group tem sido um ícone dos lares de Singapura, tanto em momentos bons como difíceis...",
+        "ok": 2,
+        "story": [
+          "A campanha integrada, desenvolvida em parceria com a The Secret Little Agency, funciona em pontos de contato sociais, digitais, fora de casa e na loja.",
+          "Um componente-chave da campanha é um conjunto de filmes que investigam a vida das pessoas por trás do FairPrice, estrelando funcionários e funcionários reais de supermercados, logística e até mesmo aqueles que atendem em Kopitiam.",
+          "Os filmes, apresentando um jogo social nacional, questionam os cingapurianos sobre os bastidores do FairPrice Group e prestam homenagem aos muitos rostos que trabalham incansavelmente desde a sua fundação em 1973 para dar vida aos seus produtos e serviços.",
+          "Alvin Neo, Diretor de Clientes e Marketing, disse: \"Esta é uma ocasião importante - 50 anos de dedicação contínua para sustentar a nação nos bons e maus momentos. É um momento não apenas para celebrar a nossa história, mas, principalmente, para homenagear todas as pessoas que fizeram isso acontecer.",
+          "Esta campanha é a nossa carta de amor a todos em Singapura; que estamos aqui para servir sempre a nossa nação – moderando o custo de vida para manter os itens essenciais ao nosso alcance e prontamente disponíveis.”",
+          "“Queríamos trazer todo o trabalho duro e as pessoas que estavam nos bastidores para a frente de uma forma divertida e inesperada."
+        ]
+      }
+    }
   },
   {
     "id": "2023-07-23-voices-industry-comes-together-to-raise-awa",
@@ -353053,7 +354009,19 @@
         "role": "Agency",
         "name": "GIGIL Manila"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "GIGIL Manila creates ‘Reverse’ spot for Orocan’s new reusable plastic water bottle",
+        "summary": "Orocan é uma marca filipina de fabricação de plásticos conhecida por sua durabilidade.",
+        "ok": 2
+      },
+      "es": {
+        "title": "GIGIL Manila creates ‘Reverse’ spot for Orocan’s new reusable plastic water bottle",
+        "summary": "Orocan é uma marca filipina de fabricação de plásticos conhecida por sua durabilidade.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2023-07-20-ds-se-num-e-ds-num-guenta",
@@ -353429,7 +354397,19 @@
         "role": "Director",
         "name": "Teerapol Suneta"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "CP Foods makes a giant leap into space via a wacky Thai film created by Wolf BKK",
+        "summary": "A CP Foods está embarcando no envio de seu frango para a estação espacial.",
+        "ok": 2
+      },
+      "es": {
+        "title": "CP Foods makes a giant leap into space via a wacky Thai film created by Wolf BKK",
+        "summary": "A CP Foods está embarcando no envio de seu frango para a estação espacial.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2023-07-17-sportnz-sportnz-celebrates-football-ferns-ah",
@@ -353540,7 +354520,19 @@
       "fqv364wkNsw"
     ],
     "summary": "Dove Men+Care, marca de cuidados masculinos mundialmente amada, está de volta com um novo filme que captura a transformação...",
-    "addedAt": "2026-12-15T02:00:36Z"
+    "addedAt": "2026-12-15T02:00:36Z",
+    "tr": {
+      "en": {
+        "title": "Dove Men+Care’s new brand film demonstrates the power of sportsmanship and care",
+        "summary": "Dove Men+Care, marca de cuidados masculinos mundialmente amada, está de volta com um novo filme que captura a transformação...",
+        "ok": 2
+      },
+      "es": {
+        "title": "Dove Men+Care’s new brand film demonstrates the power of sportsmanship and care",
+        "summary": "Dove Men+Care, marca de cuidados masculinos mundialmente amada, está de volta com um novo filme que captura a transformação...",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2023-07-16-blind-low-vision-nz-blind-low-vision-nz-launches-new-hi",
@@ -354038,7 +355030,19 @@
         "role": "Director",
         "name": "Kunal Pardesi"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "Lowe Lintas India’s cheeky campaign convinces parents to purchase the new HP Chromebook",
+        "summary": "A HP Índia lançou recentemente sua mais recente linha de laptops HP Chromebook com uma campanha multifilme.",
+        "ok": 2
+      },
+      "es": {
+        "title": "Lowe Lintas India’s cheeky campaign convinces parents to purchase the new HP Chromebook",
+        "summary": "A HP Índia lançou recentemente sua mais recente linha de laptops HP Chromebook com uma campanha multifilme.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2023-07-13-wunderman-thompson-i-fashion-for-your-furniture-in-wunder",
@@ -354064,7 +355068,19 @@
         "role": "Agency",
         "name": "Wunderman Thompson"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "Fashion for your furniture in Wunderman Thompson India’s campaign for CenturyLaminates",
+        "summary": "Sua casa diz muito sobre você. Com a mudança de casas individuais para condomínios onde todos os apartamentos têm a mesma aparência...",
+        "ok": 2
+      },
+      "es": {
+        "title": "Fashion for your furniture in Wunderman Thompson India’s campaign for CenturyLaminates",
+        "summary": "Sua casa diz muito sobre você. Com a mudança de casas individuais para condomínios onde todos os apartamentos têm a mesma aparência...",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2023-07-13-coca-cola-coca-cola-launches-new-believing-is",
@@ -354632,7 +355648,35 @@
       "Recriando canais importantes, como cafés, restaurantes e bares locais e supermercados, esta zona demonstra a adaptabilidade da cerveja e a sua capacidade de melhorar qualquer ambiente."
     ],
     "summary": "Para marcar a primeira reformulação da receita e embalagem da cerveja desde a sua introdução em 1987, a GOVT trabalhou com Asah...",
-    "addedAt": "2026-12-15T02:00:36Z"
+    "addedAt": "2026-12-15T02:00:36Z",
+    "tr": {
+      "en": {
+        "title": "Asahi Beer Singapore teams up with GOVT Singapore to launch new activation campaign",
+        "summary": "Para marcar a primeira reformulação da receita e embalagem da cerveja desde a sua introdução em 1987, a GOVT trabalhou com Asah...",
+        "ok": 2,
+        "story": [
+          "Inspirado na essência vibrante do Japão Moderno, o evento The Art of Taste encapsula o novo Asahi Super Dry, apresentando seu sabor seco enriquecido e vibrante que transcende as expectativas, tornando-o o companheiro ideal para qualquer ocasião e um convite para explorar o inesperado.",
+          "O esforço colaborativo entre GOVT e Asahi Beer Singapore resultou na criação de uma experiência imersiva no mundo da marca que cativa os bebedores com uma vitrine do “Quick Peak” de sabor seguido por um “Clean Finish”, que lembra o icônico Trem-bala, um símbolo duradouro do Japão moderno.",
+          "Masterclass de Degustação No evento, os visitantes têm a oportunidade de participar de uma Masterclass de Degustação, liderada pelos Mestres do Super Dry em um ambiente izakaya moderno, proporcionando uma exploração guiada passo a passo da inspiração por trás do Asahi Super Dry.",
+          "Os participantes obterão uma compreensão mais profunda da distinção entre cervejas secas e não secas, testemunharão a explosão do serviço Super Dry perfeito e saborearão o pico rápido e o final limpo através de três sabores distintos: Picante, Doce e Azedo.",
+          "A GOVT trabalhou em estreita colaboração com os Masters of Super Dry, alguns até mesmo vindos diretamente de sua cervejaria Asahi Super Dry em Tóquio, incluindo Gota Iribe, gerente regional de defesa da marca, para ministrar as aulas.",
+          "Instalações da Cervejaria Super Dry Para apresentar aos visitantes o início da Super Dry e dar uma olhada por trás da criação da nova Asahi Super Dry, a GOVT conceituou experiências sensoriais do processo de fabricação da cerveja."
+        ]
+      },
+      "es": {
+        "title": "Asahi Beer Singapore teams up with GOVT Singapore to launch new activation campaign",
+        "summary": "Para marcar a primeira reformulação da receita e embalagem da cerveja desde a sua introdução em 1987, a GOVT trabalhou com Asah...",
+        "ok": 2,
+        "story": [
+          "Inspirado na essência vibrante do Japão Moderno, o evento The Art of Taste encapsula o novo Asahi Super Dry, apresentando seu sabor seco enriquecido e vibrante que transcende as expectativas, tornando-o o companheiro ideal para qualquer ocasião e um convite para explorar o inesperado.",
+          "O esforço colaborativo entre GOVT e Asahi Beer Singapore resultou na criação de uma experiência imersiva no mundo da marca que cativa os bebedores com uma vitrine do “Quick Peak” de sabor seguido por um “Clean Finish”, que lembra o icônico Trem-bala, um símbolo duradouro do Japão moderno.",
+          "Masterclass de Degustação No evento, os visitantes têm a oportunidade de participar de uma Masterclass de Degustação, liderada pelos Mestres do Super Dry em um ambiente izakaya moderno, proporcionando uma exploração guiada passo a passo da inspiração por trás do Asahi Super Dry.",
+          "Os participantes obterão uma compreensão mais profunda da distinção entre cervejas secas e não secas, testemunharão a explosão do serviço Super Dry perfeito e saborearão o pico rápido e o final limpo através de três sabores distintos: Picante, Doce e Azedo.",
+          "A GOVT trabalhou em estreita colaboração com os Masters of Super Dry, alguns até mesmo vindos diretamente de sua cervejaria Asahi Super Dry em Tóquio, incluindo Gota Iribe, gerente regional de defesa da marca, para ministrar as aulas.",
+          "Instalações da Cervejaria Super Dry Para apresentar aos visitantes o início da Super Dry e dar uma olhada por trás da criação da nova Asahi Super Dry, a GOVT conceituou experiências sensoriais do processo de fabricação da cerveja."
+        ]
+      }
+    }
   },
   {
     "id": "2023-07-05-evtl-your-partner-in-all-your-summer-mome",
@@ -401408,12 +402452,28 @@
       "en": {
         "title": "Kathmandu celebrates summer in new ‘We’re Out There’ campaign via Special Group New Zealand",
         "summary": "Outdoor brand Kathmandu has unveiled its latest summer campaign, developed in conjunction with Special Group New Zealand...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "A campanha explora a expectativa coletiva de um verão passado na natureza. Porque depois de meses presos dentro de casa, finalmente, finalmente, chegar “lá fora” é o que nosso corpo e nossa mente realmente precisam.",
+          "O filme herói segue um grupo de caminhantes vestindo a nova coleção de verão de Katmandu e tem como cenário a icônica faixa Blister in the Sun dos Violent Femmes. A campanha apresenta uma parceria com o músico australiano G Flip em TV, redes sociais e conteúdo personalizados.",
+          "Com a ambição de melhorar o bem-estar do mundo através do ar livre, Katmandu sabe que a natureza nos faz sentir bem e ouvir música também faz maravilhas para a nossa mente. A arte e a paixão de G Flip pela música, saúde mental e atividades ao ar livre foram um alinhamento natural.",
+          "É a mais recente iteração da nova plataforma da marca de Katmandu, ‘We’re Out There’, lançada no início deste ano.",
+          "O filme será transmitido na televisão nos mercados da Austrália e da Nova Zelândia, será apoiado por amplificação social e digital e será lançado nas lojas e em pontos de contato de vendas em 163 lojas.",
+          "Diz Eva Barrett, diretora de atendimento ao cliente em Katmandu: \"Sabemos que as pessoas estão desesperadas para sair neste verão, pois a natureza muda seus cérebros para melhor. Todos nós mal podemos esperar para sair e viajar, caminhar e experimentar a vida ao ar livre novamente."
+        ]
       },
       "es": {
         "title": "Kathmandu celebrates summer in new ‘We’re Out There’ campaign via Special Group New Zealand",
         "summary": "Outdoor brand Kathmandu has unveiled its latest summer campaign, developed in conjunction with Special Group New Zealand...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "A campanha explora a expectativa coletiva de um verão passado na natureza. Porque depois de meses presos dentro de casa, finalmente, finalmente, chegar “lá fora” é o que nosso corpo e nossa mente realmente precisam.",
+          "O filme herói segue um grupo de caminhantes vestindo a nova coleção de verão de Katmandu e tem como cenário a icônica faixa Blister in the Sun dos Violent Femmes. A campanha apresenta uma parceria com o músico australiano G Flip em TV, redes sociais e conteúdo personalizados.",
+          "Com a ambição de melhorar o bem-estar do mundo através do ar livre, Katmandu sabe que a natureza nos faz sentir bem e ouvir música também faz maravilhas para a nossa mente. A arte e a paixão de G Flip pela música, saúde mental e atividades ao ar livre foram um alinhamento natural.",
+          "É a mais recente iteração da nova plataforma da marca de Katmandu, ‘We’re Out There’, lançada no início deste ano.",
+          "O filme será transmitido na televisão nos mercados da Austrália e da Nova Zelândia, será apoiado por amplificação social e digital e será lançado nas lojas e em pontos de contato de vendas em 163 lojas.",
+          "Diz Eva Barrett, diretora de atendimento ao cliente em Katmandu: \"Sabemos que as pessoas estão desesperadas para sair neste verão, pois a natureza muda seus cérebros para melhor. Todos nós mal podemos esperar para sair e viajar, caminhar e experimentar a vida ao ar livre novamente."
+        ]
       }
     },
     "story": [
@@ -402565,12 +403625,28 @@
       "en": {
         "title": "Te Whānau O Waipareira launches ‘Fight for your whakapapa’ vaccination push in new campaign via Motion Sickness",
         "summary": "An unrelenting advocate for its people, Te Whānau O Waipareira has again expanded its Covid recovery efforts, launching...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "Afirma Awerangi Tamihere, Diretor de Operações, Te Whānau o Waipareira: “Defender nossas comunidades contra a Variante Delta é o centro do apelo à ação de Whānau Waipareira.",
+          "Atendemos as comunidades mais vulneráveis e isso significa avançar com rapidez, para intensificar a defesa do nosso whānau e aumentar a vacinação nas nossas comunidades. É uma corrida contra o tempo e uma resposta que não podemos dar sozinhos.",
+          "Agora trazemos à tona toda a força do Batalhão Tāmaki Makaurau Whānau Ora.",
+          "Whānau Waipareira, ao lado de nosso colega Te Pae Herenga o Tāmaki Whānau Ora Partners, agora embarca em uma campanha ampliada, ‘Lute pelo seu whakapapa’, aprofundando a vacinação de nossas comunidades nos próximos três meses.”",
+          "‘Fight for your whakapapa’ foi construído a partir da colaboração anterior de Te Whānau O Waipareira e Motion Sickness, ‘Proud to be Māori’ de 2021.",
+          "Com mais de 23 milhões de impressões de campanha e mais de um milhão de visualizações de vídeos em Aotearoa, “Proud to be Māori” teve uma resposta extremamente positiva – reafirmando um sentimento de orgulho nas comunidades locais e conectando indivíduos que se uniram em apoio ao kaupapa."
+        ]
       },
       "es": {
         "title": "Te Whānau O Waipareira launches ‘Fight for your whakapapa’ vaccination push in new campaign via Motion Sickness",
         "summary": "An unrelenting advocate for its people, Te Whānau O Waipareira has again expanded its Covid recovery efforts, launching...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "Afirma Awerangi Tamihere, Diretor de Operações, Te Whānau o Waipareira: “Defender nossas comunidades contra a Variante Delta é o centro do apelo à ação de Whānau Waipareira.",
+          "Atendemos as comunidades mais vulneráveis e isso significa avançar com rapidez, para intensificar a defesa do nosso whānau e aumentar a vacinação nas nossas comunidades. É uma corrida contra o tempo e uma resposta que não podemos dar sozinhos.",
+          "Agora trazemos à tona toda a força do Batalhão Tāmaki Makaurau Whānau Ora.",
+          "Whānau Waipareira, ao lado de nosso colega Te Pae Herenga o Tāmaki Whānau Ora Partners, agora embarca em uma campanha ampliada, ‘Lute pelo seu whakapapa’, aprofundando a vacinação de nossas comunidades nos próximos três meses.”",
+          "‘Fight for your whakapapa’ foi construído a partir da colaboração anterior de Te Whānau O Waipareira e Motion Sickness, ‘Proud to be Māori’ de 2021.",
+          "Com mais de 23 milhões de impressões de campanha e mais de um milhão de visualizações de vídeos em Aotearoa, “Proud to be Māori” teve uma resposta extremamente positiva – reafirmando um sentimento de orgulho nas comunidades locais e conectando indivíduos que se uniram em apoio ao kaupapa."
+        ]
       }
     },
     "story": [
@@ -402756,12 +403832,28 @@
       "en": {
         "title": "Anchor celebrates the old and new tastes of NZ in new ‘Taste of Home’ campaign via TBWA\\NZ",
         "summary": "Anchor has launched its new brand platform, ‘A Taste of Home’ with a fully integrated brand campaign, developed by T...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "A plataforma reconhece o papel da Anchor na vida doméstica da Nova Zelândia há mais de 130 anos, mas também captura seu papel duradouro até hoje, ao contar uma história Kiwi moderna, algo pelo qual a Anchor é conhecida por meio de campanhas históricas de marcas como a família Anchor.",
+          "A plataforma também precisava de ser suficientemente ampla para ir além da publicidade, reunindo importantes iniciativas de RSE, incluindo o KickStart Breakfast, um programa de apoio às comunidades Kiwi e ao seu futuro, bem como programas de sustentabilidade que cuidam da nossa pátria.",
+          "A nova plataforma da marca Anchor Taste of Home concentra-se no lar: abrangendo a união dos Kiwis; o local físico onde sentimos conforto e apoio; e nosso amor e apreço pela Nova Zelândia.",
+          "Diz Mike Boness, diretor de marketing da Fonterra Brands New Zealand: “Já se passaram seis anos desde que Anchor Masterbrand foi ao ar e como uma marca que está presente nos bancos da cozinha e nas mesas de jantar de nossas casas desde 1886, a nova plataforma precisava comunicar claramente o papel que a marca desempenha em nossa vida cotidiana.",
+          "“Para Anchor, isso significa defender o sentimento de lar para todos os Kiwis, independentemente de como eles o definem, e sua importância de nos conectar ao que é mais importante – o lar.”",
+          "Para dar vida a ‘A Taste of Home’, a Anchor lançou a plataforma com um TVC de 30” para contar uma história sincera, injetando calor na marca Anchor."
+        ]
       },
       "es": {
         "title": "Anchor celebrates the old and new tastes of NZ in new ‘Taste of Home’ campaign via TBWA\\NZ",
         "summary": "Anchor has launched its new brand platform, ‘A Taste of Home’ with a fully integrated brand campaign, developed by T...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "A plataforma reconhece o papel da Anchor na vida doméstica da Nova Zelândia há mais de 130 anos, mas também captura seu papel duradouro até hoje, ao contar uma história Kiwi moderna, algo pelo qual a Anchor é conhecida por meio de campanhas históricas de marcas como a família Anchor.",
+          "A plataforma também precisava de ser suficientemente ampla para ir além da publicidade, reunindo importantes iniciativas de RSE, incluindo o KickStart Breakfast, um programa de apoio às comunidades Kiwi e ao seu futuro, bem como programas de sustentabilidade que cuidam da nossa pátria.",
+          "A nova plataforma da marca Anchor Taste of Home concentra-se no lar: abrangendo a união dos Kiwis; o local físico onde sentimos conforto e apoio; e nosso amor e apreço pela Nova Zelândia.",
+          "Diz Mike Boness, diretor de marketing da Fonterra Brands New Zealand: “Já se passaram seis anos desde que Anchor Masterbrand foi ao ar e como uma marca que está presente nos bancos da cozinha e nas mesas de jantar de nossas casas desde 1886, a nova plataforma precisava comunicar claramente o papel que a marca desempenha em nossa vida cotidiana.",
+          "“Para Anchor, isso significa defender o sentimento de lar para todos os Kiwis, independentemente de como eles o definem, e sua importância de nos conectar ao que é mais importante – o lar.”",
+          "Para dar vida a ‘A Taste of Home’, a Anchor lançou a plataforma com um TVC de 30” para contar uma história sincera, injetando calor na marca Anchor."
+        ]
       }
     },
     "story": [
@@ -402796,12 +403888,28 @@
       "en": {
         "title": "Auckland Transport creates good karma for Aucklanders in latest campaign via FEDERATION",
         "summary": "Aucklanders deserve some good karma right now, and this week Auckland Transport launches its ‘good karma’ behaviour ...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "A campanha inclui um filme de 30 segundos que será veiculado no YouTube, TVNZ On Demand e Cinema, e também nos canais de mídia social da Auckland Transport. Além disso, anúncios de rádio e posicionamentos OOH transmitirão a mensagem em locais-chave próximos às mudanças de limite de velocidade.",
+          "Diz o sócio-gerente da FEDERAÇÃO, Olly Boden: “A campanha aproveita o conceito de carma para conectar os habitantes de Auckland à realidade de que uma direção mais calma pode evitar consequências prejudiciais para eles e para os outros.",
+          "Desta forma, todos podemos contribuir para comunidades mais seguras e habitáveis para todos – agora e no futuro.’ ‘’Ao modelar o comportamento que queremos encorajar – uma condução boa e segura – esperamos motivar os condutores a fazerem uma mudança consciente no sentido de uma mentalidade mais calma e segura quando estão ao volante.’’",
+          "O diretor de criação, Tony Clewett, acrescenta: “A ideia criativa aproveita a preparação e o empurrão comportamental para influenciar os motoristas com a mensagem de mudança de comportamento de bem-estar de ‘Dirija com mais calma, espalhe o bom carma’.",
+          "Oferece uma demonstração visual de como o humor e as ações de uma pessoa podem afetar o bem-estar de outra e como esse comportamento “contagiante” se aplica à nossa condução. Os ‘bons’ motoristas mantêm velocidades seguras e ajudam a espalhar positividade, tanto para outros motoristas quanto para pedestres.”",
+          "Diz Mark Sharman, especialista sênior em marketing e comunicações da Auckland Transport: “Às vezes, você e seus entes queridos são os que estão no carro viajando um pouco rápido demais. Às vezes, são os pedestres e as pessoas que andam de bicicleta que correm maior risco."
+        ]
       },
       "es": {
         "title": "Auckland Transport creates good karma for Aucklanders in latest campaign via FEDERATION",
         "summary": "Aucklanders deserve some good karma right now, and this week Auckland Transport launches its ‘good karma’ behaviour ...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "A campanha inclui um filme de 30 segundos que será veiculado no YouTube, TVNZ On Demand e Cinema, e também nos canais de mídia social da Auckland Transport. Além disso, anúncios de rádio e posicionamentos OOH transmitirão a mensagem em locais-chave próximos às mudanças de limite de velocidade.",
+          "Diz o sócio-gerente da FEDERAÇÃO, Olly Boden: “A campanha aproveita o conceito de carma para conectar os habitantes de Auckland à realidade de que uma direção mais calma pode evitar consequências prejudiciais para eles e para os outros.",
+          "Desta forma, todos podemos contribuir para comunidades mais seguras e habitáveis para todos – agora e no futuro.’ ‘’Ao modelar o comportamento que queremos encorajar – uma condução boa e segura – esperamos motivar os condutores a fazerem uma mudança consciente no sentido de uma mentalidade mais calma e segura quando estão ao volante.’’",
+          "O diretor de criação, Tony Clewett, acrescenta: “A ideia criativa aproveita a preparação e o empurrão comportamental para influenciar os motoristas com a mensagem de mudança de comportamento de bem-estar de ‘Dirija com mais calma, espalhe o bom carma’.",
+          "Oferece uma demonstração visual de como o humor e as ações de uma pessoa podem afetar o bem-estar de outra e como esse comportamento “contagiante” se aplica à nossa condução. Os ‘bons’ motoristas mantêm velocidades seguras e ajudam a espalhar positividade, tanto para outros motoristas quanto para pedestres.”",
+          "Diz Mark Sharman, especialista sênior em marketing e comunicações da Auckland Transport: “Às vezes, você e seus entes queridos são os que estão no carro viajando um pouco rápido demais. Às vezes, são os pedestres e as pessoas que andam de bicicleta que correm maior risco."
+        ]
       }
     },
     "story": [
@@ -403327,12 +404435,28 @@
       "en": {
         "title": "Rangitikei helps New Zealanders ‘Make it Great’ in new campaign and brand platform via dentsu NZ",
         "summary": "When shopping for chicken, more and more consumers are choosing free range, and rightly so, but after the ethical box is...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "A nova plataforma da marca, ‘We make it good, you make it great’, reconhece que, embora o Rangitikei seja comprado por ser frango caipira natural, criado na Nova Zelândia e certificado pela SPCA, é o povo da Nova Zelândia que transforma esses produtos em pratos incríveis, com a quantidade certa de toque pessoal.",
+          "Ao longo do filme de 45\", dirigido por Lee Stapleton, vemos três refeições diferentes, sendo transformadas em grandeza com uma pitada de sal da terra, a Nova Zelândia. Tudo preparado ao som do artista emergente Wolfgang Amadeus Mozart.",
+          "Diz Hadleigh Sinclair, diretor executivo de criação da dentsu NZ: “Quão bom é o frango Rangitikei Free Range? Há um sentimento de orgulho em fazer boas escolhas em relação ao consumo, mas também há um enorme sentimento de realização em preparar uma refeição muito boa.",
+          "Queríamos sentir um pouco desse sentimento e trazer a ideia de grandeza para a cozinha doméstica comum.”",
+          "Diz Luke Farmer, gerente geral da dentsu NZ: “Trabalhar com a equipe da Rangitikei para dar vida a este trabalho tem sido um trabalho de amor, especialmente dada a quantidade de testes de sabor necessários.",
+          "É um novo capítulo emocionante para Rangitikei Free Range e é ótimo ver a campanha trabalhando duro fora de casa, sob demanda e na TV.” Diz Angela Irwin, chefe de marketing: “A ascensão do consumidor consciente faz com que as pessoas se preocupem com a origem dos alimentos e como foram produzidos."
+        ]
       },
       "es": {
         "title": "Rangitikei helps New Zealanders ‘Make it Great’ in new campaign and brand platform via dentsu NZ",
         "summary": "When shopping for chicken, more and more consumers are choosing free range, and rightly so, but after the ethical box is...",
-        "ok": 2
+        "ok": 2,
+        "story": [
+          "A nova plataforma da marca, ‘We make it good, you make it great’, reconhece que, embora o Rangitikei seja comprado por ser frango caipira natural, criado na Nova Zelândia e certificado pela SPCA, é o povo da Nova Zelândia que transforma esses produtos em pratos incríveis, com a quantidade certa de toque pessoal.",
+          "Ao longo do filme de 45\", dirigido por Lee Stapleton, vemos três refeições diferentes, sendo transformadas em grandeza com uma pitada de sal da terra, a Nova Zelândia. Tudo preparado ao som do artista emergente Wolfgang Amadeus Mozart.",
+          "Diz Hadleigh Sinclair, diretor executivo de criação da dentsu NZ: “Quão bom é o frango Rangitikei Free Range? Há um sentimento de orgulho em fazer boas escolhas em relação ao consumo, mas também há um enorme sentimento de realização em preparar uma refeição muito boa.",
+          "Queríamos sentir um pouco desse sentimento e trazer a ideia de grandeza para a cozinha doméstica comum.”",
+          "Diz Luke Farmer, gerente geral da dentsu NZ: “Trabalhar com a equipe da Rangitikei para dar vida a este trabalho tem sido um trabalho de amor, especialmente dada a quantidade de testes de sabor necessários.",
+          "É um novo capítulo emocionante para Rangitikei Free Range e é ótimo ver a campanha trabalhando duro fora de casa, sob demanda e na TV.” Diz Angela Irwin, chefe de marketing: “A ascensão do consumidor consciente faz com que as pessoas se preocupem com a origem dos alimentos e como foram produzidos."
+        ]
       }
     },
     "story": [
@@ -403772,7 +404896,19 @@
         "role": "DOP",
         "name": "Maria Ines Manchego"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "The Warehouse celebrates all that dads do this Father’s Day in latest campaign via TBWA\\NZ",
+        "summary": "TBWA\\Nova Zelândia e The Warehouse pedem aos Kiwis que pensem nos pais, em um novo local celebrando tudo o que o pai faz...",
+        "ok": 2
+      },
+      "es": {
+        "title": "The Warehouse celebrates all that dads do this Father’s Day in latest campaign via TBWA\\NZ",
+        "summary": "TBWA\\Nova Zelândia e The Warehouse pedem aos Kiwis que pensem nos pais, em um novo local celebrando tudo o que o pai faz...",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2021-09-01-johnnie-walker-johnnie-walker-helps-to-keep-dads-st",
@@ -403788,7 +404924,19 @@
       "COzRXiW9kcQ"
     ],
     "summary": "Tribal / DDB Group Aotearoa New Zealand e Johnnie Walker estão ajudando a manter vivas as histórias de nossos pais por gerações...",
-    "addedAt": "2026-12-15T02:00:36Z"
+    "addedAt": "2026-12-15T02:00:36Z",
+    "tr": {
+      "en": {
+        "title": "Johnnie Walker helps to keep dads’ stories alive in new campaign via Tribal and DDB Aotearoa",
+        "summary": "Tribal / DDB Group Aotearoa New Zealand e Johnnie Walker estão ajudando a manter vivas as histórias de nossos pais por gerações...",
+        "ok": 2
+      },
+      "es": {
+        "title": "Johnnie Walker helps to keep dads’ stories alive in new campaign via Tribal and DDB Aotearoa",
+        "summary": "Tribal / DDB Group Aotearoa New Zealand e Johnnie Walker estão ajudando a manter vivas as histórias de nossos pais por gerações...",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2021-08-31-noel-leeming-noel-leeming-helps-kiwis-find-the-pe",
@@ -403822,7 +404970,19 @@
         "role": "DOP",
         "name": "Darryl Ward"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "Noel Leeming helps Kiwis find the perfect Father’s Day gift in newly launched campaign via TBWA/NZ",
+        "summary": "TBWA\\Nova Zelândia e Noel Leeming trouxeram Noel Leeming de volta às telas dos Kiwis neste Dia dos Pais....",
+        "ok": 2
+      },
+      "es": {
+        "title": "Noel Leeming helps Kiwis find the perfect Father’s Day gift in newly launched campaign via TBWA/NZ",
+        "summary": "TBWA\\Nova Zelândia e Noel Leeming trouxeram Noel Leeming de volta às telas dos Kiwis neste Dia dos Pais....",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2021-08-27-big-cat-rescue-tiger-cub-petting-truth",
@@ -404044,7 +405204,35 @@
         "role": "Group Business Director",
         "name": "Karl Laurence-Anderson"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "Edmonds & Chelsea partners with TVNZ for ‘Baking for Better’ campaign via MBM",
+        "summary": "MBM lançou ontem uma parceria Edmonds e Chelsea com a TVNZ, reunindo as duas marcas icônicas de panificação Kiwi ...",
+        "ok": 2,
+        "story": [
+          "Estrelada por Hilary Barry, da Seven Sharp, a campanha “Baking for Better” tem como objetivo inspirar os Kiwis a entrar na cozinha para assar oito das receitas secretas de Barry, que podem ser desbloqueadas semanalmente em www.bakingforbetter.co.nz por meio de uma doação ao Exército da Salvação.",
+          "Esta é uma campanha pioneira; a primeira vez que as marcas Edmonds e Chelsea se uniram com uma campanha de marca totalmente integrada na TV, digital, social, OOH e mídia interna e a primeira vez que Hilary Barry recebeu os espectadores durante o intervalo comercial da Seven Sharp com um segmento especial de 'show dentro do show'.",
+          "Barry foi a escolha ideal com seu amor pela panificação demonstrado em suas plataformas sociais e a popularidade esmagadora de sua personalidade.",
+          "A campanha tem como objetivo ajudar os Kiwis que mais precisam, o que é possível graças à parceria de Edmonds e Chelsea com o Exército da Salvação, que ajuda a apoiar mais de 120.000 Kiwis todos os anos.",
+          "Diz Angela Monk, gerente de marketing da Edmonds & Chelsea: “Edmonds e Chelsea inspiraram o amor pela culinária por gerações de Kiwis com nossos produtos e receitas confiáveis, agora estamos orgulhosos de lançar uma campanha que verá os neozelandeses necessitados realmente se beneficiarem, especialmente durante um momento tão difícil para muitas famílias e lares”.",
+          "Diz Vanessa Ronan-Pearce, chefe de parcerias corporativas do Exército de Salvação: “A comida é muitas vezes a primeira razão pela qual as pessoas procuram ajuda no Exército de Salvação, por isso fazer parte desta campanha inspiradora fez sentido para nós."
+        ]
+      },
+      "es": {
+        "title": "Edmonds & Chelsea partners with TVNZ for ‘Baking for Better’ campaign via MBM",
+        "summary": "MBM lançou ontem uma parceria Edmonds e Chelsea com a TVNZ, reunindo as duas marcas icônicas de panificação Kiwi ...",
+        "ok": 2,
+        "story": [
+          "Estrelada por Hilary Barry, da Seven Sharp, a campanha “Baking for Better” tem como objetivo inspirar os Kiwis a entrar na cozinha para assar oito das receitas secretas de Barry, que podem ser desbloqueadas semanalmente em www.bakingforbetter.co.nz por meio de uma doação ao Exército da Salvação.",
+          "Esta é uma campanha pioneira; a primeira vez que as marcas Edmonds e Chelsea se uniram com uma campanha de marca totalmente integrada na TV, digital, social, OOH e mídia interna e a primeira vez que Hilary Barry recebeu os espectadores durante o intervalo comercial da Seven Sharp com um segmento especial de 'show dentro do show'.",
+          "Barry foi a escolha ideal com seu amor pela panificação demonstrado em suas plataformas sociais e a popularidade esmagadora de sua personalidade.",
+          "A campanha tem como objetivo ajudar os Kiwis que mais precisam, o que é possível graças à parceria de Edmonds e Chelsea com o Exército da Salvação, que ajuda a apoiar mais de 120.000 Kiwis todos os anos.",
+          "Diz Angela Monk, gerente de marketing da Edmonds & Chelsea: “Edmonds e Chelsea inspiraram o amor pela culinária por gerações de Kiwis com nossos produtos e receitas confiáveis, agora estamos orgulhosos de lançar uma campanha que verá os neozelandeses necessitados realmente se beneficiarem, especialmente durante um momento tão difícil para muitas famílias e lares”.",
+          "Diz Vanessa Ronan-Pearce, chefe de parcerias corporativas do Exército de Salvação: “A comida é muitas vezes a primeira razão pela qual as pessoas procuram ajuda no Exército de Salvação, por isso fazer parte desta campanha inspiradora fez sentido para nós."
+        ]
+      }
+    }
   },
   {
     "id": "2021-08-24-the-heart-foundation-the-heart-foundation-asks-kiwis-to-m",
@@ -404087,7 +405275,19 @@
         "role": "Sound design",
         "name": "Franklin Rd"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "The Heart Foundation asks Kiwis to make the right call in new campaign via dentsu NZ",
+        "summary": "O ataque cardíaco é uma das principais causas de morte na Nova Zelândia.",
+        "ok": 2
+      },
+      "es": {
+        "title": "The Heart Foundation asks Kiwis to make the right call in new campaign via dentsu NZ",
+        "summary": "O ataque cardíaco é uma das principais causas de morte na Nova Zelândia.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2021-08-24-google-photos-shows-charming-ad-for-google-photos-shows",
@@ -404551,7 +405751,19 @@
     "video": "https://www.tiktok.com/@tiktokforbusiness_anz/video/6997831188173917442",
     "image": "https://campaignbrief.co.nz/wp-content/uploads/sites/4/2021/08/Simon-Connolly-TikTok.jpg",
     "summary": "Por Simon Connolly, líder da equipe SMB, Global Business Solutions, TikTok Austrália e Nova Zelândia...",
-    "addedAt": "2026-12-15T02:00:36Z"
+    "addedAt": "2026-12-15T02:00:36Z",
+    "tr": {
+      "en": {
+        "title": "TikTok launches self-serve advertising platform ‘TikTok For Business’ for Kiwi SMBs",
+        "summary": "Por Simon Connolly, líder da equipe SMB, Global Business Solutions, TikTok Austrália e Nova Zelândia...",
+        "ok": 2
+      },
+      "es": {
+        "title": "TikTok launches self-serve advertising platform ‘TikTok For Business’ for Kiwi SMBs",
+        "summary": "Por Simon Connolly, líder da equipe SMB, Global Business Solutions, TikTok Austrália e Nova Zelândia...",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2021-08-18-mcdonald-s-ice-creams",
@@ -404739,7 +405951,19 @@
         "role": "Music / sound",
         "name": "Liquid Studios"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "AA Home launches new campaign for AA Home Response Plus via Hello",
+        "summary": "AA Home nomeou a agência independente Hello para lançar sua nova campanha para AA Home Response Plus....",
+        "ok": 2
+      },
+      "es": {
+        "title": "AA Home launches new campaign for AA Home Response Plus via Hello",
+        "summary": "AA Home nomeou a agência independente Hello para lançar sua nova campanha para AA Home Response Plus....",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2021-08-16-summerset-age-is-just-a-number-in-summerset-s",
@@ -404755,7 +405979,19 @@
       "20vxWV896hM"
     ],
     "summary": "Novos amigos, novas aventuras, novas perspectivas de vida – é disso que se trata a aposentadoria e é disso que se trata um Summerset Gro...",
-    "addedAt": "2026-12-15T02:00:36Z"
+    "addedAt": "2026-12-15T02:00:36Z",
+    "tr": {
+      "en": {
+        "title": "Age is just a number in Summerset’s latest campaign via FCB New Zealand",
+        "summary": "Novos amigos, novas aventuras, novas perspectivas de vida – é disso que se trata a aposentadoria e é disso que se trata um Summerset Gro...",
+        "ok": 2
+      },
+      "es": {
+        "title": "Age is just a number in Summerset’s latest campaign via FCB New Zealand",
+        "summary": "Novos amigos, novas aventuras, novas perspectivas de vida – é disso que se trata a aposentadoria e é disso que se trata um Summerset Gro...",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2021-08-15-sky-charming-talking-animals-star-in-sky",
@@ -404851,7 +406087,19 @@
         "role": "Post Production",
         "name": "Blockhead VFX"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "Charming talking animals star in Sky’s latest brand campaign via DDB Aotearoa",
+        "summary": "A Sky New Zealand lançou esta semana sua nova plataforma da marca Life Needs More Sky, com uma campanha desenvolvida pela DDB Aotearoa...",
+        "ok": 2
+      },
+      "es": {
+        "title": "Charming talking animals star in Sky’s latest brand campaign via DDB Aotearoa",
+        "summary": "A Sky New Zealand lançou esta semana sua nova plataforma da marca Life Needs More Sky, com uma campanha desenvolvida pela DDB Aotearoa...",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2021-08-13-burger-king-proper-dining-is-back",
@@ -405086,7 +406334,19 @@
         "role": "Senior Business Manager",
         "name": "Ella Bilham"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "DDB Aotearoa launches new campaign to raise funds for New Zealand’s first Pet Refuge",
+        "summary": "Após dois anos de arrecadação de fundos, planejamento e construção, o primeiro abrigo do país dedicado a animais de estimação afetados por famílias...",
+        "ok": 2
+      },
+      "es": {
+        "title": "DDB Aotearoa launches new campaign to raise funds for New Zealand’s first Pet Refuge",
+        "summary": "Após dois anos de arrecadação de fundos, planejamento e construção, o primeiro abrigo do país dedicado a animais de estimação afetados por famílias...",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2021-08-10-futfanatics-meu-eterno-10",
@@ -405201,7 +406461,35 @@
       "Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha. Digite seu endereço de e-mail no espaço abaixo. Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha. Digite seu endereço de e-mail no espaço abaixo."
     ],
     "summary": "A EightyOne desenvolveu uma nova campanha para o Refúgio Feminino ‘Safe-Night-a-thon’, que começa hoje, sexta-feira, 6 de agosto...",
-    "addedAt": "2026-12-15T02:00:36Z"
+    "addedAt": "2026-12-15T02:00:36Z",
+    "tr": {
+      "en": {
+        "title": "Women’s Refuge launches new campaign for its Safe-Night-a-thon via EightyOne",
+        "summary": "A EightyOne desenvolveu uma nova campanha para o Refúgio Feminino ‘Safe-Night-a-thon’, que começa hoje, sexta-feira, 6 de agosto...",
+        "ok": 2,
+        "story": [
+          "Os Kiwis podem ganhar uma das 11 experiências extraordinárias que o dinheiro não pode comprar como parte da iniciativa Noite Segura, incluindo subir em uma árvore com a atriz superstar Thomasin McKenzie, ter a sensação do indie-pop Benee cantando Parabéns para você, fazer com que o casal glamouroso esportivo Beauden e Hannah Barrett deixem seus filhos na escola, desenhando uma roupa de Barbie com a lenda da moda Karen Walker e muito mais.",
+          "O Safe-Night-a-thon visa arrecadar 10.000 Noites Seguras ao longo de 10 dias em uma campanha massiva para manter milhares de mulheres em Aotearoa, Nova Zelândia, protegidas da violência familiar. Oferecer uma Noite Segura custa apenas US$ 20, com alguns cliques na página Safe-Night-a-thon: safenightathon.co.nz.",
+          "Todos que doam uma Noite Segura garantem que alguém necessitado tenha acesso a uma cama segura, refeições quentes, segurança, cuidados infantis e aconselhamento. Miranda Harcourt, rosto da iniciativa Safe Night, disse que a campanha teve um enorme sucesso desde o seu lançamento, há 18 meses.",
+          "O Safe-Night-a-thon foi projetado para potencializar seus sucessos e cuidar de ainda mais mulheres e crianças em todo o país: “É tão fácil presentear alguém com uma Noite Segura, alguém que você talvez nunca conheça, mas a quem você ajudará no momento em que ele mais precisa.",
+          "Ficamos impressionados com o apoio à campanha até agora e mal podemos esperar para ver quanto podemos arrecadar durante o Safe-Night-a-thon.” Ang Jury, diretor executivo do Women’s Refuge, disse que a generosidade dos Kiwis fez uma enorme diferença na vida de milhares de pessoas.",
+          "A Nova Zelândia tem uma das taxas mais altas de violência doméstica no mundo desenvolvido."
+        ]
+      },
+      "es": {
+        "title": "Women’s Refuge launches new campaign for its Safe-Night-a-thon via EightyOne",
+        "summary": "A EightyOne desenvolveu uma nova campanha para o Refúgio Feminino ‘Safe-Night-a-thon’, que começa hoje, sexta-feira, 6 de agosto...",
+        "ok": 2,
+        "story": [
+          "Os Kiwis podem ganhar uma das 11 experiências extraordinárias que o dinheiro não pode comprar como parte da iniciativa Noite Segura, incluindo subir em uma árvore com a atriz superstar Thomasin McKenzie, ter a sensação do indie-pop Benee cantando Parabéns para você, fazer com que o casal glamouroso esportivo Beauden e Hannah Barrett deixem seus filhos na escola, desenhando uma roupa de Barbie com a lenda da moda Karen Walker e muito mais.",
+          "O Safe-Night-a-thon visa arrecadar 10.000 Noites Seguras ao longo de 10 dias em uma campanha massiva para manter milhares de mulheres em Aotearoa, Nova Zelândia, protegidas da violência familiar. Oferecer uma Noite Segura custa apenas US$ 20, com alguns cliques na página Safe-Night-a-thon: safenightathon.co.nz.",
+          "Todos que doam uma Noite Segura garantem que alguém necessitado tenha acesso a uma cama segura, refeições quentes, segurança, cuidados infantis e aconselhamento. Miranda Harcourt, rosto da iniciativa Safe Night, disse que a campanha teve um enorme sucesso desde o seu lançamento, há 18 meses.",
+          "O Safe-Night-a-thon foi projetado para potencializar seus sucessos e cuidar de ainda mais mulheres e crianças em todo o país: “É tão fácil presentear alguém com uma Noite Segura, alguém que você talvez nunca conheça, mas a quem você ajudará no momento em que ele mais precisa.",
+          "Ficamos impressionados com o apoio à campanha até agora e mal podemos esperar para ver quanto podemos arrecadar durante o Safe-Night-a-thon.” Ang Jury, diretor executivo do Women’s Refuge, disse que a generosidade dos Kiwis fez uma enorme diferença na vida de milhares de pessoas.",
+          "A Nova Zelândia tem uma das taxas mais altas de violência doméstica no mundo desenvolvido."
+        ]
+      }
+    }
   },
   {
     "id": "2021-08-04-every-single-person-okcupid-is-for-every-single-person-i",
@@ -405705,7 +406993,35 @@
         "role": "Music Supervision",
         "name": "Level Two"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "V Energy brings bugs back to spread positivity in new campaign via Clemenger BBDO Sydney",
+        "summary": "A bebida energética favorita da Nova Zelândia, V Energy, está servindo uma grande dose dos sentimentos positivos que o mundo precisa agora...",
+        "ok": 2,
+        "story": [
+          "Afastando-se da tradicional associação de bebidas energéticas e esportes radicais, a campanha de relançamento espalha energia positiva, com o slogan “Você consegue sentir isso?”. A campanha acompanha a evolução dos ‘Bugs’ a partir dos icônicos comerciais da TVC do início dos anos 2000.",
+          "No novo comercial de TV de 30 segundos, os insetos agora de tamanho humano – Muzza, Kaz, Roz e Pook – personificam energia, conexão social e diversão enquanto cantam junto com a icônica trilha sonora animada, “Wake Me Up Before You Go-Go” de Wham em uma viagem.",
+          "Trabalhar com a potência de produção multipremiada Psyop provou ser uma combinação vencedora, com a melhor experiência da empresa em confundir os limites entre publicidade e entretenimento claramente aparente nesta campanha.",
+          "Diretora de energia e transformação da Frucor Suntory, Allison Yorston está incrivelmente entusiasmada e orgulhosa da nova campanha V Energy: “Trabalhando em colaboração com a talentosa equipe da Clemenger, Psyop e, claro, nossa própria equipe, criamos uma nova plataforma de campanha que dá vida ao espírito da V Energy.",
+          "Mal posso esperar para ver como nossos consumidores responderão; esperamos que eles amem o trabalho tanto quanto nós!”",
+          "Diz Jonny Croft, chefe de energia da Frucor Suntory: “Clemenger criou uma campanha com alguns personagens altamente distintos que nos lembra que V Energy pode ser apreciado por todos, desafiando algumas das convenções que existem em torno da categoria de bebidas energéticas."
+        ]
+      },
+      "es": {
+        "title": "V Energy brings bugs back to spread positivity in new campaign via Clemenger BBDO Sydney",
+        "summary": "A bebida energética favorita da Nova Zelândia, V Energy, está servindo uma grande dose dos sentimentos positivos que o mundo precisa agora...",
+        "ok": 2,
+        "story": [
+          "Afastando-se da tradicional associação de bebidas energéticas e esportes radicais, a campanha de relançamento espalha energia positiva, com o slogan “Você consegue sentir isso?”. A campanha acompanha a evolução dos ‘Bugs’ a partir dos icônicos comerciais da TVC do início dos anos 2000.",
+          "No novo comercial de TV de 30 segundos, os insetos agora de tamanho humano – Muzza, Kaz, Roz e Pook – personificam energia, conexão social e diversão enquanto cantam junto com a icônica trilha sonora animada, “Wake Me Up Before You Go-Go” de Wham em uma viagem.",
+          "Trabalhar com a potência de produção multipremiada Psyop provou ser uma combinação vencedora, com a melhor experiência da empresa em confundir os limites entre publicidade e entretenimento claramente aparente nesta campanha.",
+          "Diretora de energia e transformação da Frucor Suntory, Allison Yorston está incrivelmente entusiasmada e orgulhosa da nova campanha V Energy: “Trabalhando em colaboração com a talentosa equipe da Clemenger, Psyop e, claro, nossa própria equipe, criamos uma nova plataforma de campanha que dá vida ao espírito da V Energy.",
+          "Mal posso esperar para ver como nossos consumidores responderão; esperamos que eles amem o trabalho tanto quanto nós!”",
+          "Diz Jonny Croft, chefe de energia da Frucor Suntory: “Clemenger criou uma campanha com alguns personagens altamente distintos que nos lembra que V Energy pode ser apreciado por todos, desafiando algumas das convenções que existem em torno da categoria de bebidas energéticas."
+        ]
+      }
+    }
   },
   {
     "id": "2021-07-26-mattress-firm-liev-schreiber-stars-in-droga5-s-sur",
@@ -405838,7 +407154,19 @@
         "role": "Editor",
         "name": "Julian Currin"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "KiwiPlates launches a love story at the roller skating rink in new film via Saatchi & Saatchi NZ",
+        "summary": "KiwiPlates lançou um novo comercial da marca Saatchi & Saatchi New Zealand.",
+        "ok": 2
+      },
+      "es": {
+        "title": "KiwiPlates launches a love story at the roller skating rink in new film via Saatchi & Saatchi NZ",
+        "summary": "KiwiPlates lançou um novo comercial da marca Saatchi & Saatchi New Zealand.",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2021-07-23-aramis-seja-a-voz-que-cria-um-mundo-melhor",
@@ -406218,7 +407546,19 @@
         "role": "Media Agency",
         "name": "OMG"
       }
-    ]
+    ],
+    "tr": {
+      "en": {
+        "title": "The Warehouse launches new ‘Start Here’ Tokyo Olympics campaign via TBWA\\New Zealand",
+        "summary": "Como orgulhosos patrocinadores da equipe olímpica da Nova Zelândia em Tóquio 2020, The Warehouse está incentivando os Kiwis a iniciarem seu próprio...",
+        "ok": 2
+      },
+      "es": {
+        "title": "The Warehouse launches new ‘Start Here’ Tokyo Olympics campaign via TBWA\\New Zealand",
+        "summary": "Como orgulhosos patrocinadores da equipe olímpica da Nova Zelândia em Tóquio 2020, The Warehouse está incentivando os Kiwis a iniciarem seu próprio...",
+        "ok": 2
+      }
+    }
   },
   {
     "id": "2021-07-20-everyone-nfl-72andsunny-s-zach-hilder-on-the-cubs",
