@@ -1,6 +1,78 @@
 [
-  {"id": "2026-12-14-porsche-a-decade-or-two-in-between", "date": "2026-12-14", "brand": "Porsche", "agency": "LOOP", "source": "Porsche", "url": "https://www.porsche.com/stories/dreams/a-decade-or-two-in-between-film", "yt": ["k32v3O0Jt-c"], "region": "Global", "cc": "", "addedAt": "2026-12-17T22:30:48.401649+00:00", "tr": {"en": {"ok": 2, "title": "Porsche picks up a promise made in 2004", "summary": "Will Ullrich returns as William in A Decade or Two in Between, a film by LOOP and director William Armstrong.", "story": ["In the 2004 ad, William leaves a dealership with a business card and a promise to come back. The sequel fills in the years between that promise and adulthood, weaving audio from the first film through scenes shot on 35mm. Porsche also gives the card a working phone number and email address, turning a prop into something viewers can use."]}, "es": {"ok": 2, "title": "Porsche retoma una promesa de 2004", "summary": "Will Ullrich vuelve a interpretar a William en A Decade or Two in Between, un filme de LOOP dirigido por William Armstrong.", "story": ["En el anuncio de 2004, William sale de un concesionario con una tarjeta y la promesa de volver. La continuación cuenta los años que separan ese momento de su vida adulta. La voz del primer anuncio reaparece entre escenas rodadas en 35 mm. Porsche también recreó la tarjeta con un teléfono y un correo activos para que el público pudiera usarla."]}}, "title": "Porsche volta à promessa feita por um menino em 2004", "summary": "A Decade or Two in Between traz Will Ullrich de volta ao papel de William em um filme da LOOP dirigido por William Armstrong.", "story": ["No anúncio de 2004, William sai de uma concessionária com o cartão do vendedor e a promessa de voltar. O novo filme acompanha os anos entre a promessa e a vida adulta. A narração do anúncio original reaparece entre as cenas filmadas em 35 mm. A Porsche também recriou o cartão com telefone e e-mail ativos, dando ao público acesso a um objeto que antes pertencia só à história."]},
-  {"id": "2026-12-17-on-the-beach-welcome-to-planet-holiday", "date": "2026-12-17", "brand": "On the Beach", "agency": "The Whirlybirds", "source": "On the Beach", "url": "https://www.youtube.com/watch?v=WYpkv0YppTc", "yt": ["WYpkv0YppTc"], "region": "Reino Unido", "cc": "GB", "addedAt": "2026-12-17T22:30:48.401681+00:00", "tr": {"en": {"ok": 2, "title": "On the Beach sends alien invaders on holiday", "summary": "The Whirlybirds introduces four aliens who give up conquering Earth after discovering its holiday resorts.", "story": ["The film opens like a sci-fi invasion and then sends its crew sightseeing and cruising. Even the ray gun finds a new purpose when an alien uses it to claim a sunlounger. The joke makes familiar holiday pleasures strange again and gives the brand a cast it can bring back in later ads."]}, "es": {"ok": 2, "title": "On the Beach manda de vacaciones a unos invasores extraterrestres", "summary": "La campaña de The Whirlybirds presenta a cuatro alienígenas que dejan de lado la conquista de la Tierra al descubrir sus destinos turísticos.", "story": ["El anuncio empieza como una invasión de ciencia ficción y acaba entre cruceros, monumentos y complejos vacacionales. Hasta la pistola láser cambia de función cuando una alienígena la usa para quedarse con una tumbona. El contraste da continuidad a las escenas y deja a la marca un grupo de personajes para futuras piezas."]}}, "title": "On the Beach transforma invasores alienígenas em turistas", "summary": "Welcome to Planet Holiday, da The Whirlybirds, apresenta quatro extraterrestres que abandonam a conquista da Terra para tirar férias.", "story": ["A ameaça de ficção científica perde força assim que os visitantes descobrem cruzeiros, resorts e pontos turísticos. Até o raio laser muda de função: em vez de conquistar o planeta, serve para tomar uma espreguiçadeira. O contraste dá unidade às cenas e apresenta personagens que a marca pode levar a outras peças."]},
+  {
+    "id": "2026-12-14-porsche-a-decade-or-two-in-between",
+    "date": "2026-12-14",
+    "brand": "Porsche",
+    "agency": "LOOP",
+    "source": "Porsche",
+    "url": "https://www.porsche.com/stories/dreams/a-decade-or-two-in-between-film",
+    "yt": [
+      "k32v3O0Jt-c"
+    ],
+    "region": "Global",
+    "cc": "",
+    "addedAt": "2026-12-17T22:30:48.401649+00:00",
+    "tr": {
+      "en": {
+        "ok": 2,
+        "title": "Porsche picks up a promise made in 2004",
+        "summary": "Will Ullrich returns as William in A Decade or Two in Between, a film by LOOP and director William Armstrong.",
+        "story": [
+          "In the 2004 ad, William leaves a dealership with a business card and a promise to come back. The sequel fills in the years between that promise and adulthood, weaving audio from the first film through scenes shot on 35mm. Porsche also gives the card a working phone number and email address, turning a prop into something viewers can use."
+        ]
+      },
+      "es": {
+        "ok": 2,
+        "title": "Porsche retoma una promesa de 2004",
+        "summary": "Will Ullrich vuelve a interpretar a William en A Decade or Two in Between, un filme de LOOP dirigido por William Armstrong.",
+        "story": [
+          "En el anuncio de 2004, William sale de un concesionario con una tarjeta y la promesa de volver. La continuación cuenta los años que separan ese momento de su vida adulta. La voz del primer anuncio reaparece entre escenas rodadas en 35 mm. Porsche también recreó la tarjeta con un teléfono y un correo activos para que el público pudiera usarla."
+        ]
+      }
+    },
+    "title": "Porsche volta à promessa feita por um menino em 2004",
+    "summary": "A Decade or Two in Between traz Will Ullrich de volta ao papel de William em um filme da LOOP dirigido por William Armstrong.",
+    "story": [
+      "No anúncio de 2004, William sai de uma concessionária com o cartão do vendedor e a promessa de voltar. O novo filme acompanha os anos entre a promessa e a vida adulta. A narração do anúncio original reaparece entre as cenas filmadas em 35 mm. A Porsche também recriou o cartão com telefone e e-mail ativos, dando ao público acesso a um objeto que antes pertencia só à história."
+    ]
+  },
+  {
+    "id": "2026-12-17-on-the-beach-welcome-to-planet-holiday",
+    "date": "2026-12-17",
+    "brand": "On the Beach",
+    "agency": "The Whirlybirds",
+    "source": "On the Beach",
+    "url": "https://www.youtube.com/watch?v=WYpkv0YppTc",
+    "yt": [
+      "WYpkv0YppTc"
+    ],
+    "region": "Reino Unido",
+    "cc": "GB",
+    "addedAt": "2026-12-17T22:30:48.401681+00:00",
+    "tr": {
+      "en": {
+        "ok": 2,
+        "title": "On the Beach sends alien invaders on holiday",
+        "summary": "The Whirlybirds introduces four aliens who give up conquering Earth after discovering its holiday resorts.",
+        "story": [
+          "The film opens like a sci-fi invasion and then sends its crew sightseeing and cruising. Even the ray gun finds a new purpose when an alien uses it to claim a sunlounger. The joke makes familiar holiday pleasures strange again and gives the brand a cast it can bring back in later ads."
+        ]
+      },
+      "es": {
+        "ok": 2,
+        "title": "On the Beach manda de vacaciones a unos invasores extraterrestres",
+        "summary": "La campaña de The Whirlybirds presenta a cuatro alienígenas que dejan de lado la conquista de la Tierra al descubrir sus destinos turísticos.",
+        "story": [
+          "El anuncio empieza como una invasión de ciencia ficción y acaba entre cruceros, monumentos y complejos vacacionales. Hasta la pistola láser cambia de función cuando una alienígena la usa para quedarse con una tumbona. El contraste da continuidad a las escenas y deja a la marca un grupo de personajes para futuras piezas."
+        ]
+      }
+    },
+    "title": "On the Beach transforma invasores alienígenas em turistas",
+    "summary": "Welcome to Planet Holiday, da The Whirlybirds, apresenta quatro extraterrestres que abandonam a conquista da Terra para tirar férias.",
+    "story": [
+      "A ameaça de ficção científica perde força assim que os visitantes descobrem cruzeiros, resorts e pontos turísticos. Até o raio laser muda de função: em vez de conquistar o planeta, serve para tomar uma espreguiçadeira. O contraste dá unidade às cenas e apresenta personagens que a marca pode levar a outras peças."
+    ]
+  },
   {
     "id": "2026-12-17-summerfruit-nz-summerfruit-nz-puts-taste-first-in-s",
     "date": "2026-12-17",
@@ -32,6 +104,32 @@
     "yt": [
       "tKpZ7h_PWEw",
       "nbF5myvwx3g"
+    ],
+    "credits": [
+      {
+        "role": "Agency",
+        "name": "FizzyPop"
+      },
+      {
+        "role": "Director",
+        "name": "Tom Young"
+      },
+      {
+        "role": "Art Director",
+        "name": "Kristen Curran"
+      },
+      {
+        "role": "Account Manager",
+        "name": "Amelia Poulgrain"
+      },
+      {
+        "role": "Media Director",
+        "name": "Iain Urquhart"
+      },
+      {
+        "role": "Campaign Partner",
+        "name": "5+ A Day"
+      }
     ]
   },
   {
@@ -200137,7 +200235,25 @@
       "Com esta proposta, a Orange “continua a posicionar-se como uma empresa de vanguarda, capaz de unir entretenimento, inovação e emoção numa única ação”, conclui o comunicado desta ação desenvolvida pela agência Dentsu Creative."
     ],
     "summary": "A Orange lança sua campanha de Natal de 2025, ‘Tudo brilha de novo’, para parabenizar seus usuários pelo Natal criando vídeos com IA a partir de fotos.",
-    "addedAt": "2026-12-17T20:37:47Z"
+    "addedAt": "2026-12-17T20:37:47Z",
+    "credits": [
+      {
+        "role": "Integrated Client director",
+        "name": "Eduardo Balaguer"
+      },
+      {
+        "role": "Innovation Director",
+        "name": "Borja Martín-Luna"
+      },
+      {
+        "role": "Creative director",
+        "name": "Paloma Basagoiti"
+      },
+      {
+        "role": "Client Coordinator",
+        "name": "Alejandra Alonso y Laura Pérez"
+      }
+    ]
   },
   {
     "id": "2025-12-18-netflix-argentina-netflix-argentina-estrena-la-campana",
@@ -201253,7 +201369,49 @@
       "atp9sVgqcqg"
     ],
     "summary": "A Fresh Del Monte Iberia lança a campanha ‘Fruit pulls Del Monte’ para realçar “o valor diferencial da marca”.",
-    "addedAt": "2026-12-17T20:37:47Z"
+    "addedAt": "2026-12-17T20:37:47Z",
+    "credits": [
+      {
+        "role": "Equipo de cliente",
+        "name": "Thierry Montange y Justine Nguyen"
+      },
+      {
+        "role": "Agencia",
+        "name": "Dentsu Creative"
+      },
+      {
+        "role": "Director Creativo Ejecutivo",
+        "name": "Álvaro Rodríguez-Solano"
+      },
+      {
+        "role": "Director Creativo",
+        "name": "Alfonso Cuenca"
+      },
+      {
+        "role": "Supervisores Creativos",
+        "name": "Daniel Martín, Ana Palomar, Mariu Díaz"
+      },
+      {
+        "role": "Equipo creativo",
+        "name": "Mario Sánchez, Guillermo Ley, Blanca Sobrino, Emma Cantero"
+      },
+      {
+        "role": "Directora de servicios al cliente",
+        "name": "Violeta Puyuelo"
+      },
+      {
+        "role": "Directora de cuentas",
+        "name": "Alicia Gómez"
+      },
+      {
+        "role": "Equipo de cuentas",
+        "name": "Beatrice Barabas"
+      },
+      {
+        "role": "Head of Influence",
+        "name": "Sara Ramírez"
+      }
+    ]
   },
   {
     "id": "2025-12-16-deaf-lottery-deaf-lottery-launches-national-campa",
@@ -376990,7 +377148,73 @@
       "Então, você não quer tirar isso se preocupando com a saúde deles. É para isso que serve o seguro para animais de estimação e é disso que trata esta campanha”, acrescenta Damian Hanley, diretor criativo da F&B Huskies."
     ],
     "summary": "F&B Huskies (anteriormente In the Company of Huskies) lançou uma nova campanha para a Allianz Insurance para promover sua oferta de seguro para animais de estimação.",
-    "addedAt": "2026-12-17T20:37:47Z"
+    "addedAt": "2026-12-17T20:37:47Z",
+    "credits": [
+      {
+        "role": "Agency",
+        "name": "F&B Huskies"
+      },
+      {
+        "role": "Executive Creatice Director",
+        "name": "Damian Hanley"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Nick Kelly"
+      },
+      {
+        "role": "Creative, Director",
+        "name": "Liam Olding"
+      },
+      {
+        "role": "Creative",
+        "name": "Helen O’Higgins"
+      },
+      {
+        "role": "Creative",
+        "name": "Gerry McBride"
+      },
+      {
+        "role": "Client Services Director",
+        "name": "Sarah Deeny"
+      },
+      {
+        "role": "Account Director",
+        "name": "Fiona Cunniffe"
+      },
+      {
+        "role": "Head of Planning & Behavioural Science",
+        "name": "Niamh Murphy"
+      },
+      {
+        "role": "Head of Content Production",
+        "name": "Ciarán Walsh –"
+      },
+      {
+        "role": "Design",
+        "name": "Mark Corry"
+      },
+      {
+        "role": "Account Executive",
+        "name": "Chloe Bates"
+      },
+      {
+        "role": "Client",
+        "name": "Allianz"
+      },
+      {
+        "role": "Head of Marketing",
+        "name": "Mark Brennan"
+      },
+      {
+        "role": "Marketing & Communications Manager",
+        "name": "Valerie Hedin"
+      },
+      {
+        "role": "Marketing & Communications Executive",
+        "name": "Joe Campbell"
+      }
+    ]
   },
   {
     "id": "2023-05-11-panasonic-dia-das-maes",
@@ -377411,7 +377635,89 @@
     "cc": "IE",
     "video": "https://vimeo.com/824043012",
     "summary": "A Three Ireland lançou uma nova campanha para destacar a sua oferta de banda larga doméstica.",
-    "addedAt": "2026-12-17T20:37:47Z"
+    "addedAt": "2026-12-17T20:37:47Z",
+    "credits": [
+      {
+        "role": "Agency",
+        "name": "Boys+Girls"
+      },
+      {
+        "role": "Chief Creative Officer",
+        "name": "Rory Hamiliton"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Kris Clarkin"
+      },
+      {
+        "role": "Senior Art Director",
+        "name": "Dean Ryan"
+      },
+      {
+        "role": "Senior Copywriter",
+        "name": "Michael Whelan"
+      },
+      {
+        "role": "Junior Art Director",
+        "name": "Faye Larkin"
+      },
+      {
+        "role": "Junior Copywriter",
+        "name": "Roisin O’Mahony"
+      },
+      {
+        "role": "Head of Production",
+        "name": "Derek Doyle"
+      },
+      {
+        "role": "Business Director",
+        "name": "Sarah Sherry"
+      },
+      {
+        "role": "Account Manager",
+        "name": "Claire O’Sullivan"
+      },
+      {
+        "role": "Director",
+        "name": "Tomas Jonsgården"
+      },
+      {
+        "role": "Producer",
+        "name": "Paul Holmes"
+      },
+      {
+        "role": "VFX Supervisor",
+        "name": "Jules Janaud"
+      },
+      {
+        "role": "Exec Producer",
+        "name": "Anna MacDonald"
+      },
+      {
+        "role": "Producer",
+        "name": "Jake Saunders"
+      },
+      {
+        "role": "VFX Coordinator",
+        "name": "Poppy Chadwick"
+      },
+      {
+        "role": "Client",
+        "name": "Three Ireland"
+      },
+      {
+        "role": "Marketing Director",
+        "name": "Aislinn O’Connor"
+      },
+      {
+        "role": "Head of Marketing Communications",
+        "name": "Richie Taffe"
+      },
+      {
+        "role": "Consumer Marketing Manager",
+        "name": "Carol Doherty"
+      }
+    ]
   },
   {
     "id": "2023-05-04-westpac-nz-westpac-nz-unveils-campaign-via-spar",
@@ -390607,7 +390913,17 @@
       "No entanto, usando um mecanismo de tradução de IA do chinês para o inglês, a mensagem é traduzida de forma errada e engraçada como “Dinheiro da sorte na BMW para o sucesso”."
     ],
     "summary": "A BMW China lançou sua campanha de Ano Novo Chinês 2023, ‘Translating Joy’, continuando sua tradição de divulgar ...",
-    "addedAt": "2026-12-17T20:37:47Z"
+    "addedAt": "2026-12-17T20:37:47Z",
+    "credits": [
+      {
+        "role": "Client",
+        "name": "BMW China"
+      },
+      {
+        "role": "Agency",
+        "name": "TBWA\\ Juice Beijing, TBWA\\ BOLT Shanghai"
+      }
+    ]
   },
   {
     "id": "2023-01-18-coca-cola-coca-cola-celebrates-the-lunar-new-y",
@@ -390654,7 +390970,21 @@
       "9V32GnE3k_k"
     ],
     "summary": "Greenlam Industries, marca número 1 em soluções de revestimento da Índia, lançou um novo filme sobre sustentabilidade, “T...",
-    "addedAt": "2026-12-17T20:37:47Z"
+    "addedAt": "2026-12-17T20:37:47Z",
+    "credits": [
+      {
+        "role": "Production House",
+        "name": "The Titus Upputuru Company"
+      },
+      {
+        "role": "Director",
+        "name": "Titus Upputuru"
+      },
+      {
+        "role": "Producer",
+        "name": "Aamir Uzefa"
+      }
+    ]
   },
   {
     "id": "2023-01-18-turbotax-good-oil-s-fiona-mcgee-directs-turbo",
@@ -390887,7 +391217,29 @@
       "fVCKRbZw1_M"
     ],
     "summary": "O DDB Mudra Group India criou este novo filme para o McDonald's Índia, Norte e Leste, como parte das marcas “We Get ...",
-    "addedAt": "2026-12-17T20:37:47Z"
+    "addedAt": "2026-12-17T20:37:47Z",
+    "credits": [
+      {
+        "role": "Creative Agency",
+        "name": "DDB Mudra Group"
+      },
+      {
+        "role": "Creative Team",
+        "name": "Rahul Mathew, Iraj Fraz, Debashish Mondal, Dhruv Tiwari, Ashwini Mishra"
+      },
+      {
+        "role": "Account Management",
+        "name": "Ashutosh Sawhney, Aniruddha Deb, Armaan Batra"
+      },
+      {
+        "role": "Planning",
+        "name": "Mehak Jaini, Aditi Hariharan"
+      },
+      {
+        "role": "Production House",
+        "name": "Footloose Productions"
+      }
+    ]
   },
   {
     "id": "2023-01-17-publicis-foundation-publicis-foundation-launches-working",
@@ -391007,6 +391359,96 @@
     "addedAt": "2026-12-17T20:37:47Z",
     "yt": [
       "r15pC4oQWmE"
+    ],
+    "credits": [
+      {
+        "role": "Title",
+        "name": "A Clean Start"
+      },
+      {
+        "role": "Group Chief Marketing Officer",
+        "name": "Abdul Sani"
+      },
+      {
+        "role": "Head, Group Brand Comms",
+        "name": "Tunku Hazli Tunku Tolha"
+      },
+      {
+        "role": "Manager, Group Brand Comms",
+        "name": "Anwar Amin"
+      },
+      {
+        "role": "Co-owner & Chief Creative Officer",
+        "name": "Ong Shi Ping"
+      },
+      {
+        "role": "Head of Creative",
+        "name": "Wang Ie Tjer"
+      },
+      {
+        "role": "Associate Creative Directors",
+        "name": "James Voon, Jonathan Chan"
+      },
+      {
+        "role": "Senior Brand Director",
+        "name": "Timothy Teh"
+      },
+      {
+        "role": "Brand Manager",
+        "name": "Chan Joe Yi"
+      },
+      {
+        "role": "Project Manager",
+        "name": "Megan Chin"
+      },
+      {
+        "role": "Chinese Copywriter",
+        "name": "Felice Puah"
+      },
+      {
+        "role": "Senior Producer",
+        "name": "Amin Taib"
+      },
+      {
+        "role": "Production House",
+        "name": "D Moving Pictures"
+      },
+      {
+        "role": "Film Director",
+        "name": "Dick Chua"
+      },
+      {
+        "role": "Producer",
+        "name": "Jocny Lai"
+      },
+      {
+        "role": "Music, Sound Design & Composer",
+        "name": "GT Records"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Tunku Shafiq"
+      },
+      {
+        "role": "Producer",
+        "name": "Charmaine Tan"
+      },
+      {
+        "role": "Sound Engineers",
+        "name": "Brian Wong"
+      },
+      {
+        "role": "Producer",
+        "name": "Foo Shuk Ling"
+      },
+      {
+        "role": "Offline Editor",
+        "name": "Koon Pak Fei"
+      },
+      {
+        "role": "Colorist",
+        "name": "Lee Jia Seng"
+      }
     ]
   },
   {
