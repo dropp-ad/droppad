@@ -10,7 +10,10 @@
     "url": "https://proximospassos.com/",
     "image": "https://proximospassos.com/img/previa-link.jpg",
     "images": [
-      "https://proximospassos.com/img/previa-link.jpg"
+      "https://proximospassos.com/img/previa-link.jpg",
+      "https://proximospassos.com/img/selo.webp",
+      "https://proximospassos.com/img/env-aba-dentro.webp",
+      "https://proximospassos.com/img/env-fundo.webp"
     ],
     "somente_imagens": true,
     "tr": {
@@ -111,7 +114,10 @@
         ]
       }
     },
-    "image": "https://dms.licdn.com/playlist/vid/v2/D4E05AQF5979O_BdoEw/thumbnail-with-play-button-overlay-high/B4EaKKLNWVI8C4-/0/1797614533629?e=2147483647&v=beta&t=VmJQ6SmCnA_r20P6RZVjSbDZ3aAvCmb7yHA-_lDDlGM"
+    "image": "https://media.licdn.com/dms/image/v2/D4E3DAQF1CmiuRd-PGA/image-scale_325_1920/B4EaIz6JKvIgAI-/0/1796167209936/fahrenheit_bbdo_cover?e=2147483647&v=beta&t=7Fb6krtkp4GFGv4XuEHYTZM-ankH_litvyuX3SnGbjg",
+    "images": [
+      "https://media.licdn.com/dms/image/v2/D4E3DAQF1CmiuRd-PGA/image-scale_325_1920/B4EaIz6JKvIgAI-/0/1796167209936/fahrenheit_bbdo_cover?e=2147483647&v=beta&t=7Fb6krtkp4GFGv4XuEHYTZM-ankH_litvyuX3SnGbjg"
+    ]
   },
   {
     "id": "2026-12-18-medecins-sans-frontieres-erro-de-identificacao",
@@ -156,7 +162,8 @@
         ]
       }
     },
-    "image": "https://dms.licdn.com/playlist/vid/v2/D4D05AQHzqO3Yfkn3Zw/thumbnail-with-play-button-overlay-high/B4DaKKGpaKJMC8-/0/1797613330781?e=2147483647&v=beta&t=oD-CmQmUI4-qHkpHf2mS9ric4Djp9fqOClvSm_ilvOg"
+    "image": "https://dms.licdn.com/playlist/vid/v2/D4D05AQHzqO3Yfkn3Zw/thumbnail-with-play-button-overlay-high/B4DaKKGpaKJMC8-/0/1797613330781?e=2147483647&v=beta&t=oD-CmQmUI4-qHkpHf2mS9ric4Djp9fqOClvSm_ilvOg",
+    "images": []
   },
   {
     "id": "2026-12-18-tampax-tampax-e-gut-mexico-city-convertem-o-tabu-da-menstruacao-em-orgulho",
@@ -201,7 +208,8 @@
         ]
       }
     },
-    "image": "https://www.adlatina.com/uploads/img/261218090125_tampax-home.jpg"
+    "image": "https://www.adlatina.com/uploads/img/261218090125_tampax-home.jpg",
+    "images": []
   },
   {
     "id": "2026-12-18-montecristo-montecristo-celebra-65-anos-com-proj",
@@ -121022,6 +121030,22 @@
     }
   },
   {
+    "id": "2026-06-26-lide-lide-lanca-campanha-pelos-25-anos-co",
+    "date": "2026-06-26",
+    "brand": "LIDE",
+    "title": "LIDE lança campanha pelos 25 anos com manifesto sobre liderança, economia e ambiente de negócios",
+    "agency": "",
+    "source": "Propmark",
+    "url": "https://propmark.com.br/anunciantes/lide-lanca-campanha-pelos-25-anos-com-manifesto-sobre-lideranca-economia-e-ambiente-de-negocios/",
+    "region": "Brasil",
+    "cc": "BR",
+    "yt": [
+      "mXeZvk1Dguw"
+    ],
+    "summary": "A campanha foi concebida pelo diretor de criação e publicitário Paschoal Fabra Neto e produzida por Anderson Lima, da PDK Filmes",
+    "addedAt": "2026-12-18T23:00:14Z"
+  },
+  {
     "id": "2026-06-26-idomed-e-instituto-y-nigrum-corpus",
     "date": "2026-06-26",
     "brand": "IDOMED e Instituto Yduqs | GP (Glass) | BRONZE (Creative Data) – Cannes 2026",
@@ -130714,6 +130738,40 @@
         "name": "Joint"
       }
     ]
+  },
+  {
+    "id": "2026-06-12-magalu-magalu-lanca-primeira-campanha-do-wh",
+    "date": "2026-06-12",
+    "brand": "Magalu",
+    "title": "Magalu lança primeira campanha do WhatsApp da Lu",
+    "agency": "WhatsApp",
+    "source": "ABC da Comunicação",
+    "url": "https://www.abcdacomunicacao.com.br/magalu-lanca-primeira-campanha-do-whatsapp-da-lu/",
+    "region": "Brasil",
+    "cc": "BR",
+    "yt": [
+      "hDuhx8lEl7Q"
+    ],
+    "summary": "De olho na audiência do início dos jogos de futebol, o Magalu aproveitou esta quinta-feira, 11, para colocar no ar a primeira campanha publicitária do WhatsApp da Lu, ferramenta pioneira de IA Commerce que permite que os clientes realizem…",
+    "addedAt": "2026-12-18T23:00:14Z"
+  },
+  {
+    "id": "2026-06-12-decolar-decolar-lanca-campanha-90-minutos-de",
+    "date": "2026-06-12",
+    "brand": "Decolar",
+    "title": "Decolar lança campanha “90 Minutos de Ofertas” com Vampeta e aposta em Inteligência Artificial na produção de filmes para o maior torneio de futebol do mundo",
+    "agency": "YouDare",
+    "source": "ABC da Comunicação",
+    "url": "https://www.abcdacomunicacao.com.br/decolar-lanca-campanha-90-minutos-de-ofertas-com-vampeta-e-aposta-em-inteligencia-artificial-na-producao-de-filmes-para-o-maior-torneio-de-futebol-do-mundo/",
+    "region": "Brasil",
+    "cc": "BR",
+    "yt": [
+      "lVWu1ZsGUPc",
+      "owlJziLHBq0",
+      "VxH-sA3blcE"
+    ],
+    "summary": "Na Decolar – travel tech líder na América Latina e parte do ecossistema Prosus –, as ativações para o maior campeonato de futebol do mundo ganham uma abordagem que une tecnologia, entretenimento e proximidade com o consumidor.",
+    "addedAt": "2026-12-18T23:00:14Z"
   },
   {
     "id": "2026-06-12-netflix-argentina-netflix-argentina-lanza-la-campana-c",
@@ -214125,6 +214183,67 @@
     ]
   },
   {
+    "id": "2025-11-20-kindle-kindle-lanza-la-campana-moments-in-l",
+    "date": "2025-11-20",
+    "brand": "Kindle",
+    "title": "Kindle lanza la campaña ‘Moments in Listory’ para Kindle Scribe, con la que revive a escritores como Federico García Lorca o William Shakespeare",
+    "agency": "",
+    "source": "marketinginsiderreview.com",
+    "url": "https://marketinginsiderreview.com/amazon-kindle-lanza-la-campana-moments-in-listory-para-kindle-scribe/",
+    "region": "Global",
+    "cc": "",
+    "image": "https://marketinginsiderreview.com/wp-content/uploads/2025/11/campana-moments-in-listory-kindle-scribe.jpg",
+    "images": [
+      "https://marketinginsiderreview.com/wp-content/uploads/2025/11/campana-moments-in-listory-kindle-scribe.jpg"
+    ],
+    "story": [
+      "Amazon Kindle lançou a campanha Moments in Listory para Kindle Scribe, com a qual revive escritores como Federico García Lorca, William Shakespeare ou Florence Nightingale, e trata da “importância de fazer anotações”, conforme informa um comunicado enviado à mídia hoje, quinta-feira, 20 de novembro de 2025.",
+      "Assim, “para demonstrar esta conexão eterna entre mente e anotações, a Amazon fez parceria com o historiador e co-apresentador do podcast The Rest is History, Dominic Sandbrook, com uma campanha global que explora como alguns dos grandes pensadores da história poderiam ter organizado suas ideias usando ferramentas modernas como o Kindle Scribe”.",
+      "“Você pode aprender muito sobre uma pessoa com suas anotações, anotações e rabiscos, ainda mais do que com horas de discursos ou pilhas de cartas.",
+      "É por isso que é muito divertido especular sobre o que poderemos descobrir nas listas de tarefas das grandes pessoas da história. Que pequenas pistas históricas poderíamos encontrar nos rabiscos de William Shakespeare ou nos desenhos de Cleópatra? E quão mais fácil sua vida teria sido se, como nós, você pudesse recorrer a um Kindle Scribe para organizar todos os seus…",
+      "Trabalhando em estreita colaboração com Sandbrook, a Amazon “trouxe essas mentes históricas para a era digital, reimaginando seus notebooks por meio dos recursos do Kindle Scribe” para a campanha Moments in Listery. Especificamente:",
+      "“Desde um simples rabisco até uma extensa lista de tarefas, a arte de escrever conectou as maiores conquistas da humanidade ao longo dos séculos”, afirma a nota.",
+      "Assim, a Amazon Kindle divulgou um novo estudo que mostra que “esse hábito atemporal continua tão poderoso como sempre, já que 85% dos espanhóis ainda criam listas de tarefas e fazem anotações, assim como tem sido feito há séculos, incluindo as mentes mais icônicas da história ao longo dos anos”.",
+      "O estudo revela também que 81% das pessoas em Espanha acreditam que se lembram das coisas de forma mais eficaz quando as escrevem.",
+      "E acrescenta que “os espanhóis modernos mencionam sentir-se mais organizados (55%), não esquecer informações importantes (47%) e manter o controlo ao longo do dia (21%) como os principais benefícios de tomar notas, o que destaca como a escrita continua a aumentar a produtividade ao longo dos séculos”.",
+      "«Apesar de viver na era digital, mais de três quartos (82%) das pessoas em Espanha ainda dependem de pedaços de papel para tomar notas. Muitos utilizam o que têm em mãos: 62% escrevem em papel reciclado, envelopes ou recibos, enquanto 72% utilizam post-its."
+    ],
+    "summary": "Kindle lança a campanha 'Moments in Listory' para Kindle Scribe, com a qual revive escritores como Federico García Lorca ou William Shakespeare.",
+    "addedAt": "2026-12-18T23:00:14Z"
+  },
+  {
+    "id": "2025-11-20-el-almendro-el-almendro-estrena-su-anuncio-de-na",
+    "date": "2025-11-20",
+    "brand": "El Almendro",
+    "title": "El Almendro estrena su anuncio de Navidad 2025, con el que sigue fiel a su mensaje ‘Vuelve a casa por Navidad’",
+    "agency": "",
+    "source": "marketinginsiderreview.com",
+    "url": "https://marketinginsiderreview.com/el-almendro-estrena-anuncio-de-navidad-2025/",
+    "region": "Global",
+    "cc": "",
+    "yt": [
+      "SuqfDPWih9A"
+    ],
+    "summary": "El Almendro estreia o seu anúncio de Natal 2025, com o qual se mantém fiel à sua mensagem 'Volte para casa no Natal'.",
+    "addedAt": "2026-12-18T23:00:14Z"
+  },
+  {
+    "id": "2025-11-20-juguettos-juguettos-lanza-la-campana-de-navida",
+    "date": "2025-11-20",
+    "brand": "Juguettos",
+    "title": "Juguettos lanza la campaña de Navidad 2025 titulada ‘JugueMos’: una «llamada a reconectar con la infancia»",
+    "agency": "",
+    "source": "marketinginsiderreview.com",
+    "url": "https://marketinginsiderreview.com/juguettos-estrena-anuncio-de-navidad-2025-juguemos/",
+    "region": "Global",
+    "cc": "",
+    "yt": [
+      "r_x-OxNNV1g"
+    ],
+    "summary": "Juguettos lança a campanha de Natal 2025 intitulada ‘JugueMos’: um “chamado para se reconectar com a infância”.",
+    "addedAt": "2026-12-18T23:00:14Z"
+  },
+  {
     "id": "2025-11-20-rottnest-express-rottnest-express-launches-when-it-s",
     "date": "2025-11-20",
     "brand": "Rottnest Express",
@@ -214548,6 +214667,39 @@
         "summary": "Con Emma Hayes a la cabeza, la acción desafía a los jugadores de Football Manager 26 a demostrar su talento táctico en el juego para ganar cursos de entrenamiento de la UEFA y pasantías en clubes de la WSL, combatiendo la falta de mujeres en el puesto de entrenador."
       }
     }
+  },
+  {
+    "id": "2025-11-19-sorteo-extraordinari-loterias-y-apuestas-del-estado-estre",
+    "date": "2025-11-19",
+    "brand": "Sorteo Extraordinario",
+    "title": "Loterías y Apuestas del Estado estrena la campaña del Sorteo Extraordinario de Navidad 2025, ‘Décimo enmarcado’",
+    "agency": "",
+    "source": "marketinginsiderreview.com",
+    "url": "https://marketinginsiderreview.com/decimo-enmarcado-anuncio-sorteo-extraordinario-de-navidad-2025/",
+    "region": "Global",
+    "cc": "",
+    "yt": [
+      "4T3SBWmzPJc",
+      "tdyPyA-G4Q4"
+    ],
+    "summary": "Loterias e Apostas Estaduais lançam a campanha Sorteio Extraordinário de Natal 2025, ‘Décima Emoldurada’.",
+    "addedAt": "2026-12-18T23:00:14Z"
+  },
+  {
+    "id": "2025-11-19-bizum-bizum-estrena-la-campana-no-comparta",
+    "date": "2025-11-19",
+    "brand": "Bizum",
+    "title": "Bizum estrena la campaña ‘No compartas más de la cuenta’ para poner en valor su «facilidad y seguridad de pago»",
+    "agency": "",
+    "source": "marketinginsiderreview.com",
+    "url": "https://marketinginsiderreview.com/bizum-estrena-campana-no-compartas-mas-de-la-cuenta/",
+    "region": "Global",
+    "cc": "",
+    "yt": [
+      "pYMxrn3kJfc"
+    ],
+    "summary": "Bizum lança a campanha ‘Não compartilhe mais do que o necessário’ para destacar sua “facilidade e segurança de pagamento”.",
+    "addedAt": "2026-12-18T23:00:14Z"
   },
   {
     "id": "2025-11-19-stranger-things-top-des-activations-marketing-pour-s",
@@ -215484,6 +215636,38 @@
         ]
       }
     }
+  },
+  {
+    "id": "2025-11-17-esic-university-esic-university-lanza-una-campana-ll",
+    "date": "2025-11-17",
+    "brand": "ESIC University",
+    "title": "ESIC University lanza una campaña llamada ‘Pedimos disculpas’ para afirmar que «es culpable del talento formado» en la entidad",
+    "agency": "",
+    "source": "marketinginsiderreview.com",
+    "url": "https://marketinginsiderreview.com/esic-university-lanza-campana-corporativa-pedimos-disculpas/",
+    "region": "Global",
+    "cc": "",
+    "yt": [
+      "rcbSspdlOMw"
+    ],
+    "summary": "A Universidade ESIC lança uma campanha denominada 'Pedimos desculpas' para afirmar que “é culpada pelo impacto do marketing na sociedade e no talento formado” na entidade.",
+    "addedAt": "2026-12-18T23:00:14Z"
+  },
+  {
+    "id": "2025-11-17-la-fundacion-aladina-la-fundacion-aladina-lanza-el-spot-l",
+    "date": "2025-11-17",
+    "brand": "La Fundación Aladina",
+    "title": "La Fundación Aladina lanza el spot ‘La Casita de Juguete’ para recaudar fondos para construir la Casa Aladina",
+    "agency": "",
+    "source": "marketinginsiderreview.com",
+    "url": "https://marketinginsiderreview.com/fundacion-aladina-lanza-spot-la-casita-de-juguete/",
+    "region": "Global",
+    "cc": "",
+    "yt": [
+      "Nx5E3q-Cvu0"
+    ],
+    "summary": "A Fundação Aladina lança o spot 'La Casita de Juguete' para arrecadar fundos para a construção da Casa Aladina, um centro para crianças e adolescentes com câncer e suas famílias.",
+    "addedAt": "2026-12-18T23:00:14Z"
   },
   {
     "id": "2025-11-17-pssm-france-etre-gentil-ca-change-des-vies-la-no",
@@ -265418,6 +265602,21 @@
     ]
   },
   {
+    "id": "2025-05-09-heineken-heineken-lance-une-campagne-celebran",
+    "date": "2025-05-09",
+    "brand": "Heineken",
+    "title": "Heineken lance une campagne célébrant la diversité des bars",
+    "agency": "Publicis Conseil",
+    "source": "J'ai un pote dans la com",
+    "url": "https://jai-un-pote-dans-la.com/heineken-campagne-bars-diversite-publicis-conseil/",
+    "region": "França",
+    "cc": "FR",
+    "video": "https://www.instagram.com/reel/DJRcDPwvb_l/",
+    "image": "https://jai-un-pote-dans-la.com/wp-content/uploads/2025/05/JUPDLC-VML-tomorrow-s-commerce-predictions-rapport-24-3.jpg",
+    "summary": "A Heineken lança uma nova campanha nacional assinada pelo Publicis Conseil, celebrando a diversidade de locais onde pode saborear a sua famosa cerveja estrela vermelha.",
+    "addedAt": "2026-12-18T23:00:14Z"
+  },
+  {
     "id": "2025-05-09-lyon-s-tea-bold-studios-reignites-popular-tagli",
     "date": "2025-05-09",
     "brand": "Lyon’s Tea",
@@ -268942,6 +269141,37 @@
         "name": "Studio Pond"
       }
     ]
+  },
+  {
+    "id": "2025-04-24-rsf-voila-ou-va-votre-argent-la-nouvelle",
+    "date": "2025-04-24",
+    "brand": "RSF",
+    "title": "« Voilà où va votre argent » : la nouvelle campagne de RSF et The Good Company",
+    "agency": "",
+    "source": "J'ai un pote dans la com",
+    "url": "https://jai-un-pote-dans-la.com/rsf-the-good-company-campagne-dons-2025/",
+    "region": "França",
+    "cc": "FR",
+    "image": "https://jai-un-pote-dans-la.com/wp-content/uploads/2025/04/the-good-company-rsf.jpg",
+    "images": [
+      "https://jai-un-pote-dans-la.com/wp-content/uploads/2025/04/the-good-company-rsf.jpg",
+      "https://jai-un-pote-dans-la.com/wp-content/uploads/2025/04/brandiiing-18-2.jpg",
+      "https://jai-un-pote-dans-la.com/wp-content/uploads/2025/04/the-good-company-reporters-sans-frontieres.jpg"
+    ],
+    "story": [
+      "Desde 18 de abril de 2025, a Repórteres Sem Fronteiras e a agência The Good Company uniram forças para uma nova campanha nacional que apela ao uso concreto de doações.",
+      "Através de imagens poderosas transmitidas na imprensa e digitalmente, a operação destaca as ações realizadas no terreno para proteger a liberdade de imprensa e os jornalistas em todo o mundo.",
+      "Depois de uma primeira colaboração em 2024, os Repórteres Sem Fronteiras (RSF) e a The Good Company unem mais uma vez forças para aumentar a sensibilização e mobilizar-se em torno da liberdade de informação.",
+      "Chamada “É para onde vai o seu dinheiro”, esta nova campanha levanta o véu sobre o uso concreto das doações feitas em benefício dos Repórteres Sem Fronteiras (RSF).",
+      "Proteção de repórteres em zonas de conflito, libertação de jornalistas reféns e financiamento de um satélite para garantir o acesso à informação gratuita nos territórios ocupados: três imagens personificam estas missões essenciais.",
+      "Uma operação empenhada e transparente, veiculada desde 18 de abril na imprensa nacional e nas redes sociais. Transmitida desde 18 de abril de 2025, a campanha dirige-se a um público alargado através de diversos canais: na imprensa revista nacional, digitalmente e nas redes sociais.",
+      "Um sistema multicanal projetado para conscientizar, desafiar e engajar em torno da causa defendida pela RSF. Fiel à sua abordagem criativa e responsável, The Good Company tem apostado em recursos visuais explícitos e diretos para promover o trabalho de campo realizado pela associação.",
+      "Chamada “É para onde vai o seu dinheiro”, esta campanha baseia-se numa questão universal: quando você faz uma doação, para onde vai realmente o dinheiro?",
+      "A RSF e a The Good Company respondem com uma série de três imagens impactantes que ilustram diretamente as ações concretas que a organização realiza graças às doações.",
+      "Proteção de jornalistas em zonas de guerra, libertação de profissionais da comunicação social feitos reféns e financiamento de um satélite para garantir informação gratuita na Rússia e na Ucrânia ocupada: três grandes compromissos ilustrados para nos lembrar da importância de cada contribuição."
+    ],
+    "summary": "Desde 18 de abril de 2025, a Repórteres Sem Fronteiras e a agência The Good Company uniram forças para uma nova campanha nacional que apela ao uso concreto de doações.",
+    "addedAt": "2026-12-18T23:00:14Z"
   },
   {
     "id": "2025-04-24-indian-smes-fedex-reinforces-support-for-indian",
@@ -393094,7 +393324,8 @@
           "Kris Clarkin, director creativo de Boys + Girls, añade: \"No hay duda de que esta campaña es importante por todas las razones correctas. Al transmitir un mensaje y un tono realmente positivos e inclusivos, creemos que este trabajo puede ayudar a mostrar los grandes beneficios del patrocinio comunitario para todos en Irlanda\"."
         ]
       }
-    }
+    },
+    "image": "https://www.adworld.ie/wp-content/uploads/2023/02/OPEN-COMMUNITY.jpg"
   },
   {
     "id": "2023-02-23-sc-braga-fazoteudestino",
@@ -395863,6 +396094,51 @@
     ]
   },
   {
+    "id": "2023-01-27-aer-lingus-droga5-dublin-rolls-out-new-communic",
+    "date": "2023-01-27",
+    "brand": "Aer Lingus",
+    "title": "Droga5 Dublin Rolls Out New Communications Platform & Campaign for Aer Lingus",
+    "agency": "Dublin",
+    "source": "Adworld.ie",
+    "url": "https://www.adworld.ie/2023/01/27/droga5-rolls-out-new-brand-platform-campaign-for-aer-lingus/",
+    "region": "Irlanda",
+    "cc": "IE",
+    "yt": [
+      "WpZealrSwTg"
+    ],
+    "summary": "A Droga5 Dublin criou uma nova plataforma de comunicação e campanha para a Aer Lingus.",
+    "addedAt": "2026-12-18T23:00:14Z"
+  },
+  {
+    "id": "2023-01-27-oatly-s-first-irish-talon-phd-collaborate-for-oatly-s-fi",
+    "date": "2023-01-27",
+    "brand": "Oatly’s First Irish",
+    "title": "Talon & PHD Collaborate for Oatly’s First Irish OOH Campaign",
+    "agency": "Oatly",
+    "source": "Adworld.ie",
+    "url": "https://www.adworld.ie/2023/01/27/talon-phd-collaborate-for-oatlys-first-irish-ooh-campaign/",
+    "region": "Irlanda",
+    "cc": "IE",
+    "images": [
+      "https://www.adworld.ie/wp-content/uploads/2023/01/202302-OATLY-MILK-its-like-milk-but-made-for-humans-Luas-Tram-Dom-external-1-4G.jpg",
+      "https://www.adworld.ie/wp-content/uploads/2023/01/202302-OATLY-MILK-its-like-milk-but-made-for-humans-240-Ranelagh-1-1A.jpg",
+      "https://www.adworld.ie/wp-content/uploads/2023/01/202302-OATLY-MILK-its-like-milk-but-made-for-humans-Hanging-banners-Heuston-station-1-5A.jpg"
+    ],
+    "story": [
+      "A agência de mídia out-of-home (OOH) Talon fez parceria com a PHD para lançar uma grande campanha para a empresa de bebidas de aveia Oatly, a primeira campanha OOH irlandesa da marca.",
+      "A campanha OOH incluiu formatos de alto impacto em Dublin, incluindo a icônica folha Ranelagh 240, uma aquisição da Heuston Station, um Luas Tram Domination interno e um envoltório completo de Luas, entre outros formatos de capa e frequência.",
+      "A campanha coincidiu com uma nova investigação encomendada pela Oatly que revela que o consumo de lacticínios à base de plantas e alternativas à carne parece destinado a atingir o mainstream na Irlanda em 2023. A pesquisa revelou que três em cada dez adultos irlandeses estão a planear mudar para alimentos e bebidas mais à base de plantas este ano.",
+      "Oatly é a bebida de aveia que mais cresce na categoria vegetal. “Tem sido incrível fazer parceria com a Oatly em seu primeiro empreendimento em publicidade Out of Home na Irlanda durante o Veganuary – um momento extremamente importante no calendário para a marca poder interagir com os consumidores.",
+      "As campanhas internacionais da Oatly são verdadeiramente icónicas, por isso tem sido incrível ajudá-los a dar vida à sua visão no mercado irlandês.",
+      "O domínio do bonde Luas e a aquisição da estação Heuston criam experiências imersivas imperdíveis para os consumidores”, afirma Bebhinn Maguire, gerente de clientes da Talon Ireland.",
+      "“Estamos entusiasmados por trabalhar com agências como a Talon para ajudar a realizar a nossa primeira campanha de grande marca na Irlanda, aumentando a consciência sobre a disponibilidade e os benefícios das alternativas vegetais aos laticínios”, disse Bryan Carroll, gerente geral da Oatly no Reino Unido e na Irlanda.",
+      "“Na Oatly, queremos tornar mais fácil para as pessoas fazerem pequenas mudanças em sua dieta, e isso significa criar produtos que não exijam comprometimento de sabor, desempenho ou nutrição.",
+      "As alterações climáticas são o desafio mais significativo que enfrentamos, e cientistas e investigadores concordam que devemos reduzir o nosso consumo de alimentos de origem animal para o benefício do nosso planeta e da nossa saúde”, afirma."
+    ],
+    "summary": "A agência de mídia out-of-home (OOH) Talon fez parceria com a PHD para lançar uma grande campanha para a empresa de bebidas de aveia Oatly, a primeira campanha OOH irlandesa da marca.",
+    "addedAt": "2026-12-18T23:00:14Z"
+  },
+  {
     "id": "2023-01-27-hyundai-evs-kevin-bacon-s-no-doofus-dad-in-fun-a",
     "date": "2023-01-27",
     "brand": "Hyundai EVs",
@@ -395937,6 +396213,68 @@
         "name": "Filmic Art, Stockholm, Sweden"
       }
     ]
+  },
+  {
+    "id": "2023-01-20-guinness-six-nations-virgin-media-television-rte-form-his",
+    "date": "2023-01-20",
+    "brand": "Guinness Six Nations",
+    "title": "Virgin Media Television & RTÉ Form Historic Commercial Partnership for Guinness Six Nations",
+    "agency": "Vodafone The Guinness Six Nations",
+    "source": "Adworld.ie",
+    "url": "https://www.adworld.ie/2023/01/20/virgin-media-television-rte-form-historic-commercial-partnership-for-guinness-six-nations/",
+    "region": "Irlanda",
+    "cc": "IE",
+    "images": [
+      "https://www.adworld.ie/wp-content/uploads/2023/01/4329-052.jpg",
+      "https://www.adworld.ie/wp-content/uploads/2023/01/image002.jpg",
+      "https://www.adworld.ie/wp-content/uploads/2023/01/4329-022.jpg",
+      "https://www.adworld.ie/wp-content/uploads/2023/01/4329-034.jpg"
+    ],
+    "story": [
+      "Com um grande ano reservado para o rugby irlandês, com o Guinness Six Nations começando em duas semanas e o RWC2023 programado para acontecer na França ainda este ano, um pouco da história da transmissão foi feita fora do campo esta semana, quando a Virgin Media Television e a RTÉ se uniram para uma parceria comercial para transmitir todos os jogos das Seis Nações da Irlanda em transmissão gratuita.",
+      "Os detalhes da parceria comercial foram revelados esta semana em uma reunião do setor com os principais anunciantes e compradores de mídia das agências locais para a ocasião histórica.",
+      "Como parte da colaboração, a cobertura do Guinness Six Nations Men’s Rugby na RTÉ e na Virgin Media Television será patrocinada pela Vodafone.",
+      "O Guinness Six Nations começa no dia 4 de fevereiro com a partida de abertura da Irlanda contra o País de Gales e termina no dia 18 de março com a partida final do torneio – Irlanda contra Inglaterra no Aviva Stadium.",
+      "Falando sobre a parceria comercial, Ian Byrne, diretor de empresas digitais e comerciais da Virgin Media Television disse: “Em primeiro lugar, gostaria de agradecer aos nossos anunciantes e clientes pelo seu apoio em 2022, especialmente quando entramos no segundo ano desta colaboração de muito sucesso com a RTÉ Media Sales.",
+      "“A Virgin Media Solutions está encantada com os resultados em 2022 e, mais importante, com a forma como trabalhamos bem juntos para garantir que entregaremos uma experiência perfeita no Torneio das Seis Nações para nossos clientes e anunciantes.",
+      "O torneio em si teve um desempenho excelente em 2022, atingindo 2,5 milhões de espectadores e proporcionando uma quota média de visualização de 41% para todos os jogos e uma quota de visualização de 59% para os jogos da Irlanda.",
+      "Este ano, ambas as casas de vendas continuaram a desenvolver a proposta partilhada e tem havido muito diálogo construtivo nos bastidores para garantir que este conceito seja adequado a todas as partes interessadas locais da transmissão televisiva irlandesa em 2023 e para quaisquer oportunidades futuras em que a RTÉ e a Virgin Media Television possam trabalhar juntas no futuro.”",
+      "Geraldine O’Leary, diretora comercial da RTÉ acrescenta: “Estou absolutamente encantada por termos celebrado a colaboração geral entre a RTÉ e a Virgin Media Television e por assinalar a importância da parceria comercial.",
+      "Foi um dia especial e tivemos o prazer de compartilhar a ocasião com agências valiosas e parceiros clientes.”"
+    ],
+    "summary": "Com um grande ano reservado para o rugby irlandês, com o Guinness Six Nations começando em duas semanas e o RWC2023 programado para acontecer na França ainda este ano, um pouco da história da transmissão foi feita fora do campo esta semana, quando a Virgin…",
+    "addedAt": "2026-12-18T23:00:14Z"
+  },
+  {
+    "id": "2023-01-20-prompting-spending-ooh-top-for-prompting-spending-on-ke",
+    "date": "2023-01-20",
+    "brand": "Prompting Spending",
+    "title": "OOH Top for Prompting Spending on Key Occasions",
+    "agency": "",
+    "source": "Adworld.ie",
+    "url": "https://www.adworld.ie/2023/01/20/ooh-top-for-prompting-spending-on-key-occasions/",
+    "region": "Irlanda",
+    "cc": "IE",
+    "images": [
+      "https://www.adworld.ie/wp-content/uploads/2023/01/Cadbury-St.-Patrick.jpg",
+      "https://www.adworld.ie/wp-content/uploads/2023/01/All-adults-formals.jpg",
+      "https://www.adworld.ie/wp-content/uploads/2023/01/Key-Seasonal-Events-2023.jpg",
+      "https://www.adworld.ie/wp-content/uploads/2023/01/Crunchy-Nut.jpg"
+    ],
+    "story": [
+      "Colum Harmon, diretor de marketing do PML Group com o Out \\ Look on Out of Home desta semana. Como parte da série de pesquisas iQ em andamento do Grupo PML, fizemos uma parceria com a Ipsos e revisitamos nosso Estudo de Impacto na Mídia, no qual foram entrevistados 300 residentes de Dublin com idades entre 16 e 54 anos.",
+      "O estudo investiga a potencial eficácia futura da mídia em alcançar e influenciar o público nos próximos meses.",
+      "As principais ocasiões de consumo, como o Dia dos Namorados, o Dia das Mães, a Páscoa, etc., são oportunidades cruciais para as marcas influenciarem as decisões de compra, estando disponíveis física e mentalmente para os consumidores.",
+      "As descobertas apontam que a mídia OOH é a mais eficaz em impulsionar a disponibilidade mental para marcas em vários grupos demográficos, na preparação para esses eventos sazonais significativos.",
+      "Para todo o grupo de entrevistados, os outdoors são considerados a forma mais eficaz de publicidade para levar os entrevistados a fazer uma compra associada a eventos sazonais. Numa escala de eficácia de 1 a 5, 53% dos entrevistados deram aos outdoors uma classificação de 4 ou 5, ou seja, os mais eficazes.",
+      "Logo atrás, em segundo lugar, estavam os anúncios de pontos de ônibus, com 51%, seguidos pelas mídias sociais e laterais de ônibus, com 48%. Quando se trata de pessoas entre 16 e 24 anos, as mídias sociais estão um pouco à frente dos pontos de ônibus e dos sites, com as laterais dos ônibus e os outdoors constituindo os 5 principais canais para essa faixa etária.",
+      "Embora alguns outros meios de comunicação social tenham um forte desempenho junto de públicos específicos, como a televisão, entre o grupo etário com mais de 45 anos, os formatos Out of Home são os mais consistentemente representados entre todos os grupos etários, com os formatos Outdoor a figurarem entre os dois primeiros entre todas as idades.",
+      "Outdoors e laterais de ônibus são os dois principais canais entre o grupo de 25 a 44 anos. Os eventos sazonais pós-pandemia são uma oportunidade valiosa para amigos e familiares se reunirem e compartilharem alegria.",
+      "Para as marcas, o OOH representa a oportunidade de envolver os consumidores e desempenhar um papel na alavancagem desse sentimento de alegria e união – o sentimento de experiência comunitária.",
+      "O conteúdo dinâmico contextualmente relevante é um canal poderoso para as marcas entreterem e informarem os consumidores nas semanas, dias e horas anteriores a tais ocasiões."
+    ],
+    "summary": "Colum Harmon, diretor de marketing do PML Group com o Out \\ Look on Out of Home desta semana.",
+    "addedAt": "2026-12-18T23:00:14Z"
   },
   {
     "id": "2023-01-19-bmw-china-bmw-china-celebrates-the-joy-in-tran",
@@ -406592,7 +406930,19 @@
         "summary": "22feet Tribal Worldwide India creó esta última campaña para la marca de calzado deportivo y deportivo más grande de la India...",
         "ok": 2
       }
-    }
+    },
+    "story": [
+      "A nova linha de tênis está sendo lançada exclusivamente em colaboração com a Flipkart como parte da promoção Big Billion Days.",
+      "Sendo uma das primeiras marcas a trazer supertênis para a Índia com preços atraentes, a Campus, sob a égide do “Global Giri 3.0”, pretende dar início a um esforço maior para democratizar a cultura global de tênis na Índia como parte da terceira iteração de sua campanha “Global Giri”.",
+      "Prerna Aggarwal, diretora de marketing da Campus Activewear, disse: “Estamos em êxtase em anunciar o lançamento da linha de tênis #GlobalGiri, uma aspiração dos compradores da Geração Z na Índia.",
+      "Com a campanha #LeaveYourMark, pretendemos trazer à tona a história de clientes indianos que vivenciam a Moda Global com facilidade de acessibilidade, preço acessível e moda reconfortante.",
+      "Nossa visão é fornecer uma experiência verdadeiramente global, onde os clientes indianos experimentem super tênis em paletas de cores vibrantes, construídos com tecnologia de ponta a preços altamente acessíveis.",
+      "Este é um esforço para dizer ao nosso público que uma marca indiana não está operando atrasada, mas paralelamente às tendências globais.”",
+      "A coleção Global Giri 3.0 oferece sapatos ousados ​​e vibrantes com uma gama de cores atraente inspirada em designs globais com facilidade de preço e acessibilidade nas ruas indianas, onde ‘Giri’ é a atitude de supremacia e classe que captura a vibração geral da linha.",
+      "A cultura Sneaker e o rap sempre tiveram uma ligação estreita, pois ao longo da história dos tênis, os músicos sempre estrearam e exibiram seus tênis, desde Run DMC até Kanye West.",
+      "Reforçando o famoso ditado – “Quando as palavras falham, a música fala”, a marca colaborou com Tsumyoki, um dos artistas emergentes mais legais da Índia, para criar não apenas um anúncio que mostra a nova linha de tênis, mas uma peça musical e cultural de admiração que combina com a vibração da nova linha de tênis Campus.",
+      "A campanha foi conceituada pela 22feet Tribal Worldwide. Vishnu Srivatsav, Diretor Criativo Nacional, 22feet Tribal Worldwide disse: \"Quando se tratava da próxima evolução do Globalgiri do Campus, dissemos que não faríamos apenas um anúncio. Fizemos um pedaço de cultura que continua vivo."
+    ]
   },
   {
     "id": "2022-09-21-marriott-bonvoy-marriott-bonvoy-introduces-its-first",
@@ -406620,7 +406970,19 @@
         "summary": "Marriott Bonvoy ha lanzado su nueva campaña en India para celebrar el regreso de los viajes con una imagen anamórfica inmersiva...",
         "ok": 2
       }
-    }
+    },
+    "story": [
+      "O vídeo do herói foi filmado na Malásia, Indonésia, Japão e Nova Zelândia, juntamente com vídeos localizados especialmente filmados na Índia, que foram convertidos em conteúdo anamórfico envolvente.",
+      "Esses vídeos celebram o poder das viagens com momentos com os quais todos podem se identificar; desde viagens a destinos de praia ou montanhas, os vídeos locais capturam cidades como Chennai, Bengaluru, Mussoorie, Gurgaon, Kochi e Goa.",
+      "O Marriott Bonvoy convida os viajantes a fazerem sua próxima viagem e se deleitarem com esses momentos espontâneos de viagem. A instalação anamórfica interativa que ajuda a dar vida a esses vídeos foi criada pela Inventech, uma empresa do Laqshya Media Group.",
+      "Khushnooma Kapadia, Diretor Sênior de Marketing, Sul da Ásia, Marriott International, disse: “Estamos entusiasmados em lançar esta instalação externa anamórfica 3D na Índia para mostrar nossa mais nova campanha ‘Aqui’ para Marriott Bonvoy.",
+      "Como organização, estamos constantemente inovando para encontrar veículos de comunicação da nova era personalizados para um público que tem apetite por consumir narrativas que apelam às suas sensibilidades evoluídas.",
+      "Os nossos membros estão agora ansiosos por viajar e voltar à estrada e, com esta ativação imersiva, queremos ajudá-los a descobrir todos os lugares e experiências que os nossos hotéis têm para oferecer.",
+      "Esta é uma tentativa de interagir com o nosso público num formato visível de alto impacto com o conteúdo de viagens que desenvolvemos.” Sommnath Sengupta, CEO da Inventech, uma empresa do Laqshya Media Group, disse: “O formato 3D DOOH é extremamente dinâmico e envolvente.",
+      "Muda a relação com o destinatário, pois é impossível passar sem perceber. Está mudando a forma como as pessoas interagem com os anúncios; é futurista.",
+      "Com a combinação certa de arte, ciência e tecnologia, nossa equipe superqualificada, experiente e apaixonada criou a melhor experiência de usuário da categoria para o Marriott Bonvoy TG.",
+      "Nossas ideias de conteúdo imersivo e soluções de narrativa interativa para nossos clientes com tecnologia de ponta e de última geração nos diferenciam dos demais.” Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha. Digite seu endereço de e-mail no espaço abaixo."
+    ]
   },
   {
     "id": "2022-09-21-group-singapore-tbwa-group-singapore-s-new-campaign",
@@ -406663,7 +407025,19 @@
         "summary": "CARRO, con sede en Singapur, lanza su primera película de marca regional, 'A Car's Journey in Reverse', producida por el creador...",
         "ok": 2
       }
-    }
+    },
+    "story": [
+      "Lançada em Singapura, Tailândia, Indonésia e Malásia, a campanha visa elevar o conhecimento geral da marca, serviço e valores da CARRO de uma forma honesta e divertida.",
+      "Katherine Teo, chefe regional de marketing da CARRO, disse: “Esta campanha faz parte de nossos planos maiores de expansão do mercado regional e nosso objetivo é aumentar a confiança das pessoas na compra de um carro usado – principalmente, um da CARRO”.",
+      "Disse Simond Chew, líder criativo da CARRO: “O objetivo deste filme é ajudar a construir a visão de confiança da marca CARRO a longo prazo.",
+      "Na CARRO, seremos sempre verdadeiros sobre a história de um carro – através da nossa rigorosa inspeção de 160 pontos e processo de renovação de alta qualidade, garantimos que todos os carros certificados pela CARRO vendidos estarão como novos.”",
+      "Embora os carros usados ​​tenham sido rotineiramente sinalizados como a opção mais acessível e sustentável, existe uma perceção persistente de que existem riscos ocultos quando se trata de comprar carros usados ​​devido à falta de transparência sobre o seu histórico de condução e manutenção.",
+      "“A intenção do filme é dar um passo atrás, literalmente, para mostrar de forma inteligente o panorama geral; quando você compra um carro usado da CARRO, ele vem com garantia de qualidade”, disse Robert Nelk, diretor criativo associado da TBWA\\Singapura.",
+      "Christopher Hill, diretor de cinema da AppleBox Ásia, disse: “Ao inverter o filme, a história do carro se desenrola através das lentes dos proprietários anteriores do veículo – tudo, desde a manutenção regular do carro até os solavancos indesejados na estrada.”",
+      "O filme inclui cenas de possíveis danos ao interior e exterior do carro, mostrando que se houver algum defeito, a CARRO o encontra e conserta, devolvendo o carro a um estado de novo.",
+      "Para capturar esses danos ocorridos da forma mais autêntica possível, as cenas do filme foram cuidadosamente planejadas nos mínimos detalhes, com inúmeras filmagens refeitas para refletir situações cotidianas realistas.",
+      "Por exemplo, o CARRO vermelho foi conduzido contra o meio-fio inúmeras vezes por tentativa e erro por causa de um arranhão no pára-choque dianteiro (que não é muito grande nem muito pequeno), e foi conduzido várias vezes sobre uma lombada real para o derramamento perfeito de milk-shake."
+    ]
   },
   {
     "id": "2022-09-20-grey-hong-kong-grey-hong-kong-releases-protect-your",
@@ -406691,7 +407065,19 @@
         "summary": "Crest y GREY Hong Kong han lanzado una nueva película de campaña de una semana de duración en línea con el '920' Día Nacional del Cuidado Dental'...",
         "ok": 2
       }
-    }
+    },
+    "story": [
+      "Muitas vezes, só agimos quando algo dá errado primeiro, especialmente no atendimento odontológico. Quando nossas gengivas estão inchadas, escovamos os dentes com mais cuidado. Se nossas gengivas sangram depois de comer, tentamos evitar alimentos duros. Quando surge um problema, lamentamos não ter cuidado melhor dos nossos dentes.",
+      "O filme retrata três famílias de diferentes origens e idades para mostrar como Crest é o facilitador de sua vida cotidiana saudável, mas comum.",
+      "Apresenta uma jovem família de três pessoas, um casal e uma família de três gerações, cada um dando vida à crença de que todos nascemos com belos sorrisos, mas a confiança para sorrir precisa ser incentivada.",
+      "Assim como cuidar dos dentes, o filme foca nos detalhes menores e sensíveis, como seu parceiro ajudando a espremer pasta de dente para você e uma garotinha tentando escovar os dentes como o pai, mesmo sendo baixa demais para a pia.",
+      "O filme fala do sentimento e dos momentos de cuidado mútuo, assim como a Crest cuida dos seus dentes 365 dias por ano, protegendo e salvaguardando o seu lindo sorriso.",
+      "Por meio de uma série de ativações, a marca fez parceria com o canal local chinês CCTV e organizou uma aula aberta sobre conscientização pública sobre saúde bucal. O filme também foi distribuído em plataformas digitais como Weibo e TikTok.",
+      "Como resultado, a campanha transformou a atitude do público em relação aos cuidados dentários para a prevenção e não para a solução, ao mesmo tempo que remodelou a imagem da marca Crest para “protecção oral completa”. Joe Yue, parceiro criativo da GREY Hong Kong, disse: “Adoro a nova proposta da marca Crest.",
+      "A marca extrai insights de assuntos da vida real e ilustra a relação entre nascer com sorrisos e ser encorajado a sorrir. A Crest também fornece o valor emocional certo para seu grupo-alvo de consumidores.",
+      "Graças a uma melhor proteção dentária, podemos ter confiança para sorrir, rompendo as barreiras tradicionais através de uma forte empatia com a marca.” Shannon Li, vice-presidente de Saúde Oral, Grande China, P&G China, disse: “A consciência e as práticas de saúde oral dos consumidores estão a melhorar.",
+      "Este ano, a Crest amplia esse movimento ao lançar uma nova linha de produtos para atendimento odontológico com o objetivo de trazer mais proteção e mais sorrisos.” Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha. Digite seu endereço de e-mail no espaço abaixo."
+    ]
   },
   {
     "id": "2022-09-20-porte-engenharia-e-u-velho-oeste",
@@ -407411,7 +407797,17 @@
         "summary": "La aseguradora de Singapur Income ha lanzado una nueva campaña creada por BBH Singapore para recordar a la gente cómo es el cuidado real...",
         "ok": 2
       }
-    }
+    },
+    "story": [
+      "Num mundo onde as expressões de cuidado foram reduzidas a “gostos”, “abraços” e “corações” virtuais, a campanha assume uma posição contra apenas o “cuidado virtual”, ao mesmo tempo que destaca o cuidado real tangível e o apoio atencioso que a Income proporciona aos seus clientes e à comunidade mais ampla de Singapura.",
+      "Isto inclui fornecer assistência urgente em acidentes com a Orange Force; fornecer cobertura oncológica a idosos até aos 84 anos; fornecendo mais de 50.000 esquemas de apoio a famílias de baixa renda durante a Covid-19 e prometendo US$ 100 milhões para apoiar os necessitados.",
+      "Embora a campanha cubra todos os principais pontos de contato, incluindo Starhub EPL, Golden Village, outdoor, ela também tem um manifesto extenso para encabeçar a campanha, que foi lançado no The Straits Times e Lianhe Zaobao em 3 de setembro.",
+      "Dhiren Amin, diretor de marketing da Income, disse: \"O DNA da Income é estar presente para as pessoas, nos bons e nos maus momentos. Sempre se tratou de cuidar dos cingapurianos, com ações reais que proporcionam a proteção financeira de que necessitam.",
+      "Para fortalecer ainda mais a confiança depositada em nós, sentimos que era o momento apropriado para falar sobre os atos de verdadeiro cuidado da Income.”",
+      "Khairul Mondzi, Diretor Executivo de Criação da BBH Cingapura, disse: \"Esta campanha nos fez questionar como somos todos culpados de tocar, digitar e clicar em enviar para mostrar cuidado uns com os outros. Mas a verdade é que mostrar cuidado não é apenas enviar emojis e textos.",
+      "É estar presente para alguém que precisa de apoio, de verdade. E acreditamos que a Income, como marca, realmente se preocupa com a comunidade de Singapura, através de atos de cuidado real que vão além do mundo digital.” Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha.",
+      "Digite seu endereço de e-mail no espaço abaixo. Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha. Digite seu endereço de e-mail no espaço abaixo."
+    ]
   },
   {
     "id": "2022-09-07-nz-opera-nz-opera-s-new-macbeth-campaign-stir",
@@ -407547,7 +407943,35 @@
         "summary": "Asahi Super Dry, la cerveza número uno de Japón, trae el sabor refrescante del Japón moderno a Australia con un...",
         "ok": 2
       }
-    }
+    },
+    "story": [
+      "Nenhuma cidade é mais viva que Tóquio. Em cada esquina, em cada porta, há algo inesperado.",
+      "Solidificando a marca como um ícone global do Japão progressista, esta ideia está no centro da nova campanha de comunicação da Asahi Super Dry – Beyond Expected – que convida o nosso público a ir além do comum e continuar a explorar novas ideias e experiências.",
+      "No filme principal da campanha, Asahi Super Dry leva os consumidores numa viagem explorando o mundo inesperado e vibrante do Japão moderno.",
+      "Apresentando o sabor único, crocante e “super seco” da Asahi Super Dry, Beyond Expected é a maior campanha na história da marca e é apoiada por investimentos significativos para aproveitar o crescimento da cerveja nos últimos anos.",
+      "Só nos últimos dois anos, a marca cresceu quase 20% em volume nos canais de varejo e locais na Austrália combinados. Inspirados pelo saquê seco, os mestres cervejeiros japoneses redefiniram a categoria de cerveja quando lançaram a primeira cerveja super seca do mundo em 1987.",
+      "Seco e crocante, com um final rápido e limpo, deixa você revigorado e pronto para o próximo gole, a próxima mordida na comida ou a próxima descoberta.",
+      "O criativo Beyond Expected centra-se na expectativa do consumidor sobre o sabor da cerveja típica e como a Asahi Super Dry oferece um sabor super seco único, como nenhum outro.",
+      "Afirma Kym Bonollo, responsável pelas marcas internacionais da Asahi Beverages: “O mundo em que vivemos mudou e isso reflete-se na forma como os consumidores procuram experiências de consumo enriquecedoras, tanto dentro como fora de casa.",
+      "O Asahi Super Dry continua a registar um forte crescimento dentro e fora do estabelecimento e o seu sabor único e refrescante, aliado à forte proveniência, é uma prova da sua popularidade entre os consumidores.",
+      "Como marca, a nossa filosofia é que você aproveite ao máximo a vida, não seguindo o caminho, mas explorando e reinventando o futuro. Não há país no mundo que faça isso melhor do que o Japão moderno.” Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha."
+    ]
+  },
+  {
+    "id": "2022-08-31-oppo-indonesia-oppo-indonesia-releases-new-tvc-feat",
+    "date": "2022-08-31",
+    "brand": "OPPO Indonesia",
+    "title": "OPPO Indonesia releases new TVC featuring youth icon Cinta Laura via Seven Sunday Films",
+    "agency": "Seven Sunday Films",
+    "source": "Campaign Brief Asia",
+    "url": "https://campaignbriefasia.com/2022/08/31/oppo-indonesia-releases-new-tvc-featuring-youth-icon-cinta-laura-via-seven-sunday-films/",
+    "region": "Indonésia",
+    "cc": "ID",
+    "yt": [
+      "aA_b6E1qZgY"
+    ],
+    "summary": "O diretor da Seven Sunday Films, Anggur, dirigiu o mais recente Reno8 TVC para OPPO....",
+    "addedAt": "2026-12-18T23:00:14Z"
   },
   {
     "id": "2022-08-31-cufa-e-fna-vote-nelas",
@@ -407856,6 +408280,22 @@
     }
   },
   {
+    "id": "2022-08-29-the-chariot-agency-the-chariot-agency-releases-national",
+    "date": "2022-08-29",
+    "brand": "The Chariot Agency",
+    "title": "The Chariot Agency releases National Day tribute film to Malaysians for TikTok",
+    "agency": "",
+    "source": "Campaign Brief Asia",
+    "url": "https://campaignbriefasia.com/2022/08/30/the-chariot-agency-releases-national-day-tribute-film-to-malaysians-for-tiktok/",
+    "region": "Malásia",
+    "cc": "MY",
+    "yt": [
+      "N3lmofB9S0U"
+    ],
+    "summary": "O TikTok está celebrando os pequenos hábitos e “padrões” peculiares dos malaios em seu mais novo filme para a Nação da Malásia...",
+    "addedAt": "2026-12-18T23:00:14Z"
+  },
+  {
     "id": "2022-08-29-gatorade-beyonce-salutes-serena-in-this-u-s-o",
     "date": "2022-08-29",
     "brand": "Gatorade",
@@ -407906,6 +408346,49 @@
       }
     },
     "images": []
+  },
+  {
+    "id": "2022-08-26-bank-mandiri-epic-idea-indonesia-demonstrates-the",
+    "date": "2022-08-26",
+    "brand": "Bank Mandiri",
+    "title": "EPIC IDEA Indonesia demonstrates the simplicity of Bank Mandiri’s KOPRA via new campaign",
+    "agency": "",
+    "source": "Campaign Brief Asia",
+    "url": "https://campaignbriefasia.com/2022/08/26/epic-idea-indonesia-demonstrates-the-simplicity-of-bank-mandiris-kopra-via-new-campaign/",
+    "region": "Indonésia",
+    "cc": "ID",
+    "image": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2022/08/BANK-MANDIRI-LAUNCHED-KOPRA1-1024x571.jpg",
+    "images": [
+      "https://campaignbriefasia.com/wp-content/uploads/sites/2/2022/08/BANK-MANDIRI-LAUNCHED-KOPRA1-1024x571.jpg",
+      "https://campaignbriefasia.com/wp-content/uploads/sites/2/2022/08/BANK-MANDIRI-LAUNCHED-KOPRA2.jpg",
+      "https://campaignbriefasia.com/wp-content/uploads/sites/2/2022/08/BANK-MANDIRI-LAUNCHED-KOPRA3.jpg"
+    ],
+    "story": [
+      "Os três curtas-metragens criados via EPIC IDEA mostram os recursos de cada transação comercial, antes de fazerem a transição abrupta para os bastidores, demonstrando a facilidade e simplicidade do KOPRA.",
+      "Max Roza, Diretor Criativo da EPIC IDEA, disse: “Quando fomos escolhidos como agência de publicidade para executar o projeto, eles decidiram esclarecer a percepção criando um vídeo que pudesse ser de fácil digestão, criando a mensagem de comunicação de como KOPRA é um sistema cooperativo para empresários realizarem diversas transações e desenvolverem seus negócios, pois consiste em funcionalidades fáceis e rápidas de operar.",
+      "Para fazer com que o vídeo tenha mais poder de parada para seu público-alvo, eles querem ir longe dos típicos anúncios bancários formais e adotar uma abordagem mais espirituosa”",
+      "“O vídeo é uma série de três comerciais de 15 segundos que se parece com um comercial bancário normal que comunica os principais recursos de forma muito curta, por isso termina antes mesmo de o vídeo terminar.",
+      "Mas o que acontece depois disso é que, em cada parte, há uma representação dos bastidores, onde o diretor do filme, o editor e outras equipes de produção ficaram surpresos com o quão simples e curtos os anúncios KOPRA são”, acrescentou Audra Syah, Chefe do Grupo Criativo da EPIC IDEA.",
+      "Estava esperando um conceito épico e uma execução épica… e ainda assim fiquei desapontado. Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha. Digite seu endereço de e-mail no espaço abaixo. Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha. Digite seu endereço de e-mail no espaço abaixo."
+    ],
+    "summary": "Em 2021, o Banco Mandiri, como um dos maiores e líderes bancos da Indonésia, lançou o KOPRA, um ecossistema digital para...",
+    "addedAt": "2026-12-18T23:00:14Z"
+  },
+  {
+    "id": "2022-08-25-happyfresh-malaysia-imaginary-friends-and-directors-thin",
+    "date": "2022-08-25",
+    "brand": "HappyFresh Malaysia",
+    "title": "Imaginary Friends and Directors Think Tank turn heads with dancing disembodied legs campaign for HappyFresh Malaysia",
+    "agency": "",
+    "source": "Campaign Brief Asia",
+    "url": "https://campaignbriefasia.com/2022/08/25/imaginary-friends-and-directors-think-tank-turn-heads-with-dancing-disembodied-legs-campaign-for-happyfresh-malaysia/",
+    "region": "Malásia",
+    "cc": "MY",
+    "yt": [
+      "6dp8ix6XRi0"
+    ],
+    "summary": "Com o aumento do custo de vida, a HappyFresh quis dar novamente aos malaios motivos para celebrar cada ida à mercearia...",
+    "addedAt": "2026-12-18T23:00:14Z"
   },
   {
     "id": "2022-08-25-uniao-israelita-port-expresse-seu-judaismo",
@@ -407965,6 +408448,54 @@
         "ok": 2
       }
     }
+  },
+  {
+    "id": "2022-08-23-asian-seven-sunday-films-asia-and-tasty-pi",
+    "date": "2022-08-23",
+    "brand": "Asian",
+    "title": "Seven Sunday Films Asia and Tasty Pictures Australia join forces to create powerhouse tabletop film offering for Asian market",
+    "agency": "",
+    "source": "Campaign Brief Asia",
+    "url": "https://campaignbriefasia.com/2022/08/23/seven-sunday-films-asia-and-tasty-pictures-australia-join-forces-to-create-powerhouse-tabletop-film-offering-for-asian-market/",
+    "region": "Austrália",
+    "cc": "AU",
+    "image": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2022/08/Seven-Sunday-Films-and-Tasty-Pictures2-1024x683.jpg",
+    "images": [
+      "https://campaignbriefasia.com/wp-content/uploads/sites/2/2022/08/Seven-Sunday-Films-and-Tasty-Pictures2-1024x683.jpg",
+      "https://campaignbriefasia.com/wp-content/uploads/sites/2/2022/08/Seven-Sunday-Films-and-Tasty-Pictures1.jpg",
+      "https://campaignbriefasia.com/wp-content/uploads/sites/2/2022/08/Seven-Sunday-Films-and-Tasty-Pictures3.jpg",
+      "https://campaignbriefasia.com/wp-content/uploads/sites/2/2022/08/Seven-Sunday-Films-and-Tasty-Pictures5.jpg"
+    ],
+    "story": [
+      "A colaboração estratégica colocará ambas as empresas em condições de atender clientes de escritórios em toda a região, incluindo Cingapura, Brisbane, Jacarta, Bali, Sydney e Kuala Lumpur.",
+      "A Tasty Pictures traz à tona sua equipe especializada de diretores de mesa de classe mundial, DPs, estilistas de alimentos e tecnologia de robô de controle de movimento de ponta, acompanhados por operadores de controle de movimento treinados internacionalmente.",
+      "Atualmente alojados no estúdio Tasty construído especificamente em Brisbane, os dois robôs de controle de movimento BOLT formam uma combinação raramente vista no Hemisfério Sul, tornando esta tecnologia única agora facilmente acessível na região, especialmente com o crescimento de modelos de filmagem de produção remota.",
+      "Rodney Vincent, presidente e fundador da Seven Sunday Films, disse: \"Estamos muito entusiasmados por começar esta jornada com Andrew (Wareham) e Tasty Pictures. Conheço Andrew e sua equipe há alguns anos e tenho respeito absoluto pelo que Tasty está produzindo consistentemente.",
+      "“Tenho o prazer de trabalhar com muitas empresas de alimentos e bebidas aqui na Indonésia e estou continuamente explorando como posso melhorar a nossa oferta. Em parte graças à Covid-19, fui apresentado ao trabalho remoto nos robôs de controle de movimento BOLT com Andrew e sua equipe na Tasty.",
+      "Ter essa experiência trabalhando ao lado da minha equipe aqui na Ásia melhorará enormemente a nossa oferta criativa e trará um modelo novo e ambicioso aos nossos clientes na região.”",
+      "Andrew Wareham, diretor administrativo e produtor executivo da Tasty Pictures, disse: “Trabalhei com Rodney e Seven Sunday Films em alguns projetos no passado e sempre admirei sua experiência, conhecimento e visão de negócios internacionais.",
+      "No ano passado, fizemos um trabalho remoto de mesa com eles através do nosso estúdio Tasty em Brisbane e esse projeto correu tão bem, que iniciou conversas sobre como poderíamos trazer a nossa equipa de classe mundial de especialistas em mesa e tecnologia para a região, para criar a experiência de produção completa, pois ambos sentíamos que faltava conhecimento especializado na área”.",
+      "Com os planos de expansão já sendo discutidos e o potencial espaço de estúdio sendo planejado na região, Vincent e Wareham estão confiantes de que sua joint venture terá clientes de alimentos e bebidas interessados em aprender mais.",
+      "Diz Stephen Douglas, Diretor Executivo da Seven Sunday Films: “Esta é uma verdadeira mudança de jogo, pois proporcionará muito mais oportunidades para clientes em toda a Ásia acessarem uma equipe verdadeiramente premiada e de classe mundial."
+    ],
+    "summary": "A Seven Sunday Films in Asia expandiu sua oferta de produção criando um portal simplificado para tablets especializados...",
+    "addedAt": "2026-12-18T23:00:14Z"
+  },
+  {
+    "id": "2022-08-22-astro-directors-think-tank-naga-ddb-tribal",
+    "date": "2022-08-22",
+    "brand": "Astro",
+    "title": "Directors Think Tank & Naga DDB Tribal view the colours of the Malaysian national flag through fresh eyes for Astro’s Merdeka campaign",
+    "agency": "",
+    "source": "Campaign Brief Asia",
+    "url": "https://campaignbriefasia.com/2022/08/22/directors-think-tank-naga-ddb-tribal-view-the-colours-of-the-malaysian-national-flag-through-fresh-eyes-for-astros-merdeka-campaign/",
+    "region": "Malásia",
+    "cc": "MY",
+    "yt": [
+      "q0uzmh33V-k"
+    ],
+    "summary": "A Malásia inaugura seu 65º Dia da Independência (Dia Merdeka) no final de agosto - uma época em que os malaios pensam sobre ...",
+    "addedAt": "2026-12-18T23:00:14Z"
   },
   {
     "id": "2022-08-22-elma-chips-cade-minha-heranca",
@@ -408243,6 +408774,23 @@
     ]
   },
   {
+    "id": "2022-08-19-made-tbwa-media-arts-lab-seoul-creates-we",
+    "date": "2022-08-19",
+    "brand": "Made",
+    "title": "TBWA\\Media Arts Lab Seoul creates webtoon-inspired music video for Made on iPad campaign",
+    "agency": "",
+    "source": "Campaign Brief Asia",
+    "url": "https://campaignbriefasia.com/2022/08/19/tbwamedia-arts-lab-seoul-creates-webtoon-inspired-music-video-for-made-on-ipad-campaign/",
+    "region": "Singapura",
+    "cc": "SG",
+    "yt": [
+      "lczozmrpca8",
+      "Z1MSvjIlG6Q"
+    ],
+    "summary": "Para a primeira edição internacional de sua campanha “Made on iPad”, a Apple e a TBWA\\Media Arts Lab Seul participaram...",
+    "addedAt": "2026-12-18T23:00:14Z"
+  },
+  {
     "id": "2022-08-18-kavak-eu-garanto",
     "date": "2022-08-18",
     "brand": "Kavak",
@@ -408322,6 +408870,70 @@
         "ok": 2
       }
     }
+  },
+  {
+    "id": "2022-08-16-yue-wen-literature-new-tencent-in-house-shenzhen-campai",
+    "date": "2022-08-16",
+    "brand": "Yue Wen Literature",
+    "title": "New Tencent in House Shenzhen campaign revives classic story for Yue Wen Literature Platform",
+    "agency": "",
+    "source": "Campaign Brief Asia",
+    "url": "https://campaignbriefasia.com/2022/08/17/new-tencent-in-house-shenzhen-campaign-revives-classic-story-for-yue-wen-literature-platform/",
+    "region": "Singapura",
+    "cc": "SG",
+    "yt": [
+      "f4eF8SEkkwQ"
+    ],
+    "summary": "A Tencent in House lançou esta nova campanha para Yue Wen, plataforma dedicada à promoção da literatura clássica, que...",
+    "addedAt": "2026-12-18T23:00:14Z"
+  },
+  {
+    "id": "2022-08-16-goat-games-bloodline-bbh-china-cultivates-fandom-in-new-c",
+    "date": "2022-08-16",
+    "brand": "Goat Games’ Bloodline",
+    "title": "BBH China cultivates fandom in new campaign for Goat Games’ Bloodline: Heroes of Lithas",
+    "agency": "",
+    "source": "Campaign Brief Asia",
+    "url": "https://campaignbriefasia.com/2022/08/16/bbh-china-cultivates-fandom-in-new-campaign-for-goat-games-bloodline-heroes-of-lithas/",
+    "region": "China",
+    "cc": "CN",
+    "yt": [
+      "cME8srXXAog",
+      "n2BETIU2ri8"
+    ],
+    "summary": "A BBH China anunciou sua nomeação como parceira líder da Goat Games, uma desenvolvedora e editora líder de inte...",
+    "addedAt": "2026-12-18T23:00:14Z"
+  },
+  {
+    "id": "2022-08-16-zespri-zespri-asks-you-to-say-yes-to-possib",
+    "date": "2022-08-16",
+    "brand": "Zespri",
+    "title": "Zespri asks you to “Say Yes to Possibilities” via new dentsu International Hong Kong campaign",
+    "agency": "",
+    "source": "Campaign Brief Asia",
+    "url": "https://campaignbriefasia.com/2022/08/16/zespri-asks-you-to-say-yes-to-possibilities-via-new-dentsu-international-hong-kong-campaign/",
+    "region": "Hong Kong",
+    "cc": "HK",
+    "image": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2022/08/Zespri-Matthew-Or-and-Sarika-Choy2-1024x573.jpg",
+    "images": [
+      "https://campaignbriefasia.com/wp-content/uploads/sites/2/2022/08/Zespri-Matthew-Or-and-Sarika-Choy2-1024x573.jpg",
+      "https://campaignbriefasia.com/wp-content/uploads/sites/2/2022/08/Zespri-Matthew-Or-and-Sarika-Choy3.jpg",
+      "https://campaignbriefasia.com/wp-content/uploads/sites/2/2022/08/Zespri-Matthew-Or-and-Sarika-Choy1.jpg"
+    ],
+    "story": [
+      "A campanha apresenta a estrela do futebol em ascensão, Matthew Or e Sarika Choy, a celebridade local, como co-anfitriã e incentiva todos a dizerem sim aos desafios e perseguirem seus sonhos, na plataforma “Diga Sim às Possibilidades”.",
+      "“Gosto mais de futebol do que de meninas.” Em seu vídeo publicitário, Matthew começou proclamando sua paixão que poderia ter surpreendido um pouco Sarika.",
+      "A divertida dupla trocou suas primeiras impressões e mergulhou mais fundo na atitude “Diga Sim” de Matthew, incluindo a entrada na Copa do Mundo com seu time.",
+      "Além de bate-papos, eles também jogaram pequenos jogos e o público pode interagir online comentando citações criativas e compartilhando momentos de vídeo favoritos para ganhar camisetas autografadas por Matthew. “Sou uma mistura de Hong Kong e Nova Zelândia, nasci e cresci aqui.",
+      "Espero fazer história com Hong Kong e acredito que, junto com meus companheiros de equipe, posso abraçar e dizer sim a qualquer estresse e desafio no caminho.” disse Mateus.",
+      "“Em vez de ser apenas uma deliciosa fruta zelandesa no prato, Zespri é um companheiro diário para trazer bem-estar, energia e alegria.” disse Roby Leung, Zespri Internacional. “E assim como Sarika e especialmente Matthew, que também é da Nova Zelândia, também chamamos Hong Kong de lar.",
+      "E estamos todos prontos para os próximos triunfos esportivos de Hong Kong.”",
+      "“Queremos tornar a campanha da Zespri viva e culturalmente relevante para que possa realmente levar o público a sentir a energia da marca, em vez de pensar nela apenas como um kiwi que vê no supermercado.” disse Alfred Tam, da Dentsu International Hong Kong.",
+      "“Criamos conteúdo semelhante a um game show fácil de consumir e nomeamos Matthew e Sarika, que são a personificação exata da Zespri, para ajudar a visualizar os estilos de vida ideais que a marca deseja apresentar.” Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha.",
+      "Digite seu endereço de e-mail no espaço abaixo. Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha. Digite seu endereço de e-mail no espaço abaixo."
+    ],
+    "summary": "Depois de um dos Jogos Olímpicos de maior sucesso de Hong Kong em 2021, o país prestou consideravelmente mais atenção a...",
+    "addedAt": "2026-12-18T23:00:14Z"
   },
   {
     "id": "2022-08-16-tropicatto-uma-novidade-que-ja-nasce-um-classic",
@@ -408520,6 +409132,33 @@
         "ok": 2
       }
     }
+  },
+  {
+    "id": "2022-08-11-bbh-singapore-bbh-singapore-teams-up-with-lepub-it",
+    "date": "2022-08-11",
+    "brand": "BBH Singapore",
+    "title": "BBH Singapore teams up with LePub Italy on new Heineken Silver walking on beer campaign",
+    "agency": "",
+    "source": "Campaign Brief Asia",
+    "url": "https://campaignbriefasia.com/2022/08/11/bbh-singapore-teams-up-with-lepub-italy-on-new-heineken-silver-walking-on-beer-campaign/",
+    "region": "Itália",
+    "cc": "IT",
+    "image": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2022/08/Heinekicks2-1024x690.jpg",
+    "images": [
+      "https://campaignbriefasia.com/wp-content/uploads/sites/2/2022/08/Heinekicks2-1024x690.jpg",
+      "https://campaignbriefasia.com/wp-content/uploads/sites/2/2022/08/Heinekicks1.jpg",
+      "https://campaignbriefasia.com/wp-content/uploads/sites/2/2022/08/Heinekicks5.jpg",
+      "https://campaignbriefasia.com/wp-content/uploads/sites/2/2022/08/Heinekicks3.jpg"
+    ],
+    "story": [
+      "A cerveja mais suave apresenta a gota mais suave de todos os tempos em colaboração com The Shoe Surgeon. Esta nova campanha da Heineken Silver utiliza um método especializado de injeção cirúrgica para fazer ‘Heinekicks’, o primeiro par de tênis que permite andar sobre a cerveja.",
+      "O cirurgião de calçados Dominic Ciambrone, que criou tênis personalizados de alto perfil usados ​​por nomes como LeBron James, DJ Khaled e Drake, ajudou a Heineken a criar os tênis Heinekicks de edição limitada contendo cerveja de verdade. “A parceria com a Heineken para sua nova cerveja foi um desafio divertido.",
+      "Ambos partilhamos uma paixão pela inovação e por ultrapassar limites e criámos um design para refletir isso”, disse The Shoe Surgeon. \"O sapato não apenas incorpora a energia da Heineken Silver, mas literalmente a carrega. Não posso dizer que já tenha projetado um tênis que contenha cerveja de verdade antes.\"",
+      "Fizemos isso em 2019: https://hypebeast.com/2019/10/mschf-inri-air-max-97-walk-on-water-custom-info https://www.designboom.com/design/mschf-jesus-shoes-walk-on-water-10-08-2019/ Cadastre-se gratuitamente e receba o boletim diário do resumo da campanha. Digite seu endereço de e-mail no espaço abaixo.",
+      "Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha. Digite seu endereço de e-mail no espaço abaixo."
+    ],
+    "summary": "A BBH Singapore fez parceria com a LePub Itália para lançar esta nova campanha para a Heineken Silver porque não há nada...",
+    "addedAt": "2026-12-18T23:00:14Z"
   },
   {
     "id": "2022-08-11-colgate-palmolive-sorriso-patrocina-sorriso",
@@ -430615,7 +431254,15 @@
         "summary": "Piezas advierten sobre el periodo de inmunización para todos los grupos de edad adulta hasta el 20 de agosto. El pasado miércoles 14, el Gobierno de São Paulo estrenó la película de concientización sobre la vacunación temprana de toda la población adulta,…",
         "ok": 2
       }
-    }
+    },
+    "story": [
+      "Peças alertam para período de imunização a todas as faixas etárias adultas até 20 de agosto O Governo de São Paulo divulgou na última quarta-feira, 14, o filme de conscientização sobre a vacinação antecipada de toda população adulta, contra COVID-19, até o dia 20 de agosto.",
+      "Criação da Propeg, a peça será compartilhada nas redes sociais oficiais do governo, canais de televisão abertos e rádios estaduais, entre os dias 14 e 20 de julho.",
+      "A campanha, que envolve o público com a canção “Novo Tempo” – de Ivan Lins, tem o objetivo de incentivar a população a se vacinar, além de recuperar o espírito de alegria e segurança entre as pessoas.",
+      "O filme reforça a mensagem de que com o avanço gradual da vacinação no Estado, e a união de todos, São Paulo será capaz de recuperar-se. Segundo autoridades, até o dia 20 de agosto, toda a população adulta deverá ser vacinada contra a COVID-19 – com ao menos uma dose.",
+      "Para acompanhar o novo calendário de vacinação, basta acessar: https://vacinaja.sp.gov.br/. Entretanto, as autoridades alertam para a importância de a população continuar seguindo as regras sanitárias, como evitar aglomerações e a utilização da máscara de proteção facial. Gostou do conteúdo?",
+      "Acesse nossa home e veja mais. Acompanhe também nosso perfil nas mídias sociais ."
+    ]
   },
   {
     "id": "2021-07-20-the-warehouse-the-warehouse-launches-new-start-her",
@@ -444572,6 +445219,35 @@
         "name": "Cainã Tavares"
       }
     ]
+  },
+  {
+    "id": "2021-02-17-ary-fontoura-ary-fontoura-estreia-campanha-que-na",
+    "date": "2021-02-17",
+    "brand": "Ary Fontoura",
+    "title": "Ary Fontoura estreia campanha que navega pela nova plataforma digital da LATAM",
+    "agency": "",
+    "source": "Creativosbr",
+    "url": "https://creativosbr.com.br/ary-fontoura-estreia-campanha-que-navega-pela-nova-plataforma-digital-da-latam/?utm_source=rss&utm_medium=rss&utm_campaign=ary-fontoura-estreia-campanha-que-navega-pela-nova-plataforma-digital-da-latam",
+    "region": "Brasil",
+    "cc": "BR",
+    "image": "https://creativosbr.com.br/wp-content/uploads/2021/02/LATAM-Ary-creativosbr.jpg",
+    "images": [
+      "https://creativosbr.com.br/wp-content/uploads/2021/02/LATAM-Ary-creativosbr.jpg"
+    ],
+    "story": [
+      "Criada pela Graphene IPG (WMcCann + E/OU-MRM), a campanha convida influenciadores digitais para destacar e apresentar as novas funcionalidades digitais da companhia aérea",
+      "A LATAM acaba de dar início no Brasil a um projeto inovador de transformação digital, que está em curso há mais de um ano e já iniciado no Equador, Chile e Colômbia. A transformação atende as necessidades dos clientes cada vez mais interessados em uma experiência digital segura e de qualidade.",
+      "Com o objetivo de tornar toda a jornada do cliente mais simples e fácil, o novo ecossistema digital da LATAM já nasce com inovações como o Check-in Automático, Meu Perfil, Notificações Personalizadas e o LATAM Wallet .",
+      "A campanha para contar essa história foi criada pela Graphene IPG (WMcCann + E/OU-MRM), agência da holding Interpublic dedicada exclusivamente às ações de marca do Grupo LATAM Airlines e conta com influenciadores de diferentes perfis para experimentar e destacar as novas funcionalidades digitais da LATAM.",
+      "Ary Fontoura, Gio Antonelli e Hugo Gloss estão entre os nomes que divulgarão a chegada da transformação digital da LATAM ao Brasil. A campanha conta com peças para as principais redes sociais da companhia aérea sob a assinatura “Uma nova experiência digital começa em latam.com ”",
+      "“Estamos literalmente colocando a companhia na mão do passageiro e trilhando um caminho para o futuro. A nova plataforma abre um leque enorme de oportunidades para o cliente personalizar a sua viagem e economizar tempo.",
+      "Também nos permite conhecer melhor suas preferências e estabelecer uma comunicação direta para tratar qualquer contingência de forma muito rápida e simples.",
+      "A utilização de influenciadores para disseminar essa nova experiência permite que as novas funcionalidades sejam experimentadas e comunicadas de forma descontraída e empática com todos os públicos que se relacionam no seu cotidiano com a LATAM”, afirma Diogo Elias, diretor de Vendas e Marketing da LATAM Airlines Brasil .",
+      "Uma das principais inovações do novo ecossistema digital da LATAM é o fim da necessidade do check-in presencial ou online.",
+      "Agora, com o Check-in Automático, disponível exclusivamente nos voos domésticos, o cliente já recebe no momento da compra um cartão de embarque virtual que é atualizado de forma dinâmica com todas as informações para seu embarque."
+    ],
+    "summary": "Criada pela Graphene IPG (WMcCann + E/OU-MRM), a campanha convida influenciadores digitais para destacar e apresentar as novas funcionalidades digitais da companhia aérea A LATAM acaba de dar início no Brasil a um projeto inovador de…",
+    "addedAt": "2026-12-18T23:00:14Z"
   },
   {
     "id": "2021-02-17-hacey-stop-female-genital-mutilation",
