@@ -1,5 +1,39 @@
 [
-  {"id": "2026-12-18-citroen-ami-christmas-with-friends", "date": "2026-12-18", "brand": "Citroën", "agency": "BETC Fullsix", "region": "França", "cc": "FR", "source": "Citroën", "url": "https://www.media.stellantis.com/fr-fr/citroen/press/citroen-et-betc-fullsix-lancent-une-mini-serie-romantique-de-noel-mettant-en-scene-citroen-ami", "mediaVideo": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/WhatsApp-Video-2026-12-17-at-17.08.36.mp4", "addedAt": "2026-12-18T16:31:52.044544+00:00", "tr": {"en": {"title": "Citroën Ami stars in a Christmas rom-com", "summary": "BETC Fullsix turns the electric quadricycle into a character in Christmas with Friends, a six-episode microdrama.", "story": ["Amilie comes home for the holidays and finds herself in a love triangle. The manga styling fits the jealousy and romance into short episodes. The agency used its generative animation tool Vermeer to make a pilot that established the look and tone of the series."], "ok": 2}, "es": {"title": "Citroën Ami protagoniza una comedia romántica navideña", "summary": "BETC Fullsix convierte al cuadriciclo eléctrico en personaje de Christmas with Friends, un microdrama de seis episodios.", "story": ["Amilie vuelve a casa por Navidad y se ve envuelta en un triángulo amoroso. La estética manga lleva los celos y el romance a capítulos breves. El piloto, creado con la herramienta de animación generativa Vermeer, fijó el aspecto y el tono de la serie."], "ok": 2}}, "title": "Citroën Ami protagoniza uma comédia romântica de Natal", "summary": "A BETC Fullsix transforma o quadriciclo elétrico em personagem de Christmas with Friends, um microdrama em seis episódios.", "story": ["Amilie volta para casa para as festas e acaba num triângulo amoroso. A estética dos mangás dá forma aos ciúmes e ao romance em capítulos curtos. O piloto, feito com a ferramenta de animação generativa Vermeer, definiu o visual e o tom dos demais episódios."]},
+  {
+    "id": "2026-12-18-citroen-ami-christmas-with-friends",
+    "date": "2026-12-18",
+    "brand": "Citroën",
+    "agency": "BETC Fullsix",
+    "region": "França",
+    "cc": "FR",
+    "source": "Citroën",
+    "url": "https://www.media.stellantis.com/fr-fr/citroen/press/citroen-et-betc-fullsix-lancent-une-mini-serie-romantique-de-noel-mettant-en-scene-citroen-ami",
+    "mediaVideo": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/WhatsApp-Video-2026-12-17-at-17.08.36.mp4",
+    "addedAt": "2026-12-18T16:31:52.044544+00:00",
+    "tr": {
+      "en": {
+        "title": "Citroën Ami stars in a Christmas rom-com",
+        "summary": "BETC Fullsix turns the electric quadricycle into a character in Christmas with Friends, a six-episode microdrama.",
+        "story": [
+          "Amilie comes home for the holidays and finds herself in a love triangle. The manga styling fits the jealousy and romance into short episodes. The agency used its generative animation tool Vermeer to make a pilot that established the look and tone of the series."
+        ],
+        "ok": 2
+      },
+      "es": {
+        "title": "Citroën Ami protagoniza una comedia romántica navideña",
+        "summary": "BETC Fullsix convierte al cuadriciclo eléctrico en personaje de Christmas with Friends, un microdrama de seis episodios.",
+        "story": [
+          "Amilie vuelve a casa por Navidad y se ve envuelta en un triángulo amoroso. La estética manga lleva los celos y el romance a capítulos breves. El piloto, creado con la herramienta de animación generativa Vermeer, fijó el aspecto y el tono de la serie."
+        ],
+        "ok": 2
+      }
+    },
+    "title": "Citroën Ami protagoniza uma comédia romântica de Natal",
+    "summary": "A BETC Fullsix transforma o quadriciclo elétrico em personagem de Christmas with Friends, um microdrama em seis episódios.",
+    "story": [
+      "Amilie volta para casa para as festas e acaba num triângulo amoroso. A estética dos mangás dá forma aos ciúmes e ao romance em capítulos curtos. O piloto, feito com a ferramenta de animação generativa Vermeer, definiu o visual e o tom dos demais episódios."
+    ]
+  },
   {
     "id": "2026-12-18-paper-y-techo-paper-y-techo-presentan-unequal-rain",
     "date": "2026-12-18",
@@ -20,7 +54,7 @@
     "date": "2026-12-18",
     "brand": "Campanha da Pague Menos",
     "title": "Campanha da Pague Menos aposta na pluralidade dos verões brasileiros para falar de saúde.",
-    "agency": "",
+    "agency": "LOLA\\TBWA",
     "source": "Nosso Meio",
     "url": "https://nossomeio.com.br/campanha-verao-pague-menos/",
     "region": "Brasil",
@@ -43,7 +77,121 @@
       "Além dos aulões sazonais, a iniciativa mantém uma grade fixa de atividades em Fortaleza e Brasília: Juliette e Dona Fátima estrelam o filme da campanha. A cantora também esteve à frente da operação de Black Friday da rede ."
     ],
     "summary": "Presente em todo o território nacional, companhia traduz a diversidade dos verões brasileiros em ações que acompanham a rotina do consumidor de dezembro a fevereiro A Pague Menos lançou a […]",
-    "addedAt": "2026-12-18T14:36:12Z"
+    "addedAt": "2026-12-18T14:36:12Z",
+    "credits": [
+      {
+        "role": "Título",
+        "name": "Verão 2026"
+      },
+      {
+        "role": "Cliente",
+        "name": "Pague Menos"
+      },
+      {
+        "role": "Agência",
+        "name": "LOLA\\TBWA"
+      },
+      {
+        "role": "CEO",
+        "name": "Carol Boccia"
+      },
+      {
+        "role": "VP de Criação",
+        "name": "Alex Adati"
+      },
+      {
+        "role": "Direção de Criação",
+        "name": "Caique Mazanek e Thiago Brunelli"
+      },
+      {
+        "role": "Redação",
+        "name": "Clarissa Carvalho"
+      },
+      {
+        "role": "Direção de Arte",
+        "name": "Debora Lima"
+      },
+      {
+        "role": "VP de Negócios e Operações",
+        "name": "Aline Garcia"
+      },
+      {
+        "role": "Negócios",
+        "name": "Luiz Mota, Natália Marques"
+      },
+      {
+        "role": "Head de Estratégia",
+        "name": "Janaina Navarrete"
+      },
+      {
+        "role": "Estratégia",
+        "name": "Beatriz Minari"
+      },
+      {
+        "role": "CMO",
+        "name": "Renata Valio"
+      },
+      {
+        "role": "Mídia",
+        "name": "Mirella Covaleski, Yasmin Raelene e Larissa Braga"
+      },
+      {
+        "role": "VP de Produção",
+        "name": "Patrícia Gaglioni"
+      },
+      {
+        "role": "Direção de produção",
+        "name": "Julia Menescal"
+      },
+      {
+        "role": "Produção Audiovisual",
+        "name": "Matheus Thiago, Ohana Couto, Queila Ribeiro"
+      },
+      {
+        "role": "Produtor",
+        "name": "Eduardo Boca"
+      },
+      {
+        "role": "Produtor",
+        "name": "Leandro Iacovone"
+      },
+      {
+        "role": "Produtora",
+        "name": "Coruja Imagem"
+      },
+      {
+        "role": "Direção de cena",
+        "name": "Hanna batista"
+      },
+      {
+        "role": "DoP",
+        "name": "Edvaldo neto"
+      },
+      {
+        "role": "Direção de produção",
+        "name": "Thiago Carvalho"
+      },
+      {
+        "role": "Coordenação de produção",
+        "name": "Willa Lima"
+      },
+      {
+        "role": "Direção de arte",
+        "name": "Fábio Vasconcelos e Thiago Ramos"
+      },
+      {
+        "role": "Assistente de produção executiva",
+        "name": "Cecília Valadares"
+      },
+      {
+        "role": "PRODUÇÃO DE TALENTO",
+        "name": "Cris Barbosa"
+      },
+      {
+        "role": "ASSISTENTE DE PRODUÇÃO DE TALENTO",
+        "name": "Janaína Albano"
+      }
+    ]
   },
   {
     "id": "2026-12-18-embratur-binder-assina-campanha-da-embratur-q",
@@ -128934,7 +129082,41 @@
       "Ele está presente nas histórias contadas entre gerações, nas lembranças dos grandes momentos e nos encontros que o esporte proporciona."
     ],
     "summary": "O futebol e as histórias que atravessam gerações são o ponto de partida para a nova campanha da Riocard Mais, solução de mobilidade da Mais Mobi.",
-    "addedAt": "2026-12-18T13:58:30Z"
+    "addedAt": "2026-12-18T13:58:30Z",
+    "credits": [
+      {
+        "role": "Líder de Negócios",
+        "name": "Malu Miranda"
+      },
+      {
+        "role": "Atendimento",
+        "name": "Renata Bastos"
+      },
+      {
+        "role": "Head de Conteúdo",
+        "name": "Luciana Rodrigues"
+      },
+      {
+        "role": "Social Listening",
+        "name": "Silvio Guerchon"
+      },
+      {
+        "role": "Diretor de Criação",
+        "name": "Inácio Ramos"
+      },
+      {
+        "role": "Diretor de Arte",
+        "name": "Jean Carlo"
+      },
+      {
+        "role": "Redatora",
+        "name": "Rita Avellar"
+      },
+      {
+        "role": "Aprovação cliente",
+        "name": "Melissa Sartori e Bruno Pinotti"
+      }
+    ]
   },
   {
     "id": "2026-06-14-click-click-media-click-click-media-launches-dedicated",
@@ -210115,7 +210297,53 @@
       "-mE8mp9xe9o"
     ],
     "summary": "A Eroski lança sua campanha Natal 2025: ‘Quem te ama bem torna o seu Natal melhor’.",
-    "addedAt": "2026-12-18T13:58:30Z"
+    "addedAt": "2026-12-18T13:58:30Z",
+    "credits": [
+      {
+        "role": "CEO",
+        "name": "Marta Palencia"
+      },
+      {
+        "role": "Dirección creativa ejecutiva",
+        "name": "Xisela López"
+      },
+      {
+        "role": "Dirección creativa",
+        "name": "Aurora Hidalgo y Noel Filardi"
+      },
+      {
+        "role": "Equipo creativo",
+        "name": "Sergio Fernández yMarta Noval, Alejandro Buhonero y José Antonio Domínguez"
+      },
+      {
+        "role": "Dirección General y de Estrategia",
+        "name": "Raquel Espantaleón"
+      },
+      {
+        "role": "Dirección de Cuentas",
+        "name": "Rocío Cáceres"
+      },
+      {
+        "role": "Supervisión de cuentas",
+        "name": "Álvaro Gutiérrez"
+      },
+      {
+        "role": "Ejecutiva de cuentas",
+        "name": "Júlia Subirana"
+      },
+      {
+        "role": "Producer agencia",
+        "name": "Iñaki Soriano y Juanjo García"
+      },
+      {
+        "role": "Productora",
+        "name": "Bosalay"
+      },
+      {
+        "role": "Producción ejecutiva (productora)",
+        "name": "Pablo Zorrilla y Felipe Salas"
+      }
+    ]
   },
   {
     "id": "2025-11-27-powershop-powershop-launches-pink-thursday-wit",
@@ -389525,7 +389753,93 @@
     "cc": "IE",
     "video": "https://vimeo.com/806712658",
     "summary": "Para assinalar o Dia Internacional da Mulher deste ano, a Allianz Insurance e a Women’s Aid lançaram “O Último Incidente”, uma campanha que visa alertar sobre o problema crescente de violência doméstica na Irlanda e servir como um forte lembrete de que…",
-    "addedAt": "2026-12-18T13:58:30Z"
+    "addedAt": "2026-12-18T13:58:30Z",
+    "credits": [
+      {
+        "role": "Agency",
+        "name": "In the Company of Huskies"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "Damian Hanley"
+      },
+      {
+        "role": "Senior Copywriter",
+        "name": "Aoife McCleary"
+      },
+      {
+        "role": "Senior Art Director",
+        "name": "Laura Rice"
+      },
+      {
+        "role": "Client Services Director",
+        "name": "Sarah Deeny"
+      },
+      {
+        "role": "Account Director",
+        "name": "Fiona Cunniffe"
+      },
+      {
+        "role": "Senior Account Manager",
+        "name": "Anna Hickey"
+      },
+      {
+        "role": "Technical Director",
+        "name": "Niki Meredith"
+      },
+      {
+        "role": "Head of Planning & Behavioural Science",
+        "name": "Niamh Murphy"
+      },
+      {
+        "role": "Head of Content Production",
+        "name": "Ciarán Walsh"
+      },
+      {
+        "role": "Head of Production",
+        "name": "Brian Daly"
+      },
+      {
+        "role": "Head of Brand Design",
+        "name": "Nicole McMahon"
+      },
+      {
+        "role": "Head of Design",
+        "name": "Chris Flynn"
+      },
+      {
+        "role": "Social Media Specialist",
+        "name": "Kirsty McKevitt"
+      },
+      {
+        "role": "Head of Social",
+        "name": "Thomas Ryan"
+      },
+      {
+        "role": "Director of Social, Search & Performance Media",
+        "name": "David Hayes"
+      },
+      {
+        "role": "Client",
+        "name": "Allianz & Women’s Aid"
+      },
+      {
+        "role": "Allianz Head of Marketing",
+        "name": "Mark Brennan"
+      },
+      {
+        "role": "Marketing Communications Manager",
+        "name": "Valerie Hedin"
+      },
+      {
+        "role": "Marketing Communications Executive",
+        "name": "Anna McCarthy"
+      },
+      {
+        "role": "Strategic Communications & Fundraising Manager",
+        "name": "Christina Sherlock"
+      }
+    ]
   },
   {
     "id": "2023-03-10-ministerio-da-saude-vacina-e-vida",
@@ -402241,6 +402555,100 @@
     "addedAt": "2026-12-18T13:58:30Z",
     "yt": [
       "Kmkm1OH01Ac"
+    ],
+    "credits": [
+      {
+        "role": "Client",
+        "name": "RHB Bank"
+      },
+      {
+        "role": "Group Chief Marketing Officer",
+        "name": "Abdul Sani"
+      },
+      {
+        "role": "Head, Group Brand Comms",
+        "name": "Tunku Hazli Tunku Tolha"
+      },
+      {
+        "role": "Manager, Group Brand Comms",
+        "name": "Anwar Amin"
+      },
+      {
+        "role": "Agency",
+        "name": "FCB SHOUT"
+      },
+      {
+        "role": "Co-owner & Chief Creative Officer",
+        "name": "Ong Shi Ping"
+      },
+      {
+        "role": "Head of Creative",
+        "name": "Wang Ie Tjer"
+      },
+      {
+        "role": "Associate Creative Directors",
+        "name": "James Voon, Jonathan Chan"
+      },
+      {
+        "role": "Senior Brand Director",
+        "name": "Timothy Teh"
+      },
+      {
+        "role": "Brand Manager",
+        "name": "Chan Joe Yi"
+      },
+      {
+        "role": "Project Manager",
+        "name": "Megan Chin"
+      },
+      {
+        "role": "Senior Producer",
+        "name": "Amin Taib"
+      },
+      {
+        "role": "Production House",
+        "name": "Teddy B Studios"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Sathish Ganesh"
+      },
+      {
+        "role": "Film Director",
+        "name": "Cru Bannon"
+      },
+      {
+        "role": "Post House",
+        "name": "Meccanica EFX"
+      },
+      {
+        "role": "Post Producer",
+        "name": "Fiefa Wan"
+      },
+      {
+        "role": "Offline Editor",
+        "name": "Daz"
+      },
+      {
+        "role": "Colorist",
+        "name": "Hafizil Amin"
+      },
+      {
+        "role": "Music, Sound Design & Composer",
+        "name": "GT Records"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Shah Haron"
+      },
+      {
+        "role": "Producer",
+        "name": "Shafiq"
+      },
+      {
+        "role": "Sound Engineers",
+        "name": "Brian Wong"
+      }
     ]
   },
   {
@@ -402311,7 +402719,25 @@
       "cVt_r-VwayI"
     ],
     "summary": "A DENTSU CREATIVE India criou esta nova campanha ‘A Honda Goes Beyond’ para a Honda Cars India, que visa conectar...",
-    "addedAt": "2026-12-18T13:58:30Z"
+    "addedAt": "2026-12-18T13:58:30Z",
+    "credits": [
+      {
+        "role": "Group Executive Creative Director",
+        "name": "Auryndum Bose"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "Neharika Awal"
+      },
+      {
+        "role": "Creative Team",
+        "name": "Auryndom Bose, Neharika Awal, Timothy Rufus, Inderpreet Singh"
+      },
+      {
+        "role": "Planning Team",
+        "name": "Snigdha Bose"
+      }
+    ]
   },
   {
     "id": "2022-10-18-tourism-australia-tourism-australia-invites-the-world",
@@ -402643,7 +403069,97 @@
       "BEEgIuSBDrI"
     ],
     "summary": "Leo Burnett Indonesia convocou os diretores da dupla Think Tank, Rajay Singh e Maurice Noone, para lançar o Double Bi...",
-    "addedAt": "2026-12-18T13:58:30Z"
+    "addedAt": "2026-12-18T13:58:30Z",
+    "credits": [
+      {
+        "role": "Title",
+        "name": "Moments Last Longer"
+      },
+      {
+        "role": "Client",
+        "name": "McDonald’s Indonesia"
+      },
+      {
+        "role": "Director of Marcomm, CBI & Digital",
+        "name": "Michael Hartono"
+      },
+      {
+        "role": "Associate Director of Marketing",
+        "name": "Caroline Kurniadjaja"
+      },
+      {
+        "role": "Manager of Marketing",
+        "name": "Rio Hastowo"
+      },
+      {
+        "role": "Marketing Supervisor",
+        "name": "Widya Novianta"
+      },
+      {
+        "role": "Advertising Agency",
+        "name": "Leo Burnett Indonesia"
+      },
+      {
+        "role": "CEO",
+        "name": "Sony Nichani"
+      },
+      {
+        "role": "CCO",
+        "name": "Ravi Shanker"
+      },
+      {
+        "role": "CGH(Copy writer)",
+        "name": "Joshua Tjandra"
+      },
+      {
+        "role": "Sr. Art Director",
+        "name": "Levina Christy"
+      },
+      {
+        "role": "Ass. Account Director",
+        "name": "Bayu Fachran"
+      },
+      {
+        "role": "Sr Account Executive",
+        "name": "Indah Perdana"
+      },
+      {
+        "role": "Snr. AV Producer",
+        "name": "Eva Karina"
+      },
+      {
+        "role": "Production House",
+        "name": "Directors Think Tank"
+      },
+      {
+        "role": "Executive Producer(KL), Pat Singh Executive Producer(JKT)",
+        "name": "Intan Sham"
+      },
+      {
+        "role": "Director",
+        "name": "Rajay Singh"
+      },
+      {
+        "role": "Director (Food), Maurice Noone Producer (JKT)",
+        "name": "Audri Ferainy Iswandari"
+      },
+      {
+        "role": "Producer (KL)",
+        "name": "Gray Loi"
+      },
+      {
+        "role": "DOP",
+        "name": "Arif Muhammad"
+      },
+      {
+        "role": "Art Director (Film)",
+        "name": "Juan Cokro"
+      },
+      {
+        "role": "AD (Film)",
+        "name": "Bona Ventura"
+      }
+    ]
   },
   {
     "id": "2022-10-11-new-zealand-story-new-zealand-story-launches-new-film",
@@ -403419,7 +403935,37 @@
       "udnabCk-cyA"
     ],
     "summary": "O Conselho de Turismo de Hong Kong (HKTB) lançou hoje sua nova campanha digital de talentos de serviço completo, criativos e comunicativos...",
-    "addedAt": "2026-12-18T13:58:30Z"
+    "addedAt": "2026-12-18T13:58:30Z",
+    "credits": [
+      {
+        "role": "Client",
+        "name": "Hong Kong Tourism Board"
+      },
+      {
+        "role": "Director",
+        "name": "Karen Macmillan"
+      },
+      {
+        "role": "Marketing & PR Manager",
+        "name": "Jessica Rowden"
+      },
+      {
+        "role": "Talent, Creative and Communications Agency",
+        "name": "Always Human"
+      },
+      {
+        "role": "CEO",
+        "name": "Josh White"
+      },
+      {
+        "role": "Senior Communications Manager",
+        "name": "Caitlin Hopkins"
+      },
+      {
+        "role": "Senior PR Executive",
+        "name": "Maddison Maguire"
+      }
+    ]
   },
   {
     "id": "2022-10-03-touch-touch-celebrates-the-power-of-human",
@@ -403449,7 +403995,65 @@
       "Digite seu endereço de e-mail no espaço abaixo."
     ],
     "summary": "A instituição de caridade de Singapura TOUCH Community Services lançou um novo filme sobre o poder do toque humano, criado por BBH ...",
-    "addedAt": "2026-12-18T13:58:30Z"
+    "addedAt": "2026-12-18T13:58:30Z",
+    "credits": [
+      {
+        "role": "Agency",
+        "name": "BBH Singapore"
+      },
+      {
+        "role": "Managing Director",
+        "name": "Sid Tuli"
+      },
+      {
+        "role": "Chief Creative Officer",
+        "name": "Sascha Kuntze"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "Khairul Mondzi"
+      },
+      {
+        "role": "Art Director",
+        "name": "Grace Wong"
+      },
+      {
+        "role": "Copywriter",
+        "name": "Gwendolyn Lee"
+      },
+      {
+        "role": "Account Director",
+        "name": "Shu Li Tan"
+      },
+      {
+        "role": "Account Manager",
+        "name": "Isabel Ong"
+      },
+      {
+        "role": "Strategy Director",
+        "name": "Amanda Lim"
+      },
+      {
+        "role": "Agency Producer",
+        "name": "Chun Yi Kwek"
+      },
+      {
+        "role": "Film Production Company",
+        "name": "The P Film Co"
+      },
+      {
+        "role": "Film Director",
+        "name": "Roslee Yusof"
+      },
+      {
+        "role": "Post Production Company",
+        "name": "KRAFTW5RKZ"
+      },
+      {
+        "role": "Audio Production",
+        "name": "Fuse Adventures in Audio"
+      }
+    ]
   },
   {
     "id": "2022-10-03-m-c-saatchi-india-scarecrow-m-c-saatchi-india-s-new-ca",
@@ -403466,7 +404070,45 @@
       "7VDOruS-i10"
     ],
     "summary": "Rajnigandha, marca líder de desodorizantes bucais do Grupo DS na Índia, lançou recentemente uma nova campanha com Scarecrow ...",
-    "addedAt": "2026-12-18T13:58:30Z"
+    "addedAt": "2026-12-18T13:58:30Z",
+    "credits": [
+      {
+        "role": "Director",
+        "name": "Patricio Schmidt"
+      },
+      {
+        "role": "Agency",
+        "name": "Scarecrow M&C Saatchi"
+      },
+      {
+        "role": "Creative Team",
+        "name": "Manish Bhatt, Raghu Bhat, Kapil Tammal, Lalit Sakurkar, Kunal Parkar, Vijay Assudani, Hrishikesh Bhayani, Kshitij Bhatt"
+      },
+      {
+        "role": "Account Management",
+        "name": "Mangesh Mulajkar, Shamima Pereira, Vinav Nair"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Sonika Mody"
+      },
+      {
+        "role": "Producer",
+        "name": "Jeet Surendranath / Rohini Mody"
+      },
+      {
+        "role": "Music Director",
+        "name": "Sameeruddin"
+      },
+      {
+        "role": "VFX, Gravity Labs",
+        "name": "Chile"
+      },
+      {
+        "role": "Associate Producer",
+        "name": "Sunny Fernandes"
+      }
+    ]
   },
   {
     "id": "2022-10-03-nutry-aquela-parada-que-so-nutry",
@@ -403731,7 +404373,29 @@
       "JoYkxGdJKYw"
     ],
     "summary": "Lowe Lintas Bangalore lançou esta nova campanha ‘Fastrack Quirks for Quirky Daters’ para Fastrack, uma fast food indiana...",
-    "addedAt": "2026-12-18T13:58:30Z"
+    "addedAt": "2026-12-18T13:58:30Z",
+    "credits": [
+      {
+        "role": "Agency",
+        "name": "Lowe Lintas"
+      },
+      {
+        "role": "Creative Team",
+        "name": "Shayondeep Pal, Arpan Bhattacharya, Sudhir Pai, Sangeetha Shirali, Sameer Gupta"
+      },
+      {
+        "role": "Account Management Team",
+        "name": "Sonali Khanna, Bhupendra Agarwal, Nivedita Prabhu, Srishti Mehrotra"
+      },
+      {
+        "role": "Planning Team",
+        "name": "Kishore Subramanian, Namrata Sukumar"
+      },
+      {
+        "role": "Production House, Nineteen Films (Director",
+        "name": "Akanksha Seda)"
+      }
+    ]
   },
   {
     "id": "2022-09-29-d-ad-d-ad-releases-special-edition-of-ann",
@@ -403907,7 +404571,69 @@
     "video": "https://vimeo.com/732013858",
     "image": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2022/09/Lipton-Tea3-1024x563.jpg",
     "summary": "Os escritórios da electriclime° em Singapura e Sydney uniram-se à agência LOUD para criar um novo ambiente e ambiente natural...",
-    "addedAt": "2026-12-18T13:58:30Z"
+    "addedAt": "2026-12-18T13:58:30Z",
+    "credits": [
+      {
+        "role": "Client",
+        "name": "Lipton"
+      },
+      {
+        "role": "Senior Global Brand Manager",
+        "name": "Marie-Helene Petit Dubois"
+      },
+      {
+        "role": "Head of Customer Development",
+        "name": "Robby Lowry"
+      },
+      {
+        "role": "Agency",
+        "name": "Loud"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Wellison D’Assuncao"
+      },
+      {
+        "role": "Senior Accounts Manager",
+        "name": "Tina Paul"
+      },
+      {
+        "role": "Art Director",
+        "name": "Donna Kalish"
+      },
+      {
+        "role": "Copywriter",
+        "name": "Ben Ryan"
+      },
+      {
+        "role": "Production Company",
+        "name": "electriclime°"
+      },
+      {
+        "role": "Director/DoP",
+        "name": "Jake Ward"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Michael Ahmadzadeh"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Shahn Devendran"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Pabz Alexander"
+      },
+      {
+        "role": "Head of Production",
+        "name": "Rory Cavanagh"
+      },
+      {
+        "role": "Production Assistant",
+        "name": "Grace Rached"
+      }
+    ]
   },
   {
     "id": "2022-09-20-porte-engenharia-e-u-velho-oeste",
@@ -426853,7 +427579,57 @@
       "4Bv15Chq95s"
     ],
     "summary": "Primeira ação da agência marca presença no Japão e fortalece relação entre os países.",
-    "addedAt": "2026-12-18T13:58:30Z"
+    "addedAt": "2026-12-18T13:58:30Z",
+    "credits": [
+      {
+        "role": "Cliente",
+        "name": "Embratur"
+      },
+      {
+        "role": "Título",
+        "name": "Jogos Olímpicos Japão 2021"
+      },
+      {
+        "role": "Agência",
+        "name": "Propeg"
+      },
+      {
+        "role": "CEO",
+        "name": "Vitor Barros"
+      },
+      {
+        "role": "CCO",
+        "name": "Emerson Braga"
+      },
+      {
+        "role": "Diretora de Criação",
+        "name": "Karina Monique"
+      },
+      {
+        "role": "Criação",
+        "name": "Karina Monique, Pablo Henrique Teixeira, Pedro Chequer, Thiago Machado, Natália Horta, Lucas Elias"
+      },
+      {
+        "role": "Atendimento",
+        "name": "Emilia Medina, Paulo Bortolotti, Ilza Gonçalves"
+      },
+      {
+        "role": "Planejamento",
+        "name": "Rafael Freaza"
+      },
+      {
+        "role": "Mídia",
+        "name": "Alan Gonçalves e Beatriz Vieira"
+      },
+      {
+        "role": "Aprovação Cliente",
+        "name": "Silvio Nascimento, Karisa Nogueira, Antônio Augusto Brentano"
+      },
+      {
+        "role": "Fotografia",
+        "name": "Vini Goulart"
+      }
+    ]
   },
   {
     "id": "2021-07-26-v-energy-v-energy-brings-bugs-back-to-spread",
@@ -427436,7 +428212,81 @@
       "a44Skc1yKfA"
     ],
     "summary": "Dos filmes às ações nos pontos de venda, campanha conta com peças e ações que despertam o sensorial do consumidor por meio da técnica ASMR.",
-    "addedAt": "2026-12-18T13:58:30Z"
+    "addedAt": "2026-12-18T13:58:30Z",
+    "credits": [
+      {
+        "role": "Agência",
+        "name": "SunsetDDB"
+      },
+      {
+        "role": "Título da campanha",
+        "name": "Seara Gourmet em todos os sentidos"
+      },
+      {
+        "role": "Anunciante",
+        "name": "Seara"
+      },
+      {
+        "role": "Produto",
+        "name": "Seara Gourmet"
+      },
+      {
+        "role": "CEO",
+        "name": "Pipo Calazans"
+      },
+      {
+        "role": "CCO",
+        "name": "Sergio Mugnaini"
+      },
+      {
+        "role": "Criação",
+        "name": "Alexandre “Nego Lee” Popoviski, André Hernandez, Beth Bylaardt, Nando Zenari, João Lovise, Maria Laura Rielli, Gustavo Costa, Leonardo Onodera"
+      },
+      {
+        "role": "Atendimento",
+        "name": "Anita Souza, Priscilla Carvalho, Marcela Varotto, Thiago Rosado"
+      },
+      {
+        "role": "Planejamento, Marcia Aguirre, Lívia Mecocci, Daniel Veras Co",
+        "name": "Tatiane Cunha, Larissa Yamatogue"
+      },
+      {
+        "role": "Mídia",
+        "name": "Marcelo Aquilino, Eric Zanelli, Ramon Santos, Leonardo Morgado, Beatriz Cordaro"
+      },
+      {
+        "role": "Produção",
+        "name": "Tais Caetano e Carla Finamore"
+      },
+      {
+        "role": "Aprovação do Cliente",
+        "name": "João Campos, Tânnia Bruno, Tiago Toricelli, Rafael Palmer, Raphael Cumplido, Fernando Barros"
+      },
+      {
+        "role": "Produtora",
+        "name": "Vetor Filmes"
+      },
+      {
+        "role": "Direção",
+        "name": "Felipe Hellmeister"
+      },
+      {
+        "role": "Direção de Fotografia",
+        "name": "Fernando Oliveira"
+      },
+      {
+        "role": "Diretor Executivo",
+        "name": "Alberto Lopes"
+      },
+      {
+        "role": "Produção Executiva",
+        "name": "Fernando Carvalho e Francisco Puech"
+      },
+      {
+        "role": "Atendimento",
+        "name": "Fernanda Germek, Marcia Guimarães e Pedro Victor"
+      }
+    ]
   },
   {
     "id": "2021-07-20-governo-cancao-novo-tempo-marca-nova-campanh",
@@ -427702,7 +428552,73 @@
       "É patrocinadora do Circuito Todo Mundo Vai, o circuito de corrida e caminhada de rua mais democrático do Rio, e do Projeto Grael, que oferece cursos de vela e capacitação profissional voltados ao segmento de Varejo para jovens em situação de vulnerabilidade social de Niterói (RJ) e região."
     ],
     "summary": "Criada pela WMcCann, a campanha mostra a proximidade da Americanas com o consumidor fluminense.",
-    "addedAt": "2026-12-18T13:58:30Z"
+    "addedAt": "2026-12-18T13:58:30Z",
+    "credits": [
+      {
+        "role": "Agência",
+        "name": "WMcCann Rio"
+      },
+      {
+        "role": "Cliente",
+        "name": "Americanas"
+      },
+      {
+        "role": "Produto",
+        "name": "Institucional"
+      },
+      {
+        "role": "Nome da campanha",
+        "name": "Rio de Janeiro"
+      },
+      {
+        "role": "CCO",
+        "name": "Hugo Rodrigues e Mariana Sá"
+      },
+      {
+        "role": "Diretor de Criação",
+        "name": "Ricardo Weitsman"
+      },
+      {
+        "role": "Diretor de Criação Associado",
+        "name": "Felipe Gomes"
+      },
+      {
+        "role": "Criação",
+        "name": "Ricardo Weitsman, Felipe Gomes, Durval Filho, Bernardo Ryfer, Philippe Lacerda e Mayara Schwab"
+      },
+      {
+        "role": "Planejamento",
+        "name": "Luiza Portella, Pedro Osti, Daniela Urzeda e Evelyn Cristina"
+      },
+      {
+        "role": "Atendimento",
+        "name": "Anna Moraes, Tarso Campos e Paula Stockler"
+      },
+      {
+        "role": "VP de Mídia",
+        "name": "André França"
+      },
+      {
+        "role": "Mídia",
+        "name": "Patrícia Oliveira, Samantha Rodrigues, Naiana Grangeiro, Juliana Moraes e Beatriz Monteiro"
+      },
+      {
+        "role": "VP de Produção",
+        "name": "Tato Bono"
+      },
+      {
+        "role": "Produção Integrada",
+        "name": "Bianca Repsold, Mariana Veronez e Fernanda Pinheiro"
+      },
+      {
+        "role": "Relações Públicas",
+        "name": "Kerena Neves"
+      },
+      {
+        "role": "Aprovação pelo cliente",
+        "name": "Léo Rocha, Marcelli Valle, Stella Martins, Carla Maria, Ana Ruiz Araújo, Barbara Montes, Marcella Nunes, Wilson de Almeida e Erika Mattos"
+      }
+    ]
   },
   {
     "id": "2021-07-19-cinepolis-posters-ad",
