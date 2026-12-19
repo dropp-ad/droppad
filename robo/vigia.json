@@ -12,7 +12,7 @@
       "mod": "Fri, 18 Dec 2026 20:40:12 GMT"
     },
     "https://marcaspelomundo.com.br/feed/": {
-      "mod": "Sat, 19 Dec 2026 02:11:11 GMT"
+      "mod": "Sat, 19 Dec 2026 06:17:32 GMT"
     },
     "https://www.informabtl.com/feed/": {
       "etag": "W/\"4ce30ca924493d4dffa18fb10c1b7835\"",
@@ -45,7 +45,7 @@
       "mod": "Sat, 19 Dec 2026 05:24:58 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Sat, 19 Dec 2026 05:57:15 GMT"
+      "mod": "Sat, 19 Dec 2026 06:23:35 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"678e7120839489a6e7bf0ad5090c457b\"",
@@ -72,7 +72,7 @@
       "mod": "Fri, 18 Dec 2026 20:13:48 GMT"
     },
     "https://www.afaqs.com/rss": {
-      "mod": "Sat, 19 Dec 2026 05:50:16 GMT"
+      "mod": "Sat, 19 Dec 2026 06:01:36 GMT"
     },
     "https://campaignbriefasia.com/feed/": {
       "etag": "\"ee0ab4278d246b35a7fa4b00cb7ea15d\"",
@@ -91,8 +91,8 @@
       "mod": "Tue, 29 Sep 2026 19:55:48 GMT"
     },
     "https://www.medianews4u.com/feed/": {
-      "etag": "W/\"283462540683c33f33defd2e8742c213-gzip\"",
-      "mod": "Sat, 19 Dec 2026 05:39:05 GMT"
+      "etag": "W/\"8bc5ac97a2f648f905c5a5b54cdff548-gzip\"",
+      "mod": "Sat, 19 Dec 2026 06:24:29 GMT"
     },
     "https://www.mccann.com/feed/": {
       "etag": "W/\"9cf0a61d7e5c322175827a4facbab471\"",
@@ -138,7 +138,7 @@
       "mod": "Tue, 27 Oct 2026 14:40:14 GMT"
     },
     "https://www.thjnk.ch/blog-feed.xml": {
-      "mod": "Fri, 18 Dec 2026 07:17:59 GMT"
+      "mod": "Fri, 18 Dec 2026 22:51:54 GMT"
     },
     "https://www.tbwa.it/feed/": {
       "etag": "W/\"71ba5420a9b04ff3af4d1987bf6753c2\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Sat, 19 Dec 2026 05:57:16 GMT"
+      "mod": "Sat, 19 Dec 2026 06:23:38 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"b03fe38f03a3039815b1db363d4b287f\"",
@@ -281,16 +281,16 @@
       "mod": "Thu, 10 Dec 2026 13:28:50 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Sat, 19 Dec 2026 05:52:52 GMT"
+      "mod": "Sat, 19 Dec 2026 06:18:56 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Sat, 19 Dec 2026 05:58:15 GMT"
+      "mod": "Sat, 19 Dec 2026 06:24:37 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"d8c929ca7c9b78237be7511f7d959902\""
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Sat, 19 Dec 2026 05:49:18 GMT"
+      "mod": "Sat, 19 Dec 2026 06:20:39 GMT"
     },
     "https://www.retailgazette.co.uk/rss": {
       "etag": "\"39159bc7fcd296b83566e179e69f4409\"",
@@ -302,9 +302,39 @@
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Fri, 18 Dec 2026 17:13:35 GMT"
+    },
+    "https://roastbrief.com.mx/rss": {
+      "etag": "\"3d7f168c2444a7b09b777fb00f56da86\"",
+      "mod": "Fri, 18 Dec 2026 21:31:59 GMT"
+    },
+    "https://www.decisionmarketing.co.uk/feed/": {
+      "mod": "Fri, 18 Dec 2026 10:00:45 GMT"
+    },
+    "https://www.bandt.com.au/feed/": {
+      "mod": "Fri, 18 Dec 2026 22:28:00 GMT"
+    },
+    "https://www.bakery.agency/feed/": {
+      "etag": "\"02585312da39b0f3cf64f9cc2ca5bfbb\"",
+      "mod": "Tue, 17 Nov 2026 09:29:25 GMT"
+    },
+    "https://ansonstoner.com/feed/": {
+      "etag": "\"3d1dfd4ec40c364ee8f3707791fc87dc\"",
+      "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
+    },
+    "https://www.cohnandjansen.ro/feed/": {
+      "etag": "\"ea5f6db108ae1cfc1ac4d2200809ccb4\"",
+      "mod": "Thu, 27 Jun 2024 15:55:37 GMT"
+    },
+    "https://bruketa-zinic.com/feed/": {
+      "etag": "\"891d1217c8c7eab9f356e2184800a874\"",
+      "mod": "Fri, 18 Dec 2026 09:22:37 GMT"
+    },
+    "https://thestable.com.au/feed/": {
+      "etag": "\"6d3505d2b23a09bc066c3d0a238ec948\"",
+      "mod": "Sat, 19 Dec 2026 05:58:12 GMT"
     }
   },
-  "yt_pos": 125,
+  "yt_pos": 190,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -6128,8 +6158,10 @@
     "https://www.medianews4u.com/queo-unveils-two-film-luxury-bathware-campaign-featuring-farhan-akhtar-and-ananya-panday",
     "https://www.medianews4u.com/amazon-ads-introduces-whatsapp-based-ads-coach-to-simplify-advertising-for-sellers",
     "https://www.medianews4u.com/britannia-treat-turns-croissant-naming-into-a-%e2%82%b95-lakh-consumer-engagement-campaign",
-    "https://www.afaqs.com/news/advertising/farhan-ananya-get-into-a-pronunciation-debate-in-queos-new-ad-12927279"
+    "https://www.afaqs.com/news/advertising/farhan-ananya-get-into-a-pronunciation-debate-in-queos-new-ad-12927279",
+    "https://www.afaqs.com/news/advertising/kriti-sanon-highlights-cellecors-washing-machine-features-in-new-ad-12927315",
+    "https://www.medianews4u.com/bureau-launches-consumer-scam-safety-app-siren-with-debut-campaign-sirenhaina"
   ],
-  "ultima_rodada": "2026-12-19T05:58:10.503165+00:00",
-  "ultima_novidade": "2026-12-19T05:50:10.528144+00:00"
+  "ultima_rodada": "2026-12-19T06:24:31.494889+00:00",
+  "ultima_novidade": "2026-12-19T06:24:31.494889+00:00"
 }
