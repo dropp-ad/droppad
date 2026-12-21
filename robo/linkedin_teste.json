@@ -1025,9 +1025,9 @@
    "Liquorice": 1
   },
   "pos": {
-   "apify_empresas": 431,
-   "apify_buscas": 583,
-   "coresignal": 431
+   "apify_empresas": 581,
+   "apify_buscas": 643,
+   "coresignal": 581
   },
   "cs_filtro": {
    "company_post": "company_name",
@@ -8182,7 +8182,6 @@
     "campanhas": 0,
     "atraso_mediano_h": null
    },
-   "lidos": [],
    "so_apify": 0,
    "so_coresignal": 0,
    "nas_duas": 0,
@@ -8281,6 +8280,60 @@
      },
      "employee_post": {
       "company_name": "403 {'message': 'You cannot consume this service', 'request_id': 'a79eb01839841b0bbc0178060ff2b571'}"
+     }
+    },
+    "ids": 0,
+    "agencias": 150,
+    "status": "ok",
+    "creditos": 0,
+    "campanhas": 0,
+    "atraso_mediano_h": null
+   },
+   "lidos": [],
+   "so_apify": 0,
+   "so_coresignal": 0,
+   "nas_duas": 0,
+   "paginas_linkedin_achadas": 299
+  },
+  {
+   "quando": "2026-12-21T20:11:27Z",
+   "agencias_na_lista": 1080,
+   "apify": {
+    "empresas": {
+     "http": 403,
+     "paginas": 85,
+     "erro": "{'error': {'type': 'platform-feature-disabled', 'message': 'Monthly usage hard limit exceeded'}}"
+    },
+    "citacoes_erro": "{'error': {'type': 'platform-feature-disabled', 'message': 'Monthly usage hard limit exceeded'}}",
+    "citacoes": {
+     "http": 403,
+     "buscas": 60,
+     "posts": 0
+    },
+    "perfis_erro": "{'error': {'type': 'platform-feature-disabled', 'message': 'Monthly usage hard limit exceeded'}}",
+    "perfis": {
+     "http": 403,
+     "posts": 0
+    },
+    "publicacoes_erro": "{'error': {'type': 'platform-feature-disabled', 'message': 'Monthly usage hard limit exceeded'}}",
+    "publicacoes": {
+     "http": 403,
+     "paginas": 10,
+     "com_post": [],
+     "posts": 0
+    },
+    "status": "ok",
+    "custo_usd": 0.0,
+    "campanhas": 0,
+    "atraso_mediano_h": null
+   },
+   "coresignal": {
+    "recusas": {
+     "company_post": {
+      "company_name": "403 {'message': 'You cannot consume this service', 'request_id': '71eca9278d6568390c606713c0bb140e'}"
+     },
+     "employee_post": {
+      "company_name": "403 {'message': 'You cannot consume this service', 'request_id': '105bad0e284c6445ccdee4665dcc6423'}"
      }
     },
     "ids": 0,
