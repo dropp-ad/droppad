@@ -57,7 +57,53 @@
           "Hay sentimientos, recuerdos y pequeñas contradicciones que forman parte de quien es y a los que no está dispuesto a renunciar. «Porque echar de menos a alguien también es una forma de seguir queriéndolo. Porque hay recuerdos que duelen y que, aun así, queremos conservar."
         ]
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Título",
+        "name": "Desmond 5.0"
+      },
+      {
+        "role": "Marca",
+        "name": "Atlético de Madrid"
+      },
+      {
+        "role": "Anunciante",
+        "name": "Atlético de Madrid"
+      },
+      {
+        "role": "Global Project Director",
+        "name": "Clemente Manzano"
+      },
+      {
+        "role": "Productora",
+        "name": "Bambina"
+      },
+      {
+        "role": "Realizador",
+        "name": "Gabe Ibáñez"
+      },
+      {
+        "role": "Productora ejecutiva",
+        "name": "Luna Esquerdo"
+      },
+      {
+        "role": "Producer writer’s room",
+        "name": "Luis Cristóbal (FF)"
+      },
+      {
+        "role": "DoP",
+        "name": "Daniela Cajías"
+      },
+      {
+        "role": "Jefe de Producción",
+        "name": "Santi García"
+      },
+      {
+        "role": "Production Designer",
+        "name": "Ilduara Vandall"
+      }
+    ]
   },
   {
     "id": "2026-12-23-toyota-eli-manning-narrates-toyota-s-croche",
@@ -256583,7 +256629,37 @@
         "summary": "Audi lanza la campaña 'De otro mundo' para \"poner en valor el papel pionero de Audi en la electrificación del automóvil\".",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Contacto del cliente",
+        "name": "Edith Marzoa, Marta Farré y Patricia Navarra"
+      },
+      {
+        "role": "Director creativo ejecutivo",
+        "name": "Jaume Badia"
+      },
+      {
+        "role": "Directores creativos",
+        "name": "Guillermo Ramírez"
+      },
+      {
+        "role": "Director Arte",
+        "name": "Sílvia Cutillas"
+      },
+      {
+        "role": "Copy",
+        "name": "Javier Núñez"
+      },
+      {
+        "role": "Director de negocio",
+        "name": "Matt Kowalczyk"
+      },
+      {
+        "role": "Project Manager",
+        "name": "Miguel Romero"
+      }
+    ]
   },
   {
     "id": "2025-07-04-seur-seur-lanza-la-campana-juntos-reparti",
@@ -469476,7 +469552,21 @@
       "Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha. Digite seu endereço de e-mail no espaço abaixo. Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha. Digite seu endereço de e-mail no espaço abaixo."
     ],
     "summary": "Em um esforço para encorajar as pessoas a evitar viagens não essenciais, o Delhi International Airport Limited (DIAL) lançou...",
-    "addedAt": "2026-12-23T18:01:59Z"
+    "addedAt": "2026-12-23T18:01:59Z",
+    "credits": [
+      {
+        "role": "Creative",
+        "name": "Arjun Suri, Rukmini Sengupta, Utsav Gokani, Kartikay Khare, Sakshi Yadav, Debashish Ghosh"
+      },
+      {
+        "role": "Business",
+        "name": "Vishnu Nair, Vishal Mehra"
+      },
+      {
+        "role": "Strategy",
+        "name": "Shashvat Shukla"
+      }
+    ]
   },
   {
     "id": "2021-06-02-unesco-questions-that-matter",
@@ -469555,7 +469645,105 @@
       "hvemCiXSkW8"
     ],
     "summary": "Os diretores Think Tank e o diretor Sling Ng foram recentemente encarregados de criar filmes para o pré-lançamento e lançamento de ontem...",
-    "addedAt": "2026-12-23T18:01:59Z"
+    "addedAt": "2026-12-23T18:01:59Z",
+    "credits": [
+      {
+        "role": "Production House",
+        "name": "Directors Think Tank"
+      },
+      {
+        "role": "Film Director",
+        "name": "Sling Ng"
+      },
+      {
+        "role": "Exec. Producer",
+        "name": "Tek Nam"
+      },
+      {
+        "role": "DOP",
+        "name": "Nicholas Chin"
+      },
+      {
+        "role": "Producer",
+        "name": "Sare Raman"
+      },
+      {
+        "role": "Art Director",
+        "name": "Ray // Something Reel Studio"
+      },
+      {
+        "role": "Post House",
+        "name": "TANK3"
+      },
+      {
+        "role": "Editor",
+        "name": "Daz"
+      },
+      {
+        "role": "Music+Sound",
+        "name": "Two AM Global"
+      },
+      {
+        "role": "Creative Agency",
+        "name": "Leo Burnett Malaysia"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "Iska Hashim"
+      },
+      {
+        "role": "Art Director",
+        "name": "Louissa Lee"
+      },
+      {
+        "role": "Copywriter",
+        "name": "Matthew Yeo"
+      },
+      {
+        "role": "Account Director",
+        "name": "Fitrina Tuty Zaini"
+      },
+      {
+        "role": "Agency Producer",
+        "name": "Nigel Pinto"
+      },
+      {
+        "role": "Senior Creative Resource Manager",
+        "name": "Amu Ratnam"
+      },
+      {
+        "role": "Media Agency",
+        "name": "Publicis Media Malaysia"
+      },
+      {
+        "role": "Business Director, Media",
+        "name": "Moiz Bilwani"
+      },
+      {
+        "role": "Client",
+        "name": "Disney+Hotstar Malaysia"
+      },
+      {
+        "role": "Regional Marketing Head, Disney+",
+        "name": "Daniel Tan"
+      },
+      {
+        "role": "Regional Creative Communications Lead, Disney+",
+        "name": "Chris Leow"
+      },
+      {
+        "role": "Regional Marketing Lead, Disney+",
+        "name": "Alberto Castorina"
+      },
+      {
+        "role": "Senior Marketing Manager, Studios",
+        "name": "Mary-Ann Chong"
+      },
+      {
+        "role": "Assistant Marketing Manager, Studios",
+        "name": "Ng Szujane"
+      }
+    ]
   },
   {
     "id": "2021-06-01-humanity-ami-habitat-for-humanity-address-sub",
@@ -469683,7 +469871,61 @@
       "Digite seu endereço de e-mail no espaço abaixo. Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha. Digite seu endereço de e-mail no espaço abaixo."
     ],
     "summary": "Wunderman Thompson Filipinas lançou este spot 'Imagine' para Manulife Investment Management, convidando...",
-    "addedAt": "2026-12-23T18:01:59Z"
+    "addedAt": "2026-12-23T18:01:59Z",
+    "credits": [
+      {
+        "role": "Integrated Strategy Director",
+        "name": "Sam Zetha"
+      },
+      {
+        "role": "Group Account Director",
+        "name": "Marvin Osorio"
+      },
+      {
+        "role": "Account Manager",
+        "name": "Colin Badidles"
+      },
+      {
+        "role": "Producer",
+        "name": "Jeng Floresca"
+      },
+      {
+        "role": "Production House",
+        "name": "Film Pabrika"
+      },
+      {
+        "role": "Director",
+        "name": "Lyle Sacris"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Marivic San Juan"
+      },
+      {
+        "role": "Line Producer",
+        "name": "Regina Inocencio"
+      },
+      {
+        "role": "Production Manager",
+        "name": "Liza Apuyan"
+      },
+      {
+        "role": "Asst Director",
+        "name": "Cris Pasturan"
+      },
+      {
+        "role": "DOP",
+        "name": "Carlos Mauricio"
+      },
+      {
+        "role": "Production Designer",
+        "name": "Adelina Leung"
+      },
+      {
+        "role": "Production Staff",
+        "name": "Dexter Paragas, Neil Jara, Franchesca Garcia, Jay Aguirre"
+      }
+    ]
   },
   {
     "id": "2021-05-28-continental-pecas-insubstituiveis",
@@ -469888,7 +470130,65 @@
       "qimjKe5vzsA"
     ],
     "summary": "Para realçar o delicioso “frescor” do mais recente produto da Vita, a dentsumcgarrybowen Hong Kong criou...",
-    "addedAt": "2026-12-23T18:01:59Z"
+    "addedAt": "2026-12-23T18:01:59Z",
+    "credits": [
+      {
+        "role": "Group Chief Marketing Officer",
+        "name": "David Kim"
+      },
+      {
+        "role": "Marketing Manager",
+        "name": "Virginia Chu"
+      },
+      {
+        "role": "Senior Brand Manager",
+        "name": "Michael Wong"
+      },
+      {
+        "role": "Brand Manager",
+        "name": "Cimy Lui"
+      },
+      {
+        "role": "Agency",
+        "name": "dentsumcgarrybowen Hong Kong"
+      },
+      {
+        "role": "Chief Creative Officer",
+        "name": "Jeffry Gamble"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Keith Liu"
+      },
+      {
+        "role": "Associate Creative Director",
+        "name": "Blue Wong"
+      },
+      {
+        "role": "Senior Art Director",
+        "name": "Him Chan"
+      },
+      {
+        "role": "Assistant Art Director",
+        "name": "Elaine Chan"
+      },
+      {
+        "role": "Producer",
+        "name": "Christy Leung"
+      },
+      {
+        "role": "Senior Integrated Brand Strategist",
+        "name": "Yee Ching Wong"
+      },
+      {
+        "role": "Group Account Director",
+        "name": "Diana Tam"
+      },
+      {
+        "role": "Senior Account Manager",
+        "name": "Bethany Yiu"
+      }
+    ]
   },
   {
     "id": "2021-05-27-volkswagen-way-to-zero",
@@ -470017,7 +470317,73 @@
       "Digite seu endereço de e-mail no espaço abaixo."
     ],
     "summary": "Porsche Asia Pacific e Keko Singapore colaboram para o lançamento de sua campanha ‘A Partnership Recharged’...",
-    "addedAt": "2026-12-23T18:01:59Z"
+    "addedAt": "2026-12-23T18:01:59Z",
+    "credits": [
+      {
+        "role": "Client",
+        "name": "Porsche Asia Pacific and Shell"
+      },
+      {
+        "role": "Head of PR & Communications",
+        "name": "Yannick Ott"
+      },
+      {
+        "role": "Advertising Agency",
+        "name": "Keko Singapore"
+      },
+      {
+        "role": "Managing Director & Partner",
+        "name": "Sidhaesh Subrah"
+      },
+      {
+        "role": "Senior Account Executive",
+        "name": "Tan Si Tian"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Wayne Lau"
+      },
+      {
+        "role": "Copywriter",
+        "name": "Prianka Ghosh"
+      },
+      {
+        "role": "Director Duo",
+        "name": "Barnabas Chua and Elliott Small"
+      },
+      {
+        "role": "DoP",
+        "name": "Joel Heng"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Michael Ahmadzadeh"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Pabz Alexander"
+      },
+      {
+        "role": "Senior Producer",
+        "name": "Dora Claire"
+      },
+      {
+        "role": "Producer",
+        "name": "Feliscia Xu"
+      },
+      {
+        "role": "Production Manager",
+        "name": "Jon Ho"
+      },
+      {
+        "role": "Production Assistants",
+        "name": "Dai Zhuxuan, Joseph Yek, Joshua De Souza"
+      },
+      {
+        "role": "Production Runner",
+        "name": "Ashley Ong"
+      }
+    ]
   },
   {
     "id": "2021-05-25-air-new-zealand-air-new-zealand-launches-new-we-fly",
@@ -470840,7 +471206,77 @@
       "e-N8K0xRaeY"
     ],
     "summary": "No futuro, quando olharmos para o presente, como descreveríamos a pandemia?",
-    "addedAt": "2026-12-23T18:01:59Z"
+    "addedAt": "2026-12-23T18:01:59Z",
+    "credits": [
+      {
+        "role": "Agency",
+        "name": "BBH Singapore"
+      },
+      {
+        "role": "Chief Creative Officer",
+        "name": "Sascha Kuntze"
+      },
+      {
+        "role": "Creative Directors",
+        "name": "Mae Ong & Gaston Soto"
+      },
+      {
+        "role": "Creative Team",
+        "name": "Sandra Eichner, Charlene Chua, Dawn Abegail, Shervin Low"
+      },
+      {
+        "role": "Business Director",
+        "name": "Ross Henderson"
+      },
+      {
+        "role": "Account Director",
+        "name": "Victoria Fernandez"
+      },
+      {
+        "role": "Account Managers",
+        "name": "Isabel Ong, Daphne Tan"
+      },
+      {
+        "role": "Agency Producer",
+        "name": "Wendi Chong"
+      },
+      {
+        "role": "Production Company",
+        "name": "Stink Films Shanghai"
+      },
+      {
+        "role": "Director",
+        "name": "Lawrence Chen"
+      },
+      {
+        "role": "Film Out",
+        "name": "Metropolis Post"
+      },
+      {
+        "role": "Audio House",
+        "name": "Twenty Below Music, 750mph, Fuse"
+      },
+      {
+        "role": "Client",
+        "name": "Jollibee"
+      },
+      {
+        "role": "JFC Country/Regional and Jollibee PH Marketing Head",
+        "name": "Francis Flores"
+      },
+      {
+        "role": "Senior Brand PR and Communications Manager",
+        "name": "Dennis Reyes"
+      },
+      {
+        "role": "Brand Engagement Manager",
+        "name": "Maria Beatriz Cruz"
+      },
+      {
+        "role": "Social Media & Digital Content Officer",
+        "name": "Jean Vittorio Sabado"
+      }
+    ]
   },
   {
     "id": "2021-05-17-peta-ogilvy-thailand-exposes-animal-cruel",
@@ -470865,7 +471301,61 @@
       "Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha. Digite seu endereço de e-mail no espaço abaixo."
     ],
     "summary": "A PETA Ásia transformou o Captcha em um meio toda vez que uma pessoa é solicitada a verificar ‘Eu não sou um robô’ antes de assinar...",
-    "addedAt": "2026-12-23T18:01:59Z"
+    "addedAt": "2026-12-23T18:01:59Z",
+    "credits": [
+      {
+        "role": "Agency",
+        "name": "Ogilvy Thailand"
+      },
+      {
+        "role": "Creative Chairman",
+        "name": "Nopadol Srikieatikajohn"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "Andrew Chu"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Littichai Panitjaroen"
+      },
+      {
+        "role": "Senior Copywriter",
+        "name": "Ittikron Kananont"
+      },
+      {
+        "role": "Creative Group Head/ Art Director",
+        "name": "Peerawat Temsomboon"
+      },
+      {
+        "role": "Creative Group Head/ Art Director",
+        "name": "Suttisak Vijitpornkul"
+      },
+      {
+        "role": "Creative Group Head/ Copywriter",
+        "name": "Pakorn Siripol"
+      },
+      {
+        "role": "Strategic Planning Director",
+        "name": "Sasipa Mongolnavin"
+      },
+      {
+        "role": "Account Manager",
+        "name": "Sasirin Borwornchokchai"
+      },
+      {
+        "role": "Project Manager",
+        "name": "Suparrerk Kulintaraprasert"
+      },
+      {
+        "role": "Film Producer",
+        "name": "Gailwalin Munkongsupaleark"
+      },
+      {
+        "role": "Editor",
+        "name": "Boonyana Ruangwong"
+      }
+    ]
   },
   {
     "id": "2021-05-16-zespri-kiwifruit-zespri-kiwifruit-goes-crazy-tasty-in",
@@ -471039,7 +471529,65 @@
       "c2CKS_8aOyI"
     ],
     "summary": "O diretor Darrel Hyon-Le 'e os diretores Think Tank acabam de concluir o último spot Raya para Toyota e Zen Communic...",
-    "addedAt": "2026-12-23T18:01:59Z"
+    "addedAt": "2026-12-23T18:01:59Z",
+    "credits": [
+      {
+        "role": "Client",
+        "name": "UMW Toyota"
+      },
+      {
+        "role": "Agency",
+        "name": "Zen Communications Sdn Bhd"
+      },
+      {
+        "role": "ECD",
+        "name": "Saufi Subri"
+      },
+      {
+        "role": "Account Servicing",
+        "name": "Nicole Tai / Saufi Subri"
+      },
+      {
+        "role": "Copywriter",
+        "name": "Saufi Subri"
+      },
+      {
+        "role": "Production Co",
+        "name": "Directors Think Tank"
+      },
+      {
+        "role": "Film Director",
+        "name": "Darrel Hyon Le"
+      },
+      {
+        "role": "Exec Producer",
+        "name": "Intan Sham"
+      },
+      {
+        "role": "Producer",
+        "name": "Suraya"
+      },
+      {
+        "role": "DOP",
+        "name": "Nicholas Chin"
+      },
+      {
+        "role": "Art Director",
+        "name": "Artdepartmentel"
+      },
+      {
+        "role": "Editor",
+        "name": "Affandi Jamaludin"
+      },
+      {
+        "role": "Post",
+        "name": "TANK3"
+      },
+      {
+        "role": "Audio",
+        "name": "Two AM Music Global"
+      }
+    ]
   },
   {
     "id": "2021-05-12-ddb-ddb-unveils-evolved-brand-positionin",
@@ -471175,7 +471723,45 @@
       "uy_5LSRgU3E"
     ],
     "summary": "Two AM criou o design de som para uma nova campanha da Li-Ning com a ex-estrela da NBA do Miami Heat, Dwyane Wade....",
-    "addedAt": "2026-12-23T18:01:59Z"
+    "addedAt": "2026-12-23T18:01:59Z",
+    "credits": [
+      {
+        "role": "Client",
+        "name": "Li-Ning"
+      },
+      {
+        "role": "Director",
+        "name": "Stanley Liu"
+      },
+      {
+        "role": "DOP",
+        "name": "KoKei Leung"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Gemini Wong"
+      },
+      {
+        "role": "Producer",
+        "name": "Ricky Lu"
+      },
+      {
+        "role": "Art Director",
+        "name": "Johnny Chen"
+      },
+      {
+        "role": "Music Composition",
+        "name": "Two AM Music Global"
+      },
+      {
+        "role": "Sound Design & Final Mix",
+        "name": "Two AM Music Global"
+      },
+      {
+        "role": "Composer",
+        "name": "Oliver Stutz"
+      }
+    ]
   },
   {
     "id": "2021-05-10-ogilvy-philippines-ogilvy-philippines-brings-to-light-u",
@@ -471216,7 +471802,29 @@
       "Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha. Digite seu endereço de e-mail no espaço abaixo. Cadastre-se gratuitamente e receba o Boletim Diário do Resumo da Campanha. Digite seu endereço de e-mail no espaço abaixo."
     ],
     "summary": "A Honda Cars India lançou uma campanha, criada pela Taproot Dentsu India, que apresenta muitas mães - o que faz...",
-    "addedAt": "2026-12-23T18:01:59Z"
+    "addedAt": "2026-12-23T18:01:59Z",
+    "credits": [
+      {
+        "role": "Brand",
+        "name": "Honda Cars India"
+      },
+      {
+        "role": "Agency",
+        "name": "Taproot Dentsu, Gurugram"
+      },
+      {
+        "role": "Office Head",
+        "name": "Abhinav Kaushik"
+      },
+      {
+        "role": "Creative Head",
+        "name": "Titus Upputuru"
+      },
+      {
+        "role": "Account Management",
+        "name": "Smriti Tewari"
+      }
+    ]
   },
   {
     "id": "2021-05-10-mcdonald-s-mcdonald-s-releases-a-restful-lullab",
@@ -471232,7 +471840,21 @@
       "AI8preYpSjI"
     ],
     "summary": "A maternidade é um trabalho de tempo integral. Isso nunca foi tão verdadeiro quanto nesta era de pandemia, com mães trabalhando sem parar como mães...",
-    "addedAt": "2026-12-23T18:01:59Z"
+    "addedAt": "2026-12-23T18:01:59Z",
+    "credits": [
+      {
+        "role": "Title",
+        "name": "Himbing (Slumber)"
+      },
+      {
+        "role": "Agency",
+        "name": "Leo Burnett Manila"
+      },
+      {
+        "role": "Advertiser",
+        "name": "McDonald’s Philippines"
+      }
+    ]
   },
   {
     "id": "2021-05-10-the-good-mask-compan-dress-to-suppress",
@@ -471307,7 +471929,133 @@
       "4PEQHV7w6iE"
     ],
     "summary": "Digi está junto com os malaios para lembrar uns aos outros de permanecerem esperançosos e que, apesar desses desafios únicos enfrentados...",
-    "addedAt": "2026-12-23T18:01:59Z"
+    "addedAt": "2026-12-23T18:01:59Z",
+    "credits": [
+      {
+        "role": "Client",
+        "name": "Digi Telecommunications"
+      },
+      {
+        "role": "Head of Marketing Services",
+        "name": "Bernard Lee"
+      },
+      {
+        "role": "Head of Marketing Communications",
+        "name": "Lo Wei Tzen"
+      },
+      {
+        "role": "Senior Marketing",
+        "name": "Nisha A/P Maniam"
+      },
+      {
+        "role": "Marketing Services",
+        "name": "Daniel Yakup"
+      },
+      {
+        "role": "Marketing Services",
+        "name": "Wendy Liang Wen Hui"
+      },
+      {
+        "role": "Agency",
+        "name": "Naga DDB Tribal"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Ellison Fernandez"
+      },
+      {
+        "role": "Creative Group Head",
+        "name": "Shireen Ang"
+      },
+      {
+        "role": "Art Director",
+        "name": "Yeo Lee Kee"
+      },
+      {
+        "role": "Designer",
+        "name": "Chin Wei Yang"
+      },
+      {
+        "role": "Business Unit Head",
+        "name": "Jessey Chew"
+      },
+      {
+        "role": "Brand Director",
+        "name": "Nurul Huda Ramlan"
+      },
+      {
+        "role": "Brand Executive",
+        "name": "Natasha Franklin"
+      },
+      {
+        "role": "Project Manager",
+        "name": "Ivy Chai"
+      },
+      {
+        "role": "Head of AV",
+        "name": "Sharon De Silva"
+      },
+      {
+        "role": "Producer",
+        "name": "Moira Basnayake"
+      },
+      {
+        "role": "Production House",
+        "name": "Mojo Films"
+      },
+      {
+        "role": "Film Director",
+        "name": "Barney Chua"
+      },
+      {
+        "role": "Assistant Director",
+        "name": "Zekry, Dinesh"
+      },
+      {
+        "role": "Producer",
+        "name": "Steph"
+      },
+      {
+        "role": "Cinematographer",
+        "name": "Nicholas Chin & Jeff"
+      },
+      {
+        "role": "Art Director",
+        "name": "Nick Wong"
+      },
+      {
+        "role": "Post House",
+        "name": "Meccanica EFX"
+      },
+      {
+        "role": "Editor",
+        "name": "GF Chan"
+      },
+      {
+        "role": "Post Producer",
+        "name": "Sofea"
+      },
+      {
+        "role": "Music Composition",
+        "name": "Two AM Music Global"
+      },
+      {
+        "role": "Sound Design & Final Mix",
+        "name": "Two AM Music Global"
+      },
+      {
+        "role": "Music Director",
+        "name": "Oliver Stutz"
+      },
+      {
+        "role": "Sound Designers",
+        "name": "Kit Kuan Leong"
+      },
+      {
+        "role": "Audio Producer",
+        "name": "Wira Chon"
+      }
+    ]
   },
   {
     "id": "2021-05-07-cantao-mae-nao-e-tudo-igual",
