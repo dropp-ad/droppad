@@ -1,7 +1,7 @@
 {
   "cond": {
     "https://www.b9.com.br/feed/": {
-      "etag": "W/\"5dd4-EIAsJFVaaskfk5wmydVz+z2yEDE\""
+      "etag": "W/\"5dd4-H51R7BfcMs+VAczRX+/b1bUkrvE\""
     },
     "https://grandesnomesdapropaganda.com.br/feed/": {
       "etag": "\"cba3ad8239065d2aa60532c8ac8dce66\"",
@@ -12,15 +12,15 @@
       "mod": "Wed, 23 Dec 2026 02:42:52 GMT"
     },
     "https://marcaspelomundo.com.br/feed/": {
-      "mod": "Thu, 24 Dec 2026 06:53:33 GMT"
+      "mod": "Thu, 24 Dec 2026 07:58:58 GMT"
     },
     "https://www.informabtl.com/feed/": {
       "etag": "W/\"4bc67fa35fea2a8cc41ec265abdd4818\"",
       "mod": "Thu, 24 Dec 2026 10:00:42 GMT"
     },
     "https://propmark.com.br/feed/": {
-      "etag": "\"727a86d342fd130dbe70b80ed11b952c\"",
-      "mod": "Wed, 23 Dec 2026 22:07:10 GMT"
+      "etag": "\"9ef6d5c61984faadbea0568e91f6dcc7\"",
+      "mod": "Thu, 24 Dec 2026 11:00:00 GMT"
     },
     "https://www.marketingdive.com/feeds/news/": {
       "mod": "Wed, 23 Dec 2026 13:00:00 GMT"
@@ -45,7 +45,7 @@
       "mod": "Thu, 24 Dec 2026 10:31:21 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Thu, 24 Dec 2026 10:47:38 GMT"
+      "mod": "Thu, 24 Dec 2026 11:18:01 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"1d552812eefb7e8110cfb6c80e947aff\"",
@@ -60,8 +60,8 @@
       "mod": "Thu, 07 May 2026 12:47:56 GMT"
     },
     "https://www.jai-un-pote-dans-la.com/feed/": {
-      "etag": "\"a71aa8613c01f0ecf2b67d12e6202422\"",
-      "mod": "Thu, 24 Dec 2026 09:32:52 GMT"
+      "etag": "\"d512fe3e5db0fcf23580ed107d5b38ba\"",
+      "mod": "Thu, 24 Dec 2026 11:08:52 GMT"
     },
     "https://campaignbrief.com/feed/": {
       "etag": "\"4026e8e5287ce4db47a784eed5380950\"",
@@ -72,7 +72,7 @@
       "mod": "Thu, 24 Dec 2026 05:16:00 GMT"
     },
     "https://www.afaqs.com/rss": {
-      "mod": "Thu, 24 Dec 2026 10:41:39 GMT"
+      "mod": "Thu, 24 Dec 2026 11:03:01 GMT"
     },
     "https://campaignbriefasia.com/feed/": {
       "etag": "\"8c7896abc4f0db2c4c85c34f51615f26\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Thu, 24 Dec 2026 10:47:40 GMT"
+      "mod": "Thu, 24 Dec 2026 11:18:02 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"b03fe38f03a3039815b1db363d4b287f\"",
@@ -281,10 +281,10 @@
       "mod": "Thu, 10 Dec 2026 13:28:50 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Thu, 24 Dec 2026 10:42:00 GMT"
+      "mod": "Thu, 24 Dec 2026 11:13:38 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Thu, 24 Dec 2026 10:47:40 GMT"
+      "mod": "Thu, 24 Dec 2026 11:18:02 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"0feed6a0f1306669e3f507a1070a11ea\""
@@ -302,46 +302,16 @@
       "mod": "Thu, 24 Dec 2026 10:37:00 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Thu, 24 Dec 2026 10:38:42 GMT"
+      "mod": "Thu, 24 Dec 2026 11:10:04 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Thu, 24 Dec 2026 09:00:00 GMT"
     },
     "https://tbwa.com/feed/": {
       "mod": "Wed, 23 Dec 2026 04:17:56 GMT"
-    },
-    "https://roastbrief.com.mx/rss": {
-      "etag": "\"dc936e168501cac0622a809761d36e96\"",
-      "mod": "Wed, 23 Dec 2026 21:00:00 GMT"
-    },
-    "https://www.decisionmarketing.co.uk/feed/": {
-      "mod": "Mon, 21 Dec 2026 07:05:09 GMT"
-    },
-    "https://www.bandt.com.au/feed/": {
-      "mod": "Fri, 18 Dec 2026 22:28:00 GMT"
-    },
-    "https://thestable.com.au/feed/": {
-      "etag": "\"773e86d8404e19ebd7aea4632cd75652\"",
-      "mod": "Wed, 23 Dec 2026 21:17:15 GMT"
-    },
-    "https://www.bakery.agency/feed/": {
-      "etag": "\"02585312da39b0f3cf64f9cc2ca5bfbb\"",
-      "mod": "Tue, 17 Nov 2026 09:29:25 GMT"
-    },
-    "https://ansonstoner.com/feed/": {
-      "etag": "\"3d1dfd4ec40c364ee8f3707791fc87dc\"",
-      "mod": "Thu, 30 Jul 2026 19:59:18 GMT"
-    },
-    "https://bruketa-zinic.com/feed/": {
-      "etag": "\"891d1217c8c7eab9f356e2184800a874\"",
-      "mod": "Fri, 18 Dec 2026 09:22:37 GMT"
-    },
-    "https://www.cohnandjansen.ro/feed/": {
-      "etag": "\"ea5f6db108ae1cfc1ac4d2200809ccb4\"",
-      "mod": "Thu, 27 Jun 2024 15:55:37 GMT"
     }
   },
-  "yt_pos": 126,
+  "yt_pos": 132,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1802,7 +1772,7 @@
       "ZeroFifty Mediaworks",
       "Salt XC"
     ],
-    "rodadas": 13686,
+    "rodadas": 13687,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -3661,7 +3631,7 @@
       "outreachnepal2022": "2026-12-01T16:38:13.303161+00:00",
       "fahrenheitddb": "2026-12-03T13:18:41.597923+00:00"
     },
-    "pos_quente": 10617,
+    "pos_quente": 10618,
     "lida": {
       "droga5sp": "2026-12-03T13:53:41.843998+00:00",
       "mboothagency": "2026-12-03T07:41:18.408654+00:00",
@@ -4719,8 +4689,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-24T10:56:36.098886+00:00",
-    "erro_token": "2026-12-24T10:26:36.098886+00:00"
+    "pausa_ate": "2026-12-24T11:26:56.947660+00:00",
+    "erro_token": "2026-12-24T10:56:56.947660+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -6338,6 +6308,6 @@
     "https://www.medianews4u.com/pepsico-india-unveils-partnership-of-progress-corporate-campaign-marks-nearly-four-decades-in-india",
     "https://www.afaqs.com/news/ooh/policybazaar-brings-back-ullu-mat-bano-campaign-after-18-years-12944314"
   ],
-  "ultima_rodada": "2026-12-24T10:47:35.910567+00:00",
+  "ultima_rodada": "2026-12-24T11:17:56.988194+00:00",
   "ultima_novidade": "2026-12-24T10:00:36.214281+00:00"
 }
