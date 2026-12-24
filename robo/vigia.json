@@ -26,8 +26,8 @@
       "mod": "Wed, 23 Dec 2026 13:00:00 GMT"
     },
     "https://musebyclios.com/feed/": {
-      "etag": "W/\"0f621e73a8cff86644aca87e23867a3f\"",
-      "mod": "Thu, 24 Dec 2026 20:23:28 GMT"
+      "etag": "W/\"bbb5dfb1b767101b3c1c78e747f46f1f\"",
+      "mod": "Thu, 24 Dec 2026 21:19:38 GMT"
     },
     "https://www.contentgrip.com/feed/": {
       "etag": "W/\"23e5b-hJaMMK2r8IJ5cb/Gz7Vg+3UTU/c\""
@@ -45,7 +45,7 @@
       "mod": "Thu, 24 Dec 2026 19:55:57 GMT"
     },
     "https://www.mediaweek.com.au/feed/": {
-      "mod": "Thu, 24 Dec 2026 20:57:23 GMT"
+      "mod": "Thu, 24 Dec 2026 21:27:23 GMT"
     },
     "https://mumbrella.com.au/feed/": {
       "etag": "\"1d552812eefb7e8110cfb6c80e947aff\"",
@@ -165,7 +165,7 @@
       "mod": "Thu, 19 Nov 2026 23:15:31 GMT"
     },
     "https://www.horizont.net/news/feed/": {
-      "mod": "Thu, 24 Dec 2026 20:58:25 GMT"
+      "mod": "Thu, 24 Dec 2026 21:28:24 GMT"
     },
     "https://modernclimate.com/feed/": {
       "etag": "\"b03fe38f03a3039815b1db363d4b287f\"",
@@ -258,8 +258,8 @@
       "mod": "Tue, 08 Dec 2026 10:27:49 GMT"
     },
     "https://noblestudios.com/feed/": {
-      "etag": "\"8025cad7ce01195e1bde2e4b9f70b822\"",
-      "mod": "Thu, 24 Dec 2026 20:55:10 GMT"
+      "etag": "\"0dea567b6531f99b53a0414fb20ba878\"",
+      "mod": "Thu, 24 Dec 2026 21:25:13 GMT"
     },
     "https://www.chatterbuzzmedia.com/blog/feed/": {
       "etag": "W/\"d0d42587496e32c882bbc9e53ae24194\"",
@@ -281,10 +281,10 @@
       "mod": "Thu, 10 Dec 2026 13:28:50 GMT"
     },
     "https://theinspirationroom.com/daily/feed/": {
-      "mod": "Thu, 24 Dec 2026 20:54:00 GMT"
+      "mod": "Thu, 24 Dec 2026 21:23:41 GMT"
     },
     "https://clios.com/rss.xml": {
-      "mod": "Thu, 24 Dec 2026 20:58:24 GMT"
+      "mod": "Thu, 24 Dec 2026 21:28:24 GMT"
     },
     "https://kps3.com/rss.xml": {
       "etag": "\"0feed6a0f1306669e3f507a1070a11ea\""
@@ -302,7 +302,7 @@
       "mod": "Thu, 24 Dec 2026 15:06:22 GMT"
     },
     "https://vaultcommunications.com/rss.xml": {
-      "mod": "Thu, 24 Dec 2026 20:50:26 GMT"
+      "mod": "Thu, 24 Dec 2026 21:20:26 GMT"
     },
     "https://www.marketingdirecto.com/feed/": {
       "mod": "Thu, 24 Dec 2026 11:00:00 GMT"
@@ -341,7 +341,7 @@
       "mod": "Thu, 27 Jun 2024 15:55:37 GMT"
     }
   },
-  "yt_pos": 248,
+  "yt_pos": 254,
   "ig": {
     "contas": {
       "Mother": "motherlondon",
@@ -1802,7 +1802,7 @@
       "ZeroFifty Mediaworks",
       "Salt XC"
     ],
-    "rodadas": 13706,
+    "rodadas": 13707,
     "site_ig": {
       "DPZ": [
         "dpzoficial"
@@ -3115,11 +3115,6 @@
       "Salt XC": []
     },
     "mortas": {
-      "havasmedia": "2026-11-24T20:47:43.944196+00:00",
-      "groupm": "2026-11-24T20:49:43.526539+00:00",
-      "omnicomgroup": "2026-11-24T20:51:43.354371+00:00",
-      "stagwellgroup": "2026-11-24T20:57:43.431131+00:00",
-      "billiondollarboy": "2026-11-24T21:01:44.051060+00:00",
       "vmlbrasil": "2026-11-24T22:04:54.662876+00:00",
       "gutsopaulo": "2026-11-24T22:04:54.662876+00:00",
       "betchavas": "2026-11-24T22:04:54.662876+00:00",
@@ -3659,9 +3654,14 @@
       "honeyandmoonza": "2026-11-25T04:14:09.893893+00:00",
       "liquoriceza": "2026-11-25T04:14:09.893893+00:00",
       "outreachnepal2022": "2026-12-01T16:38:13.303161+00:00",
-      "fahrenheitddb": "2026-12-03T13:18:41.597923+00:00"
+      "fahrenheitddb": "2026-12-03T13:18:41.597923+00:00",
+      "havasmedia": "2026-12-24T21:06:20.163985+00:00",
+      "groupm": "2026-12-24T21:06:20.163985+00:00",
+      "omnicomgroup": "2026-12-24T21:06:20.163985+00:00",
+      "stagwellgroup": "2026-12-24T21:06:20.163985+00:00",
+      "billiondollarboy": "2026-12-24T21:06:20.163985+00:00"
     },
-    "pos_quente": 10637,
+    "pos_quente": 10638,
     "lida": {
       "droga5sp": "2026-12-03T13:53:41.843998+00:00",
       "mboothagency": "2026-12-03T07:41:18.408654+00:00",
@@ -4719,8 +4719,8 @@
       "quantumjumpnz": "2026-12-02",
       "outreachnepal": "2019-07-14"
     },
-    "pausa_ate": "2026-12-24T21:05:20.300679+00:00",
-    "erro_token": "2026-12-24T20:35:20.300679+00:00"
+    "pausa_ate": "2026-12-24T21:36:20.163985+00:00",
+    "erro_token": "2026-12-24T21:06:20.163985+00:00"
   },
   "vistos": [
     "https://www.meioemensagem.com.br/midia/folha-torna-anuncios-do-impresso-clicaveis-no-digital",
@@ -6345,6 +6345,6 @@
     "https://www.afaqs.com/news/advertising/aaai-north-india-chapter-holds-ai-bootcamp-for-advertising-professionals-12945087",
     "https://propmark.com.br/mercado/morre-humberto-mendes-referencia-na-publicidade-brasileira-aos-91-anos"
   ],
-  "ultima_rodada": "2026-12-24T20:58:19.722937+00:00",
+  "ultima_rodada": "2026-12-24T21:28:19.774134+00:00",
   "ultima_novidade": "2026-12-24T12:43:57.310534+00:00"
 }
