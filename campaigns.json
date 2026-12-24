@@ -153379,7 +153379,33 @@
         ]
       }
     },
-    "image": "https://www.abcdacomunicacao.com.br/wp-content/themes/jnews/assets/img/jeg-empty.png"
+    "image": "https://www.abcdacomunicacao.com.br/wp-content/themes/jnews/assets/img/jeg-empty.png",
+    "credits": [
+      {
+        "role": "Agência",
+        "name": "Kontent Hub"
+      },
+      {
+        "role": "Cliente",
+        "name": "PayJoy"
+      },
+      {
+        "role": "Campanha",
+        "name": "Campeãs fora do campo"
+      },
+      {
+        "role": "Marketing PayJoy, Aline Yamada, Lyuma Ferrari, Nicoli Martin",
+        "name": "Yuri Franco"
+      },
+      {
+        "role": "Diretor de Produção",
+        "name": "Renata Guimarães"
+      },
+      {
+        "role": "Produtor de Elenco",
+        "name": "Renata Guimarães"
+      }
+    ]
   },
   {
     "id": "2026-05-07-tim-tim-reune-ana-paula-renault-e-julian",
@@ -334182,7 +334208,37 @@
       "bJPtNSQq7zk"
     ],
     "summary": "La Liga F estrena la campaña 'Ganando en la calle' para celebrar el Día Internacional del Fútbol Femenino 2024.",
-    "addedAt": "2026-12-24T03:35:53Z"
+    "addedAt": "2026-12-24T03:35:53Z",
+    "credits": [
+      {
+        "role": "Anunciante",
+        "name": "Liga F"
+      },
+      {
+        "role": "Agencia",
+        "name": "El Ruso de Rocky"
+      },
+      {
+        "role": "Dirección Creativa Ejecutiva",
+        "name": "Ángel Torres y Lucas Paulino"
+      },
+      {
+        "role": "Dirección Creativa",
+        "name": "Ángela Pacheco"
+      },
+      {
+        "role": "Equipo Creativo",
+        "name": "María Cordero, Matías Visciglia"
+      },
+      {
+        "role": "Head of Art",
+        "name": "Miguel Novillo"
+      },
+      {
+        "role": "Director de Estrategia",
+        "name": "Amaro González"
+      }
+    ]
   },
   {
     "id": "2024-05-23-dixcy-scott-dixcy-scott-launches-body-ki-bhasha",
@@ -334286,7 +334342,37 @@
       "NdNGLtmfNZ8"
     ],
     "summary": "La cadena de supermercados Jumbo lanza la campaña 'Ojos cerrados' para mostrar \"el disfrute de los consumidores por la calidad\" de sus productos.",
-    "addedAt": "2026-12-24T03:35:53Z"
+    "addedAt": "2026-12-24T03:35:53Z",
+    "credits": [
+      {
+        "role": "Directora de Cuentas",
+        "name": "Mercedes Castellani"
+      },
+      {
+        "role": "Supervisor de Cuentas",
+        "name": "Federico Zanetti"
+      },
+      {
+        "role": "Director producción agencia",
+        "name": "Gastón Sueiro"
+      },
+      {
+        "role": "Producción agencia",
+        "name": "Bárbara Abriola"
+      },
+      {
+        "role": "Head of Planning Latina Sur",
+        "name": "Javiera Romero"
+      },
+      {
+        "role": "Directora de Estrategia",
+        "name": "Julieta Lonegro"
+      },
+      {
+        "role": "Planner",
+        "name": "Salomé de la Fuente"
+      }
+    ]
   },
   {
     "id": "2024-05-22-la-once-la-once-lanza-la-campana-millonario",
@@ -334302,7 +334388,93 @@
       "NTEL0AIYWYY"
     ],
     "summary": "La ONCE lanza la campaña 'Millonario forever' para promocionar el Eurojackpot 2024.",
-    "addedAt": "2026-12-24T03:35:53Z"
+    "addedAt": "2026-12-24T03:35:53Z",
+    "credits": [
+      {
+        "role": "Anunciante",
+        "name": "La ONCE"
+      },
+      {
+        "role": "Contacto marca",
+        "name": "Javier Nogal, Blanca Gutiérrez, Pablo Sierra"
+      },
+      {
+        "role": "Agencia",
+        "name": "Ogilvy"
+      },
+      {
+        "role": "Chief Creative Officer",
+        "name": "Roberto Fara"
+      },
+      {
+        "role": "Director Creativo Ejecutivo",
+        "name": "Jesús Rasines"
+      },
+      {
+        "role": "Directores Creativos",
+        "name": "Ramiro Alda y Jorge Cavo"
+      },
+      {
+        "role": "Equipo creativo",
+        "name": "Alberto Gómez e Iñaki Garrid"
+      },
+      {
+        "role": "Directora servicios a cliente",
+        "name": "Carmen Pablo"
+      },
+      {
+        "role": "Directora de cuentas",
+        "name": "MªLuisa Fdez-Villaverde"
+      },
+      {
+        "role": "Ejecutivo de cuentas",
+        "name": "Pablo López"
+      },
+      {
+        "role": "Head of Brand strategy",
+        "name": "Ana Fernández"
+      },
+      {
+        "role": "Agency PR",
+        "name": "Enrique Caballero"
+      },
+      {
+        "role": "Producción",
+        "name": "Hogarth"
+      },
+      {
+        "role": "Director de Producción Hogarth",
+        "name": "Aarón Lago"
+      },
+      {
+        "role": "Producer Hogarth",
+        "name": "Leire Arrate"
+      },
+      {
+        "role": "Productora",
+        "name": "Smile"
+      },
+      {
+        "role": "Director",
+        "name": "Martin Romanella"
+      },
+      {
+        "role": "DOP",
+        "name": "Hugo Prats"
+      },
+      {
+        "role": "Executive producer",
+        "name": "Rafa Reboll"
+      },
+      {
+        "role": "Producer",
+        "name": "Alejandro Castillo"
+      },
+      {
+        "role": "Editor",
+        "name": "David López"
+      }
+    ]
   },
   {
     "id": "2024-05-22-font-vella-font-vella-estrena-la-campana-llenat",
@@ -334318,7 +334490,65 @@
       "K9FXSXVg29Q"
     ],
     "summary": "Font Vella estrena la campaña 'Llénate de Minerales, llénate de vida' para resaltar \"la importancia de la hidratación con minerales\".",
-    "addedAt": "2026-12-24T03:35:53Z"
+    "addedAt": "2026-12-24T03:35:53Z",
+    "credits": [
+      {
+        "role": "Cliente",
+        "name": "Danone Aguas"
+      },
+      {
+        "role": "Marca",
+        "name": "Font Vella"
+      },
+      {
+        "role": "Título de la campaña",
+        "name": "Llénate de minerales, llénate de agua"
+      },
+      {
+        "role": "Contacto cliente",
+        "name": "Nicolás Pellegrino, Magdalena Lluch y Margaux Givre"
+      },
+      {
+        "role": "Agencia",
+        "name": "VML"
+      },
+      {
+        "role": "Chief Creative Director",
+        "name": "David Caballero"
+      },
+      {
+        "role": "Director Creativo Ejecutivo",
+        "name": "Pipo Virgos y Jordina Carbo"
+      },
+      {
+        "role": "Director Creativo",
+        "name": "Joaquim Crespo y Víctor Arriazu"
+      },
+      {
+        "role": "Equipo Creativo",
+        "name": "Esther Cusco y Alba Lavorato"
+      },
+      {
+        "role": "Directora de Cuentas (Business Leader)",
+        "name": "María Ángeles Cobo"
+      },
+      {
+        "role": "Equipo de Cuentas (Directora y Supervisora)",
+        "name": "Katherine Páez"
+      },
+      {
+        "role": "Producer Audiovisual",
+        "name": "Hogarth – Lidia Villar"
+      },
+      {
+        "role": "Agencia de Medios",
+        "name": "Mediacom"
+      },
+      {
+        "role": "Agencia de PR",
+        "name": "APPLE TREE"
+      }
+    ]
   },
   {
     "id": "2024-05-22-heineken-silver-heineken-silver-teams-up-with-deadpo",
@@ -455855,7 +456085,45 @@
     "cc": "IE",
     "video": "https://vimeo.com/601827155",
     "summary": "Heineken Ireland has kicked off a national campaign to promote its new stout brand, Island’s Edge.",
-    "addedAt": "2026-12-24T03:35:53Z"
+    "addedAt": "2026-12-24T03:35:53Z",
+    "credits": [
+      {
+        "role": "Client",
+        "name": "Heineken Ireland"
+      },
+      {
+        "role": "Marketing Manager",
+        "name": "Paula Conlon"
+      },
+      {
+        "role": "Marketing Director",
+        "name": "Wojciech Bogusz"
+      },
+      {
+        "role": "Managing Director",
+        "name": "Maarten Schuurman"
+      },
+      {
+        "role": "Creative Agency",
+        "name": "Havas Dublin"
+      },
+      {
+        "role": "Media Agency",
+        "name": "Red Star"
+      },
+      {
+        "role": "PR & Advocacy",
+        "name": "Thinkhouse"
+      },
+      {
+        "role": "Director",
+        "name": "Richard Chaney"
+      },
+      {
+        "role": "Production",
+        "name": "Piranha Bar"
+      }
+    ]
   },
   {
     "id": "2021-09-10-rude-health-dairy-free-your-mind",
@@ -477602,7 +477870,45 @@
       "As a growing team and crew — consisting of incredibly adept individuals — electriclimefilms is eager to continue working with new talents, provide great opportunities for them, and create quality films infused with diverse outlooks and textures in cinematography styles."
     ],
     "summary": "electriclimefilms has collaborated closely with Valorant by Riot Games to produce four short, comedic user acquisition a...",
-    "addedAt": "2026-12-24T03:35:53Z"
+    "addedAt": "2026-12-24T03:35:53Z",
+    "credits": [
+      {
+        "role": "Director",
+        "name": "Damiano Fieramosca"
+      },
+      {
+        "role": "DOP",
+        "name": "Jad Saabi"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Michael Ahmadzadeh"
+      },
+      {
+        "role": "Senior Producer",
+        "name": "Chaza Said"
+      },
+      {
+        "role": "Assistant Director",
+        "name": "Chady Asfour"
+      },
+      {
+        "role": "Production Manager",
+        "name": "Alia Abouraya"
+      },
+      {
+        "role": "Production Coordinator",
+        "name": "Layal Mooti"
+      },
+      {
+        "role": "Production Assistant / Casting Director",
+        "name": "Zina Al-Askari"
+      },
+      {
+        "role": "Production Runner / BTS",
+        "name": "Rudina El Dokani, Abdullah Yassin"
+      }
+    ]
   },
   {
     "id": "2021-04-07-ikea-australia-ikea-australia-launches-hund-couture",
@@ -477618,7 +477924,73 @@
       "Sji5cfQtHCA"
     ],
     "summary": "IKEA has created a line of haute couture looks for dogs made from its iconic $1 FRAKTA bags, in a campaign developed by ...",
-    "addedAt": "2026-12-24T03:35:53Z"
+    "addedAt": "2026-12-24T03:35:53Z",
+    "credits": [
+      {
+        "role": "Commercial PR Specialist",
+        "name": "Bijanka Zubonja"
+      },
+      {
+        "role": "Creative Agency",
+        "name": "CHE Proximity"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "Cameron Hoelter"
+      },
+      {
+        "role": "Senior Copywriter",
+        "name": "Fee Millist"
+      },
+      {
+        "role": "Senior Art Director",
+        "name": "Cass Jam"
+      },
+      {
+        "role": "Creative Directors",
+        "name": "Ashley Wilding & Daniel Davidson"
+      },
+      {
+        "role": "Designer",
+        "name": "Michael Macgregor"
+      },
+      {
+        "role": "Designer",
+        "name": "Vanessa Saporito"
+      },
+      {
+        "role": "Chief Strategy Officer",
+        "name": "David Halter"
+      },
+      {
+        "role": "Client Partner",
+        "name": "Marianna Rice"
+      },
+      {
+        "role": "Senior Account Manager",
+        "name": "Matthew De Zilwa"
+      },
+      {
+        "role": "Account Manager",
+        "name": "Hannah Ramm"
+      },
+      {
+        "role": "Producer",
+        "name": "Karine Pawel"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Sophia Tubby"
+      },
+      {
+        "role": "Editor",
+        "name": "Andreas Pratikto"
+      },
+      {
+        "role": "Design prototyping",
+        "name": "Yippee Ki-Yay"
+      }
+    ]
   },
   {
     "id": "2021-04-07-wwf-wwf-puts-microplastic-pollution-into",
@@ -477713,7 +478085,105 @@
       "vAu0PWv5JMI"
     ],
     "summary": "Leo Burnett Thailand and Bank of Ayudhya go against the norm of health insurance, with a new kind of health insurance th...",
-    "addedAt": "2026-12-24T03:35:53Z"
+    "addedAt": "2026-12-24T03:35:53Z",
+    "credits": [
+      {
+        "role": "Campaign Name",
+        "name": "Follow your plans"
+      },
+      {
+        "role": "Client",
+        "name": "Bank of Ayudhya Public Company Limited"
+      },
+      {
+        "role": "Product/Service",
+        "name": "Krungsri Health Insurance"
+      },
+      {
+        "role": "Creative Agency",
+        "name": "The Leo Burnett Group Thailand"
+      },
+      {
+        "role": "Chief Creative Officer",
+        "name": "Sompat Trisadikun"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "Ariyawat Juntaratip"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Pathida Akkarajindanon"
+      },
+      {
+        "role": "Art Director",
+        "name": "Pajaree Phoosakolcharoensakdi, Sompat Trisadikun"
+      },
+      {
+        "role": "Copywriter",
+        "name": "Khamolchanok Masaphan"
+      },
+      {
+        "role": "Account Management Director",
+        "name": "Rathawan Sukanake"
+      },
+      {
+        "role": "Account Director",
+        "name": "Pattra Ketsamathi"
+      },
+      {
+        "role": "Account Executive",
+        "name": "Sawarin Juntaratip"
+      },
+      {
+        "role": "Agency Producer",
+        "name": "Rungrudee Chinpratan"
+      },
+      {
+        "role": "Production Company",
+        "name": "Who Shoots Co., Ltd"
+      },
+      {
+        "role": "Film Director",
+        "name": "Thapakron U-sakul"
+      },
+      {
+        "role": "Assistant Director",
+        "name": "Phuttisan Sayanhavikasita, Thanachote Thaveewitthayakul"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Cattleya Sirisinakorn"
+      },
+      {
+        "role": "Production Art Director",
+        "name": "Thanet Dusadeevanichaya, Chutipat Timrat"
+      },
+      {
+        "role": "Cinematographer / D.O.P",
+        "name": "Anuwat Thongiam"
+      },
+      {
+        "role": "Editor",
+        "name": "Tada Wong"
+      },
+      {
+        "role": "Post Production House",
+        "name": "Edittide Post Production"
+      },
+      {
+        "role": "Colorist",
+        "name": "Sarayuth Pruaksawattanachai"
+      },
+      {
+        "role": "Post Producer",
+        "name": "Pakorn Thamkhantipong"
+      },
+      {
+        "role": "Sound Engineer",
+        "name": "Auttawood Chinchanakarn"
+      }
+    ]
   },
   {
     "id": "2021-04-06-dame-valerie-adams-dame-valerie-adams-shows-how-small-l",
@@ -477830,7 +478300,37 @@
       "oulxCQeZtDo"
     ],
     "summary": "UNAIDS has released this short film titled “The Mirror” via FCB India on international day for transgender visibilit...",
-    "addedAt": "2026-12-24T03:35:53Z"
+    "addedAt": "2026-12-24T03:35:53Z",
+    "credits": [
+      {
+        "role": "Agency",
+        "name": "FCB India"
+      },
+      {
+        "role": "Chief Creative Officer",
+        "name": "Swati Bhattacharya"
+      },
+      {
+        "role": "Account Management",
+        "name": "Vishakha Khatri"
+      },
+      {
+        "role": "Account Planning",
+        "name": "Kizie Basu"
+      },
+      {
+        "role": "Creative Team",
+        "name": "Gia Fernandes, Anusheela Saha"
+      },
+      {
+        "role": "Director",
+        "name": "Shashank Chaturvedi"
+      },
+      {
+        "role": "Producer",
+        "name": "Robin D’Cruz"
+      }
+    ]
   },
   {
     "id": "2021-03-30-petco-imagine-if-droga5-s-wry-ads-for-petco-imagine-i",
@@ -478128,7 +478628,81 @@
       "xxVMXXtGZjA"
     ],
     "summary": "Taproot dentsu India has launched a second film as part of the agency’s ongoing ‘More Together’ campaign for Faceb...",
-    "addedAt": "2026-12-24T03:35:53Z"
+    "addedAt": "2026-12-24T03:35:53Z",
+    "credits": [
+      {
+        "role": "Agency",
+        "name": "Taproot Dentsu Agency"
+      },
+      {
+        "role": "Co-Founder and Chief Creative Officer",
+        "name": "Santosh Padhi"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "Pallavi Chakravarti"
+      },
+      {
+        "role": "EVP & Head of Office",
+        "name": "Ayesha Ghosh"
+      },
+      {
+        "role": "EVP & Head of Strategic Planning",
+        "name": "Shashank Lanjekar"
+      },
+      {
+        "role": "Senior Creative Director",
+        "name": "Neeraj Kanitkar"
+      },
+      {
+        "role": "Group Head (Copy)",
+        "name": "Gauri Burma"
+      },
+      {
+        "role": "Group Head (Art)",
+        "name": "Rutul Mistry"
+      },
+      {
+        "role": "Creative Supervisor (Art)",
+        "name": "Sushant Kadam"
+      },
+      {
+        "role": "Vice President, Strategic Planning",
+        "name": "Pearl Vas"
+      },
+      {
+        "role": "Senior Account Planner",
+        "name": "Kanupriya Mahajan"
+      },
+      {
+        "role": "Senior Account Planner",
+        "name": "Nishita Vazarkar"
+      },
+      {
+        "role": "Vice President, Account Management",
+        "name": "Amit Murthy"
+      },
+      {
+        "role": "Account Supervisor",
+        "name": "Fiona Maben"
+      },
+      {
+        "role": "Account Supervisor",
+        "name": "Ana Iman"
+      },
+      {
+        "role": "Production House",
+        "name": "Lens Flare Films Production"
+      },
+      {
+        "role": "Director",
+        "name": "Sachin Kotre"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Naveed Khan"
+      }
+    ]
   },
   {
     "id": "2021-03-26-adidas-stan-smith-returns-for-adidas-in-gre",
@@ -479388,7 +479962,21 @@
       "VOeRRD7gRCE"
     ],
     "summary": "Online smartphone brand, POCO India, has launched this fun ‘Made of Mad’ campaign via DDB Mudra India.",
-    "addedAt": "2026-12-24T03:35:53Z"
+    "addedAt": "2026-12-24T03:35:53Z",
+    "credits": [
+      {
+        "role": "Creative",
+        "name": "Vishnu Srivatsav, Sooraj Pillai, Neha Sathe, Sudhira Mendon, Murugaiya Gokul"
+      },
+      {
+        "role": "Business",
+        "name": "Nahum Jacob, Ajai Kumar"
+      },
+      {
+        "role": "Strategy",
+        "name": "Phalgun Polam, Kanukolanu Sneha"
+      }
+    ]
   },
   {
     "id": "2021-03-17-deezer-diz-com-deezer",
@@ -480255,7 +480843,129 @@
       "OnYaDOFOEBo"
     ],
     "summary": "Facebook has launched a new phase of its ‘More Together’ consumer marketing campaign in India via Taproot Dentsu and...",
-    "addedAt": "2026-12-24T03:35:53Z"
+    "addedAt": "2026-12-24T03:35:53Z",
+    "credits": [
+      {
+        "role": "Agency",
+        "name": "Taproot Dentsu"
+      },
+      {
+        "role": "Co-Founder and Chief Creative Officer",
+        "name": "Santosh Padhi"
+      },
+      {
+        "role": "Executive Creative Director",
+        "name": "Pallavi Chakravarti"
+      },
+      {
+        "role": "EVP & Head of Office",
+        "name": "Ayesha Ghosh"
+      },
+      {
+        "role": "EVP & Head of Strategic Planning",
+        "name": "Shashank Lanjekar"
+      },
+      {
+        "role": "Senior Creative Director",
+        "name": "Neeraj Kanitkar"
+      },
+      {
+        "role": "Group Head (Copy)",
+        "name": "Gauri Burma"
+      },
+      {
+        "role": "Group Head (Art)",
+        "name": "Rutul Mistry"
+      },
+      {
+        "role": "Creative Supervisor (Art)",
+        "name": "Sushant Kadam"
+      },
+      {
+        "role": "Vice President, Strategic Planning",
+        "name": "Pearl Vas"
+      },
+      {
+        "role": "Senior Account Planner",
+        "name": "Kanupriya Mahajan"
+      },
+      {
+        "role": "Senior Account Planner",
+        "name": "Nishita Vazarkar"
+      },
+      {
+        "role": "Vice President, Account Management",
+        "name": "Amit Murthy"
+      },
+      {
+        "role": "Account Supervisor",
+        "name": "Fiona Maben"
+      },
+      {
+        "role": "Account Supervisor",
+        "name": "Ana Iman"
+      },
+      {
+        "role": "Agency",
+        "name": "Dentsu Webchutney"
+      },
+      {
+        "role": "Senior Creative Director",
+        "name": "Manish Thanvi"
+      },
+      {
+        "role": "Senior Creative Director",
+        "name": "Chaitanya Joshi"
+      },
+      {
+        "role": "Associate Creative Director",
+        "name": "Sonia Gupta"
+      },
+      {
+        "role": "Associate Creative Director",
+        "name": "Aabhaas Shreshtha"
+      },
+      {
+        "role": "Vice President, Account Management",
+        "name": "GD Prasad"
+      },
+      {
+        "role": "Senior Account Director",
+        "name": "Amol Bariya-Sousa"
+      },
+      {
+        "role": "Senior Account Manager",
+        "name": "Tasha Dsilva"
+      },
+      {
+        "role": "Associate Account Manager",
+        "name": "Aashna Gandotra"
+      },
+      {
+        "role": "Production House",
+        "name": "Oink Films"
+      },
+      {
+        "role": "Director",
+        "name": "Shirsha Guha Thakurta"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Ramya Rao"
+      },
+      {
+        "role": "Production House",
+        "name": "Lens Flare Films Production"
+      },
+      {
+        "role": "Director",
+        "name": "Sachin Kotre"
+      },
+      {
+        "role": "Executive Producer",
+        "name": "Naveed Khan"
+      }
+    ]
   },
   {
     "id": "2021-03-10-z-electric-z-energy-and-chemistry-unveil-launch",
