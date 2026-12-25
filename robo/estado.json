@@ -26,10 +26,10 @@
     },
     "ABC da Comunicação": {
       "url": "https://www.abcdacomunicacao.com.br/rss",
-      "falhas": 1
+      "falhas": 2
     },
     "Janela Publicitária": {
-      "falhas": 96
+      "falhas": 97
     },
     "Creativosbr": {
       "url": "https://creativosbr.com.br/feed/",
@@ -52,34 +52,34 @@
       "falhas": 0
     },
     "Adlatina": {
-      "falhas": 96
+      "falhas": 97
     },
     "Merca2.0": {
       "url": "https://www.merca20.com/feed/",
       "falhas": 0
     },
     "Revista Mercado": {
-      "falhas": 96
+      "falhas": 97
     },
     "Latinspots": {
-      "falhas": 96
+      "falhas": 97
     },
     "InformaBTL": {
       "url": "https://www.informabtl.com/feed/",
       "falhas": 0
     },
     "Reason Why": {
-      "falhas": 96
+      "falhas": 97
     },
     "Marketing Directo": {
       "url": "https://www.marketingdirecto.com/feed/",
       "falhas": 0
     },
     "PuroMarketing": {
-      "falhas": 96
+      "falhas": 97
     },
     "Control Publicidad": {
-      "falhas": 96
+      "falhas": 97
     },
     "El Publicista": {
       "url": "https://www.elpublicista.es/rss",
@@ -94,30 +94,30 @@
       "falhas": 0
     },
     "Ads of the World": {
-      "falhas": 96
+      "falhas": 97
     },
     "DesignRush News": {
-      "falhas": 96
+      "falhas": 97
     },
     "Ads of Brands": {
-      "falhas": 96
+      "falhas": 97
     },
     "ContentGrip": {
       "url": "https://www.contentgrip.com/feed/",
       "falhas": 0
     },
     "LBB Online": {
-      "falhas": 96
+      "falhas": 97
     },
     "Adworld.ie": {
       "url": "https://www.adworld.ie/feed/",
       "falhas": 0
     },
     "Creative Salon": {
-      "falhas": 96
+      "falhas": 97
     },
     "Creative Review": {
-      "falhas": 96
+      "falhas": 97
     },
     "Decision Marketing": {
       "url": "https://www.decisionmarketing.co.uk/feed/",
@@ -136,7 +136,7 @@
       "falhas": 0
     },
     "The Drum": {
-      "falhas": 96
+      "falhas": 97
     },
     "J'ai un pote dans la com": {
       "url": "https://www.jai-un-pote-dans-la.com/feed/",
@@ -175,17 +175,17 @@
       "falhas": 0
     },
     "Marketech APAC": {
-      "falhas": 96
+      "falhas": 97
     },
     "Marketing-Interactive": {
-      "falhas": 96
+      "falhas": 97
     },
     "MediaNews4U": {
       "url": "https://www.medianews4u.com/feed/",
       "falhas": 0
     },
     "Manifest Media": {
-      "falhas": 96
+      "falhas": 97
     },
     "afaqs": {
       "url": "https://www.afaqs.com/rss",
@@ -337,11 +337,11 @@
     },
     "TM Advertising": {
       "url": "https://tmadvertising.com/rss",
-      "falhas": 1
+      "falhas": 2
     },
     "República Havas": {
       "url": "https://www.republicahavas.com/feed/",
-      "falhas": 1
+      "falhas": 2
     },
     "Zimmerman": {
       "url": "https://www.zadv.com/news/feed/",
@@ -420,7 +420,7 @@
       "falhas": 0
     },
     "The Inspiration Room": {
-      "falhas": 72
+      "falhas": 73
     },
     "Campaign Middle East": {
       "url": "https://campaignme.com/feed/",
@@ -431,19 +431,19 @@
       "falhas": 0
     },
     "Ad Age": {
-      "falhas": 72
+      "falhas": 73
     },
     "Campaign UK": {
-      "falhas": 72
+      "falhas": 73
     },
     "AdNews": {
-      "falhas": 72
+      "falhas": 73
     },
     "W&V": {
-      "falhas": 72
+      "falhas": 73
     },
     "Stratégies": {
-      "falhas": 72
+      "falhas": 73
     },
     "fernandovasconcelos.com": {
       "url": "https://fernandovasconcelos.com/feed/",
@@ -1215,14 +1215,14 @@
     "economymagazine.it": "sem-feed",
     "01net.it": "sem-feed",
     "tribuna.com": "sem-feed",
-    "dailynewnation.com": "pendente",
-    "jornalaraxa.com.br": "pendente",
-    "manilastandard.net": "pendente",
-    "diariolibre.com": "pendente",
-    "almomento.net": "pendente",
-    "infocampo.com.ar": "pendente",
-    "anuncios.com": "pendente",
-    "reduno.com.bo": "pendente",
+    "dailynewnation.com": "sem-feed",
+    "jornalaraxa.com.br": "sem-feed",
+    "manilastandard.net": "sem-feed",
+    "diariolibre.com": "sem-feed",
+    "almomento.net": "sem-feed",
+    "infocampo.com.ar": "sem-feed",
+    "anuncios.com": "sem-feed",
+    "reduno.com.bo": "sem-feed",
     "fastcompany.mx": "pendente",
     "nypost.com": "pendente",
     "jsonline.com": "pendente",
@@ -1895,7 +1895,28 @@
     "carlospazvivo.com": "pendente",
     "sinmordaza.com": "pendente",
     "agroempresario.com": "pendente",
-    "laserenaonline.cl": "pendente"
+    "laserenaonline.cl": "pendente",
+    "geo.tv": "pendente",
+    "kolotv.com": "pendente",
+    "emeraldbook.org": "pendente",
+    "ftw.usatoday.com": "pendente",
+    "nairametrics.com": "pendente",
+    "citizen.co.za": "pendente",
+    "realityblurb.com": "pendente",
+    "newsandsentinel.com": "pendente",
+    "firstpost.com": "pendente",
+    "hometownnewstc.com": "pendente",
+    "trinidadexpress.com": "pendente",
+    "sapo.pt": "pendente",
+    "diariodistrito.sapo.pt": "pendente",
+    "gazetadealagoas.com.br": "pendente",
+    "florianonews.com": "pendente",
+    "purepeople.com.br": "pendente",
+    "show.news": "pendente",
+    "abi.bo": "pendente",
+    "laopinionline.ar": "pendente",
+    "elboletin.com": "pendente",
+    "snopes.com": "pendente"
   },
   "bloqueados_yt": [
     "10d3e9IN9Ds",
@@ -1915,7 +1936,7 @@
       "fim": true
     },
     "Propmark": {
-      "pagina": 349,
+      "pagina": 353,
       "fim": false
     },
     "Grandes Nomes da Propaganda": {
@@ -1931,7 +1952,7 @@
       "fim": true
     },
     "Nosso Meio": {
-      "pagina": 349,
+      "pagina": 353,
       "fim": false
     },
     "ABC da Comunicação": {
@@ -1951,7 +1972,7 @@
       "fim": true
     },
     "Exame": {
-      "pagina": 349,
+      "pagina": 353,
       "fim": false
     },
     "Roastbrief": {
@@ -1979,7 +2000,7 @@
       "fim": false
     },
     "InformaBTL": {
-      "pagina": 349,
+      "pagina": 353,
       "fim": false
     },
     "Reason Why": {
@@ -1999,11 +2020,11 @@
       "fim": false
     },
     "El Publicista": {
-      "pagina": 349,
+      "pagina": 353,
       "fim": false
     },
     "Marketing Dive": {
-      "pagina": 349,
+      "pagina": 353,
       "fim": false
     },
     "Muse by Clios": {
@@ -2023,7 +2044,7 @@
       "fim": false
     },
     "ContentGrip": {
-      "pagina": 349,
+      "pagina": 353,
       "fim": false
     },
     "LBB Online": {
@@ -2031,7 +2052,7 @@
       "fim": false
     },
     "Adworld.ie": {
-      "pagina": 349,
+      "pagina": 353,
       "fim": false
     },
     "Creative Salon": {
@@ -2055,7 +2076,7 @@
       "fim": true
     },
     "Creative Boom": {
-      "pagina": 349,
+      "pagina": 353,
       "fim": false
     },
     "The Drum": {
@@ -2063,11 +2084,11 @@
       "fim": false
     },
     "J'ai un pote dans la com": {
-      "pagina": 349,
+      "pagina": 353,
       "fim": false
     },
     "CB News": {
-      "pagina": 349,
+      "pagina": 353,
       "fim": false
     },
     "B&T": {
@@ -2075,7 +2096,7 @@
       "fim": true
     },
     "Mediaweek": {
-      "pagina": 349,
+      "pagina": 353,
       "fim": false
     },
     "Mumbrella": {
@@ -2119,11 +2140,11 @@
       "fim": true
     },
     "marketinginsiderreview.com": {
-      "pagina": 337,
+      "pagina": 341,
       "fim": false
     },
     "Adweek": {
-      "pagina": 510,
+      "pagina": 518,
       "fim": false
     },
     "Muse by Clio": {
@@ -2131,11 +2152,11 @@
       "fim": true
     },
     "Clio Awards": {
-      "pagina": 327,
+      "pagina": 331,
       "fim": false
     },
     "Horizont": {
-      "pagina": 361,
+      "pagina": 365,
       "fim": false
     },
     "BBDO": {
@@ -2171,7 +2192,7 @@
       "fim": true
     },
     "JAM": {
-      "pagina": 318,
+      "pagina": 322,
       "fim": false
     },
     "Forsman & Bodenfors": {
@@ -2179,11 +2200,11 @@
       "fim": true
     },
     "thjnk Zürich": {
-      "pagina": 325,
+      "pagina": 329,
       "fim": false
     },
     "Mito": {
-      "pagina": 318,
+      "pagina": 322,
       "fim": false
     },
     "Cohn & Jansen": {
@@ -2291,7 +2312,7 @@
       "fim": true
     },
     "Vault Communications": {
-      "pagina": 319,
+      "pagina": 323,
       "fim": false
     },
     "Luquire": {
@@ -2331,7 +2352,7 @@
       "fim": true
     },
     "Bigeye": {
-      "pagina": 317,
+      "pagina": 321,
       "fim": false
     },
     "The Firm Public Relations": {
@@ -2339,7 +2360,7 @@
       "fim": true
     },
     "KPS3": {
-      "pagina": 317,
+      "pagina": 321,
       "fim": false
     },
     "Noble Studios": {
@@ -2387,8 +2408,8 @@
       "fim": true
     }
   },
-  "proxima_busca": 16,
-  "ultima_execucao": "2026-12-25T15:00:02.698177+00:00",
+  "proxima_busca": 22,
+  "ultima_execucao": "2026-12-25T20:44:18.856748+00:00",
   "ultimas_novas": 9,
   "sem_imagem": [
     "https://bookingagentinfo.com/news/coco-gauff-partners-with-mercedes-benz-on-new-u-s-open-campaign/",
@@ -2672,6 +2693,8 @@
     "https://www.adobomagazine.com/?p=337158",
     "https://www.advanced-television.com/2026/04/13/wrap-launches-sky-backed-rescue-me-tv-campaign/",
     "https://www.advanced-television.com/2026/07/13/ee-tv-launches-the-ultimate-flex-campaign/",
+    "https://www.adworld.ie/2021/05/21/a-delivers-new-brand-campaign-for-club-orange/",
+    "https://www.adworld.ie/2021/05/26/wpp-ireland-launches-new-campaign-for-boots-ireland/",
     "https://www.adworld.ie/2021/06/02/bbdo-dublin-rolls-out-new-campaign-for-avonmore-super-milk/",
     "https://www.adworld.ie/2021/06/04/mediacom-launches-new-campaign-for-gum-litter-taskforce/",
     "https://www.adworld.ie/2021/06/25/kinetic-launches-proximity-based-campaign-for-myhome-ie-in-waterford/",
@@ -7490,13 +7513,17 @@
     "https://www.linkedin.com/posts/how-the-bbc-turned-influencers-into-dealers-ugcPost-7533483978314420224-I2vm/",
     "https://www.linkedin.com/posts/jung-von-matt_the-only-thing-more-competitive-than-siblings-activity-7529117709540945921-d-3S",
     "https://www.linkedin.com/posts/lauren-wherry-5b36151bb_looking-for-project-managers-digitas-activity-7531683924608086018-6gTD",
+    "https://www.linkedin.com/posts/liam-connolly-44b025150_formula1-sportsmarketing-partnerships-activity-7541442579343527936-axil",
     "https://www.linkedin.com/posts/lucasbargen_ernestito-es-un-abuelo-que-al-darse-cuenta-ugcPost-7533963718993580032-vZME/",
+    "https://www.linkedin.com/posts/mattkane64_my-favorite-commercial-of-all-time-is-about-activity-7540793264531226624-LOam",
+    "https://www.linkedin.com/posts/monks_no-other-global-event-has-the-cultural-power-activity-7541538690947465216-kxVC",
     "https://www.linkedin.com/posts/mutato_mutato-kerastase-loreal-activity-7531056706248871936-IDwj",
     "https://www.linkedin.com/posts/neilkpatel_paidads-aimarketing-digitaladvertising-activity-7531703659471101953-gK9w",
     "https://www.linkedin.com/posts/nonishaney_google-pixel-is-the-cure-for-phonehead-syndrome-activity-7531075533707755520-RI7A",
     "https://www.linkedin.com/posts/ogilvybrasil_antes-da-chegada-de-uma-nova-ambienta%C3%A7%C3%A3o-activity-7528897156125171712-9dJ7",
     "https://www.linkedin.com/posts/ogilvyspain-ugcPost-7533846648242782208-5bNp/",
     "https://www.linkedin.com/posts/qishu-helen-he_aicommercial-aicreative-activity-7531360428933775360-KWft",
+    "https://www.linkedin.com/posts/ramimoussa1_advertising-accountmanagement-creativestrategy-activity-7540847937547927552-FQMy",
     "https://www.linkedin.com/posts/rian-swart-425570143_apple-iphone-the-day-the-world-danced-advertising-activity-7529792740763725824-5dxg",
     "https://www.linkedin.com/posts/rian-swart-425570143_bigfoot-coffee-montanas-well-caffeinated-activity-7529614885077487617-_KO-",
     "https://www.linkedin.com/posts/rian-swart-425570143_carlsberg-drunkenbait-advertising-agency-activity-7539646893430136832-vm6z",
@@ -10687,7 +10714,7 @@
       "sem_wp": true
     },
     "TBWA": {
-      "mes": "2023-11",
+      "mes": "2023-07",
       "pagina": 0
     }
   },
@@ -13675,6 +13702,7 @@
     "https://jai-un-pote-dans-la.com/amazon-trimestre-record-publicite-cloud-ia-aws-anthropic",
     "https://jai-un-pote-dans-la.com/aperol-spritz-ddb-paris",
     "https://jai-un-pote-dans-la.com/apple-accelere-sur-la-pub-dans-lapp-store-ce-quil-faut-savoir",
+    "https://jai-un-pote-dans-la.com/apple-simon-landrein-ipad",
     "https://jai-un-pote-dans-la.com/application-cetelemcampagne-tbwa-paris",
     "https://jai-un-pote-dans-la.com/aquarelia-residences-seniors-danse-campagne-ia",
     "https://jai-un-pote-dans-la.com/armee-du-salut-sans-abrisme-vml",
@@ -13699,6 +13727,7 @@
     "https://jai-un-pote-dans-la.com/bradley-cooper-vinicius-junior-egeries-campagne-boss",
     "https://jai-un-pote-dans-la.com/brut-pmu-campagne-patronnes",
     "https://jai-un-pote-dans-la.com/but-puy-du-fou-activation-retail",
+    "https://jai-un-pote-dans-la.com/cadbury-genai-affiche-vintage",
     "https://jai-un-pote-dans-la.com/cafe-joyeux-publicis-conseil-campagne",
     "https://jai-un-pote-dans-la.com/campagne-10-ans-region-grand-est",
     "https://jai-un-pote-dans-la.com/campagne-belle-dooh-canicule-degre-violence-femmes",
@@ -14015,8 +14044,10 @@
     "https://marketinginsiderreview.com/dominos-pizza-y-coca-cola-lanzan-campana-inicio-de-etapa-como-partners",
     "https://marketinginsiderreview.com/donte-group-asigna-havas-market-estrategia-de-medios-y-campanas-performance-media",
     "https://marketinginsiderreview.com/dove-men-mas-care-lanza-campana-de-nuevo-desodorante-all-body-deo",
+    "https://marketinginsiderreview.com/duin-sports-club-lanza-campana-amancio-el-brocoli-mas-rico-del-mundo",
     "https://marketinginsiderreview.com/duin-sports-club-lanza-campana-motivational-stairs",
     "https://marketinginsiderreview.com/easyjet-estrena-campana-que-nos-quiten-lo-volao",
+    "https://marketinginsiderreview.com/edp-lanza-campana-promocionar-instalaciones-solares-con-baterias",
     "https://marketinginsiderreview.com/el-ojo-de-iberoamerica-2026-completa-lista-de-presidentes-de-jurados",
     "https://marketinginsiderreview.com/entrevista-paola-gutierrez-country-manager-spain-de-legendary-iberia",
     "https://marketinginsiderreview.com/ester-exposito-nueva-imagen-de-marca-internacional-de-ripley",
@@ -14037,7 +14068,9 @@
     "https://marketinginsiderreview.com/grefusa-finaliza-campana-de-branded-content-entertainment-grefusito-balboa-la-velada-del-ano-6",
     "https://marketinginsiderreview.com/havas-creative-desarrollara-campana-de-navidad-2026-de-el-almendro",
     "https://marketinginsiderreview.com/havas-media-network-espana-renueva-alianza-con-xplnai",
+    "https://marketinginsiderreview.com/hellmanns-lanza-campana-patrocinio-uefa-euro-2024-remata-con-el-mejor-sabor",
     "https://marketinginsiderreview.com/hinds-renueva-su-marca-con-lanzamiento-de-campana-conoce",
+    "https://marketinginsiderreview.com/hisense-lanza-campana-beyond-glory-patrocinio-eurocopa-2024",
     "https://marketinginsiderreview.com/hubspot-anuncia-integracion-crm-con-chatgpt-ads",
     "https://marketinginsiderreview.com/hubspot-integra-tiktok-para-gestionar-campanas-de-pago-y-contenido-organico",
     "https://marketinginsiderreview.com/hyundai-lanza-campana-activando-formato-pause-ads-prime-video",
@@ -14046,6 +14079,8 @@
     "https://marketinginsiderreview.com/ikea-anuncia-campana-de-navidad-2025-esta-navidad-el-mejor-regalo-es-estar-presente",
     "https://marketinginsiderreview.com/ikea-estrenara-campana-la-convivencia-no-tiene-por-que-ser-un-horror",
     "https://marketinginsiderreview.com/ikea-mexico-lanza-campana-cambia-tu-hogar-cambia-tus-dias",
+    "https://marketinginsiderreview.com/instituto-alexander-fleming-lanza-campana-chequeo-rutinario",
+    "https://marketinginsiderreview.com/integral-ad-science-amplia-tmq-con-categoria-desinformacion-para-facebook-e-instagram",
     "https://marketinginsiderreview.com/integral-ad-science-anuncia-informes-ampliados-compras-de-medios-dsp-amazon",
     "https://marketinginsiderreview.com/integral-ad-science-expande-cobertura-total-media-quality-para-tiktok",
     "https://marketinginsiderreview.com/invibes-advertising-presenta-resultados-de-fusion-suite-ia-generativa",
@@ -14092,6 +14127,7 @@
     "https://marketinginsiderreview.com/merchandising-textil-cuatro-senales-para-saber-si-una-campana-ha-sido-util",
     "https://marketinginsiderreview.com/michelob-ultra-estrena-comercial-the-superior-match-con-leo-messi-y-guillermo-memo-ochoa",
     "https://marketinginsiderreview.com/ministerio-de-igualdad-estrena-campana-la-busqueda-del-tesoro",
+    "https://marketinginsiderreview.com/miravia-lanza-campana-con-la-cabeza-bien-alta-patrocinador-oficial-paris-2024",
     "https://marketinginsiderreview.com/missing-children-y-unicef-argentina-lanzan-campana-caras-invisibles",
     "https://marketinginsiderreview.com/moeve-gow-da-premios-con-ruleta-moeve-gow-campana-navidad-2025",
     "https://marketinginsiderreview.com/mondelez-lanza-campana-basada-datos-meteorologicos-personalizar-anuncios-minis",
@@ -14124,6 +14160,7 @@
     "https://marketinginsiderreview.com/revolut-lanza-campana-sobre-ansiedad-de-gestiones-bancarias-con-ibai-llanos",
     "https://marketinginsiderreview.com/ricitos-de-oro-lanza-campana-juguemos-juntos",
     "https://marketinginsiderreview.com/samsung-ads-expande-su-integracion-programatica-con-amazon-dsp",
+    "https://marketinginsiderreview.com/samsung-iberia-lanza-campana-en-plataforma-de-contenidos-de-prime-video-espana",
     "https://marketinginsiderreview.com/se-abre-la-convocatoria-de-los-premios-jcdecaux-2027",
     "https://marketinginsiderreview.com/sedal-estrena-anuncios-digitales-linea-sedal-toque-de-seda",
     "https://marketinginsiderreview.com/shein-abrira-pop-up-store-en-madrid-del-27-de-abril-al-5-de-mayo-de-2024",
@@ -14817,6 +14854,7 @@
     "https://propmark.com.br/anunciantes/casillero-del-diablo-escala-orlando-bloom-para-campanha-global",
     "https://propmark.com.br/anunciantes/cemig-une-tradicao-mineira-e-investimentos-na-modernizacao-em-nova-campanha-de-marca",
     "https://propmark.com.br/anunciantes/centauro-incentiva-esporte-na-infancia-em-campanha-de-dia-das-criancas",
+    "https://propmark.com.br/anunciantes/climatempo-e-skol-se-unem-em-campanha",
     "https://propmark.com.br/anunciantes/com-a-influenciadora-maria-braz-schutz-lanca-campanha-de-dia-dos-namorados",
     "https://propmark.com.br/anunciantes/com-astrid-fontenelle-gerando-falcoes-lanca-campanha-para-incentivar-doacoes-conscientes",
     "https://propmark.com.br/anunciantes/com-bianca-dellafancy-levis-estreia-campanha-seguimos-juntos-na-estrada",
@@ -14828,6 +14866,7 @@
     "https://propmark.com.br/anunciantes/com-michel-telo-bradesco-conecta-narrativas-de-agro-e-empresas-em-duas-novas-campanhas",
     "https://propmark.com.br/anunciantes/com-ronaldinho-gaucho-uber-faz-convocacao-para-a-para-lancar-nova-campanha-publicitaria",
     "https://propmark.com.br/anunciantes/com-vini-jr-vivo-aposta-na-emocao-e-no-sonho-do-futebol-em-versao-estendida-de-campanha",
+    "https://propmark.com.br/anunciantes/comedy-central-lanca-campanha-para-sinalizar",
     "https://propmark.com.br/anunciantes/comercial-da-apple-sobre-acessibilidade-leva-o-emmy-2026",
     "https://propmark.com.br/anunciantes/deborah-secco-ana-paula-siebert-e-raissa-santana-rennova-apresenta-nova-campanha",
     "https://propmark.com.br/anunciantes/defender-patrocina-c6-fest-com-ativacao-no-parque-ibirapuera",
@@ -14852,6 +14891,7 @@
     "https://propmark.com.br/anunciantes/ifood-apresenta-historias-reais-de-entregadores-em-campanha-de-atracao",
     "https://propmark.com.br/anunciantes/ifood-ativa-campanha-para-mundial-com-ativacoes-focadas-em-consumidores-restaurantes-e-entregadores",
     "https://propmark.com.br/anunciantes/invisalign-lanca-campanha-para-a-geracao-z-com-bia-zaneratto-malena-e-jahde-borg",
+    "https://propmark.com.br/anunciantes/isa-scherer-estrela-campanha-de-dias-das-maes-da-schutz",
     "https://propmark.com.br/anunciantes/itau-personnalite-lanca-campanha-e-nova-assinatura-aos-30-anos",
     "https://propmark.com.br/anunciantes/kaka-estrela-nova-campanha-do-btg-pactual",
     "https://propmark.com.br/anunciantes/kenner-e-flamengo-resgatam-origem-no-remo-em-nova-campanha",
@@ -14863,7 +14903,9 @@
     "https://propmark.com.br/anunciantes/mcdonalds-apresenta-mequi-box-em-campanha-sobre-diferentes-momentos",
     "https://propmark.com.br/anunciantes/mercado-livre-convoca-neymar-e-ronaldo-para-campanha-do-6-6",
     "https://propmark.com.br/anunciantes/mercado-pago-coloca-empreendedores-no-centro-de-nova-campanha",
+    "https://propmark.com.br/anunciantes/natura-lanca-campanha-que-debate-a-distorcao-da-autoimagem-nas-redes-sociais",
     "https://propmark.com.br/anunciantes/neoenergia-reforca-proximidade-com-clientes-em-nova-campanha",
+    "https://propmark.com.br/anunciantes/netflix-e-mcdonalds-se-unem-em-campanha-global-de-stranger-things-e-mclanche-feliz",
     "https://propmark.com.br/anunciantes/nissan-coloca-xuxa-em-busca-de-nova-nave-em-campanha-da-lolatbwa",
     "https://propmark.com.br/anunciantes/novo-filme-da-peugeot-transforma-estrada-em-tapete-vermelho",
     "https://propmark.com.br/anunciantes/nubank-lanca-primeira-campanha-do-croma",
@@ -14887,6 +14929,7 @@
     "https://propmark.com.br/anunciantes/seara-gourmet-transforma-churrasco-em-experiencia-premium",
     "https://propmark.com.br/anunciantes/secom-destaca-renda-dos-catadores-em-campanha-sobre-reciclagem",
     "https://propmark.com.br/anunciantes/selton-mello-estrela-nova-fase-da-campanha-do-bradesco-empresas",
+    "https://propmark.com.br/anunciantes/silvia-braz-e-suas-irmas-estrelam-campanha-de-dia-das-maes-de-arezzo",
     "https://propmark.com.br/anunciantes/tate-mcrae-protagoniza-nova-campanha-da-calvin-klein",
     "https://propmark.com.br/anunciantes/tati-quebra-barraco-vira-tati-quebra-barreiras-em-campanha-da-cerave-sobre-conscientizacao-da-protecao-de-pele",
     "https://propmark.com.br/anunciantes/tegra-brinca-com-pedidos-de-casamento-no-tenis-em-campanha-criada-pela-fbiz",
@@ -14938,6 +14981,7 @@
     "https://propmark.com.br/mercado/as-pessoas-querem-ser-movidas-diz-lisa-smith-presidente-do-dad",
     "https://propmark.com.br/mercado/aumento-da-publicidade-ilegal-preocupa-entidades-apos-proibicao-das-bets",
     "https://propmark.com.br/mercado/banco-de-alimentos-resgata-memoria-publicitaria-em-acao-contra-fome",
+    "https://propmark.com.br/mercado/cerave-heinz-ea-e-coca-cola-possuem-as-publicidades-mais-eficazes-do-ano-diz-kantar",
     "https://propmark.com.br/mercado/conar-aprova-novas-regras-para-publicidade-de-apostas-e-reforca-protecao-a-menores",
     "https://propmark.com.br/mercado/conar-firma-acordo-com-governo-para-fiscalizacao-de-publicidade-digital",
     "https://propmark.com.br/mercado/copa-do-mundo-2026-fifa-endurece-regras-para-marcas-influenciadores-e-publicidade",
@@ -14961,6 +15005,7 @@
     "https://propmark.com.br/mercado/pl-que-proibe-patrocinios-de-bets-no-esporte-e-publicidade-na-tv-avanca-no-senado",
     "https://propmark.com.br/mercado/ppa-2026-abre-inscricoes-com-campanha-estrelada-por-milton-cunha",
     "https://propmark.com.br/mercado/publicidade-global-deve-chegar-a-us-14-trilhao-ate-2030-diz-pwc",
+    "https://propmark.com.br/mercado/publicidade-no-brasil-atinge-r-95-2-bilhoes-em-investimentos-em-2025",
     "https://propmark.com.br/mercado/publicitarios-acreditam-que-paternidade-inspira-campanhas-para-o-dia-dos-pais",
     "https://propmark.com.br/mercado/restricoes-ganham-espaco-como-ponto-de-partida-criativo-aponta-dad",
     "https://propmark.com.br/mercado/system1-elege-as-campanhas-mais-efetivas-da-copa",
@@ -14969,6 +15014,7 @@
     "https://propmark.com.br/mercado/veto-a-publicidade-de-bets-em-eventos-esportivos-avanca-na-camara-de-sp",
     "https://propmark.com.br/mercado/warc-analisa-tres-fatores-comuns-entre-campanhas-mais-eficazes-de-cannes-2026",
     "https://propmark.com.br/midia/69-das-smart-tvs-seguem-conectadas-apos-jogos-diz-samsung-ads",
+    "https://propmark.com.br/midia/bbb-26-ampliia-valor-publicitario-dos-participantes-e-acelera-acoes-de-marcas",
     "https://propmark.com.br/midia/com-africa-creative-l7nnon-lanca-guerras-invisiveis-filme-que-transforma-rap-em-narrativa-cinematografica",
     "https://propmark.com.br/midia/conar-abre-processos-contra-acoes-de-publicidade-de-bets-na-cazetv-durante-transmissoes-da-copa-do-mundo",
     "https://propmark.com.br/midia/globo-oficializa-projeto-comercial-para-a-copa-do-mundo-feminina-de-2027",
@@ -15240,6 +15286,8 @@
     "https://www.adobomagazine.com/insight/dad-finds-creativity-thriving-under-constraints-in-2026",
     "https://www.adobomagazine.com/insight/fifty5blue-strengthens-digital-advertising-intelligence-in-the-philippines-with-adclarity",
     "https://www.adobomagazine.com/uncategorized/sports-direct-nike-land-global-sporting-star-erling-haaland-to-lead-2026-christmas-ad",
+    "https://www.adworld.ie/2021/05/07/asai-upholds-28-complaints-about-advertisers-and-brands",
+    "https://www.adworld.ie/2021/05/14/now-near-next-the-latest-view-from-ooh-49",
     "https://www.adworld.ie/2021/05/21/frank-and-honest-launches-new-campaign-in-a-world-of-fakery",
     "https://www.adworld.ie/2021/05/21/publicis-dublin-rolls-out-new-campaign-for-vhi-healthcare",
     "https://www.adworld.ie/2021/05/21/tesco-launches-new-campaign-to-promote-value",
