@@ -401,7 +401,7 @@
    "NP Digital Brasil": "ok",
    "Huia": 2,
    "Sherlock Communications": "ok",
-   "Barco Digital Agency": 2,
+   "Barco Digital Agency": 3,
    "Mardini Agência Digital": "ok",
    "DGAZ Marketing": 2,
    "Mokeka Advertising": 2,
@@ -426,11 +426,11 @@
    "Publicis Brasil": "ok",
    "Havas Brasil": 2,
    "Monks Brasil": 2,
-   "Accenture Song Brasil": 2,
+   "Accenture Song Brasil": 3,
    "Jellyfish Brasil": "ok",
-   "Ogilvy Health Brasil": 2,
+   "Ogilvy Health Brasil": 3,
    "Edelman Brasil": "ok",
-   "Weber Shandwick Brasil": 2,
+   "Weber Shandwick Brasil": 3,
    "Ketchum Brasil": 2,
    "FleishmanHillard Brasil": "ok",
    "Burson Brasil": 2,
@@ -491,7 +491,7 @@
    "Unruly Agency": "ok",
    "Division-D": "ok",
    "Nativex": "ok",
-   "Web Tonic": 2,
+   "Web Tonic": 3,
    "The Shelf": "ok",
    "Obviously": 1,
    "Ignite Social Media": "ok",
@@ -500,7 +500,7 @@
    "Ignite Visibility": "ok",
    "BlueHat Marketing": "ok",
    "GrowthEngine Media": "ok",
-   "Soulpepper Digital Marketing": 2,
+   "Soulpepper Digital Marketing": 3,
    "BrandLume": 1,
    "GUT México": 2,
    "GUT Toronto": "ok",
@@ -1022,12 +1022,42 @@
    "Morrison": 1,
    "Honey + Moon": 1,
    "Boomtown": 1,
-   "Liquorice": 1
+   "Liquorice": 1,
+   "Bastion": "ok",
+   "BBC Creative": "ok",
+   "TBWA\\Ireland": "ok",
+   "Connecting Plots": "ok",
+   "Manifiesto": "ok",
+   "Outside In": "ok",
+   "Bernbach": "ok",
+   "Bar Ogilvy": "ok",
+   "121 Latam": "ok",
+   "The Gate London": "ok",
+   "Posterscope India": "ok",
+   "BC Web Wise": "ok",
+   "ZeroFifty Mediaworks": "ok",
+   "Hyundai Australia": "ok",
+   "Scooter": 1,
+   "Snaith": 1,
+   "Chapter": 1,
+   "BAM": 1,
+   "Fireside": 1,
+   "ATime&Place": 1,
+   "Leo UK": 1,
+   "Leo Germany": 1,
+   "Apple Tree": 1,
+   "From_": 1,
+   "Brutal Collective": 1,
+   "VML Argentina": 1,
+   "VML Thailand": 1,
+   "Leo Hong Kong": 1,
+   "Virtue": 1,
+   "Salt XC": 1
   },
   "pos": {
-   "apify_empresas": 401,
-   "apify_buscas": 1003,
-   "coresignal": 401
+   "apify_empresas": 551,
+   "apify_buscas": 1063,
+   "coresignal": 551
   },
   "cs_filtro": {
    "company_post": "company_name",
@@ -1054,7 +1084,8 @@
    "shots": 1,
    "Muse by Clios": 2,
    "Creative Review": 1,
-   "Meio & Mensagem": "ok"
+   "Meio & Mensagem": "ok",
+   "B&T": "ok"
   },
   "slug_pub_ok": {
    "Clube de Criação": "clube-de-criacao",
@@ -1065,7 +1096,8 @@
    "Campaign Brief": "campaign-brief",
    "B9": "b9",
    "The Drum": "thedrum",
-   "Meio & Mensagem": "meioemensagem"
+   "Meio & Mensagem": "meioemensagem",
+   "B&T": "bandtaustralia"
   }
  },
  "rodadas": [
@@ -8553,7 +8585,6 @@
     "campanhas": 0,
     "atraso_mediano_h": null
    },
-   "lidos": [],
    "so_apify": 0,
    "so_coresignal": 0,
    "nas_duas": 0,
@@ -8666,6 +8697,2143 @@
    "so_coresignal": 0,
    "nas_duas": 0,
    "paginas_linkedin_achadas": 299
+  },
+  {
+   "quando": "2026-12-25T03:00:23Z",
+   "agencias_na_lista": 1080,
+   "apify": {
+    "empresas": {
+     "http": 201,
+     "paginas": 100,
+     "posts": 126,
+     "agencias_com_post": 39
+    },
+    "amostra": [
+     {
+      "type": "post",
+      "id": "7539732320077922304",
+      "linkedinUrl": "https://www.linkedin.com/posts/bastion_gta-breaks-records-bungie-gets-an-origin-activity-7539732320077922304-43pz",
+      "content": "GTA breaks records, Bungie gets an origin story film, and AI gets distracted by video games. This and more in the latest Weekly News Digest.",
+      "contentAttributes": [],
+      "author": {
+       "id": "1179064",
+       "universalName": "bastion",
+       "publicIdentifier": null,
+       "type": "company",
+       "name": "Bastion",
+       "linkedinUrl": "https://www.linkedin.com/company/bastion/posts",
+       "info": "3,754 followers",
+       "website": null,
+       "websiteLabel": null,
+       "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFtPiVXA5VBJA/company-logo_400_400/company-logo_400_400/0/1724235663145/bastion_logo?e=1799884800&v=beta&t=39-60gAEhOGN1S1YDiISIPmz1b_ze81Y-REeCZ3zKMc",
+        "width": 400,
+        "height": 400
+       },
+       "urn": "1179064",
+       "companyId": "1179064"
+      },
+      "postedAt": {
+       "timestamp": 1797612266559,
+       "date": "2026-12-18T16:44:26.559Z",
+       "postedAgoShort": "6d",
+       "postedAgoText": "6 days ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "article": {
+       "title": "Weekly News Digest - 18th December 2026",
+       "subtitle": "Bastion",
+       "link": "https://www.linkedin.com/pulse/weekly-news-digest-18th-december-2026-bastion-cdf3e?trackingId=cyvKBjSljWgasrvHGjWBQw%3D%3D",
+       "linkLabel": "Open article: Weekly News Digest - 18th December 2026 by Bastion • 4 min read",
+       "description": "Marathon is getting a free 'Starter Edition' in early 2027Marathon developer Bungie has announced that it will release a free “starter edition” of the",
+       "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E12AQGzy5GKEdG3yg/article-cover_image-shrink_720_1280/B4EaKKAPbKH0AU-/0/1797611649686?e=1799884800&v=beta&t=xzxmApabCgd_LI-NAv4JTtq79ejwxKD9TJb_LiCfoeE",
+        "width": 1200,
+        "height": 675
+       }
+      },
+      "newsletterUrl": "https://www.linkedin.com/newsletters/bastion-news-digest-7176521716641202176",
+      "newsletterTitle": "Bastion News Digest",
+      "socialContent": {
+       "hideShareAction": true,
+       "hideSendAction": true,
+       "trustInterventionBanner": null,
+       "shareUrl": "https://www.linkedin.com/posts/bastion_gta-breaks-records-bungie-gets-an-origin-activity-7539732320077922304-43pz?"
+      },
+      "comments": [],
+      "header": {
+       "text": null
+      },
+      "entityId": "7539732320077922304",
+      "shareUrn": "urn:li:ugcPost:7539732319603974144",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539732319603974144",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+       "id": "7539732319603974144",
+       "likes": 1,
+       "comments": 0,
+       "shares": 0,
+       "reactions": [
+        {
+         "type": "LIKE",
+         "count": 1
+        }
+       ]
+      },
+      "reactionIds": [],
+      "commentIds": [],
+      "query": {
+       "sortBy": "date",
+       "page": "1",
+       "targetUrl": "https://www.linkedin.com/company/bastion/",
+       "sessionId": "f556dd05-4e12-4d4d-becf-9bd620e5e5a1"
+      }
+     }
+    ],
+    "amostra_citacao": [],
+    "citacoes": {
+     "http": 201,
+     "buscas": 60,
+     "posts": 31
+    },
+    "perfis": {
+     "http": 201,
+     "posts": 15
+    },
+    "publicacoes": {
+     "http": 201,
+     "paginas": 10,
+     "com_post": [
+      "Adweek",
+      "B&T",
+      "B9",
+      "Campaign Brief",
+      "Clube de Criação",
+      "Contagious",
+      "Meio & Mensagem",
+      "Mumbrella",
+      "Propmark",
+      "The Drum"
+     ],
+     "posts": 76
+    },
+    "status": "ok",
+    "custo_usd": 0.69,
+    "campanhas_por_tipo": {
+     "empresa": 2,
+     "curador": 8,
+     "publicacao": 3
+    },
+    "campanhas": 13,
+    "atraso_mediano_h": 41.7
+   },
+   "coresignal": {
+    "recusas": {
+     "company_post": {
+      "company_name": "403 {'message': 'You cannot consume this service', 'request_id': '47f78a0d03627a0399094728a5dc0f1a'}"
+     },
+     "employee_post": {
+      "company_name": "403 {'message': 'You cannot consume this service', 'request_id': '80a5fa65ef7f0119e59a756390c91e4f'}"
+     }
+    },
+    "ids": 0,
+    "agencias": 150,
+    "status": "ok",
+    "creditos": 0,
+    "campanhas": 0,
+    "atraso_mediano_h": null
+   },
+   "lidos": [
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Bastion",
+     "data": "2026-12-18",
+     "url": "https://www.linkedin.com/posts/bastion_gta-breaks-records-bungie-gets-an-origin-activity-7539732320077922304-43pz",
+     "texto": "GTA breaks records, Bungie gets an origin story film, and AI gets distracted by video games. This and more in the latest Weekly News Digest."
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Bastion",
+     "data": "2026-12-16",
+     "url": "https://www.linkedin.com/posts/bastion_gameonomics-activity-7538879343796621312-yda9",
+     "texto": "Time to turn up the heat!\n\nWriting for #Gameonomics Issue 2, Sam Barratt of Playing for the Planet discusses the role the industry needs to play play, and the s"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Bastion",
+     "data": "2026-12-17",
+     "url": "https://www.linkedin.com/posts/bastion_gameonomics-activity-7539253455123705856-UmNd",
+     "texto": "Getting a player's attention is only part of the battle, keeping it is the true fight.\n\nIn #Gameonomics Issue 2, Ampere Analysis' Louise Wooldridge analyses the"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "BBC Creative",
+     "data": "2026-11-24",
+     "url": "https://www.linkedin.com/posts/bbccreative_it-was-quite-a-night-at-the-gema-uk-awards-activity-7531026298354302976-IBIA",
+     "texto": "It was quite a night at the GEMA UK Awards on Friday!\n*Creative Team of the Year*\n*Best Newcomers for Sophia Ally & Emily Lane*\n*15 Golds across 8 different cam"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "",
+     "data": "2026-11-23",
+     "url": "https://www.linkedin.com/posts/ken-rodrigues-b5503411_what-a-friday-night-thank-you-to-the-gema-activity-7530559490887204864-at-F",
+     "texto": "What a Friday night. \n\nThank you to the GEMA 2026 juries for awarding 'What Has the BBC Ever Done for Me?' so generously. We're incredibly grateful for the reco"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "BBC Creative",
+     "data": "2026-12-16",
+     "url": "https://www.linkedin.com/posts/bbccreative_in-the-midst-of-all-the-noise-about-the-charter-activity-7538885921761325056-Zp6n",
+     "texto": "In the midst of all the noise about the Charter and BBC funding, it's good to get back to promoting the content audiences love.\nHere's our \"treacherous\" take on"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "TBWA\\Ireland",
+     "data": "2026-12-09",
+     "url": "https://www.linkedin.com/posts/tbwa-ireland_double-the-celebrations-were-delighted-activity-7536402521699905536-agB5",
+     "texto": "Double the celebrations! 🌟\nWe're delighted to share that two of our creative teams have been recognised at the Lisbon Ad Guiding Stars 2026, picking up Silver a"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "TBWA\\Ireland",
+     "data": "2026-12-09",
+     "url": "https://www.linkedin.com/posts/tbwa-ireland_were-hiring-were-growing-our-social-activity-7536468449653538816-1rkP",
+     "texto": "🚀 We're Hiring! 🚀 \n\nWe're growing our Social Creative team and looking for talented creatives who live and breathe social, love coming up with big ideas and kno"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "TBWA\\Ireland",
+     "data": "2026-12-10",
+     "url": "https://www.linkedin.com/posts/tbwa-ireland_a-gold-two-silvers-and-a-trip-to-the-big-activity-7536832405773651968-N7Pq",
+     "texto": "A Gold, two Silvers and a trip to the Big Apple! 🗽🏆\nThis week, our very own Adam Crane headed to New York to pick up three Clio Sports Awards for The Replay, ou"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Connecting Plots",
+     "data": "2026-10-20",
+     "url": "https://www.linkedin.com/posts/connecting-plots_team-spotlight-meet-blair-patient-meticulous-activity-7518193294435176448-MYSu",
+     "texto": "Team Spotlight  ✨ Meet Blair.\n\nPatient, meticulous and incredibly generous with her time, Blair Palmer is the team's big-picture design thinker. She creates bra"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Connecting Plots",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/connecting-plots_as-another-year-draws-to-a-close-wed-like-activity-7540993460502282242-DrgZ",
+     "texto": "As another year draws to a close, we'd like to wish all our clients, partners and friends a Christmas full of the finer things in life.\n\nA pav from Woolies. A g"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "",
+     "data": "2026-11-19",
+     "url": "https://www.linkedin.com/posts/activity-7529318692820602882-CTH9",
+     "texto": "The world can't agree on much.\nSport. Politics. What to have for dinner.\nBut there's one thing almost everyone agrees on.\nGarlic bread. 🧄 🥖🤌🏻 \nOur latest for La"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Manifiesto",
+     "data": "2026-12-15",
+     "url": "https://www.linkedin.com/posts/manifiesto_compartimos-cada-vez-menos-tiempo-juntos-activity-7538641068234424320-82Ti",
+     "texto": "¿Compartimos cada vez menos tiempo juntos? Esa es la pregunta que hemos querido responder en la campaña de Navidad de Telepizza y la respuesta es que sí. Porque"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Manifiesto",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/manifiesto_wearehiring-directordecuentas-accountdirector-activity-7541475815260184576-kBiN",
+     "texto": "¡Estamos buscando Director/a de Cuentas en Barcelona!\n\nBuscamos a alguien con experiencia en gestión de cuentas y relación con clientes, tanto nacionales como i"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Outside In",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/outside-in_hiring-applynow-advancedpracticeprovider-activity-7541219292172918784-e6bh",
+     "texto": "Join the Outside In team! We’re looking for an Advanced Practice Provider. Learn more and apply online here: https://lnkd.in/gYtd6Mu9\n\nThe Advanced Practice Pro"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Outside In",
+     "data": "2026-09-11",
+     "url": "https://www.linkedin.com/posts/outside-in_graduation-milestones-activity-7503993189868064768-g8x9",
+     "texto": "Days after our most recent Urban Ed graduation ceremonies at our Employment and Education Resource Center, we’re still glowing. With the young people in our pro"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Outside In",
+     "data": "2026-12-01",
+     "url": "https://www.linkedin.com/posts/outside-in_click-here-to-learn-more-and-apply-today-activity-7533631917351424000-hUc-",
+     "texto": "Outside In is hiring! This is an excellent opportunity for a seasoned Philanthropy Director. If you're interested, please apply directly via Scion: https://lnkd"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Bernbach",
+     "data": "2026-12-10",
+     "url": "https://www.linkedin.com/posts/bernbach_i-dag-st%C3%A5r-operationelle-forbedringer-og-activity-7536752362409951233-brPH",
+     "texto": "”I dag står operationelle forbedringer og brandstyrke for den største mulighed for vækst og værdiskabelse. De lette gevinster er væk og vurderingen af potential"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Bernbach",
+     "data": "2026-12-09",
+     "url": "https://www.linkedin.com/posts/bernbach_lancering-af-due-dilligence-activity-7536374707760201728-nbDp",
+     "texto": "Vi ses i det nye år."
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Bar Ogilvy",
+     "data": "2026-12-03",
+     "url": "https://www.linkedin.com/posts/bar-ogilvy_tudo-a-trocar-a-carta-ao-pai-natal-pela-carta-activity-7534230579135959040-7LNR",
+     "texto": "Tudo a trocar a carta ao Pai Natal pela carta de pesados."
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Manifiesto",
+     "data": "2026-12-18",
+     "url": "https://www.linkedin.com/posts/manifiesto_hay-cosas-que-vuelven-a-lo-grande-las-anal%C3%B3gicas-activity-7539668692763271168-wGo9",
+     "texto": "Hay cosas que vuelven a lo grande: las analógicas, los pitillos y la Barista de Cinnamon Roll de Alpro. Pero esta vez no venía sola, llegaba con la nueva Barist"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Bar Ogilvy",
+     "data": "2026-11-27",
+     "url": "https://www.linkedin.com/posts/bar-ogilvy_esta-campanha-nasceu-numa-light-bulb-yellow-activity-7532138689058246656-XNah",
+     "texto": "Esta campanha nasceu numa Light Bulb Yellow Friday 💡"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Bar Ogilvy",
+     "data": "2026-09-14",
+     "url": "https://www.linkedin.com/posts/bar-ogilvy_feedback-%C3%A0-proposta-para-a-nova-campanha-activity-7505301335261761537-HYBq",
+     "texto": "Feedback à proposta para a nova campanha Millennium Empresas: É para avançar."
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "121 Latam",
+     "data": "2026-11-27",
+     "url": "https://www.linkedin.com/posts/121latam_bienvenida-prima-afp-a-121-latam-estamos-activity-7532193759560794112-VcEZ",
+     "texto": "¡Bienvenida Prima AFP a 121 Latam! \n\nEstamos felices de aportar nuestras ideas y contribuir al futuro de una marca que trabaja por el futuro de tantos peruanos."
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "",
+     "data": "2026-07-21",
+     "url": "https://www.linkedin.com/posts/trydiscern_exciting-times-ahead-opening-discern-first-activity-7485391047754268673-jcf7",
+     "texto": "he told me he'd get me funding."
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "121 Latam",
+     "data": "2026-12-21",
+     "url": "https://www.linkedin.com/posts/121latam_mientras-esperamos-el-nacimiento-del-ni%C3%B1o-activity-7540833380989464576-t99z",
+     "texto": "\"Mientras esperamos el nacimiento del niño Jesús, otro niño ya nos desafía\". \n\nEn un contexto en el que miles de emprendedores peruanos enfrentan la incertidumb"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "121 Latam",
+     "data": "2026-12-16",
+     "url": "https://www.linkedin.com/posts/121latam_de-per%C3%BA-para-la-regi%C3%B3n-en-121-estamos-orgullosos-activity-7539022272464998400-wE6D",
+     "texto": "De Perú para la región.\n\nEn 121 estamos orgullosos de trabajar la campaña de rebranding de Smart Fit en Perú, Colombia, Panamá y Costa Rica. Cuatro mercados, un"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "",
+     "data": "2026-06-05",
+     "url": "https://www.linkedin.com/posts/trydiscern_gym-shark-is-now-available-on-from-activity-7468693648335982592-No7w",
+     "texto": "Gym Shark is now available on From"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "",
+     "data": "2026-06-05",
+     "url": "https://www.linkedin.com/posts/trydiscern_from-shop-independent-activity-7468575548731142144-kRVF",
+     "texto": "Speak, mortal. What do you desire?\nfrom.enuid.com"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Bernbach",
+     "data": "2026-12-18",
+     "url": "https://www.linkedin.com/posts/bernbach_banken-vil-sk%C3%A6re-ned-bestyrelsen-overvejer-activity-7539755908596162562-XqSJ",
+     "texto": "Banken vil skære ned. Bestyrelsen overvejer at finde nye ejere. \nI 2027 skal ECCO finde en ny direktør. Her er lidt at tænke over."
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "The Gate London",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/the-gate-london_celebrating-the-people-behind-the-gate-london-activity-7541127547544051712-uTT2",
+     "texto": "Celebrating the people behind The Gate London 🏆\n\nAt our final agency meeting of the year, we gave out awards to our star players. We had loads of nominations, b"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "The Gate London",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/the-gate-london_the12daysofgaterecipes-activity-7541442671551340544-AbQe",
+     "texto": "Eat your greens, but make them Christmas. 🎄\n\nRounding off #The12DaysofGateRecipes is our Account Executive Ella Greaves with her Candied Green Beans. Even the b"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "The Gate London",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/the-gate-london_plan-international-uk-x-the-gate-london-activity-7541502357776359424-L8Ta",
+     "texto": "We're proud to see The Fine Print, our campaign for Plan International UK, featured in Creativebrief's Top Picks 2026 series. 📜\n\nThank you to Nicola Kemp for ch"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "",
+     "data": "2026-04-10",
+     "url": "https://www.linkedin.com/posts/activity-7448117956720381952-BDUi",
+     "texto": "En menos de 2 semanas, 2 campañas con GWM.\nFue un marzo bien movido, pero valió la pena.\nAguante todo el equipo y cliente por desafiarnos.\n GWM se mueve, nosotr"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "",
+     "data": "2026-12-10",
+     "url": "https://www.linkedin.com/posts/tomas-almuna-2a488128_for-us-advertising-is-all-about-experimentation-ugcPost-7533917090542514176-CJpX",
+     "texto": "For us, advertising is all about experimentation, fun, and business, and this idea is the perfect example of it. And we did it here, in Chile, probably an unlik"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Posterscope India",
+     "data": "2026-12-21",
+     "url": "https://www.linkedin.com/posts/posterscope-india_ooh-outdooradvertising-outofhomeadvertising-activity-7540665607638368256-sgEO",
+     "texto": "MUMBAI’S ICONIC LANDMARK GETS A VIVO MAKEOVER.\n\nMumbai's iconic Bandra-Worli Sea Link got a brand-new spotlight!\nWe brought VIVO to one of the city's most recog"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Posterscope India",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/posterscope-india_ooh-outdooradvertising-outofhomeadvertising-activity-7541418761724198912-gieH",
+     "texto": "MUMBAI, YOUR HAIR CARE RIDE IS HERE.\n\nMumbai's Metro just found its new hair-care destination! Posterscope took Pilgrim’s Spanish Rosemary Anti- Hairfall shampo"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "BC Web Wise",
+     "data": "2026-12-21",
+     "url": "https://www.linkedin.com/posts/bc-web-wise_check-out-this-chat-activity-7540711806286188544-9Hkz",
+     "texto": "The first name looks familiar. \n\nA client was exploring digital marketing agencies in India on ChatGPT and shared the results with us. And guess who made it to "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "BC Web Wise",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/bc-web-wise_bcwebwise-fishsense-blog-activity-7541396997220782080-ZMom",
+     "texto": "Brand trust is built over time. But a single search result can change how consumers perceive your brand.\n\nIn his latest blog, Pratish Jadhav, Head – Online Repu"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "BC Web Wise",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/bc-web-wise_bcwebwise-fishsense-dtalks-activity-7541398359492870145-fD7R",
+     "texto": "OpenAI brings ChatGPT into the marketing workflow, Meta explores how AI conversations could shape advertising across Facebook and Instagram, and astrology apps "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "ZeroFifty Mediaworks",
+     "data": "2026-12-04",
+     "url": "https://www.linkedin.com/posts/zerofifty-mediaworks_puma-x-vaibhav-suryavanshi-x-zerofifty-activity-7534509841449578496-NbwZ",
+     "texto": "Puma x Vaibhav Suryavanshi x ZeroFifty = WATCH OUT!\n\nDirector: Victor Pillai\nAgency: ZeroFifty Mediaworks\nProduction: ZeroFifty Mediaworks x The Unicorn Films\n\n"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Posterscope India",
+     "data": "2026-12-16",
+     "url": "https://www.linkedin.com/posts/posterscope-india_ooh-outdooradvertising-casio-activity-7538815434503020544-ELgc",
+     "texto": "TOUGHNESS THAT STANDS OUT IN THE CITY.\n\nRooted in decades of engineering and innovation, G-SHOCK’s legacy of toughness took over urban landscapes with the G-SHO"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "ZeroFifty Mediaworks",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/zerofifty-mediaworks_we-made-things-were-proud-of-met-people-activity-7541816468670164992-rejp",
+     "texto": "We made things we’re proud of. Met people we’re glad we did. Took on challenges that pushed us. And had such a blast doing it all. It’s a wrap from us at 050!\n\n"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "ZeroFifty Mediaworks",
+     "data": "2026-11-19",
+     "url": "https://www.linkedin.com/posts/zerofifty-mediaworks_a-little-bit-of-where-you-come-from-a-little-activity-7529062707963064320-pfkX",
+     "texto": "A little bit of where you come from.\nA little bit of where you’re going.\nEverything you’ve loved, learnt, lost and chosen.\nHere’s our latest for the Blenders Pr"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "",
+     "data": "2026-11-11",
+     "url": "https://www.linkedin.com/posts/meioemensagem_profissionais-makerting-publicidadeepropaganda-activity-7520947427378348032-kljE",
+     "texto": "A AMPFY anuncia que Fred Siqueira, cofundador da agência, reassume como chief creative officer (CCO).\n\nJá Eduardo Battiston, Aline Botelho e Duda Hernández assu"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Ampfy",
+     "data": "2026-06-11",
+     "url": "https://www.linkedin.com/posts/ampfy_temos-novidade-no-time-%C3%A9-com-muita-alegria-activity-7470944710489198594-10IX",
+     "texto": "Temos novidade no time! 💛\n\nÉ com muita alegria que anunciamos o retorno de Denise Vieira à AMPFY, agora como head de negócios e diretora executiva.\n\nDenise assu"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Ampfy",
+     "data": "2026-05-25",
+     "url": "https://www.linkedin.com/posts/ampfy_a-luciana-b%C3%BClau-chega-%C3%A0-ampfy-como-nossa-activity-7464702993557491713-XrlB",
+     "texto": "A Luciana Bülau chega à AMPFY como nossa CSO para liderar o time de estratégia e planejamento. São mais de 20 anos em posições executivas de marca e negócio, pa"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Hyundai Australia",
+     "data": "2026-12-17",
+     "url": "https://www.linkedin.com/posts/hyundai-motor-company_nexo-turns-everyday-roads-into-a-world-record-activity-7539238803576729600-wirW",
+     "texto": "We’re proud to share that our NEXO has set a new Guinness World Record for the longest distance traveled by a hydrogen fuel cell electric vehicle (FCEV) without"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Hyundai Australia",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/hyundai-motor-company_wat-een-rit-was-2026-van-tien-jaar-kleurrijke-activity-7541416086722916354-BRoe",
+     "texto": "Wat een rit was 2026! Van tien jaar kleurrijke samenwerking met het Van Gogh Museum tot samen in beweging komen tijdens de Wings for Life World Run. Van de intr"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Hyundai Australia",
+     "data": "2026-12-17",
+     "url": "https://www.linkedin.com/posts/hyundai-motor-company_hyundai-ioniq3-cochedelaaeho2027-activity-7539263637123694592-MTla",
+     "texto": "¡IONIQ 3 sigue sumando buenas noticias! Nuestro modelo ha sido elegido Coche del Año 2027 por los Lectores de Prensa Ibérica y Neomotor.\n\nUna elección que nos h"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Droga5 São Paulo",
+     "data": "2026-12-14",
+     "url": "https://www.linkedin.com/posts/droga5sp_nem-um-bigode-do-n%C3%ADvel-matu%C3%AA-t%C3%A1-livre-do-activity-7538328652166434816-tRh2",
+     "texto": "Nem um bigode do nível Matuê tá livre do Risco Raul.\n\nPara lançar Rauls, a nova série da Netflix que mergulha no universo dos golpistas virtuais, criamos uma pl"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Droga5 São Paulo",
+     "data": "2026-12-14",
+     "url": "https://www.linkedin.com/posts/droga5sp_nem-um-bigode-do-n%C3%ADvel-matu%C3%AA-t%C3%A1-livre-do-activity-7538328140205625344-YHFi",
+     "texto": "Nem um bigode do nível Matuê tá livre do Risco Raul.\n\nPara lançar Rauls, a nova série da Netflix que mergulha no universo dos golpistas virtuais, criamos uma pl"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Droga5 São Paulo",
+     "data": "2026-12-16",
+     "url": "https://www.linkedin.com/posts/droga5sp_retrospectiva-meio-mensagem-cif-limpa-activity-7538987762004148224-CUNM",
+     "texto": "Retrospectiva Meio & Mensagem .\n \nCif Limpa Nome foi a campanha mais votada como campanha do ano na Retrospectiva do M&M. A equipe da revista ouviu 110 criativo"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Ogilvy Brasil",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/ogilvybrasil_um-ano-inteiro-de-ideias-desafios-encontros-activity-7541176455498690560-hwQK",
+     "texto": "Um ano inteiro de ideias, desafios, encontros e projetos que fizeram acontecer. 2026 foi cheio de histórias para contar e esse vídeo reúne alguns dos momentos q"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Ogilvy Brasil",
+     "data": "2026-12-09",
+     "url": "https://www.linkedin.com/posts/ogilvybrasil_patricia-monteiro-que-nos-%C3%BAltimos-quatro-activity-7536492768223911938-kxTo",
+     "texto": "Patricia Monteiro, que nos últimos quatro anos esteve à frente da diretoria de Mídia da Ogilvy Brasil, assume agora o cargo de Head de Mídia na WPP Media, lider"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "WT.AG",
+     "data": "2026-05-20",
+     "url": "https://www.linkedin.com/posts/wt-ag_vbet-wtag-socialfirst-activity-7462940029112352769-zepq",
+     "texto": "A VBET agora é social first na WT.AG e isso muda o jogo.\nÉ sobre criar conversa, construir desejo e transformar cada interação em decisão.\nVamos unir cultura, e"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "WT.AG",
+     "data": "2026-04-02",
+     "url": "https://www.linkedin.com/posts/wt-ag_keeta-socialfirst-lusofonos-activity-7445594614939648000-PNCI",
+     "texto": "WT.AG TÁ KEE TA! 🏆✨\n\nEstreamos com 6 troféus este ano no Prêmio Lusófonos da Criatividade com @entregadoreskeeta!\nForam 3 Grand Prix, 1 Ouro e 2 Bronzes que pro"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "WT.AG",
+     "data": "2026-05-24",
+     "url": "https://www.linkedin.com/posts/wt-ag_novo-projeto-de-conte%C3%BAdo-saindo-do-forno-activity-7464412207028690944-XpjU",
+     "texto": "Novo projeto de conteúdo saindo do forno para Keeta entregadores. Uma ação que entende a correria de quem faz o corre das ruas representado pelo freestyle Victo"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Fields",
+     "data": "2026-11-24",
+     "url": "https://www.linkedin.com/posts/fields360_estamos-contratando-activity-7531000356898500608-rOM0",
+     "texto": ""
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Ogilvy Brasil",
+     "data": "2026-12-11",
+     "url": "https://www.linkedin.com/posts/ogilvybrasil_tha%C3%ADs-fraz%C3%A3o-cso-da-ogilvy-latam-e-brasil-activity-7537205581028253697-d5Tf",
+     "texto": "Thaís Frazão, CSO da Ogilvy Latam e Brasil, integra o Grand Júri do Gerety Awards 2027, uma premiação internacional de publicidade e comunicação que avalia camp"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Fields",
+     "data": "2026-11-24",
+     "url": "https://www.linkedin.com/posts/fields360_estamos-contratando-activity-7531000017055207424-VqIk",
+     "texto": ""
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Propeg",
+     "data": "2026-12-21",
+     "url": "https://www.linkedin.com/posts/propeg_2026-passa-vem-2027-activity-7540755424174759936-Qa0v",
+     "texto": "2026, passa. Vem 2027!"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Fields",
+     "data": "2026-11-24",
+     "url": "https://www.linkedin.com/posts/fields360_estamos-contratando-activity-7531000170004750337-cURy",
+     "texto": ""
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Propeg",
+     "data": "2026-12-10",
+     "url": "https://www.linkedin.com/posts/propeg_brasilalaezmdojogo-embratur-propeg-activity-7536784344418385922-jEBi",
+     "texto": "Recife vai muito além do gramado. 🌊⚽\nE a campanha da EMBRATUR - Brazilian Tourist Board, “Brasil Além do Jogo”, sabe disso. \n\nEspia aqui o terceiro o episódio d"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "",
+     "data": "2026-12-14",
+     "url": "https://www.linkedin.com/posts/bold-brasil_natalnabold-somosbold-espaedritonatalino-activity-7538286781591351296-Va56",
+     "texto": "O espírito do Natal já tomou conta da BOLD! 🎄💙\n\nEntre luzes, decorações especiais e a entrega das cestas de Natal aos nossos colaboradores, celebramos uma época"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "",
+     "data": "2026-12-17",
+     "url": "https://www.linkedin.com/posts/bold-brasil_bold-iso9001-qualidade-activity-7539289299511484416-FH96",
+     "texto": "O mundo tem um padrão. A Bold também. 🌎\nE agora, ao padrão Bold, somamos o padrão ISO 9001. ✅\n\nNa nossa Matriz e na fábrica de São Bernardo do Campo, todos os n"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "",
+     "data": "2026-12-17",
+     "url": "https://www.linkedin.com/posts/bold-brasil_bold-somosbolders-omundonosinspira-activity-7539358802882666496-C_aO",
+     "texto": "🎁 Tem um presente GIGANTE esperando por você aqui na BOLD!\n\nPreparamos um cantinho especial na nossa matriz, em Jaraguá do Sul, para você bater aquela foto com "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Propeg",
+     "data": "2026-12-09",
+     "url": "https://www.linkedin.com/posts/propeg_brasilalaezmdojogo-embratur-propeg-activity-7536422750153007104-y9VW",
+     "texto": "O Brasil que encanta o mundo não cabe dentro das quatro linhas. ⚽\n\nPor isso, “Brasil Além do Jogo”, nossa campanha global para a EMBRATUR - Brazilian Tourist Bo"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Lua",
+     "data": "2026-07-22",
+     "url": "https://www.linkedin.com/posts/agencialua_estrategiadecomunicacion-marketingdigital-activity-7485781907369005056-6hga",
+     "texto": "El primer capítulo de Algo va a Salir fue un éxito en reproducciones y en Lua Marketing digital estuvimos a cargo de la gestión de prensa. Tenemos que confesar "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "",
+     "data": "2026-10-05",
+     "url": "https://www.linkedin.com/posts/daniela-pinto-p%C3%A9rez-37454752_va-y-viene-activity-7512867991030779905-vXaW",
+     "texto": "Hace unos días cumplimos un mes al aire con Va y Viene en el canal de Youtube EnlaKsa 🤩\n\nEl punto de partida fue un archivo enorme: más de mil clips de Daniel F"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "",
+     "data": "2026-08-14",
+     "url": "https://www.linkedin.com/posts/daniela-pinto-p%C3%A9rez-37454752_marketingestrataezgico-gestiaejndemarcas-ugcPost-7494028617383866368-UChX",
+     "texto": "Alineamos la estrategia con las ganas de resolver un problema y pasó algo irresistible. \n\nHace un tiempo noté un detalle recurrente en el podcast Algo Va a Sali"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Estação Indoor",
+     "data": "2026-12-08",
+     "url": "https://www.linkedin.com/posts/estacaoindoor_reputacaodigital-inteligenciaartificial-marketingb2b-activity-7536173808202858496-scnv",
+     "texto": "O primeiro contato do seu cliente com a sua marca não acontece mais no seu site. Acontece na caixa de texto do ChatGPT.\n\nMotores de busca orientados por IA resu"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Estação Indoor",
+     "data": "2026-12-14",
+     "url": "https://www.linkedin.com/posts/estacaoindoor_gestaodetempo-altaperformance-carreira-activity-7538257565789519872--KgY",
+     "texto": "Romantizar a correria antes das 8h da manhã é um dos erros mais perigosos para a sua carreira.\n\nApagar incêndios, medicar o filho, ajustar a apresentação a cami"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Estação Indoor",
+     "data": "2026-11-26",
+     "url": "https://www.linkedin.com/posts/estacaoindoor_marketingdedigital-influencermarketing-blackfriday-activity-7531824665204269056-ZHyo",
+     "texto": "Audiência grande não garante vendas na Black Friday.\n\nAs marcas que bateram recordes de conversão não apostaram apenas no alcance bruto. Elas mapearam criadores"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Cubo",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/cubo-network_boas-vindas-%C3%A0s-8-startups-corporate-e-parceiro-activity-7541246264814944256-v7bg",
+     "texto": "Boas-vindas às 8 startups, corporate e parceiro que chegam ao Cubo Itaú.\n\nConheça cada uma das empresas!\n\nCubo Itaú | Ecossistema de inovação onde a comunidade "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Cubo",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/cubo-network_zenith-premia%C3%A7%C3%A3o-activity-7541230492076122114-WG_e",
+     "texto": "A Zenith, startup da comunidade Cubo Itaú, conquistou dois prêmios e uma menção honrosa no This Can Happen Awards 2026.\n\nCom a HDI Brasil, a Zenith levou a cate"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Cubo",
+     "data": "2026-12-21",
+     "url": "https://www.linkedin.com/posts/cubo-network_quantos-encontros-cabem-em-um-ano-no-cubo-activity-7540875596801662976-YVin",
+     "texto": "Quantos encontros cabem em um ano no Cubo Itaú?\n\nEntre palcos, workshops e conversas de negócios, a nossa comunidade se reuniu diversas vezes no ano. Qual desse"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "",
+     "data": "2026-12-10",
+     "url": "https://www.linkedin.com/posts/wpp-media_google-awardspdf-ugcPost-7536777274885386240-XZ-V",
+     "texto": "Três vezes no topo!\n\nA WPP Media, a EssenceMediacom BR e a i-Cherry foram reconhecidas pelo Google Brasil como Multimomento: o nível máximo de maturidade no uso"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Sociallyin",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/sociallyin_aitools-claude-aiagency-activity-7541915175730188289--uyV",
+     "texto": "Last month everyone at Sociallyin got a Claude license. 🤖 Since then, one teammate built a routine that turns Keith's rapid-fire idea calls into an organized to"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Sociallyin",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/sociallyin_vanitymetrics-socialmediastrategy-contentmarketing-activity-7541480320802394113-4gPH",
+     "texto": "100K followers. 50K followers. Everyone wants the number on the profile to look big.\n\nHere's the problem: the algorithm doesn't care.\n\nIt shows people content t"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Sociallyin",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/sociallyin_brandconsistency-contentcreation-employeegeneratedcontent-activity-7541162103986950144-Fk30",
+     "texto": "Letting employees post for the brand sounds like free content. The catch: your followers can see the drop in quality, and it's awkward to tell a coworker their "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "VaynerMedia",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/vaynermedia_the-highlight-of-the-holiday-season-the-activity-7541948315483963393-Q9Z8",
+     "texto": "The highlight of the holiday season? The nostalgia that comes with it. 🎄✨\n\nA little throwback from Gary Vaynerchuk on this Christmas Eve, and a reminder of exac"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "VaynerMedia",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/vaynermedia_just-an-average-day-in-nyc-during-the-holidays-activity-7541880455843885056-2uZG",
+     "texto": "Just an average day in NYC during the holidays!"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "VaynerMedia",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/vaynermedia_a-little-office-merriment-from-ours-to-yours-activity-7541593520399343616-Hu-M",
+     "texto": "A little office merriment, from ours to yours. 🎁🖤✨\n\nCheck out how we’ve been spreading the holiday cheer this week at our VX offices!"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Martin Agency",
+     "data": "2026-12-08",
+     "url": "https://www.linkedin.com/posts/themartinagency_this-year-therell-be-extra-kisses-under-activity-7536156051830673408-AwKS",
+     "texto": "This year there’ll be extra KISSES under the tree 🎁\n\nWe teamed up with our friends at HERSHEY'S to create four custom wrapping foil designs inspired by the icon"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Martin Agency",
+     "data": "2026-12-04",
+     "url": "https://www.linkedin.com/posts/themartinagency_for-more-than-30-years-julie-garner-has-activity-7534744856967991297-Nq7b",
+     "texto": "For more than 30 years, Julie Garner has been a special part of the Martin family. Many know her for the heart and dedication she brings to everything she does,"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Martin Agency",
+     "data": "2026-11-04",
+     "url": "https://www.linkedin.com/posts/themartinagency_every-year-finding-a-meaningful-gift-feels-activity-7523757140046495744-OzLY",
+     "texto": "Every year, finding a meaningful gift feels like an epic quest. So, we made one. Complete with treacherous terrain, questionable gifts, a mythical creature, and"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Huge",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/hugeinc_every-designer-now-leads-an-orchestra-activity-7541883647943938048-3zug",
+     "texto": "ICYMI: The design process is changing. Not because designers are being replaced, but because AI has allowed them to build tools and even hand them over to clien"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "",
+     "data": "2026-12-17",
+     "url": "https://www.linkedin.com/posts/mfunk1000_while-i-know-many-are-focused-on-the-holidays-activity-7539030589858013184-B7V8",
+     "texto": "While I know many are focused on the holidays right now we are already thinking about January here at Huge.  We will be at NRF in New York in January and hostin"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "",
+     "data": "2026-12-21",
+     "url": "https://www.linkedin.com/posts/wired-uk-consulting_big-ideas-you-mightve-missed-in-2026-ugcPost-7539654013924036608-kafg",
+     "texto": "From the future of creative work and the evolution of payments to next-generation manufacturing and the rise of the AI-native organisation, the topics we’ve exp"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "FleishmanHillard",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/fleishmanhillard_ceos-dont-need-to-pick-a-side-on-ai-they-activity-7541503402103623681-Lq-y",
+     "texto": "If a reporter, an employee or an investor asked about your #AI strategy tomorrow, could you answer five things. \n\nRead what Peter Verrengia says leaders should "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "FleishmanHillard",
+     "data": "2026-12-16",
+     "url": "https://www.linkedin.com/posts/fleishmanhillard_introducing-the-story-science-solutions-suite-activity-7539026489992904705-xqct",
+     "texto": "Introducing the Story Science Solutions Suite, our new consultancy suite to help brands make more informed communications decisions.\n\nAt its center is Community"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "FleishmanHillard",
+     "data": "2026-12-21",
+     "url": "https://www.linkedin.com/posts/fleishmanhillard_managers-arent-a-channel-they-are-the-change-activity-7540868736178700288-U0JJ",
+     "texto": "Think about the last time your company announced a big change. Where did you go next?\n\nProbably to your manager. Same for everyone else on your team.\n\nOur Talen"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Golin",
+     "data": "2026-06-11",
+     "url": "https://www.linkedin.com/posts/golin_a-new-agency-for-a-new-era-golin-is-now-activity-7470482426063138819-zirs",
+     "texto": "A new agency for a new era. Golin is now Golin Ketchum, and our new channel is where the best is yet to come.  \n \nAfter years of incredible work, stories, and m"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Golin",
+     "data": "2026-06-03",
+     "url": "https://www.linkedin.com/posts/golin_this-summer-theres-one-moment-that-is-bringing-activity-7467954834575466496-REj2",
+     "texto": "This summer, there’s one moment that is bringing consumers, brands, and the world together. Soccer is on everyone’s mind. And the brands that will win aren't go"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Golin",
+     "data": "2026-06-10",
+     "url": "https://www.linkedin.com/posts/golin_a-new-agency-for-a-new-era-golin-is-now-activity-7470482426063138819-zirs",
+     "texto": "A new agency for a new era. Golin is now Golin Ketchum, and our new channel is where the best is yet to come.  \n \nAfter years of incredible work, stories, and m"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Sircle Media",
+     "data": "2026-12-14",
+     "url": "https://www.linkedin.com/posts/sirclemedia_lots-of-new-faces-on-our-smm-team-today-activity-7538309342958202881-6o3q",
+     "texto": "Lots of new faces on our SMM team today! We're stoked to have you on the squad, Sierra Anderson!"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Sircle Media",
+     "data": "2026-12-14",
+     "url": "https://www.linkedin.com/posts/sirclemedia_its-an-exciting-day-on-our-smm-team-weclome-activity-7538313129412395008-w5Ft",
+     "texto": "It's an exciting day on our SMM team. Weclome to the squad, Adelyn Pyatte!"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Sircle Media",
+     "data": "2026-12-14",
+     "url": "https://www.linkedin.com/posts/sirclemedia_our-tampa-hub-gained-a-new-member-today-activity-7538305578113331200-RdeY",
+     "texto": "Our Tampa hub gained a new member today! Welcome to the squad, Samantha Cano :)"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Tinuiti",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/tinuiti_whats-worse-in-marketing-missing-your-goal-activity-7541895598451486721-wU3I",
+     "texto": "What’s worse in marketing: missing your goal, or not knowing why?\n\nWe took StreetTalk on the floor with Henry Eduardo Chavez (Principal Partner Manager, Google)"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Tinuiti",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/tinuiti_we-are-still-taking-this-one-in-tinuiti-activity-7541154115121504257-5uOX",
+     "texto": "We are still taking this one in: Tinuiti was named MediaPost's 2026 Independent Agency of the Year.\n\nAnnounced yesterday, it is a pretty surreal way to wrap up "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Tinuiti",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/tinuiti_say-someone-asks-their-ai-assistant-for-travel-size-activity-7541533270291697664-lAyp",
+     "texto": "Say someone asks their AI assistant for travel-size skincare before a humid trip: fragrance-free, under $75. If memory is on, it might even factor in that their"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "SmartSites",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/smartsites_merrychristmas-happyholidays-gratitude-activity-7541882918231646208-K2an",
+     "texto": "Merry Christmas and happy holidays from SmartSites.\n\nAs the year winds down, we're grateful for the clients who trust us with their growth, the partners we buil"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "SmartSites",
+     "data": "2026-12-17",
+     "url": "https://www.linkedin.com/posts/smartsites_automotivemarketing-aisearch-cardealers-activity-7539341423456919554-NVgx",
+     "texto": "Why does ChatGPT recommend one dealership and skip another?\n\nOur Co-Founder Alex Melen is taking that question, and whatever else dealers bring, in a free live "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "",
+     "data": "2026-12-16",
+     "url": "https://www.linkedin.com/posts/goodfirms_goodfirms-leadershipinsights-agencygrowth-activity-7538905982937042944-V1qW",
+     "texto": "Not every growth opportunity is worth taking.\n\nAlex Melen, Co-Founder of SmartSites 💡, learned this early. Taking on underpriced projects meant losing money, st"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "",
+     "data": "2026-12-10",
+     "url": "https://www.linkedin.com/posts/tobinjim_brands-almost-always-want-us-to-find-creators-activity-7536815790738698240-GNdT",
+     "texto": "Brands almost always want us to find creators who \"match\" or who are \"on brand.\" Turns out that's a mistake. \n\nI've long believed that the message (what it says"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Carusele",
+     "data": "2026-09-08",
+     "url": "https://www.linkedin.com/posts/carusele_tiktok-shop-is-projected-to-pass-major-retailers-activity-7503185132078661632-sON3",
+     "texto": "TikTok Shop is projected to pass major retailers like Target, Costco and Best Buy in ecommerse sales this year. \n\nThis is a different conversation than the one "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Carusele",
+     "data": "2026-10-12",
+     "url": "https://www.linkedin.com/posts/carusele_its-time-to-loosen-the-briefs-and-let-creators-activity-7515475022136623104-CJIv",
+     "texto": "It's time to loosen the briefs and let creators create. 📸\n\nPlatforms are favoring real people, real creative, and real accountability. Get the full scoop on the"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Jellyfish",
+     "data": "2026-12-21",
+     "url": "https://www.linkedin.com/posts/jellyfishglobal_a-fantastic-way-to-be-closing-out-2026-activity-7540839100099014658-FyYX",
+     "texto": "A fantastic way to be closing out 2026! 🎉 We're proud to share that MediaPost has named Jellyfish its Media Agency of the Year!\n\nThis recognition reflects the a"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Slap Global",
+     "data": "2026-10-26",
+     "url": "https://www.linkedin.com/posts/slapglobal_the-iconic-premium-water-from-spain-has-chosen-activity-7520497595346006017-6f9o",
+     "texto": "The iconic premium water from Spain has chosen Slap to lead a complete brand transformation. \nThanks Mahou San Miguel"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Jellyfish",
+     "data": "2026-12-16",
+     "url": "https://www.linkedin.com/posts/jellyfishglobal_the-years-nearly-over-but-your-upskilling-activity-7538906451277291520-VU2A",
+     "texto": "The new year is when a lot of teams set their priorities, and it's a good time to make sure their skills keep up too. At Jellyfish Training, every course is tau"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Jellyfish",
+     "data": "2026-12-17",
+     "url": "https://www.linkedin.com/posts/jellyfishglobal_one-thing-is-clear-as-we-look-ahead-to-2027-activity-7539369010111422464-Wvs1",
+     "texto": "One thing is clear as we look ahead to 2027: the \"look what AI can write in three seconds\" era is well behind us, and the marketing conversation is better for i"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Slap Global",
+     "data": "2026-07-02",
+     "url": "https://www.linkedin.com/posts/slapglobal_activity-7478428428476616708-tYIc",
+     "texto": ""
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "iCrossing",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/icrossing_trend-2-everyone-touches-ai-discoverability-activity-7541227326853013504-wIPx",
+     "texto": "Trend 2: Everyone touches AI discoverability. No one owns it.\n\nAI answers draw on your site, your content, your product data and what others say about you. Thos"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "iCrossing",
+     "data": "2026-12-17",
+     "url": "https://www.linkedin.com/posts/icrossing_aisearch-b2b-activity-7539449365287981057-4M_U",
+     "texto": "Counting down to 2027 with three trends we saw in practice throughout the year.\n\nTrend 1: B2B buyers continue to research with AI. Forrester calls it their most"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Slap Global",
+     "data": "2026-07-01",
+     "url": "https://www.linkedin.com/posts/slapglobal_americanairlines-fifaworldcup-activity-7478061363827740673-tPor",
+     "texto": "American Airlines x SlapGlobal"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "iCrossing",
+     "data": "2026-12-15",
+     "url": "https://www.linkedin.com/posts/icrossing_aeo-aisearch-activity-7538709480927305728-6qnx",
+     "texto": "AI mentions are up. Did demand move?\nGartner says falling organic traffic can be a measurement gap, not a performance drop. Our view: before the budget conversa"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "360i",
+     "data": "2026-11-30",
+     "url": "https://www.linkedin.com/posts/360i_nothing-fuels-a-fandom-quite-like-something-activity-7533300413152890880-srt1",
+     "texto": "Nothing fuels a fandom quite like something to debate. In this case it’s strong coffee and stronger opinions. ☕️"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "360i",
+     "data": "2026-11-20",
+     "url": "https://www.linkedin.com/posts/360i_fandom-session-dc-week-activity-7529637229611388928-I_HX",
+     "texto": "We brought some fandom discourse to DC Week 🎤 Dentsu Creative US"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "360i",
+     "data": "2026-11-09",
+     "url": "https://www.linkedin.com/posts/360i_pov-creator-transparency-activity-7525633090166116352-is6f",
+     "texto": "It's not only about finding the right creators. It's about being the kind of partner creators want to work with. 🤝 \n\nhttps://lnkd.in/gTfg7KBZ"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Merkle",
+     "data": "2026-12-15",
+     "url": "https://www.linkedin.com/posts/merkle_buy-a-decisioning-platform-or-build-your-activity-7538603836496691200-hPxL",
+     "texto": "Buy a decisioning platform or build your own? We break down the trade-offs, from governance and compliance to AI agents and composable architectures. Read the b"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Merkle",
+     "data": "2026-12-14",
+     "url": "https://www.linkedin.com/posts/merkle_crmc2027-activity-7538353740089823233-OpHa",
+     "texto": "We're excited to announce that Merkle is an Emerald Level Sponsor of the Customer Relationship Management Conference (CRMC) this June! We look forward to connec"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Merkle",
+     "data": "2026-12-17",
+     "url": "https://www.linkedin.com/posts/merkle_three-mistakes-holding-b2b-organizations-activity-7539377726265282560-sdz1",
+     "texto": "Not every business investment delivers the results you expect. So, what's getting in the way?\n\nWe're breaking down three common challenges B2B organizations fac"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Razorfish",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/razorfish_important-lessons-in-prelaunch-creative-testing-activity-7541160613637713920-Za_L",
+     "texto": "The concept that didn't make the campaign can still make the brand.​\n​\nIn Forbes, our CEO Dani Mariano shares a lesson from prelaunch testing. When a concept lo"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Razorfish",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/razorfish_finalfinalv7-approved-laptops-closed-activity-7541521512089088000-2Lhs",
+     "texto": "Final_FINAL_v7: approved.​\nLaptops: closed.​\nOut-of-office: on.​\n​\nHappy holidays from Razorfish 💜​\n​\nTo our clients, partners, and teams: Thank you for a year "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "empresa",
+     "agencia": "Razorfish",
+     "data": "2026-12-21",
+     "url": "https://www.linkedin.com/posts/razorfish_as-consumers-have-more-choices-and-ai-shapes-activity-7540845983073607680-mdth",
+     "texto": "As consumers have more choices and AI shapes discovery, loyalty increasingly depends on trust.​\n​\nOur research shows fewer than one in four consumers say love f"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/nath%C3%A1lia-lima-a89412287_opentowork-activity-7541487896617218048-llyl",
+     "texto": "Mais um dia passando por aqui para lembrar que estou #OpenToWork e que adoraria ganhar de Natal uma nova oportunidade profissional 🎄🎁\n\nSou formada em Comunicaçã"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-21",
+     "url": "https://www.linkedin.com/posts/nath%C3%A1lia-lima-a89412287_opentowork-activity-7540909651115036672-1Dar",
+     "texto": "Não era esse o presente de natal que eu esperava... mas a vida do PJ é assim, estou oficialmente ✨ #OpenToWork ✨ em busca de novas oportunidades em Comunicação "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-18",
+     "url": "https://www.linkedin.com/posts/priscillasampaio_tiktokacademy-tiktokads-mediabuying-activity-7539695027770413056-KdPk",
+     "texto": "Mais uma conquista profissional para fechar 2026! 🚀\nAgora sou oficialmente certificada pelo TikTok como Media Buying Professional.\n\nCom ela atesto meus conhecim"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-21",
+     "url": "https://www.linkedin.com/posts/nath%C3%A1lia-lima-a89412287_se-te-pergunterem-qual-marca-mais-representa-activity-7540763111885172740-I1se",
+     "texto": "Se te pergunterem qual marca mais representa o natal, vou chutar que você pensou: Coca-Cola. \n\nAo longo dos anos a marca repetiu e fortaleceu alguns códigos vis"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-18",
+     "url": "https://www.linkedin.com/posts/ptaynah_hoje-%C3%A9-a-%C3%BAltima-sexta-feira-%C3%BAtil-do-ano-e-activity-7539691757027000320-Wmpn",
+     "texto": "Hoje é a última sexta-feira útil do ano e me peguei revisitando minha trajetória profissional, que começou há dez anos, em 2016, na Oficina Propaganda EJ, uma e"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/laurachiavenato_2026-foi-daqueles-anos-que-parecem-ter-durado-activity-7541882162103349248-jCYL",
+     "texto": "2026 foi daqueles anos que parecem ter durado uns três. E que, quando chegam ao fim, deixam a sensação de que vivemos muitas vidas em uma só.\n\nFoi um ano de gra"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/marketwithdp_paidsocial-activity-7541872883745280000-_qiG",
+     "texto": "The most important frame in your ad might be the one someone screenshots and sends to a friend.\n\n\nThat's what I found interesting about Sephora Canada's Holiday"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/tamertamimi_a-low-cpl-is-often-the-most-expensive-number-activity-7541752030751666176-E1mh",
+     "texto": "A low CPL is often the most expensive number in your report.\n\nTake two campaigns:\n\nCampaign A: $30 per lead, 2% become customers.\nCampaign B: $70 per lead, 8% b"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/stephen-zantz-2618a359_google-clarifies-how-performance-max-channel-activity-7541242899183755264-KxOA",
+     "texto": "Great read on how PMAX operates under the hood.\n\nThe most consistent feedback I hear from my team and peers is that managing PMAX budget allocation across Googl"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/sara-rezaee-kiru-b5146210_creatoreconomy-creatormarketing-influencermarketing-activity-7541527912781492225-Xs1N",
+     "texto": "☕ 10 predictions for the creator economy in 2027.\n\nIf 2026 was the year businesses began to recognize the full potential of the creator economy, I believe 2027 "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/samantha-morrow_clientwork-activity-7541574368963903488-Q56o",
+     "texto": "2026 in one sentence – we pushed beyond traditional healthcare marketing and found new, more creative ways to tell important health stories. A few highlights of"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/mohamedalagteaa_bottegaveneta-activity-7541150024080969729-KWbj",
+     "texto": "Final campaign with Bottega Veneta!\n\nA rewarding account to work on with exceptional colleagues from all over the world ✨\n\nhappy holidays!"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/andrei-achim_two-agents-one-brief-activity-7541413391958077440-TWuw",
+     "texto": "This week a campaign brief reached our hub with gaps in it. The agent I built found 7.\n\nI've sat in planning and in activation, so I know where those gaps go ne"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/gizem-karado%C4%9Fan-417590113_were-hiring-in-lebanon-were-looking-activity-7541469589571002368-if85",
+     "texto": "🚀 We’re Hiring in Lebanon! 🇱🇧\nWe’re looking for a Senior Executive - Programmatic to join our team at Publicis Groupe!\nIf you have experience in programmatic me"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/marketwithdp_paidsocial-activity-7541117917183098880-ThFc",
+     "texto": "How does a $115 hoodie end up costing less than a $100 one?\n\n\nImagine you're choosing which product to feature in a Meta ad for a 20% off sale.\nThe retailer off"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/lucas-tsui-0331b61b4_one-last-little-trip-back-to-1996-before-activity-7541552363195691008-qcg7",
+     "texto": "One last little trip back to 1996 before Christmas.\n\nFive industry awards and three year-end rankings, massive thank you to BIMA (British Interactive Media Asso"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/shilpa-batabyal_d2c-performancemarketing-digitalmarketing-activity-7541188188074258434-oXH5",
+     "texto": "Your D2C Brand Hasn’t Stopped Growing. Your Growth Strategy Has Stopped Evolving.\n\nOne of the biggest challenges for D2C brands is figuring out what comes next "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/activity-7541278748164255744-cJAl",
+     "texto": "We're closing out 2026 with our best December in Buoy's history, and what has been, by far, my biggest year of professional growth.\n\nBusy everywhere else and ad"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/chelsea-sherlock-0582805b_my-marketing-wishlist-for-santa-1-more-activity-7541542617482801152-3Nai",
+     "texto": "My marketing wishlist for Santa:\n1. More fun and creative campaigns that center storytelling\n2. Creators and influencers see the importance of trust and start t"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/shilpa-batabyal_performancemarketing-aiinmarketing-digitaladvertising-activity-7541350911277797376-dMdx",
+     "texto": "The next big battle in digital advertising isn’t just about who has the smartest algorithm. It’s about who owns consumer intent.\n\nSomething interesting is unfol"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/gayatri-yeolekar-mujumdar-77446b230_linkedin-hiring-paidmedia-activity-7541169026618675200-AnjX",
+     "texto": "Hello #LinkedIn family,\n\n🚀 We’re Hiring | Sr. Executive – Paid Media | Pune\n\nAre you passionate about digital marketing, performance-driven campaigns and making"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/sashant-unnikrishnan-5b598222b_amazonads-digitalmarketing-paidmedia-activity-7541433058906947584-tsmK",
+     "texto": "🚨 Amazon Ads Update | 23 December 2026\n\nImagine you are running a 10-day advertising campaign with a budget of ₹1,00,000.\n\nFive days have passed, and you have s"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/jsbawa_there-is-this-decades-old-rumour-about-a-activity-7541421844784918528-eGKN",
+     "texto": "There is this decades-old rumour about a consumer product that seeks to exploit cultural biases and sensitivities. It has circulated in India since the late 199"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/activity-7541112759581696000-TWJz",
+     "texto": "The keys you gave your vendors became the way in.\n\nAttackers broke into a cloud service desk and stole the credentials its customers had stored inside it. Then "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/atul-yadav-0002926_fred-again-built-the-buzz-for-his-india-activity-7541710682178699264-q72t",
+     "texto": "Fred again.. built the buzz for his India debut with one word in the newspaper.\n\nFull-page ads in the Delhi, Bombay and Bangalore Times. Only \"again\", written i"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/matteosassano_artificialintelligence-publicrelations-marketing-activity-7541534296826716161-64M2",
+     "texto": "At this point, we might as well call the latest AI model Skynet.\n\nActually, no. Someone already thought of that over 40 years ago.\n\nWarnings about human extinct"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/dipak-sharma9513_accenture-newjob-newbeginnings-activity-7541095320827527169-9vVC",
+     "texto": "I’m happy to share that I have joined Accenture as a Campaign Management Senior Analyst.\n\nI am excited to begin this new chapter and feel proud to be part of su"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/shilpa-batabyal_performancemarketing-searchenginejournal-activity-7541709591085068288-GqQA",
+     "texto": "Sometimes, the best way to improve marketing performance is to stop spending more on marketing.\nA recent growth experiment covered by Search Engine Journal desc"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/genevawasserman_in-2024-i-met-a-woman-who-told-me-our-company-activity-7541608158553825281-HgNu",
+     "texto": "Thank you, Whitney Fishman! An enormous thanks and congrats are owed to you for your brilliant contributions to this film and campaign! And agree, this was a de"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/tahameedi_2027-predictions-could-it-be-the-year-of-activity-7541495429696372736-GI_L",
+     "texto": "One stat in this ExchangeWire piece really caught my eye: 93% of marketers say out of home matters to their media mix, yet only 16% put it in most campaigns. Di"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "funcionario",
+     "agencia": "",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/katelyn-lam-20ba33230_before-the-year-comes-to-an-end-i-wanted-activity-7541578989665005568-60hF",
+     "texto": "Before the year comes to an end, I wanted to share some exciting news about what I've been up to these past 4 months... I’m thrilled to announce that I’ve joine"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "curador",
+     "agencia": "BETC Paris",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/rian-swart-425570143_citro%C3%ABn-small-great-and-greater-gallivanting-activity-7541905382374318080-4AfU",
+     "texto": "Citroën, Small, Great and Greater Gallivanting\n\nAdvertising Agency: BETC, Paris, France\n\nPresident and Chief Creative Officer: Stéphane Xiberras\nChief Executive"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "curador",
+     "agencia": "Initiative",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/rian-swart-425570143_fishermans-friend-with-benefits-advertising-activity-7541062374942720000-Stna",
+     "texto": "Fisherman’s Friend With Benefits\n\nAdvertising Agency: The Reactor, Melbourne, Australia\n\nExecutive Creative Director and Founding Partner: Nick Brown\nStrategic "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "curador",
+     "agencia": "From_",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/rian-swart-425570143_cinemark-movie-theatres-turn-it-off-advertising-activity-7541411950962819073-HQEe",
+     "texto": "Cinemark Movie Theatres, Turn It Off!\n\nAdvertising Agency and Production Company: Eyeball the Studio, São Paulo, Brazil\n\nExecutive Creative Director and Co-Foun"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "curador",
+     "agencia": "McCann",
+     "data": "2026-12-21",
+     "url": "https://www.linkedin.com/posts/rian-swart-425570143_mastercard-priceless-experiences-advertising-activity-7540741875713044481--Snr",
+     "texto": "MasterCard, Priceless Experiences\n\nAdvertising Agency: McCann, Bogota, Colombia\n\nCreative Director: Andres Salamanca Soler\nArt Directors: Felipe Álvarez C., And"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "curador",
+     "agencia": "From_",
+     "data": "2026-12-17",
+     "url": "https://www.linkedin.com/posts/rian-swart-425570143_grants-scotch-whisky-discover-a-different-activity-7539447286339149824-b3WS",
+     "texto": "Grant’s Scotch Whisky, Discover A Different Angle\n\nAdvertising Agency: MyAgency, London, UK\n\nCreative Directors: Art Director Matt Turner, and Copywriter Matt T"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "curador",
+     "agencia": "Burson",
+     "data": "2026-12-18",
+     "url": "https://www.linkedin.com/posts/rian-swart-425570143_carlsberg-drunkenbait-advertising-agency-activity-7539646893430136832-vm6z",
+     "texto": "Carlsberg DrunkenBait\n\nAdvertising Agency: Burson, Stockholm, Sweden\n\nCreative Director: Axel Bringel\nSenior Art Director: Frida Söderberg\nCopywriter: Niklas Ad"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "curador",
+     "agencia": "Wolff Olins",
+     "data": "2026-12-21",
+     "url": "https://www.linkedin.com/posts/rian-swart-425570143_unilevers-universal-u-advertising-agency-activity-7540886390318878721-LZ7g",
+     "texto": "Unilever’s Universal U\n\nAdvertising Agency: Ogilvy & Mather, New York City, New York, USA\n\nPhotographer: Christian Stoll \n\nFor composite logo images, highlighti"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "curador",
+     "agencia": "The Newtons Laboratory",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/rian-swart-425570143_dominos-tastiest-xmas-pizzas-and-ugliest-activity-7541758799892844545-pYRu",
+     "texto": "Domino’s Tastiest Xmas Pizzas, and Ugliest Xmas Sweaters\n\nAdvertising Agency: The Newtons Laboratory, Chalandri, Athens, Greece\n\nCreative Directors: Giannis Sor"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "curador",
+     "agencia": "TBWA\\Chiat\\Day",
+     "data": "2026-12-17",
+     "url": "https://www.linkedin.com/posts/rian-swart-425570143_jameson-irish-whiskey-tall-tales-of-brand-activity-7539227911229333505-7xw6",
+     "texto": "Jameson Irish Whiskey, Tall Tales of Brand Stature  \n\nAdvertising Agency: TBWA\\Chiat\\Day, New York City, New York, USA\n\nChief Creative Officer: Mark Figliulo\nCr"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "curador",
+     "agencia": "Character",
+     "data": "2026-12-15",
+     "url": "https://www.linkedin.com/posts/rian-swart-425570143_intermarch%C3%A9-unloved-2-advertising-agency-activity-7538705976582012930-IRNl",
+     "texto": "Intermarché’ Unloved 2\n\nAdvertising Agency: Romance, Paris, France\n\nCreative Director: Alexandre Hervé\nCopywriter: Victor Chevalier \nArt Director: Julien Bon\nJu"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "curador",
+     "agencia": "Special",
+     "data": "2026-12-21",
+     "url": "https://www.linkedin.com/posts/rian-swart-425570143_cloud7-canine-haute-couture-executive-creative-activity-7540706621488803841-heRF",
+     "texto": "CLOUD7, Canine Haute Couture\n\nExecutive Creative Director: Petra Jungebluth\nChief Executive Officer: Alicia Lörsch\n\nPhotographer: Christian Stoll\n\nFounded in 20"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "curador",
+     "agencia": "Arnold Worldwide",
+     "data": "2026-12-16",
+     "url": "https://www.linkedin.com/posts/rian-swart-425570143_jack-daniels-whiskey-postcards-from-lynchburg-activity-7538960248087375873-sHB2",
+     "texto": "Jack Daniel’s Whiskey, Postcards from Lynchburg\n\nConceived in 1954 by 27-year-old Art Hancock, the Jack Daniel’s distillery's first marketing and advertising di"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "curador",
+     "agencia": "Howatson+Company",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/rian-swart-425570143_vodafone-did-you-get-my-mural-advertising-activity-7541432307405094912-nAIW",
+     "texto": "Vodafone, Did You Get My Mural?\n\nAdvertising Agency: Howatson+Company: Sydney, Australia\n\nChief Executive Officer: Chris Howatson\nDeputy Chief Creative Officer:"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "curador",
+     "agencia": "DAVID",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/rian-swart-425570143_freeland-foundation-dead-stock-advertising-activity-7541171001389301760-gYNS",
+     "texto": "Freeland Foundation, Dead Stock\n\nAdvertising Agency: Guambra Studio, Quito, Ecuador\n\nCreative Director: Paúl Cruz Robles\nStrategic Planner: Alejandra Velástegui"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "curador",
+     "agencia": "Mother New York",
+     "data": "2026-12-16",
+     "url": "https://www.linkedin.com/posts/rian-swart-425570143_uber-women-preferences-night-shift-advertising-activity-7538878165155229696-9oV6",
+     "texto": "Uber Women Preferences, Night Shift\n\nAdvertising Agency: Mother New York City, New York, USA\n\nCreative Directors: Inna Kofman, and Nico Baumann\n\nProduction Comp"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "Ogilvy",
+     "data": "2026-12-07",
+     "url": "https://www.linkedin.com/posts/mumbrella_bunnings-moves-to-ogilvy-ending-30-year-activity-7535547265005031424-WH6o",
+     "texto": "Just in: Bunnings Warehouse has appointed Ogilvy ANZ as its agency of record for Australia and New Zealand, ending its 30-year partnership with Brand Agency. \n\n"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-18",
+     "url": "https://www.linkedin.com/posts/mumbrella_aldi-ends-24-year-run-with-bmf-appoints-activity-7539561375254093824-Sjsv",
+     "texto": "End of an era for BMF Australia and ALDI Stores Australia\n\nhttps://lnkd.in/eCKbAdNn"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-07",
+     "url": "https://www.linkedin.com/posts/mumbrella_mediaweek-editor-natasha-lee-to-join-kyle-activity-7535842385633726465-Xjnd",
+     "texto": "Mediaweek Australia editor Natasha Lee is returning to her broadcast roots, joining the Kyle Sandilands Live team.\n\nLee joined Mediaweek nearly three years ago "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-11-19",
+     "url": "https://www.linkedin.com/posts/mumbrella_socialmedia-marketingstrategy-consumerbehaviour-activity-7529049745915510784-uiiz",
+     "texto": "Is your brand measuring only the conversations it can see?\n\nNew research from Mindscope and Snap Inc. shows Australians are moving from the public feed to the g"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "Mumbrella",
+     "data": "2026-11-26",
+     "url": "https://www.linkedin.com/posts/mumbrella_radio-podcasting-australianaudioawards-activity-7531531077614723072-_Fk3",
+     "texto": "The Australian Audio Awards are back.\n\nPresented by Mumbrella, Radioinfo and Radio Today, they're the only awards built to celebrate all of Australian audio, fr"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-11-30",
+     "url": "https://www.linkedin.com/posts/mumbrella_industry-body-aca-accuses-tourism-fiji-of-activity-7533280498274709504-4b-D",
+     "texto": "Advertising Council Australia, the peak body for Australian agencies, has slammed Tourism Fiji for an “outrageous abuse of the pitching process” after Mumbrella"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-21",
+     "url": "https://www.linkedin.com/posts/mumbrella_ritson-in-ditching-bmf-aldi-has-traded-activity-7540906397144817664-iGek",
+     "texto": "\"Oliver King, Aldi Süd’s international customer interaction officer, says going global will build a more consistent brand. He is right. That is precisely the pr"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-02",
+     "url": "https://www.linkedin.com/posts/mumbrella_what-does-a-brand-need-to-win-right-now-activity-7533715442675167232--nUX",
+     "texto": "What does a brand need to win right now?\n\nThat's the question at the heart of Mumbrella360 2027, and the first speakers are the people who've had to answer it i"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-18",
+     "url": "https://www.linkedin.com/posts/clube-de-criacao_o-painel-os-desafios-da-longevidade-no-streaming-activity-7539783403978612736-E3Zb",
+     "texto": "O painel “Os desafios da longevidade no streaming” foi uma das mais disputadas atrações do Festival do Clube de Criação, em sua edição 2026. Quatro profissionai"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-18",
+     "url": "https://www.linkedin.com/posts/clube-de-criacao_criar-um-jingle-ou-uma-assinatura-sonora-activity-7539778136612339712-duEr",
+     "texto": "Criar um jingle ou uma assinatura sonora que o público reconheça em poucos segundos e que desperte uma conexão emocional exige muito trabalho, pesquisa, talento"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "OnTheGo",
+     "data": "2026-12-18",
+     "url": "https://www.linkedin.com/posts/clube-de-criacao_a-chegada-de-um-novo-ano-costuma-ser-associada-activity-7539779395557679105-ZFg9",
+     "texto": "A chegada de um novo ano costuma ser associada a grandes planos, metas e mudanças. Mas, para tentar traduzir o conceito Keep Walking na vida real dos brasileiro"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-18",
+     "url": "https://www.linkedin.com/posts/clube-de-criacao_a-campanha-de-fim-de-ano-do-bradesco-protagonizada-activity-7539770343826231297-qsFd",
+     "texto": "A campanha de fim de ano do Bradesco, protagonizada por Seu Jorge e sua filha Flor, marca a estreia dos Estúdios Bradesco, espaço de produção audiovisual do ban"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "Africa Creative",
+     "data": "2026-12-18",
+     "url": "https://www.linkedin.com/posts/clube-de-criacao_inspirada-nos-tickers-c%C3%B3digos-que-identificam-activity-7539723092466688000-QfX9",
+     "texto": "Inspirada nos “tickers” – códigos que identificam ativos negociados na bolsa –a Africa Creative assina sua primeira campanha para a B3. Ela mostra combinações c"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-18",
+     "url": "https://www.linkedin.com/posts/clube-de-criacao_crescer-conquistar-grandes-clientes-e-alcan%C3%A7ar-activity-7539727316126523392-ULz5",
+     "texto": "Crescer, conquistar grandes clientes e alcançar relevância criativa, sem abrir mão da independência, é um dos principais desafios das agências indies brasileira"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-17",
+     "url": "https://www.linkedin.com/posts/clube-de-criacao_vinte-e-dois-anos-ap%C3%B3s-a-porsche-lan%C3%A7ar-activity-7539440420829704192-fVbP",
+     "texto": "Vinte e dois anos após a Porsche lançar, em 2004, seu aclamado comercial “Cartão de Visitas”  (veja abaixo) — no qual um menino entra em uma concessionária e pr"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "BETC Fullsix",
+     "data": "2026-12-18",
+     "url": "https://www.linkedin.com/posts/clube-de-criacao_romance-ci%C3%BAmes-humor-e-intelig%C3%AAncia-artificial-activity-7539716084447440896-cDRQ",
+     "texto": "Romance, ciúmes, humor e inteligência artificial são os ingredientes de “Christmas with Friends” (“Natal com Amigos”), microdrama criado pela BETC Fullsix para "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-18",
+     "url": "https://www.linkedin.com/posts/bandtaustralia_recognise-these-journos-well-you-won-activity-7539493585201758208-mxde",
+     "texto": "Recognise these journos? \n\nWell… you won’t be seeing us for a few weeks!\n\nThe B&T newsroom is officially clocking off for 2026. After a year of breaking news, i"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "Arvind Hickman",
+     "data": "2026-12-18",
+     "url": "https://www.linkedin.com/posts/bandtaustralia_woolworths-supermarkets-coles-group-and-activity-7539490066264682496-23BI",
+     "texto": "Woolworths Supermarkets, Coles Group and MYER have all made the list of Australia’s top 10 most emotionally engaging Christmas ads, according to creative intell"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "Howatson+Company",
+     "data": "2026-12-18",
+     "url": "https://www.linkedin.com/posts/bandtaustralia_its-been-a-wild-wacky-and-unhinged-year-activity-7539492036849287168-542W",
+     "texto": "It’s been a wild, wacky and unhinged year in adland. And what better way to wrap it up than with a little alphabet soup?\n\nFrom ARN’s Kyle and Jackie O saga to A"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "Mia Rogers",
+     "data": "2026-12-18",
+     "url": "https://www.linkedin.com/posts/bandtaustralia_another-agency-account-up-for-grabs-australian-activity-7539489184051527681-SAgo",
+     "texto": "Another agency account up for grabs!\n\nAustralian Red Cross Lifeblood has put its creative account up for pitch following the closure of M+C Saatchi Group’s Aust"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-16",
+     "url": "https://www.linkedin.com/posts/bandtaustralia_meta-says-it-will-pay-australias-news-levy-activity-7539116809619341312-7aE6",
+     "texto": "Meta says it will pay Australia’s news levy. But how much, when and how will that figure be verified?\n\nIn a new opinion piece for B&T, Ricky Sutton, author of F"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/thedrum_cuthbert-to-cheesebert-aldis-latest-stunt-activity-7541216591468859392-HsF8",
+     "texto": "Aldi built a Christmas cheeseboard campaign around a product it will never sell. Cheesebert, a 2.25kg caterpillar sculpted from seven cheeses by food artist Chl"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "The Drum",
+     "data": "2026-12-17",
+     "url": "https://www.linkedin.com/posts/thedrum_basketcase-sponsored-activity-7539321069745315842-F8ng",
+     "texto": "Forget the retail media apocalypse. Welcome to retail media Darwinism. 🦖\n\nAI is shaking up the shopping journey, and not every retail media network is going to "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-16",
+     "url": "https://www.linkedin.com/posts/thedrum_the-christmas-shopping-journey-is-changing-activity-7538914492127023106-sl7-",
+     "texto": "The festive shopping season is a marathon, not a sprint. So why are brands still putting so much emphasis on Black Friday?\n\nNew research from Seedtag reveals th"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-17",
+     "url": "https://www.linkedin.com/posts/thedrum_thedrum-marketing-consumerbehavior-activity-7539368994877788160--hVc",
+     "texto": "What happens to food brands when consumers simply stop feeling hungry?\n\nThe rise of weight-loss drugs like Ozempic and Wegovy is giving marketers a particularly"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-16",
+     "url": "https://www.linkedin.com/posts/thedrum_never-fear-heather-barnetts-here-maybe-activity-7538974614056660992-7EeJ",
+     "texto": "Never fear, Heather Barnett’s here.\nMaybe your CEO wants “something like the Apple ads, but for our industrial sludge pumps”. Maybe sales have rejected every le"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-21",
+     "url": "https://www.linkedin.com/posts/thedrum_ad-of-the-day-sixt-crams-every-christmas-activity-7540820309776420864-MOGc",
+     "texto": "A canceled flight. A handsome stranger in a flannel shirt. A Christmas miracle courtesy of a Mercedes. 🎄\n\nSixt has crammed just about every festive romcom clich"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "Omnicom",
+     "data": "2026-12-16",
+     "url": "https://www.linkedin.com/posts/thedrum_the-most-important-b2b-conversations-happen-activity-7538988852657659904-sgJG",
+     "texto": "The most important B2B conversations happen without you. Winning over one buyer isn’t enough, brands need to help buyers convince each other.\n\nLooking ahead to "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-16",
+     "url": "https://www.linkedin.com/posts/thedrum_advertising-datadrivenmarketing-sponsored-activity-7538962009875251201-33ug",
+     "texto": "How can marketers unlock the power of signals to drive more effective advertising?\n\nThe Drum caught up with Ciara Kennedy from T-Mobile Advertising Solutions to"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/adweek_on-this-special-year-end-episode-marketing-activity-7542001299836260353-v23z",
+     "texto": "On this special year-end episode, Marketing Vanguard joins forces with The CMO Podcast a first-ever crossover conversation. And this time, we’re turning the mic"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/adweek_brave-and-borderless-gut-is-adweeks-2026-activity-7541664258011602944-_lSd",
+     "texto": "GUT is ADWEEK’s 2026 Global Creative Agency of the Year, recognized for its bold work and expansion across markets. \n\nThe agency won 75 new accounts in 2026, in"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/adweek_more-than-a-media-agency-noble-people-cracks-activity-7541630781677441025-0K0k",
+     "texto": "By expanding its definition of media, Noble People delivered measurable revenue gains across its client roster.\n\nSpearheaded by president Ben Hurst, who joined "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "Flower Shop",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/adweek_being-choosy-about-clients-keeps-flower-shops-activity-7541950583662874625-ZXdu",
+     "texto": "Flower Shop is a small but mighty team of 15 people who believe that keeping agency and client closer together can lead to better work. And the agency is very s"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "Deutsch",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/adweek_deutsch-builds-momentum-with-ai-innovation-activity-7541904281029726208-voVS",
+     "texto": "As an Omnicom subsidiary, Deutsch holds back on financials, but key metrics reveal strong momentum: New clients make up 35% of its roster, new business accounts"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "another",
+     "data": "2026-12-25",
+     "url": "https://www.linkedin.com/posts/adweek_proprietary-ai-products-propel-vccp-to-10-activity-7542033172859965440-Vbu9",
+     "texto": "VCCP is ADWEEK’s 2026 Global Creative Agency of the Year Silver winner after adding more than 100 brands to its client roster and achieving a 67% pitch success "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/adweek_asknewser-what-is-it-like-for-journalists-activity-7541974746138058752-C2EE",
+     "texto": "While many people enjoy the holiday festivities, journalists remain in newsrooms and in the field to keep audiences informed. For the latest edition of TVNewser"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/adweek_in-this-episode-of-marketing-vanguard-jenny-activity-7541642070784995328-0xrF",
+     "texto": "In this episode of Marketing Vanguard, Jenny Rooney sits down with Vanessa Wallace, CMO of jewelry brand GLD, to talk about what sports taught her about leaders"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-17",
+     "url": "https://www.linkedin.com/posts/contagious-communications_in-this-weeks-newsletter-a-peek-behind-activity-7539366658692325376-vexN",
+     "texto": "In this week’s newsletter, a peek behind the paywall at what Contagious gets up to all year round.\n\nThe aim of our Insight & Strategy interviews is to get under"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "New York-based",
+     "data": "2026-12-16",
+     "url": "https://www.linkedin.com/posts/contagious-communications_supercell-mobile-strategy-game-clash-royale-activity-7538996654603915264-ersP",
+     "texto": "Supercell mobile strategy game Clash Royale is trying to win back lapsed players by paying them interest on the gold they abandoned.\n\nGold is the game’s main cu"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-16",
+     "url": "https://www.linkedin.com/posts/contagious-communications_what-do-flat-earthers-manosphere-influencers-activity-7538918848050405376-Qi4e",
+     "texto": "What do flat earthers, manosphere influencers and men named Jeff have in common? They were all key to some of the year’s most creative marketing.​\n​\nIn this spe"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-10",
+     "url": "https://www.linkedin.com/posts/contagious-communications_in-this-weeks-newsletter-the-world-may-activity-7536827524639543298-h9E_",
+     "texto": "In this week’s newsletter: The world may be going to hell in a handbasket, but marketers aren’t taking it lying down.\n\nAt last week’s Most Contagious, three the"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-08",
+     "url": "https://www.linkedin.com/posts/contagious-communications_communities-activity-7535984182964129792-r-iY",
+     "texto": "Saving the local, showing some love to the corner shop and finding holiday companions for a lonely generation.\n\nIn the Communities section of our latest Contagi"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-10",
+     "url": "https://www.linkedin.com/posts/contagious-communications_creators-activity-7536728579007512577-6n5g",
+     "texto": "How much creative licence are you willing to give the people who know your audience best?\n\nIn the Creators section of our Contagious IQ Download, we revisit how"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-09",
+     "url": "https://www.linkedin.com/posts/contagious-communications_how-would-you-pitch-to-win-32kg-of-pecorino-activity-7536452109127315457-g_QR",
+     "texto": "How would you pitch to win 32kg of pecorino cheese? That was one of the more outlandish prizes up for grabs in Pague com Slides (Pay with Slides), a campaign la"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/propmark_com-mais-de-80-anos-de-hist%C3%B3ria-a-mbrf-busca-activity-7541465215096397824-B-b6",
+     "texto": "Com mais de 80 anos de história, a MBRF busca equilibrar tradição e inovação para acompanhar as transformações no comportamento dos consumidores e fortalecer su"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/propmark_o-marketing-de-influ%C3%AAncia-n%C3%A3o-pode-ser-tratado-activity-7541831385636823041-BOJQ",
+     "texto": "O marketing de influência não pode ser tratado como uma fórmula pronta. A expressão de Flávio Santos, CEO da MField, sintetiza um ponto de vista preponderante p"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/propmark_com-10-anos-de-atividades-a-plataforma-viu-activity-7541133027389730816-PVUW",
+     "texto": "Com 10 anos de atividades, a plataforma ViU não é apenas uma operação de marketing de influência ou de venda de creators. Ela é um pilar da área de negócios da "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-17",
+     "url": "https://www.linkedin.com/posts/propmark_uma-entrega-de-ponta-a-ponta-ou-seja-como-activity-7539370077809401856-sLSy",
+     "texto": "Uma entrega de ponta a ponta. Ou seja, como esclarece Vinicius Machado, fundador e CEO da Sotaq, tudo pelo planejamento, com o time de estratégia da agência de "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/propmark_prestes-a-completar-dez-anos-de-atividade-activity-7541098994773544960-8dhV",
+     "texto": "Prestes a completar dez anos de atividade, a Tech&Soul se consolida entre as principais agências independentes brasileiras. À frente da operação como CEO, Claud"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-21",
+     "url": "https://www.linkedin.com/posts/propmark_o-natal-de-2026-deve-movimentar-r-829-bilh%C3%B5es-activity-7540732869426565120-4CiQ",
+     "texto": "O Natal de 2026 deve movimentar R$ 82,9 bilhões na economia brasileira, segundo levantamento da CNDL e do SPC Brasil, com 76% dos consumidores planejando compra"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-15",
+     "url": "https://www.linkedin.com/posts/propmark_a-receita-l%C3%ADquida-consolidada-do-grupo-globo-activity-7538637763190059008-Lwtm",
+     "texto": "A receita líquida consolidada do Grupo Globo atingiu em 2025 R$ 18,283 bilhões, 11% superior em comparação com o ano anterior. De acordo com o balanço da organi"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "BETC",
+     "data": "2026-12-10",
+     "url": "https://www.linkedin.com/posts/propmark_confian%C3%A7a-define-a-ess%C3%AAncia-da-publicidade-activity-7536905085893742592-bmYx",
+     "texto": "Confiança define a essência da publicidade e é ela que explica a conquista do Prêmio Melhores do propmark 2026 na categoria Profissional de Atendimento e Negóci"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "Omnicom",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/meioemensagem_agaeancias-publicidadeepropaganda-conteaeqdo-activity-7541502897578983425-ZqEL",
+     "texto": "Bazinho Ferraz tinha 20 anos quando criou sua primeira agência. Cerca de dez anos depois, se juntou a Nizan Guanaes e Guga Valente para montar o Grupo ABC, post"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-22",
+     "url": "https://www.linkedin.com/posts/meioemensagem_ceoecmo-marketing-negaejcios-activity-7541144281357664257-DVnn",
+     "texto": "Transformar concorrentes em parceiros foi uma das estratégias adotadas pelo Magalu para retomar o crescimento de seu e-commerce. A decisão envolveu uma mudança "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-21",
+     "url": "https://www.linkedin.com/posts/meioemensagem_tet-criadordeconteudo-marketing-activity-7540840264421183488-pv5T",
+     "texto": "Consolidar sua imagem no mercado para além dos vídeos de reacts foi uma das estratégias de Tet Trem para construir uma carreira de longo prazo na internet. Dess"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "Hand",
+     "data": "2026-12-18",
+     "url": "https://www.linkedin.com/posts/meioemensagem_retorno-ao-artesanal-craft-ganha-for%C3%A7a-na-activity-7539821995090350080-KPbN",
+     "texto": "Em um contexto no qual a inteligência artificial tomou as redes sociais e as plataformas digitais com estéticas cada vez mais padronizadas e “perfeitas”, emerge"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-18",
+     "url": "https://www.linkedin.com/posts/meioemensagem_johnniewalker-marcas-raezveillon-activity-7539834386960179200-GkAS",
+     "texto": "A Johnnie Walker quer ampliar as ocasiões de consumo de whisky no fim de ano. Para a virada de 2026 para 2027, a marca da Diageo mantém o Gold Label no centro d"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "Conversion",
+     "data": "2026-12-18",
+     "url": "https://www.linkedin.com/posts/meioemensagem_tecnologia-profissionais-carreiras-activity-7539829353287856128-pFPS",
+     "texto": "A Conversion, agência de SEO & GEO, apresenta Leonan Sacchi como sócio da empresa. O executivo passa a integrar a sociedade da empresa ao lado de Carolina Kurod"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-19",
+     "url": "https://www.linkedin.com/posts/meioemensagem_meio-mensagem-comunica-que-suas-plataformas-activity-7539857042593705984-qfWl",
+     "texto": "Meio & Mensagem comunica que suas plataformas e redes sociais voltarão a ser atualizadas a partir de 4 de janeiro de 2027.\n\nObrigado pela audiência e desejamos "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-19",
+     "url": "https://www.linkedin.com/posts/meioemensagem_o-que-impacta-o-planejamento-da-ceia-dos-activity-7539841945565650944-cYCV",
+     "texto": "O ano de 2026 ficou marcado pela expansão do mercado de medicamentos injetáveis à base de análogos de GLP-1, as populares canetas emagrecedoras. Esses produtos "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-17",
+     "url": "https://www.linkedin.com/posts/b9_braincastzip-inovaaexaeto-economiacircular-activity-7539452589570961408-pQVP",
+     "texto": "Um tecido que iria para o lixo pode ganhar uma nova função: ajudar a reduzir o ruído de um carro. ♻️🚗\n\nNeste Braincast Zip, Carlos Merigo recebe Alexandre Reis "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-08",
+     "url": "https://www.linkedin.com/posts/b9_cabelo-cor-de-pombo-casamento-no-p%C3%A2ntano-activity-7536073318458728450-z1rW",
+     "texto": "Cabelo cor de pombo, casamento no pântano, festa do pijama para adultos e pizza de feijão. 🐦🫘\n\nO Pinterest Predicts 2027 reúne 21 tendências para o ano que vem,"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-16",
+     "url": "https://www.linkedin.com/posts/b9_elas-dividiram-o-filme-de-fim-de-ano-do-ita%C3%BA-activity-7538966932557807616-sjF0",
+     "texto": "Elas dividiram o filme de fim de ano do Itaú Unibanco em 2021, mas nunca tinham se encontrado. \n\nAgora, Fernanda Montenegro, de 97 anos, e Alice, de sete, final"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-23",
+     "url": "https://www.linkedin.com/posts/b9_em-2026-a-gente-leu-amaz%C3%B4nia-nas-curvas-activity-7541606724571680770-OTs6",
+     "texto": "Em 2026, a gente leu “Amazônia” nas curvas dos rios, “Levi’s” numa lona branca e, pela primeira vez na vida, o número do lote de um KitKat. Só pra saber se o ch"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-10",
+     "url": "https://www.linkedin.com/posts/b9_o-petl%C3%BAcia-n%C3%A3o-come-n%C3%A3o-faz-xixi-fora-do-activity-7536802252187983872-6B0T",
+     "texto": "O Petlúcia não come, não faz xixi fora do lugar, não precisa passear e não fica doente. Você pode até abandoná-lo, que ele não fica triste. 🧸🐶\n\nCriado pela ANON"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-11",
+     "url": "https://www.linkedin.com/posts/b9_uma-m%C3%A3e-incentiva-a-filha-a-esconder-um-relacionamento-activity-7537143532478849025-1ZGH",
+     "texto": "Uma mãe incentiva a filha a esconder um relacionamento com um professor. Um pai ensina a filha a vender fotos na internet. Outro ensina como amarrar uma corda c"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-21",
+     "url": "https://www.linkedin.com/posts/b9_voc%C3%AA-manda-uma-mensagem-e-a-pessoa-responde-activity-7540834736739414017-mC3W",
+     "texto": "Você manda uma mensagem e a pessoa responde com um 👍\n\nEla respondeu ou encerrou a conversa? 😅\n\nA tecnologia tornou a comunicação cada vez mais simples e rápida."
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-17",
+     "url": "https://www.linkedin.com/posts/b9_o-b9-precisa-ouvir-voc%C3%AA-o-que-voc%C3%AA-gostaria-activity-7539140227890638848-xY1k",
+     "texto": "O B9 precisa ouvir você.\n\nO que você gostaria de ver, ler e ouvir no B9 em 2027?\nO que devemos manter, mudar ou experimentar?\n\nEstamos planejando o próximo ano "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "Richards Rose",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/campaign-brief_what-you-couldnt-stop-reading-this-month-activity-7541696805248491520-cxj1",
+     "texto": "The Pajero is back, and you couldn't get enough of it. Mitsubishi's comeback film via Richards Rose topped Campaign Brief's most-read stories of December, ahead"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "Howatson+Company",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/campaign-brief_bestads-best-outdoor-of-the-week-abc-radio-activity-7541696073279557632-iJya",
+     "texto": "86% of Australians don't know their local ABC frequency, so Howatson+Company put it on schooner glasses in regional pubs. 'Know Your Local' for ABC Radio is Bes"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/campaign-brief_kate-humphries-in-a-year-of-seismic-change-activity-7541694022499672064-jUfw",
+     "texto": "In a year of big change for the industry, creatives across Aotearoa still made time for the next generation. Kate Humphries, programme leader of Creative Advert"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "Howatson+Company",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/campaign-brief_thats-a-wrap-merry-christmas-from-campaign-activity-7541697981352439809-Z2TT",
+     "texto": "That's a wrap on 2026! From 88 New Wave profiles to Special Australia and Exit topping our Creative Circle tables, and Howatson+Company and VANDAL leading the w"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "Motion Sickness",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/campaign-brief_bestads-best-tv-of-the-week-auckland-transport-activity-7541694434946703360-yhEW",
+     "texto": "Motion Sickness ends 2026 on a high, taking out Bestads Best TV of the Week in our final review of the year with Auckland Transport's 'Stand Back, See More – Be"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/campaign-brief_thats-a-wrap-merry-christmas-from-campaign-activity-7541698515945775105-WtrZ",
+     "texto": "Meri Kirihimete to our Aotearoa New Zealand readers! 🇳🇿 It's been a big year for Kiwi creativity, with McCANN New Zealand and The Sweetshop finishing top of our"
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "Eleven",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/campaign-brief_campaign-brief-hits-343-million-views-passing-activity-7541697313375756288-lfL8",
+     "texto": "KFC put a drumstick on ice, Mountain Dew hid cash in 7-Eleven and Mitsubishi brought back the Pajero. Those are just 3 of the stories you couldn't stop reading "
+    },
+    {
+     "fonte": "apify",
+     "tipo": "publicacao",
+     "agencia": "",
+     "data": "2026-12-24",
+     "url": "https://www.linkedin.com/posts/campaign-brief_campaign-brief-nz-clocks-up-more-than-662000-activity-7541694891605819392-5unw",
+     "texto": "From Guardians landing the job of branding Tauranga to McDonald's and McCANN New Zealand bottling its pickle brine for runners, here are the stories that topped"
+    }
+   ],
+   "so_apify": 13,
+   "so_coresignal": 0,
+   "nas_duas": 0,
+   "paginas_linkedin_achadas": 313
   }
  ],
  "candidatas": [
@@ -9195,6 +11363,136 @@
    "agencia": "AlmapBBDO",
    "data": "2026-11-27T15:27:24",
    "url": "https://www.linkedin.com/posts/clube-de-criacao_a-piracanjuba-acompanha-a-rela%C3%A7%C3%A3o-entre-uma-activity-7532102787355078656-ctwy",
+   "video": false,
+   "fonte": "apify",
+   "tipo": "publicacao"
+  },
+  {
+   "marca": "Plan International UK",
+   "titulo": "We're proud to see The Fine Print, our campaign for Plan International UK, featured in Creativebrief's Top Picks 2026 series. 📜",
+   "agencia": "The Gate London",
+   "data": "2026-12-23T13:57:56",
+   "url": "https://www.linkedin.com/posts/the-gate-london_plan-international-uk-x-the-gate-london-activity-7541502357776359424-L8Ta",
+   "video": false,
+   "fonte": "apify",
+   "tipo": "empresa"
+  },
+  {
+   "marca": "Dentsu India",
+   "titulo": "MUMBAI, YOUR HAIR CARE RIDE IS HERE.",
+   "agencia": "Posterscope India",
+   "data": "2026-12-23T08:25:45",
+   "url": "https://www.linkedin.com/posts/posterscope-india_ooh-outdooradvertising-outofhomeadvertising-activity-7541418761724198912-gieH",
+   "video": true,
+   "fonte": "apify",
+   "tipo": "empresa"
+  },
+  {
+   "marca": "Citroën",
+   "titulo": "Small, Great and Greater Gallivanting",
+   "agencia": "BETC",
+   "data": "2026-12-24T16:39:24",
+   "url": "https://www.linkedin.com/posts/rian-swart-425570143_citro%C3%ABn-small-great-and-greater-gallivanting-activity-7541905382374318080-4AfU",
+   "video": true,
+   "fonte": "apify",
+   "tipo": "curador"
+  },
+  {
+   "marca": "Fisherman",
+   "titulo": "Fisherman’s Friend With Benefits",
+   "agencia": "The Reactor",
+   "data": "2026-12-22T08:49:36",
+   "url": "https://www.linkedin.com/posts/rian-swart-425570143_fishermans-friend-with-benefits-advertising-activity-7541062374942720000-Stna",
+   "video": false,
+   "fonte": "apify",
+   "tipo": "curador"
+  },
+  {
+   "marca": "MasterCard",
+   "titulo": "Priceless Experiences",
+   "agencia": "McCann",
+   "data": "2026-12-21T11:36:03",
+   "url": "https://www.linkedin.com/posts/rian-swart-425570143_mastercard-priceless-experiences-advertising-activity-7540741875713044481--Snr",
+   "video": false,
+   "fonte": "apify",
+   "tipo": "curador"
+  },
+  {
+   "marca": "Carlsberg DrunkenBait",
+   "titulo": "Carlsberg DrunkenBait",
+   "agencia": "Burson",
+   "data": "2026-12-18T11:04:59",
+   "url": "https://www.linkedin.com/posts/rian-swart-425570143_carlsberg-drunkenbait-advertising-agency-activity-7539646893430136832-vm6z",
+   "video": false,
+   "fonte": "apify",
+   "tipo": "curador"
+  },
+  {
+   "marca": "Unilever",
+   "titulo": "Unilever’s Universal U",
+   "agencia": "Ogilvy & Mather",
+   "data": "2026-12-21T21:10:18",
+   "url": "https://www.linkedin.com/posts/rian-swart-425570143_unilevers-universal-u-advertising-agency-activity-7540886390318878721-LZ7g",
+   "video": false,
+   "fonte": "apify",
+   "tipo": "curador"
+  },
+  {
+   "marca": "Domino’s Tastiest Xmas Pizzas",
+   "titulo": "and Ugliest Xmas Sweaters",
+   "agencia": "The Newtons Laboratory",
+   "data": "2026-12-24T06:56:56",
+   "url": "https://www.linkedin.com/posts/rian-swart-425570143_dominos-tastiest-xmas-pizzas-and-ugliest-activity-7541758799892844545-pYRu",
+   "video": false,
+   "fonte": "apify",
+   "tipo": "curador"
+  },
+  {
+   "marca": "Vodafone",
+   "titulo": "Did You Get My Mural?",
+   "agencia": "Howatson+Company: Sydney",
+   "data": "2026-12-23T09:19:35",
+   "url": "https://www.linkedin.com/posts/rian-swart-425570143_vodafone-did-you-get-my-mural-advertising-activity-7541432307405094912-nAIW",
+   "video": true,
+   "fonte": "apify",
+   "tipo": "curador"
+  },
+  {
+   "marca": "Freeland Foundation",
+   "titulo": "Dead Stock",
+   "agencia": "Guambra Studio",
+   "data": "2026-12-22T16:01:14",
+   "url": "https://www.linkedin.com/posts/rian-swart-425570143_freeland-foundation-dead-stock-advertising-activity-7541171001389301760-gYNS",
+   "video": false,
+   "fonte": "apify",
+   "tipo": "curador"
+  },
+  {
+   "marca": "Mitsubishi",
+   "titulo": "The Pajero is back, and you couldn't get enough of it. Mitsubishi's comeback film via Richards Rose topped Campaign Brief's most-read…",
+   "agencia": "Richards Rose",
+   "data": "2026-12-24T02:50:36",
+   "url": "https://www.linkedin.com/posts/campaign-brief_what-you-couldnt-stop-reading-this-month-activity-7541696805248491520-cxj1",
+   "video": false,
+   "fonte": "apify",
+   "tipo": "publicacao"
+  },
+  {
+   "marca": "Australia",
+   "titulo": "That's a wrap on 2026! From 88 New Wave profiles to Special Australia and Exit topping our Creative Circle tables, and Howatson+Company…",
+   "agencia": "Howatson+Company",
+   "data": "2026-12-24T02:55:16",
+   "url": "https://www.linkedin.com/posts/campaign-brief_thats-a-wrap-merry-christmas-from-campaign-activity-7541697981352439809-Z2TT",
+   "video": false,
+   "fonte": "apify",
+   "tipo": "publicacao"
+  },
+  {
+   "marca": "KFC",
+   "titulo": "KFC put a drumstick on ice, Mountain Dew hid cash in 7-Eleven and Mitsubishi brought back the Pajero. Those are just 3 of the stories you…",
+   "agencia": "Eleven",
+   "data": "2026-12-24T02:52:37",
+   "url": "https://www.linkedin.com/posts/campaign-brief_campaign-brief-hits-343-million-views-passing-activity-7541697313375756288-lfL8",
    "video": false,
    "fonte": "apify",
    "tipo": "publicacao"
