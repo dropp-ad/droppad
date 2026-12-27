@@ -735,6 +735,26 @@
       "cc": "",
       "so_campanhas": false,
       "adicionadaEm": "2026-12-19"
+    },
+    {
+      "nome": "maridacaterini.it",
+      "urls": [
+        "https://maridacaterini.it/feed/"
+      ],
+      "regiao": "Itália",
+      "cc": "IT",
+      "so_campanhas": false,
+      "adicionadaEm": "2026-12-27"
+    },
+    {
+      "nome": "style.corriere.it",
+      "urls": [
+        "https://style.corriere.it/feed/"
+      ],
+      "regiao": "Itália",
+      "cc": "IT",
+      "so_campanhas": false,
+      "adicionadaEm": "2026-12-27"
     }
   ],
   "portfolios": [
