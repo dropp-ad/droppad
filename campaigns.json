@@ -1493,7 +1493,37 @@
       "_leahXWyidg"
     ],
     "summary": "A REF+ lança “O Natal em boa companhia”, filme de fim de ano em que os clientes da agência ajudam o Papai Noel a cumprir sua missão.",
-    "addedAt": "2026-12-28T12:50:01Z"
+    "addedAt": "2026-12-28T12:50:01Z",
+    "credits": [
+      {
+        "role": "Anunciante",
+        "name": "Grupo REF"
+      },
+      {
+        "role": "Filme",
+        "name": "O Natal em boa companhia"
+      },
+      {
+        "role": "Agência",
+        "name": "REF+"
+      },
+      {
+        "role": "CCO",
+        "name": "Renato Pereira"
+      },
+      {
+        "role": "Criação",
+        "name": "Renato Pereira, André Oviedo, José Gonsalves, Rafa Reis e Andréia Gonçalves"
+      },
+      {
+        "role": "Direção e edição",
+        "name": "Weverton Guedes"
+      },
+      {
+        "role": "Parceiro tecnológico de produção com IA",
+        "name": "Unite"
+      }
+    ]
   },
   {
     "id": "2026-12-22-starbucks-happy-12-days-of-c-mas",
@@ -352494,7 +352524,29 @@
         "summary": "Colgate Argentina lanza la campaña 'Sonreír es poder' para resaltar la importancia del “cuidado correcto de la sonrisa”.",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Agencia de Publicidad",
+        "name": "JOY Group Agency"
+      },
+      {
+        "role": "Director General Creativo",
+        "name": "Javier Villar"
+      },
+      {
+        "role": "Director Creativo",
+        "name": "Adrian Montefusco"
+      },
+      {
+        "role": "Equipo Creativo",
+        "name": "Juan Pablo Pegoraro │Lara bendersky"
+      },
+      {
+        "role": "Directora General Cuentas",
+        "name": "Agustina Valverde"
+      }
+    ]
   },
   {
     "id": "2024-03-01-denny-droga5-dublin-rolls-out-new-brand-ca",
