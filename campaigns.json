@@ -25,7 +25,25 @@
         "summary": "Diciembre de 2026. En publicidad, un año de trabajo suele acabar convertido en informes: campañas, contenidos, métricas, rendimiento y resultados.",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Campaign",
+        "name": "The Frequency of Our Year"
+      },
+      {
+        "role": "Agency",
+        "name": "Vibra Consulting"
+      },
+      {
+        "role": "Creative Director",
+        "name": "Diego Fernández-Maldonado"
+      },
+      {
+        "role": "Project Director",
+        "name": "Diego Lerma"
+      }
+    ]
   },
   {
     "id": "2026-12-28-dentsu-india-the-calendar-was-running-out-of-days",
@@ -134,7 +152,7 @@
     "date": "2026-12-28",
     "brand": "Sorte Online",
     "title": "Sorte Online lança campanha com Narcisa e destaca segurança e praticidade nos jogos pela internet",
-    "agency": "",
+    "agency": "SPR",
     "source": "ABC da Comunicação",
     "url": "https://www.abcdacomunicacao.com.br/sorte-online-lanca-campanha-com-narcisa-e-destaca-seguranca-e-praticidade-nos-jogos-pela-internet/",
     "region": "Brasil",
@@ -353628,7 +353646,41 @@
         "summary": "La consultora global Llorente y Cuenca (LLYC) presenta su nueva oferta y posicionamiento con la campaña \"Let's Fly\", creada con data art.",
         "ok": 2
       }
-    }
+    },
+    "credits": [
+      {
+        "role": "Agencia",
+        "name": "LLYC"
+      },
+      {
+        "role": "Anunciante",
+        "name": "LLYC"
+      },
+      {
+        "role": "Campaña",
+        "name": "Let´s Fly"
+      },
+      {
+        "role": "Equipo de Marketing",
+        "name": "Albert Medrán, Valentina Valencia"
+      },
+      {
+        "role": "Equipo creativo",
+        "name": "Rafa Antón, Michel Morem, Vic Sintes y José Albazán"
+      },
+      {
+        "role": "Equipo de cuentas",
+        "name": "Esther Carmona y Mayte Flores"
+      },
+      {
+        "role": "Director Global de Innovación",
+        "name": "Miguel Lucas"
+      },
+      {
+        "role": "Productora Proyecto",
+        "name": "Espadaysantacruz studio"
+      }
+    ]
   },
   {
     "id": "2024-02-28-pikolin-pikolin-lanza-una-estrategia-de-cont",
