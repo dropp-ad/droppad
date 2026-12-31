@@ -1084,9 +1084,9 @@
    "Colony": 1
   },
   "pos": {
-   "apify_empresas": 191,
-   "apify_buscas": 703,
-   "coresignal": 191
+   "apify_empresas": 341,
+   "apify_buscas": 763,
+   "coresignal": 341
   },
   "cs_filtro": {
    "company_post": "company_name",
@@ -1130,488 +1130,6 @@
   }
  },
  "rodadas": [
-  {
-   "quando": "2026-11-26T14:05:17Z",
-   "agencias_na_lista": 1021,
-   "apify": {
-    "empresas": {
-     "http": 201,
-     "paginas": 150,
-     "posts": 31,
-     "agencias_com_post": 11
-    },
-    "amostra": [
-     {
-      "type": "post",
-      "id": "7455405649200459776",
-      "linkedinUrl": "https://www.linkedin.com/posts/yoghurtdigital_ecommerce-paidmedia-attribution-activity-7455405649200459776-99TZ",
-      "content": "Some of our team were at the Pinterest x Triple Whale Advertiser Summit last week - and a few things stuck.\n\nPeople make 35,000 decisions a day. We're not competing for attention. We're competing inside an already-overwhelmed decision-making process.\n\nThat reframe matters for how we think about channels like Pinterest. It's a platform where users come to actively discover, save, and form intent - not passively consume. If you're only measuring who clicked last, you're crediting the closer and ignoring everyone who warmed the room.\n\nThe Triple Whale session reinforced something we believe deeply: better measurement isn't a reporting upgrade. It's a budget confidence tool. When you can see the full journey, you make better calls about where to spend.\n\nFew things we're taking away:\n- Creative is performance. Stopping the scroll is now a media metric.\n- Last-click attribution actively misrepresents upper-funnel contribution\n- Measurement clarity = scale confidence\n\nThanks to Julia Dolgodvorova, Bill Ready, Jeroen De Koninck, Natasa Tintor, Adam Saunders, Steven DSouza, Katie Lin, Patrick Falson and the broader Pinterest and Triple Whale teams for a genuinely useful session. Both partners doing strong work on closing the attribution gap for eCommerce 🙌 \n\n#ecommerce #paidmedia #attribution",
-      "contentAttributes": [
-       {
-        "start": 29,
-        "length": 9,
-        "type": "COMPANY_NAME",
-        "hyperlink": "https://www.linkedin.com/company/1124131/",
-        "textLink": null,
-        "company": {
-         "id": "1124131",
-         "name": "Pinterest",
-         "linkedinUrl": "https://www.linkedin.com/company/1124131/"
-        }
-       },
-       {
-        "start": 41,
-        "length": 12,
-        "type": "COMPANY_NAME",
-        "hyperlink": "https://www.linkedin.com/company/74944364/",
-        "textLink": null,
-        "company": {
-         "id": "74944364",
-         "name": "Triple Whale",
-         "linkedinUrl": "https://www.linkedin.com/company/74944364/"
-        }
-       },
-       {
-        "start": 986,
-        "length": 18,
-        "type": "PROFILE_MENTION",
-        "hyperlink": "https://www.linkedin.com/in/ACoAAAhkgBkB627vYfVL5_a6jwfGj9Szdvjf3sU",
-        "textLink": null,
-        "profile": {
-         "id": "ACoAAAhkgBkB627vYfVL5_a6jwfGj9Szdvjf3sU",
-         "firstName": "Julia",
-         "lastName": "Dolgodvorova",
-         "linkedinUrl": "https://www.linkedin.com/in/ACoAAAhkgBkB627vYfVL5_a6jwfGj9Szdvjf3sU",
-         "publicIdentifier": null
-        }
-       },
-       {
-        "start": 1006,
-        "length": 10,
-        "type": "PROFILE_MENTION",
-        "hyperlink": "https://www.linkedin.com/in/ACoAAAH83VUB66PKgWvNVtlH04wyCE7PfLjmOBs",
-        "textLink": null,
-        "profile": {
-         "id": "ACoAAAH83VUB66PKgWvNVtlH04wyCE7PfLjmOBs",
-         "firstName": "Bill",
-         "lastName": "Ready",
-         "linkedinUrl": "https://www.linkedin.com/in/ACoAAAH83VUB66PKgWvNVtlH04wyCE7PfLjmOBs",
-         "publicIdentifier": null
-        }
-       },
-       {
-        "start": 1018,
-        "length": 17,
-        "type": "PROFILE_MENTION",
-        "hyperlink": "https://www.linkedin.com/in/ACoAAA5axOwBTtNOV7-zlFt5bZ2lqyIgfXgqQGM",
-        "textLink": null,
-        "profile": {
-         "id": "ACoAAA5axOwBTtNOV7-zlFt5bZ2lqyIgfXgqQGM",
-         "firstName": "Jeroen",
-         "lastName": "De Koninck",
-         "linkedinUrl": "https://www.linkedin.com/in/ACoAAA5axOwBTtNOV7-zlFt5bZ2lqyIgfXgqQGM",
-         "publicIdentifier": null
-        }
-       },
-       {
-        "start": 1037,
-        "length": 13,
-        "type": "PROFILE_MENTION",
-        "hyperlink": "https://www.linkedin.com/in/ACoAAAiPCaABg7PQ-961fEsbF6GxEWEVO9Mm6fY",
-        "textLink": null,
-        "profile": {
-         "id": "ACoAAAiPCaABg7PQ-961fEsbF6GxEWEVO9Mm6fY",
-         "firstName": "Natasa",
-         "lastName": "Tintor",
-         "linkedinUrl": "https://www.linkedin.com/in/ACoAAAiPCaABg7PQ-961fEsbF6GxEWEVO9Mm6fY",
-         "publicIdentifier": null
-        }
-       },
-       {
-        "start": 1052,
-        "length": 13,
-        "type": "PROFILE_MENTION",
-        "hyperlink": "https://www.linkedin.com/in/ACoAAAiiupIB1dgi5RHsYEvjqIhSOghXqyprdgY",
-        "textLink": null,
-        "profile": {
-         "id": "ACoAAAiiupIB1dgi5RHsYEvjqIhSOghXqyprdgY",
-         "firstName": "Adam",
-         "lastName": "Saunders",
-         "linkedinUrl": "https://www.linkedin.com/in/ACoAAAiiupIB1dgi5RHsYEvjqIhSOghXqyprdgY",
-         "publicIdentifier": null
-        }
-       },
-       {
-        "start": 1067,
-        "length": 13,
-        "type": "PROFILE_MENTION",
-        "hyperlink": "https://www.linkedin.com/in/ACoAAAGPdMkBD17v7opHqpqwth-rrSr6ujvqjzY",
-        "textLink": null,
-        "profile": {
-         "id": "ACoAAAGPdMkBD17v7opHqpqwth-rrSr6ujvqjzY",
-         "firstName": "Steven",
-         "lastName": "DSouza",
-         "linkedinUrl": "https://www.linkedin.com/in/ACoAAAGPdMkBD17v7opHqpqwth-rrSr6ujvqjzY",
-         "publicIdentifier": null
-        }
-       },
-       {
-        "start": 1082,
-        "length": 9,
-        "type": "PROFILE_MENTION",
-        "hyperlink": "https://www.linkedin.com/in/ACoAABdpT9EBYsBC8YuHRdBP-oFjIJIXIzX7-0U",
-        "textLink": null,
-        "profile": {
-         "id": "ACoAABdpT9EBYsBC8YuHRdBP-oFjIJIXIzX7-0U",
-         "firstName": "Katie",
-         "lastName": "Lin",
-         "linkedinUrl": "https://www.linkedin.com/in/ACoAABdpT9EBYsBC8YuHRdBP-oFjIJIXIzX7-0U",
-         "publicIdentifier": null
-        }
-       },
-       {
-        "start": 1093,
-        "length": 14,
-        "type": "PROFILE_MENTION",
-        "hyperlink": "https://www.linkedin.com/in/ACoAABEqbvYBHI-27xyVkKyVMPGou8S6bX4Zzzc",
-        "textLink": null,
-        "profile": {
-         "id": "ACoAABEqbvYBHI-27xyVkKyVMPGou8S6bX4Zzzc",
-         "firstName": "Patrick",
-         "lastName": "Falson",
-         "linkedinUrl": "https://www.linkedin.com/in/ACoAABEqbvYBHI-27xyVkKyVMPGou8S6bX4Zzzc",
-         "publicIdentifier": null
-        }
-       }
-      ],
-      "author": {
-       "id": "3995805",
-       "universalName": "yoghurtdigital",
-       "publicIdentifier": null,
-       "type": "company",
-       "name": "Yoghurt Digital",
-       "linkedinUrl": "https://www.linkedin.com/company/yoghurtdigital/posts",
-       "info": "5,250 followers",
-       "website": "https://www.yoghurtdigital.com.au/contact",
-       "websiteLabel": "Contact us",
-       "avatar": {
-        "url": "https://media.licdn.com/dms/image/v2/C560BAQHu2tPrcmmVbw/company-logo_400_400/company-logo_400_400/0/1631392093451?e=1797465600&v=beta&t=q1702Mv3sqFaS3NBC7ughkhMWjdPeBpPN9kNqyLgR1k",
-        "width": 400,
-        "height": 400
-       },
-       "urn": "3995805",
-       "companyId": "3995805"
-      },
-      "postedAt": {
-       "timestamp": 1777507221508,
-       "date": "2026-04-30T00:00:21.508Z",
-       "postedAgoShort": "6mo",
-       "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
-      },
-      "postImages": [
-       {
-        "url": "https://media.licdn.com/dms/image/v2/D5622AQFegm-O7mRTTA/feedshare-shrink_1280/B56Z3br6Z_KUAM-/0/1777507216872?e=1797465600&v=beta&t=W_uuOoqO6_6dZVw4uyMLnRB-Byoxre6zJMiCD0wwEA8",
-        "width": 1280,
-        "height": 1706
-       },
-       {
-        "url": "https://media.licdn.com/dms/image/v2/D5622AQHdkl2iHKMLYw/feedshare-shrink_1280/B56Z3br0omKIAM-/0/1777507191880?e=1797465600&v=beta&t=cVCI7cnxN3d1-8MCpNjUBDVNHPEjFi2hd1AhXMVxUy8",
-        "width": 1280,
-        "height": 1706
-       },
-       {
-        "url": "https://media.licdn.com/dms/image/v2/D5622AQH8c510lGInxw/feedshare-shrink_1280/B56Z3br67LKYAM-/0/1777507219103?e=1797465600&v=beta&t=0adT6H74Tga9pq5KqiQEobHWwOuWXONmZOSnT_dksTg",
-        "width": 1280,
-        "height": 1706
-       },
-       {
-        "url": "https://media.licdn.com/dms/image/v2/D5622AQEYYEs2X8j22w/feedshare-shrink_1280/B56Z3br5NmGoAM-/0/1777507211761?e=1797465600&v=beta&t=6OQfJkbcSPJezLYOcVk9fjIuIs4Bgg2hpYOuP-D0oN0",
-        "width": 1280,
-        "height": 2630
-       },
-       {
-        "url": "https://media.licdn.com/dms/image/v2/D5622AQGa_-XJE2WXbw/feedshare-shrink_1280/B56Z3br69oGoAM-/0/1777507219424?e=1797465600&v=beta&t=1UWACTS3sThi2XcElczK4OhwshmvukjXB4k0KFGXWn4",
-        "width": 1280,
-        "height": 1706
-       }
-      ],
-      "socialContent": {
-       "hideShareAction": true,
-       "hideSendAction": true,
-       "trustInterventionBanner": null,
-       "shareUrl": "https://www.linkedin.com/posts/yoghurtdigital_ecommerce-paidmedia-attribution-activity-7455405649200459776-99TZ?"
-      },
-      "comments": [],
-      "header": {
-       "text": null
-      },
-      "entityId": "7455405649200459776",
-      "shareUrn": "urn:li:ugcPost:7455405645811556352",
-      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7455405645811556352",
-      "engagement": {
-       "id": "7455405645811556352",
-       "likes": 25,
-       "comments": 7,
-       "shares": 2,
-       "reactions": [
-        {
-         "type": "LIKE",
-         "count": 19
-        },
-        {
-         "type": "EMPATHY",
-         "count": 4
-        },
-        {
-         "type": "PRAISE",
-         "count": 2
-        }
-       ]
-      },
-      "reactionIds": [],
-      "commentIds": [],
-      "query": {
-       "sortBy": "date",
-       "page": "1",
-       "targetUrl": "https://www.linkedin.com/company/yoghurtdigital/",
-       "sessionId": "568160ea-f1b8-494d-aa09-f5aa6fb2352e"
-      }
-     }
-    ],
-    "amostra_citacao": [
-     {
-      "type": "post",
-      "id": "7529187525886918659",
-      "linkedinUrl": "https://www.linkedin.com/posts/jacquelinebarreiro_retailmedia-commercemedia-vagas-activity-7529187525886918659-F5GY",
-      "content": "Estamos contratando! 🚀\n\nTenho uma vaga aberta para Especialista de Retail Media no meu time de Commerce Media na Mindgruve.\n\nProcuro alguém que goste de colocar a mão na massa, que entenda de mídia em marketplaces e retail media (Amazon Ads, Mercado Livre, Shopee e afins) e que curta transformar dados em decisões que movem vendas de verdade.\n\nNo dia a dia, você vai cuidar de uma carteira de clientes, planejar e otimizar campanhas, acompanhar performance de perto.\n\nO que pesa para mim:\n- Experiência com campanhas de retail media\n- Olhar analítico e conforto com números\n- Autonomia para tocar suas contas\n- Vontade de aprender e crescer junto com o time\n\nDo meu lado, prometo um time muito bom 👊 ❤️ , clientes relevantes e espaço real para desenvolvimento.\n\nSe fizer sentido para você, se candidata pelo link abaixo. E se conhecer alguém com esse perfil, marca aqui nos comentários ou compartilha. Ajuda muito!\n\n#RetailMedia #CommerceMedia #Vagas #Mindgruve #Marketplace",
-      "contentAttributes": [],
-      "author": {
-       "id": "ACoAAAGvX4MBPEJ4v3mFgGKJHms0l79WAbT0dAI",
-       "universalName": null,
-       "publicIdentifier": "jacquelinebarreiro",
-       "type": "profile",
-       "name": "Jacqueline Barreiro",
-       "linkedinUrl": "https://www.linkedin.com/in/jacquelinebarreiro?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAGvX4MBPEJ4v3mFgGKJHms0l79WAbT0dAI",
-       "info": "CMO & CRO | Marketing | E-commerce",
-       "website": null,
-       "websiteLabel": null,
-       "avatar": {
-        "url": "https://media.licdn.com/dms/image/v2/D4D03AQH8CK5PHtbGkQ/profile-displayphoto-crop_800_800/B4DaCHv7C8GYAI-/0/1788983884883?e=1797465600&v=beta&t=X0xU94Rj6-7KdBtS0TrybtRshPW3SfVXfZb51bG6uUc",
-        "width": 800,
-        "height": 800
-       },
-       "urn": "28270467",
-       "profileId": "ACoAAAGvX4MBPEJ4v3mFgGKJHms0l79WAbT0dAI"
-      },
-      "postedAt": {
-       "timestamp": 1795098191711,
-       "date": "2026-11-19T14:23:11.711Z",
-       "postedAgoShort": "6d",
-       "postedAgoText": "6 days ago • Visible to anyone on or off LinkedIn"
-      },
-      "postImages": [],
-      "job": {
-       "title": "Media Specialist - Retail Media  ",
-       "linkedinUrl": "https://www.linkedin.com/jobs/view/4476398579/?refId=1CLxQtBWTym7ARSZPN12rg%3D%3D&trackingId=1CLxQtBWTym7ARSZPN12rg%3D%3D",
-       "location": "São Paulo, São Paulo, Brazil",
-       "subtitle": "Job by Mindgruve",
-       "logoUrl": "https://media.licdn.com/dms/image/v2/D560BAQGubZfpY8t8CA/company-logo_400_400/B56Zcz8D7UGQBo-/0/1748923072445/mindgruvemacarta_logo?e=1797465600&v=beta&t=jeyTbZRddIjx3WEcvCLRRhrTvy0ScWrY956AU2VXOMA",
-       "buttonText": "View job",
-       "buttonTip": "View job"
-      },
-      "socialContent": {
-       "trustInterventionBanner": null,
-       "shareUrl": "https://www.linkedin.com/posts/jacquelinebarreiro_retailmedia-commercemedia-vagas-activity-7529187525886918659-F5GY?"
-      },
-      "comments": [],
-      "header": {
-       "text": null
-      },
-      "entityId": "7529187525886918659",
-      "shareUrn": "urn:li:share:7529187525270208512",
-      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7529187525270208512",
-      "engagement": {
-       "id": "7529187525886918659",
-       "likes": 7,
-       "comments": 0,
-       "shares": 0,
-       "reactions": [
-        {
-         "type": "LIKE",
-         "count": 6
-        },
-        {
-         "type": "APPRECIATION",
-         "count": 1
-        }
-       ]
-      },
-      "reactions": [],
-      "reactionIds": [],
-      "commentIds": [],
-      "query": {
-       "sortBy": "date",
-       "page": 1,
-       "search": "campanha",
-       "postedLimit": "week",
-       "authorsCompany": [
-        "Moses Inc.",
-        "OH Partners",
-        "RIESTER",
-        "LAVIDGE",
-        "Vitro",
-        "BASIC/DEPT",
-        "Red Door Interactive",
-        "i.d.e.a.",
-        "Mindgruve",
-        "The Shipyard"
-       ]
-      }
-     }
-    ],
-    "citacoes": {
-     "http": 201,
-     "buscas": 60,
-     "posts": 26
-    },
-    "perfis": {
-     "http": 201,
-     "posts": 15
-    },
-    "status": "ok",
-    "custo_usd": 0.2,
-    "campanhas_por_tipo": {
-     "funcionario": 1
-    },
-    "campanhas": 1,
-    "atraso_mediano_h": 42.7
-   },
-   "coresignal": {
-    "ids": 6,
-    "agencias": 150,
-    "amostra": [
-     {
-      "id": 7529417360034713600,
-      "url": "https://es.linkedin.com/posts/emprendevalor_factoring-factoringconelestado-mype-activity-7529417360034713600-tzyw",
-      "company_id": 29769823,
-      "company_source_id": 10890281,
-      "company_name": "EMPRENDE VALOR",
-      "company_url": "https://pe.linkedin.com/company/emprendevalor",
-      "company_headline": null,
-      "company_logo_url": "https://media.licdn.com/dms/image/v2/C4E0BAQGtXy3xx2k1mA/company-logo_100_100/company-logo_100_100/0/1631358330639?e=2147483647&v=beta&t=laQ8janvx9F0EJWrKplROnfXj3anIhfP32DZhMjeexo",
-      "company_posts_count": 0,
-      "follower_count": 1839,
-      "date_published": "2026-11-24",
-      "created_at": "2026-11-24 01:38:53",
-      "deleted": 0,
-      "updated_at": "2026-11-24 01:38:53",
-      "processed_at": "2026-11-25 00:49:46",
-      "received_at": "2026-11-24 01:38:58",
-      "article_body": "¡Emprende Valor en vivo!\n\n“FACTORING CON EL ESTADO”\nEl Estado peruano es uno de los principales compradores del país, pero sus plazos de pago pueden llegar a 30, 60, 90 o incluso 120 días. Frente a esta realidad, el Ministerio de la Producción viene impulsando el factoring con entidades públicas. Pero, ¿cómo va a funcionar este financiamiento?, ¿las entidades públicas pagarán a tiempo?, ¿qué dicen las empresas de factoring?\n\nInvitados\t: Maria Luisa Mori, CEO de Credigob y Fredy Garavito, Co-Founder & COO de Credigob\nEntrevista\t: Pedro Angel Torres Guzmán, Director de EMPRENDE VALOR \nDía\t\t: Lunes 23/11/26\nHora :\n•\tLima, Perú : 7pm.\n•\tCiudad de México, México : 6pm.\n\nTRANSMISION:\n• Canal Youtube\nhttps://lnkd.in/dfSV2MnM\n• Página Facebook\nhttps://lnkd.in/eHXBM45 \n• Página de Linkedin\nhttps://lnkd.in/dESN6Xe5\t\n\n#Factoring #FactoringConElEstado #MYPE #MYPESPeru #FinanciamientoEmpresarial #LiquidezEmpresarial #CapitalDeTrabajo #ProveedoresDelEstado #ComprasPublicas #FinanzasParaEmpresas #EmprendedoresPeruanos #EmpresariosPeruanos #PRODUCE #EmprendeValor #DesarrolloEmpresarial #credigob #marialuismori #empresas #empresarios #financiamientos #peru",
-      "image_url": null,
-      "hashtags": [
-       "#Factoring",
-       "#FactoringConElEstado",
-       "#MYPE",
-       "#MYPESPeru",
-       "#FinanciamientoEmpresarial",
-       "#LiquidezEmpresarial",
-       "#CapitalDeTrabajo",
-       "#ProveedoresDelEstado",
-       "#ComprasPublicas",
-       "#FinanzasParaEmpresas",
-       "#EmprendedoresPeruanos",
-       "#EmpresariosPeruanos",
-       "#PRODUCE",
-       "#EmprendeValor",
-       "#DesarrolloEmpresarial",
-       "#credigob",
-       "#marialuismori",
-       "#empresas",
-       "#empresarios",
-       "#financiamientos",
-       "#peru"
-      ],
-      "mentions": [
-       {
-        "full_name": "Maria Luisa Mori",
-        "url": "https://pe.linkedin.com/in/marialuisamori"
-       },
-       {
-        "full_name": "Credigob",
-        "url": "https://pe.linkedin.com/company/credigob"
-       },
-       {
-        "full_name": "Fredy Garavito",
-        "url": "https://pe.linkedin.com/in/fredygaravito"
-       },
-       {
-        "full_name": "Credigob",
-        "url": "https://pe.linkedin.com/company/credigob"
-       },
-       {
-        "full_name": "Pedro Angel Torres Guzmán",
-        "url": "https://pe.linkedin.com/in/pedro-a-torres-guzm%C3%A1n"
-       },
-       {
-        "full_name": "EMPRENDE VALOR",
-        "url": "https://pe.linkedin.com/company/emprendevalor"
-       }
-      ],
-      "reaction_count": 11,
-      "comment_count": 1,
-      "comments": [
-       {
-        "full_name": "Johan García Cervantes",
-        "headline": null,
-        "profile_url": "https://pe.linkedin.com/in/jgarciacervantes",
-        "body": "Estamos ayudando a muchas MIPYMES a tener inclusión financiera a través de sus licitaciones con el estado. Este es un LIVE que todo proveedor del estado debe ver🙌",
-        "reaction_count": 1,
-        "date_published": "2026-11-23",
-        "created_at": "2026-11-24 01:38:53",
-        "updated_at": "2026-11-24 01:38:53",
-        "deleted": 0
-       }
-      ],
-      "reshared_post": null
-     },
-     {
-      "id": 7530782244416786432,
-      "url": "https://www.linkedin.com/posts/sor-inc_add-continuous-level-to-your-magnetic-activity-7530782244416786432-9Ib-",
-      "company_id": 4695335,
-      "company_source_id": 130005,
-      "company_name": "SOR Controls Group",
-      "company_url": "https://www.linkedin.com/company/sor-inc",
-      "company_headline": null,
-      "company_logo_url": "https://media.licdn.com/dms/image/v2/D560BAQGxTMCp4HBM3w/company-logo_100_100/B56aDuHWTyHQAI-/0/1790701299158/sor_inc_logo?e=2147483647&v=beta&t=6cezsGdtKW7bPtajZhuELezPUhi8a645DVRRGwWXuSc",
-      "company_posts_count": 0,
-      "follower_count": 4073,
-      "date_published": "2026-11-24",
-      "created_at": "2026-11-25 01:47:42",
-      "deleted": 0,
-      "updated_at": "2026-11-25 01:47:42",
-      "processed_at": "2026-11-26 00:48:54",
-      "received_at": "2026-11-25 01:47:42",
-      "article_body": "📏 Add continuous level to your magnetic level indicator without shutting down the process.\n\nIn sugarcane processing, the steam boiler sits at the heart of the facility. It drives the cane mills, the evaporators, the clarifiers and sometimes electrical generators. Some of these mills date back 100 years or more, and level control in the boiler is critical for safety, efficiency and profitability.\n\nA sugar mill controlled water level in its steam drum with three differential pressure transmitters in two of three voting logic. The team wanted a second continuous level technology to serve as a redundancy to the DP cells, one they could integrate into the control system. The mill already had an SOR 1100 Series Magnetic Level Indicator installed as a redundant visual indicator to the sight glass required by boiler code.\n\nSOR proposed the new SOR Measurement and Control 1310 Magnetostrictive Level Transmitter. The SOR 1310 uses the magnetic field from the float already inside the MLI to determine process level and outputs a 4-20 mA signal.\n\nInstallation took two people.\n\n🔩 Mount the transmitter flush to the side of the MLI with two stainless steel hose clamps\n🧱 Add an insulation pad to protect the transmitter from the 210°F process temperature\n🔌 Make a two-wire hookup to the dual compartment housing on the transmitter head\n🚫 Close no valves and shut down no process\n\nThe SOR 1310 started reading level as soon as it was wired. The control room set up the signal for operations to display. SOR asked the mill to trend the SOR 1310 against its DP cells. Over one week, both trend lines coincided, which showed the transmitter tracked boiler level correctly.\n\nWhat the SOR 1310 brings to your level loop:\n🎯 ±0.032 inch (±0.813 mm) accuracy, with measurement ranges up to 20 feet (6.1 m)\n🔀 Top level and interface level measurement\n📡 4-20 mA analog output with HART digital output\n🔧 Quick-Cal function for simple recalibration\n🖥️ Local LCD display\n🧰 Non-ferrous mounts for easy installation or removal on an MLI, with direct insertion available for various tank applications\n🛡️ Two year warranty\n\nThink about the vessel where one level reading is not enough. A second continuous technology, installed without a shutdown, gives you a cross-check against your current loop.\n\nRead the application note:\nhttps://hubs.la/Q04G49mg0\n\nSee the 1310 specifications: https://hubs.la/Q04G49p-0\nRequest a quote for your application: https://hubs.la/Q04G49p_0",
-      "image_url": "https://media.licdn.com/dms/image/v2/D5610AQEhJ6W3TE5WeA/image-shrink_1280/B56aIK2i1TIAAY-/0/1795478400653?e=2147483647&v=beta&t=he7K5sh6yXQeaPwIpsFPQMJyCWdzFKA3jQDxG5kqwQ4",
-      "hashtags": [],
-      "mentions": [],
-      "reaction_count": 8,
-      "comment_count": 0,
-      "comments": [],
-      "reshared_post": null
-     }
-    ],
-    "status": "ok",
-    "creditos": 6,
-    "campanhas": 0,
-    "atraso_mediano_h": null
-   },
-   "so_apify": 1,
-   "so_coresignal": 0,
-   "nas_duas": 0,
-   "paginas_linkedin_achadas": 194
-  },
   {
    "quando": "2026-11-26T14:11:33Z",
    "agencias_na_lista": 1021,
@@ -9240,7 +8758,6 @@
     "campanhas": 0,
     "atraso_mediano_h": null
    },
-   "lidos": [],
    "so_apify": 0,
    "so_coresignal": 0,
    "nas_duas": 0,
@@ -9339,6 +8856,60 @@
      },
      "employee_post": {
       "company_name": "403 {'message': 'You cannot consume this service', 'request_id': '76d4f0767699593fe0d5172d491fac7c'}"
+     }
+    },
+    "ids": 0,
+    "agencias": 150,
+    "status": "ok",
+    "creditos": 0,
+    "campanhas": 0,
+    "atraso_mediano_h": null
+   },
+   "lidos": [],
+   "so_apify": 0,
+   "so_coresignal": 0,
+   "nas_duas": 0,
+   "paginas_linkedin_achadas": 415
+  },
+  {
+   "quando": "2026-12-31T18:37:57Z",
+   "agencias_na_lista": 1080,
+   "apify": {
+    "empresas": {
+     "http": 403,
+     "paginas": 78,
+     "erro": "{'error': {'type': 'platform-feature-disabled', 'message': 'Monthly usage hard limit exceeded'}}"
+    },
+    "citacoes_erro": "{'error': {'type': 'platform-feature-disabled', 'message': 'Monthly usage hard limit exceeded'}}",
+    "citacoes": {
+     "http": 403,
+     "buscas": 60,
+     "posts": 0
+    },
+    "perfis_erro": "{'error': {'type': 'platform-feature-disabled', 'message': 'Monthly usage hard limit exceeded'}}",
+    "perfis": {
+     "http": 403,
+     "posts": 0
+    },
+    "publicacoes_erro": "{'error': {'type': 'platform-feature-disabled', 'message': 'Monthly usage hard limit exceeded'}}",
+    "publicacoes": {
+     "http": 403,
+     "paginas": 10,
+     "com_post": [],
+     "posts": 0
+    },
+    "status": "ok",
+    "custo_usd": 0.0,
+    "campanhas": 0,
+    "atraso_mediano_h": null
+   },
+   "coresignal": {
+    "recusas": {
+     "company_post": {
+      "company_name": "403 {'message': 'You cannot consume this service', 'request_id': '5e94a00951cbb83dc12aaf6f50e5d24a'}"
+     },
+     "employee_post": {
+      "company_name": "403 {'message': 'You cannot consume this service', 'request_id': '52ff493f1311ca1faf963148ce67b803'}"
      }
     },
     "ids": 0,
