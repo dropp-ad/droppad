@@ -1084,9 +1084,9 @@
    "Colony": 1
   },
   "pos": {
-   "apify_empresas": 41,
-   "apify_buscas": 643,
-   "coresignal": 41
+   "apify_empresas": 191,
+   "apify_buscas": 703,
+   "coresignal": 191
   },
   "cs_filtro": {
    "company_post": "company_name",
@@ -1130,705 +1130,6 @@
   }
  },
  "rodadas": [
-  {
-   "quando": "2026-11-26T04:57:31Z",
-   "agencias_na_lista": 1021,
-   "apify": {
-    "empresas": {
-     "http": 201,
-     "paginas": 150,
-     "posts": 72,
-     "agencias_com_post": 19
-    },
-    "amostra": [
-     {
-      "type": "post",
-      "id": "7529450744903569408",
-      "linkedinUrl": "https://www.linkedin.com/posts/elespacio_two-months-into-our-new-chapter-one-thing-activity-7529450744903569408-NNQo",
-      "content": "🐴 Two months into our new chapter, one thing is clearer than ever: brands don’t have to choose between building an identity people love and delivering measurable growth.\nWe rebuilt Elespacio around Brandformance, pairing senior creative instinct with AI speed to turn clear direction into real momentum.\n\nMissed the rebrand? Consider this your official catch-up. See how we help brands move faster → https://bit.ly/4zqIDvX",
-      "contentAttributes": [
-       {
-        "start": 400,
-        "length": 22,
-        "type": "TEXT_LINK",
-        "hyperlink": null,
-        "textLink": "https://bit.ly/4zqIDvX"
-       }
-      ],
-      "author": {
-       "id": "541372",
-       "universalName": "elespacio",
-       "publicIdentifier": null,
-       "type": "company",
-       "name": "Elespacio",
-       "linkedinUrl": "https://www.linkedin.com/company/elespacio/posts",
-       "info": "17,485 followers",
-       "website": null,
-       "websiteLabel": null,
-       "avatar": {
-        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQHdf3JVWCur5A/company-logo_400_400/B4DaCA7Ic3GYAU-/0/1788869380115/elespacio_logo?e=1797465600&v=beta&t=fu0_1sF0EQYVNguePYHc7ghJ6XOeVK-kTy4l7d2K80g",
-        "width": 400,
-        "height": 400
-       },
-       "urn": "541372",
-       "companyId": "541372"
-      },
-      "postedAt": {
-       "timestamp": 1795160948015,
-       "date": "2026-11-20T07:49:08.015Z",
-       "postedAgoShort": "5d",
-       "postedAgoText": "5 days ago • Visible to anyone on or off LinkedIn"
-      },
-      "postImages": [],
-      "postVideo": {
-       "thumbnailUrl": "https://dms.licdn.com/playlist/vid/v2/D4E10AQG5cwNubwVVzw/thumbnail-scale_720_1280/B4EaH37ic.HoAA-/0/1795160944116?e=1796274000&v=beta&t=YQgWWqvOrwD1LlS0zEltFAZa0GOov1OvTKuPa2E1d1Y",
-       "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4E10AQG5cwNubwVVzw/CeJxzMnFN9DA2z0y28DRwMtDVcULiOyej8QPR-KGofKdyXQBDDhUG?e=1796274000&v=beta&t=NE-tpC_eKY-JBZjkOk8E7LfatRngb__s74PDc-aAH6Q"
-      },
-      "socialContent": {
-       "trustInterventionBanner": null,
-       "shareUrl": "https://www.linkedin.com/posts/elespacio_two-months-into-our-new-chapter-one-thing-activity-7529450744903569408-NNQo?"
-      },
-      "comments": [],
-      "header": {
-       "text": null
-      },
-      "entityId": "7529450744903569408",
-      "shareUrn": "urn:li:ugcPost:7529450743909703680",
-      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7529450743909703680",
-      "engagement": {
-       "id": "7529450743909703680",
-       "likes": 10,
-       "comments": 0,
-       "shares": 2,
-       "reactions": [
-        {
-         "type": "LIKE",
-         "count": 7
-        },
-        {
-         "type": "EMPATHY",
-         "count": 2
-        },
-        {
-         "type": "PRAISE",
-         "count": 1
-        }
-       ]
-      },
-      "reactionIds": [],
-      "commentIds": [],
-      "query": {
-       "sortBy": "date",
-       "page": "1",
-       "targetUrl": "https://www.linkedin.com/company/elespacio/",
-       "sessionId": "547ea7f2-74e1-48f0-9ad0-590231833dd4"
-      }
-     }
-    ],
-    "amostra_citacao": [
-     {
-      "type": "post",
-      "id": "7531127593610194944",
-      "linkedinUrl": "https://www.linkedin.com/posts/anahidshahrik_aideciphered2026-aideciphered-artificialintelligence-activity-7531127593610194944-bT7n",
-      "content": "Great day at Haymarket Media US's #AIDeciphered2026 with Eirasmin Lokpez-Cobo ✨✨\n\nBuilding on Eirasmin's recap: PR Newswire's session, \"The Next Search Gatekeeper Isn't Human,\" put a hard number on who's driving web traffic now. Forbes and Cloudflare data show that 57% of web traffic is AI bots, a first in internet history. Fewer people are clicking through to websites, but AI is reading more of the web than ever. PR Newswire calls it the \"zero-click paradox.\" Visibility used to mean getting the click. Now it means getting read by the machine.\n\nWhat does it mean for communications? AI agents don't just browse. They verify. Here's how an agent builds its shortlist. It understands, gathers, cross-checks, filters, and then recommends. Step 4 matters most: it drops anything it can't confirm, date, or trust.\n\nThe press release is now an information release. Key takeaways go up top. FAQ at the bottom. That's the format an agent can actually use.\n\nThe job hasn't changed. Earn trust. Now you're earning it from agents, too. 🤖\n\nCampaign US MM+M - Medical Marketing and Media PRWeek Republica Havas",
-      "contentAttributes": [
-       {
-        "start": 13,
-        "length": 18,
-        "type": "COMPANY_NAME",
-        "hyperlink": "https://www.linkedin.com/company/5127676/",
-        "textLink": null,
-        "company": {
-         "id": "5127676",
-         "name": "Haymarket Media US",
-         "linkedinUrl": "https://www.linkedin.com/company/5127676/"
-        }
-       },
-       {
-        "start": 57,
-        "length": 20,
-        "type": "PROFILE_MENTION",
-        "hyperlink": "https://www.linkedin.com/in/ACoAAAJ5g3oBzDZ0V_kW09Pawl9whkUI5RN0ZXQ",
-        "textLink": null,
-        "profile": {
-         "id": "ACoAAAJ5g3oBzDZ0V_kW09Pawl9whkUI5RN0ZXQ",
-         "firstName": "Eirasmin",
-         "lastName": "Lokpez-Cobo",
-         "linkedinUrl": "https://www.linkedin.com/in/ACoAAAJ5g3oBzDZ0V_kW09Pawl9whkUI5RN0ZXQ",
-         "publicIdentifier": null
-        }
-       },
-       {
-        "start": 112,
-        "length": 11,
-        "type": "COMPANY_NAME",
-        "hyperlink": "https://www.linkedin.com/company/165530/",
-        "textLink": null,
-        "company": {
-         "id": "165530",
-         "name": "PR Newswire",
-         "linkedinUrl": "https://www.linkedin.com/company/165530/"
-        }
-       },
-       {
-        "start": 229,
-        "length": 6,
-        "type": "COMPANY_NAME",
-        "hyperlink": "https://www.linkedin.com/company/5597/",
-        "textLink": null,
-        "company": {
-         "id": "5597",
-         "name": "Forbes",
-         "linkedinUrl": "https://www.linkedin.com/company/5597/"
-        }
-       },
-       {
-        "start": 240,
-        "length": 10,
-        "type": "COMPANY_NAME",
-        "hyperlink": "https://www.linkedin.com/company/407222/",
-        "textLink": null,
-        "company": {
-         "id": "407222",
-         "name": "Cloudflare",
-         "linkedinUrl": "https://www.linkedin.com/company/407222/"
-        }
-       },
-       {
-        "start": 1034,
-        "length": 11,
-        "type": "COMPANY_NAME",
-        "hyperlink": "https://www.linkedin.com/company/9251774/",
-        "textLink": null,
-        "company": {
-         "id": "9251774",
-         "name": "Campaign US",
-         "linkedinUrl": "https://www.linkedin.com/company/9251774/"
-        }
-       },
-       {
-        "start": 1046,
-        "length": 34,
-        "type": "COMPANY_NAME",
-        "hyperlink": "https://www.linkedin.com/company/597174/",
-        "textLink": null,
-        "company": {
-         "id": "597174",
-         "name": "MM+M - Medical Marketing and Media",
-         "linkedinUrl": "https://www.linkedin.com/company/597174/"
-        }
-       },
-       {
-        "start": 1081,
-        "length": 6,
-        "type": "COMPANY_NAME",
-        "hyperlink": "https://www.linkedin.com/company/1960884/",
-        "textLink": null,
-        "company": {
-         "id": "1960884",
-         "name": "PRWeek",
-         "linkedinUrl": "https://www.linkedin.com/company/1960884/"
-        }
-       },
-       {
-        "start": 1088,
-        "length": 15,
-        "type": "COMPANY_NAME",
-        "hyperlink": "https://www.linkedin.com/company/767086/",
-        "textLink": null,
-        "company": {
-         "id": "767086",
-         "name": "Republica Havas",
-         "linkedinUrl": "https://www.linkedin.com/company/767086/"
-        }
-       }
-      ],
-      "author": {
-       "id": "ACoAAAEVV3oBD5J2DfrXaSEeMfe7bVBBN68EUTs",
-       "universalName": null,
-       "publicIdentifier": "anahidshahrik",
-       "type": "profile",
-       "name": "Anahid Shahrik",
-       "linkedinUrl": "https://www.linkedin.com/in/anahidshahrik?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAEVV3oBD5J2DfrXaSEeMfe7bVBBN68EUTs",
-       "info": "Senior Communications Executive | PR, Media Strategy & Impact-Driven Storytelling | Producer",
-       "website": null,
-       "websiteLabel": null,
-       "avatar": null,
-       "urn": "18175866",
-       "profileId": "ACoAAAEVV3oBD5J2DfrXaSEeMfe7bVBBN68EUTs"
-      },
-      "postedAt": {
-       "timestamp": 1795560739901,
-       "date": "2026-11-24T22:52:19.901Z",
-       "postedAgoShort": "1d",
-       "postedAgoText": "1 day ago • Edited • Visible to anyone on or off LinkedIn"
-      },
-      "postImages": [],
-      "repostId": "7530689982890545152",
-      "socialContent": {
-       "hideShareAction": true,
-       "hideSendAction": true,
-       "trustInterventionBanner": null,
-       "shareUrl": "https://www.linkedin.com/posts/anahidshahrik_aideciphered2026-aideciphered-artificialintelligence-activity-7531127593610194944-bT7n?"
-      },
-      "comments": [],
-      "header": {
-       "text": null
-      },
-      "entityId": "7531127593610194944",
-      "shareUrn": "urn:li:ugcPost:7531127592624730113",
-      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531127592624730113",
-      "repost": {
-       "id": "7530689982890545152",
-       "linkedinUrl": "https://www.linkedin.com/posts/eirasminlokpezcobo_aideciphered2026-aideciphered-artificialintelligence-activity-7530689982890545152-_geI",
-       "content": "The AI conversation has moved past adoption. Now it’s about reimagining how organizations work, create and connect. \n\nThat idea ran through #AIDeciphered2026, where marketers, communicators, technologists and innovators gathered to explore how AI is reshaping our industry. \n\nThemes that echoed across sessions:\n\t•\tAI scales efficiency. Humans create meaning.\n\t•\tBetter outcomes require better data and context.\n\t•\tTrust, transparency and governance matter as much as innovation.\n\t•\tThe future belongs to AI-human collaboration, not replacement. \n\nSessions from MM+M - Medical Marketing and Media and Campaign US  and PRWeek dug into how AI is transforming healthcare communications, creative development, audience engagement and the agency-client relationship.\n\nThank you to Jameson Fleming  of Haymarket Media Group, Emmy Liederman and Leslie Blount  of Campaign US and Jack O'Brien of MM+M - Medical Marketing and Media for moderating such a sharp day of panels. 🙌\n\nGlad to attend with Anahid Shahrik representing Republica Havas.\n\nHavas  | Havas Health Network  | Havas CX \n\n#AIDeciphered #ArtificialIntelligence #FutureOfMarketing #RepublicaHavas",
-       "contentAttributes": [
-        {
-         "start": 562,
-         "length": 34,
-         "type": "COMPANY_NAME",
-         "hyperlink": "https://www.linkedin.com/company/597174/",
-         "textLink": null,
-         "company": {
-          "id": "597174",
-          "name": "MM+M - Medical Marketing and Media",
-          "linkedinUrl": "https://www.linkedin.com/company/597174/"
-         }
-        },
-        {
-         "start": 601,
-         "length": 11,
-         "type": "COMPANY_NAME",
-         "hyperlink": "https://www.linkedin.com/company/9251774/",
-         "textLink": null,
-         "company": {
-          "id": "9251774",
-          "name": "Campaign US",
-          "linkedinUrl": "https://www.linkedin.com/company/9251774/"
-         }
-        },
-        {
-         "start": 618,
-         "length": 6,
-         "type": "COMPANY_NAME",
-         "hyperlink": "https://www.linkedin.com/company/1960884/",
-         "textLink": null,
-         "company": {
-          "id": "1960884",
-          "name": "PRWeek",
-          "linkedinUrl": "https://www.linkedin.com/company/1960884/"
-         }
-        },
-        {
-         "start": 776,
-         "length": 15,
-         "type": "PROFILE_MENTION",
-         "hyperlink": "https://www.linkedin.com/in/ACoAAAPSqVABlMNlt9xGtZf_TLjFufuCTNlMGQk",
-         "textLink": null,
-         "profile": {
-          "id": "ACoAAAPSqVABlMNlt9xGtZf_TLjFufuCTNlMGQk",
-          "firstName": "Jameson",
-          "lastName": "Fleming",
-          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAPSqVABlMNlt9xGtZf_TLjFufuCTNlMGQk",
-          "publicIdentifier": null
-         }
-        },
-        {
-         "start": 796,
-         "length": 21,
-         "type": "COMPANY_NAME",
-         "hyperlink": "https://www.linkedin.com/company/164138/",
-         "textLink": null,
-         "company": {
-          "id": "164138",
-          "name": "Haymarket Media Group",
-          "linkedinUrl": "https://www.linkedin.com/company/164138/"
-         }
-        },
-        {
-         "start": 819,
-         "length": 14,
-         "type": "PROFILE_MENTION",
-         "hyperlink": "https://www.linkedin.com/in/ACoAACbZVuwBQqbDN9tmGSk2zAZOpTT4jRwcE8A",
-         "textLink": null,
-         "profile": {
-          "id": "ACoAACbZVuwBQqbDN9tmGSk2zAZOpTT4jRwcE8A",
-          "firstName": "Emmy",
-          "lastName": "Liederman",
-          "linkedinUrl": "https://www.linkedin.com/in/ACoAACbZVuwBQqbDN9tmGSk2zAZOpTT4jRwcE8A",
-          "publicIdentifier": null
-         }
-        },
-        {
-         "start": 838,
-         "length": 13,
-         "type": "PROFILE_MENTION",
-         "hyperlink": "https://www.linkedin.com/in/ACoAAAHpBzAB9FfnzPic9-dNQm0I5PQIahhhSU0",
-         "textLink": null,
-         "profile": {
-          "id": "ACoAAAHpBzAB9FfnzPic9-dNQm0I5PQIahhhSU0",
-          "firstName": "Leslie",
-          "lastName": "Blount",
-          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAHpBzAB9FfnzPic9-dNQm0I5PQIahhhSU0",
-          "publicIdentifier": null
-         }
-        },
-        {
-         "start": 856,
-         "length": 11,
-         "type": "COMPANY_NAME",
-         "hyperlink": "https://www.linkedin.com/company/9251774/",
-         "textLink": null,
-         "company": {
-          "id": "9251774",
-          "name": "Campaign US",
-          "linkedinUrl": "https://www.linkedin.com/company/9251774/"
-         }
-        },
-        {
-         "start": 872,
-         "length": 12,
-         "type": "PROFILE_MENTION",
-         "hyperlink": "https://www.linkedin.com/in/ACoAAA5NCpABxun2u651zoKeWrfqkhw-5QNWqeU",
-         "textLink": null,
-         "profile": {
-          "id": "ACoAAA5NCpABxun2u651zoKeWrfqkhw-5QNWqeU",
-          "firstName": "Jack",
-          "lastName": "O'Brien",
-          "linkedinUrl": "https://www.linkedin.com/in/ACoAAA5NCpABxun2u651zoKeWrfqkhw-5QNWqeU",
-          "publicIdentifier": null
-         }
-        },
-        {
-         "start": 888,
-         "length": 34,
-         "type": "COMPANY_NAME",
-         "hyperlink": "https://www.linkedin.com/company/597174/",
-         "textLink": null,
-         "company": {
-          "id": "597174",
-          "name": "MM+M - Medical Marketing and Media",
-          "linkedinUrl": "https://www.linkedin.com/company/597174/"
-         }
-        },
-        {
-         "start": 989,
-         "length": 14,
-         "type": "PROFILE_MENTION",
-         "hyperlink": "https://www.linkedin.com/in/ACoAAAEVV3oBD5J2DfrXaSEeMfe7bVBBN68EUTs",
-         "textLink": null,
-         "profile": {
-          "id": "ACoAAAEVV3oBD5J2DfrXaSEeMfe7bVBBN68EUTs",
-          "firstName": "Anahid",
-          "lastName": "Shahrik",
-          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAEVV3oBD5J2DfrXaSEeMfe7bVBBN68EUTs",
-          "publicIdentifier": null
-         }
-        },
-        {
-         "start": 1017,
-         "length": 15,
-         "type": "COMPANY_NAME",
-         "hyperlink": "https://www.linkedin.com/company/767086/",
-         "textLink": null,
-         "company": {
-          "id": "767086",
-          "name": "Republica Havas",
-          "linkedinUrl": "https://www.linkedin.com/company/767086/"
-         }
-        },
-        {
-         "start": 1035,
-         "length": 5,
-         "type": "COMPANY_NAME",
-         "hyperlink": "https://www.linkedin.com/company/157305/",
-         "textLink": null,
-         "company": {
-          "id": "157305",
-          "name": "Havas",
-          "linkedinUrl": "https://www.linkedin.com/company/157305/"
-         }
-        },
-        {
-         "start": 1044,
-         "length": 20,
-         "type": "COMPANY_NAME",
-         "hyperlink": "https://www.linkedin.com/company/1322260/",
-         "textLink": null,
-         "company": {
-          "id": "1322260",
-          "name": "Havas Health Network",
-          "linkedinUrl": "https://www.linkedin.com/company/1322260/"
-         }
-        },
-        {
-         "start": 1068,
-         "length": 8,
-         "type": "COMPANY_NAME",
-         "hyperlink": "https://www.linkedin.com/company/70251746/",
-         "textLink": null,
-         "company": {
-          "id": "70251746",
-          "name": "Havas CX",
-          "linkedinUrl": "https://www.linkedin.com/company/70251746/"
-         }
-        }
-       ],
-       "author": {
-        "id": "ACoAAAJ5g3oBzDZ0V_kW09Pawl9whkUI5RN0ZXQ",
-        "universalName": null,
-        "publicIdentifier": "eirasminlokpezcobo",
-        "type": "profile",
-        "name": "Eirasmin Lokpez-Cobo",
-        "linkedinUrl": "https://www.linkedin.com/in/eirasminlokpezcobo?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJ5g3oBzDZ0V_kW09Pawl9whkUI5RN0ZXQ",
-        "info": "Head of Brand Strategy & Agentic Transformation | Cultural Intelligence, Innovation & Growth Leader",
-        "website": null,
-        "websiteLabel": null,
-        "avatar": {
-         "url": "https://media.licdn.com/dms/image/v2/D4E03AQFRjRmdtFP9DA/profile-displayphoto-crop_800_800/B4EaGH1aJ8GkAI-/0/1793280292256?e=1797465600&v=beta&t=Xwpqf-YOBJ1XhPShYf7LsgPu_s3z7VHOi4t8QIt-U38",
-         "width": 800,
-         "height": 800
-        },
-        "urn": "41517946",
-        "profileId": "ACoAAAJ5g3oBzDZ0V_kW09Pawl9whkUI5RN0ZXQ"
-       },
-       "postedAt": {
-        "timestamp": 1795456405375,
-        "date": "2026-11-23T17:53:25.375Z",
-        "postedAgoShort": "2d",
-        "postedAgoText": "2 days ago • Visible to anyone on or off LinkedIn"
-       },
-       "postImages": [
-        {
-         "url": "https://media.licdn.com/dms/image/v2/D4E22AQG_XZOgjt_eVA/feedshare-shrink_1280/B4EaIJiofmKQAI-/0/1795456403728?e=1797465600&v=beta&t=pE-vw6cSEvcte_DZCSO_VTBhC_VG9_IkTfS3I8JKY8U",
-         "width": 1206,
-         "height": 892
-        },
-        {
-         "url": "https://media.licdn.com/dms/image/v2/D4E22AQHlh2-6SImpgA/feedshare-image-high-res/B4EaIJiogDIUAQ-/0/1795456403740?e=1797465600&v=beta&t=WnozCzMulzwaXBKmTmbetHLC3zfyNuycF0gDRM4y67k",
-         "width": 1206,
-         "height": 925
-        },
-        {
-         "url": "https://media.licdn.com/dms/image/v2/D4E22AQE9r9t0kIfrbQ/feedshare-image-high-res/B4EaIJiojYHoAQ-/0/1795456403972?e=1797465600&v=beta&t=WZTBe6k1WTXL8wL_a_9Zq6DGSXiEfNUD8oExR1ZHp-s",
-         "width": 1206,
-         "height": 798
-        },
-        {
-         "url": "https://media.licdn.com/dms/image/v2/D4E22AQEt9ktvBb3lYA/feedshare-image-high-res/B4EaIJiohQGoAQ-/0/1795456403861?e=1797465600&v=beta&t=uj-zVaQq2_u77fP5mXW8FU2HooE-rRiFsnIQ0dGFJh0",
-         "width": 1206,
-         "height": 1085
-        }
-       ],
-       "socialContent": {
-        "hideShareAction": true,
-        "hideSendAction": true,
-        "trustInterventionBanner": null,
-        "shareUrl": "https://www.linkedin.com/posts/eirasminlokpezcobo_aideciphered2026-aideciphered-artificialintelligence-activity-7530689982890545152-_geI?"
-       },
-       "comments": [],
-       "header": {
-        "text": null
-       },
-       "entityId": "7530689982890545152",
-       "shareUrn": "urn:li:ugcPost:7530689980973809664",
-       "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530689980973809664",
-       "engagement": {
-        "id": "7530689980973809664",
-        "likes": 15,
-        "comments": 0,
-        "shares": 1,
-        "reactions": [
-         {
-          "type": "LIKE",
-          "count": 12
-         },
-         {
-          "type": "PRAISE",
-          "count": 3
-         }
-        ]
-       }
-      },
-      "engagement": {
-       "id": "7531127592624730113",
-       "likes": 3,
-       "comments": 0,
-       "shares": 0,
-       "reactions": [
-        {
-         "type": "LIKE",
-         "count": 2
-        },
-        {
-         "type": "EMPATHY",
-         "count": 1
-        }
-       ]
-      },
-      "reactions": [],
-      "reactionIds": [],
-      "commentIds": [],
-      "query": {
-       "sortBy": "date",
-       "page": 1,
-       "search": "campaign",
-       "postedLimit": "week",
-       "authorsCompany": [
-        "T3",
-        "The Richards Group",
-        "TRG",
-        "Dieste",
-        "The Infinite Agency",
-        "Agency Creative",
-        "Slingshot",
-        "The Marketing Arm",
-        "TM Advertising",
-        "República Havas"
-       ]
-      }
-     }
-    ],
-    "citacoes": {
-     "http": 201,
-     "buscas": 60,
-     "posts": 16
-    },
-    "status": "ok",
-    "custo_usd": 0.25,
-    "campanhas_por_tipo": {
-     "empresa": 1,
-     "funcionario": 1
-    },
-    "campanhas": 2,
-    "atraso_mediano_h": 21.4
-   },
-   "coresignal": {
-    "ids": 6,
-    "agencias": 150,
-    "amostra": [
-     {
-      "id": 7529417360034713600,
-      "url": "https://es.linkedin.com/posts/emprendevalor_factoring-factoringconelestado-mype-activity-7529417360034713600-tzyw",
-      "company_id": 29769823,
-      "company_source_id": 10890281,
-      "company_name": "EMPRENDE VALOR",
-      "company_url": "https://pe.linkedin.com/company/emprendevalor",
-      "company_headline": null,
-      "company_logo_url": "https://media.licdn.com/dms/image/v2/C4E0BAQGtXy3xx2k1mA/company-logo_100_100/company-logo_100_100/0/1631358330639?e=2147483647&v=beta&t=laQ8janvx9F0EJWrKplROnfXj3anIhfP32DZhMjeexo",
-      "company_posts_count": 0,
-      "follower_count": 1839,
-      "date_published": "2026-11-24",
-      "created_at": "2026-11-24 01:38:53",
-      "deleted": 0,
-      "updated_at": "2026-11-24 01:38:53",
-      "processed_at": "2026-11-25 00:49:46",
-      "received_at": "2026-11-24 01:38:58",
-      "article_body": "¡Emprende Valor en vivo!\n\n“FACTORING CON EL ESTADO”\nEl Estado peruano es uno de los principales compradores del país, pero sus plazos de pago pueden llegar a 30, 60, 90 o incluso 120 días. Frente a esta realidad, el Ministerio de la Producción viene impulsando el factoring con entidades públicas. Pero, ¿cómo va a funcionar este financiamiento?, ¿las entidades públicas pagarán a tiempo?, ¿qué dicen las empresas de factoring?\n\nInvitados\t: Maria Luisa Mori, CEO de Credigob y Fredy Garavito, Co-Founder & COO de Credigob\nEntrevista\t: Pedro Angel Torres Guzmán, Director de EMPRENDE VALOR \nDía\t\t: Lunes 23/11/26\nHora :\n•\tLima, Perú : 7pm.\n•\tCiudad de México, México : 6pm.\n\nTRANSMISION:\n• Canal Youtube\nhttps://lnkd.in/dfSV2MnM\n• Página Facebook\nhttps://lnkd.in/eHXBM45 \n• Página de Linkedin\nhttps://lnkd.in/dESN6Xe5\t\n\n#Factoring #FactoringConElEstado #MYPE #MYPESPeru #FinanciamientoEmpresarial #LiquidezEmpresarial #CapitalDeTrabajo #ProveedoresDelEstado #ComprasPublicas #FinanzasParaEmpresas #EmprendedoresPeruanos #EmpresariosPeruanos #PRODUCE #EmprendeValor #DesarrolloEmpresarial #credigob #marialuismori #empresas #empresarios #financiamientos #peru",
-      "image_url": null,
-      "hashtags": [
-       "#Factoring",
-       "#FactoringConElEstado",
-       "#MYPE",
-       "#MYPESPeru",
-       "#FinanciamientoEmpresarial",
-       "#LiquidezEmpresarial",
-       "#CapitalDeTrabajo",
-       "#ProveedoresDelEstado",
-       "#ComprasPublicas",
-       "#FinanzasParaEmpresas",
-       "#EmprendedoresPeruanos",
-       "#EmpresariosPeruanos",
-       "#PRODUCE",
-       "#EmprendeValor",
-       "#DesarrolloEmpresarial",
-       "#credigob",
-       "#marialuismori",
-       "#empresas",
-       "#empresarios",
-       "#financiamientos",
-       "#peru"
-      ],
-      "mentions": [
-       {
-        "full_name": "Maria Luisa Mori",
-        "url": "https://pe.linkedin.com/in/marialuisamori"
-       },
-       {
-        "full_name": "Credigob",
-        "url": "https://pe.linkedin.com/company/credigob"
-       },
-       {
-        "full_name": "Fredy Garavito",
-        "url": "https://pe.linkedin.com/in/fredygaravito"
-       },
-       {
-        "full_name": "Credigob",
-        "url": "https://pe.linkedin.com/company/credigob"
-       },
-       {
-        "full_name": "Pedro Angel Torres Guzmán",
-        "url": "https://pe.linkedin.com/in/pedro-a-torres-guzm%C3%A1n"
-       },
-       {
-        "full_name": "EMPRENDE VALOR",
-        "url": "https://pe.linkedin.com/company/emprendevalor"
-       }
-      ],
-      "reaction_count": 11,
-      "comment_count": 1,
-      "comments": [
-       {
-        "full_name": "Johan García Cervantes",
-        "headline": null,
-        "profile_url": "https://pe.linkedin.com/in/jgarciacervantes",
-        "body": "Estamos ayudando a muchas MIPYMES a tener inclusión financiera a través de sus licitaciones con el estado. Este es un LIVE que todo proveedor del estado debe ver🙌",
-        "reaction_count": 1,
-        "date_published": "2026-11-23",
-        "created_at": "2026-11-24 01:38:53",
-        "updated_at": "2026-11-24 01:38:53",
-        "deleted": 0
-       }
-      ],
-      "reshared_post": null
-     },
-     {
-      "id": 7530782244416786432,
-      "url": "https://www.linkedin.com/posts/sor-inc_add-continuous-level-to-your-magnetic-activity-7530782244416786432-9Ib-",
-      "company_id": 4695335,
-      "company_source_id": 130005,
-      "company_name": "SOR Controls Group",
-      "company_url": "https://www.linkedin.com/company/sor-inc",
-      "company_headline": null,
-      "company_logo_url": "https://media.licdn.com/dms/image/v2/D560BAQGxTMCp4HBM3w/company-logo_100_100/B56aDuHWTyHQAI-/0/1790701299158/sor_inc_logo?e=2147483647&v=beta&t=6cezsGdtKW7bPtajZhuELezPUhi8a645DVRRGwWXuSc",
-      "company_posts_count": 0,
-      "follower_count": 4073,
-      "date_published": "2026-11-24",
-      "created_at": "2026-11-25 01:47:42",
-      "deleted": 0,
-      "updated_at": "2026-11-25 01:47:42",
-      "processed_at": "2026-11-26 00:48:54",
-      "received_at": "2026-11-25 01:47:42",
-      "article_body": "📏 Add continuous level to your magnetic level indicator without shutting down the process.\n\nIn sugarcane processing, the steam boiler sits at the heart of the facility. It drives the cane mills, the evaporators, the clarifiers and sometimes electrical generators. Some of these mills date back 100 years or more, and level control in the boiler is critical for safety, efficiency and profitability.\n\nA sugar mill controlled water level in its steam drum with three differential pressure transmitters in two of three voting logic. The team wanted a second continuous level technology to serve as a redundancy to the DP cells, one they could integrate into the control system. The mill already had an SOR 1100 Series Magnetic Level Indicator installed as a redundant visual indicator to the sight glass required by boiler code.\n\nSOR proposed the new SOR Measurement and Control 1310 Magnetostrictive Level Transmitter. The SOR 1310 uses the magnetic field from the float already inside the MLI to determine process level and outputs a 4-20 mA signal.\n\nInstallation took two people.\n\n🔩 Mount the transmitter flush to the side of the MLI with two stainless steel hose clamps\n🧱 Add an insulation pad to protect the transmitter from the 210°F process temperature\n🔌 Make a two-wire hookup to the dual compartment housing on the transmitter head\n🚫 Close no valves and shut down no process\n\nThe SOR 1310 started reading level as soon as it was wired. The control room set up the signal for operations to display. SOR asked the mill to trend the SOR 1310 against its DP cells. Over one week, both trend lines coincided, which showed the transmitter tracked boiler level correctly.\n\nWhat the SOR 1310 brings to your level loop:\n🎯 ±0.032 inch (±0.813 mm) accuracy, with measurement ranges up to 20 feet (6.1 m)\n🔀 Top level and interface level measurement\n📡 4-20 mA analog output with HART digital output\n🔧 Quick-Cal function for simple recalibration\n🖥️ Local LCD display\n🧰 Non-ferrous mounts for easy installation or removal on an MLI, with direct insertion available for various tank applications\n🛡️ Two year warranty\n\nThink about the vessel where one level reading is not enough. A second continuous technology, installed without a shutdown, gives you a cross-check against your current loop.\n\nRead the application note:\nhttps://hubs.la/Q04G49mg0\n\nSee the 1310 specifications: https://hubs.la/Q04G49p-0\nRequest a quote for your application: https://hubs.la/Q04G49p_0",
-      "image_url": "https://media.licdn.com/dms/image/v2/D5610AQEhJ6W3TE5WeA/image-shrink_1280/B56aIK2i1TIAAY-/0/1795478400653?e=2147483647&v=beta&t=he7K5sh6yXQeaPwIpsFPQMJyCWdzFKA3jQDxG5kqwQ4",
-      "hashtags": [],
-      "mentions": [],
-      "reaction_count": 8,
-      "comment_count": 0,
-      "comments": [],
-      "reshared_post": null
-     }
-    ],
-    "status": "ok",
-    "creditos": 6,
-    "campanhas": 0,
-    "atraso_mediano_h": null
-   },
-   "so_apify": 2,
-   "so_coresignal": 0,
-   "nas_duas": 0,
-   "paginas_linkedin_achadas": 183
-  },
   {
    "quando": "2026-11-26T14:05:17Z",
    "agencias_na_lista": 1021,
@@ -9886,7 +9187,6 @@
     "campanhas": 0,
     "atraso_mediano_h": null
    },
-   "lidos": [],
    "so_apify": 0,
    "so_coresignal": 0,
    "nas_duas": 0,
@@ -9985,6 +9285,60 @@
      },
      "employee_post": {
       "company_name": "403 {'message': 'You cannot consume this service', 'request_id': '628581126b9ae26f6d8d255fabf72075'}"
+     }
+    },
+    "ids": 0,
+    "agencias": 150,
+    "status": "ok",
+    "creditos": 0,
+    "campanhas": 0,
+    "atraso_mediano_h": null
+   },
+   "lidos": [],
+   "so_apify": 0,
+   "so_coresignal": 0,
+   "nas_duas": 0,
+   "paginas_linkedin_achadas": 415
+  },
+  {
+   "quando": "2026-12-31T03:38:56Z",
+   "agencias_na_lista": 1080,
+   "apify": {
+    "empresas": {
+     "http": 403,
+     "paginas": 74,
+     "erro": "{'error': {'type': 'platform-feature-disabled', 'message': 'Monthly usage hard limit exceeded'}}"
+    },
+    "citacoes_erro": "{'error': {'type': 'platform-feature-disabled', 'message': 'Monthly usage hard limit exceeded'}}",
+    "citacoes": {
+     "http": 403,
+     "buscas": 60,
+     "posts": 0
+    },
+    "perfis_erro": "{'error': {'type': 'platform-feature-disabled', 'message': 'Monthly usage hard limit exceeded'}}",
+    "perfis": {
+     "http": 403,
+     "posts": 0
+    },
+    "publicacoes_erro": "{'error': {'type': 'platform-feature-disabled', 'message': 'Monthly usage hard limit exceeded'}}",
+    "publicacoes": {
+     "http": 403,
+     "paginas": 10,
+     "com_post": [],
+     "posts": 0
+    },
+    "status": "ok",
+    "custo_usd": 0.0,
+    "campanhas": 0,
+    "atraso_mediano_h": null
+   },
+   "coresignal": {
+    "recusas": {
+     "company_post": {
+      "company_name": "403 {'message': 'You cannot consume this service', 'request_id': '73f61a71e7367300d43eb94097f43b5e'}"
+     },
+     "employee_post": {
+      "company_name": "403 {'message': 'You cannot consume this service', 'request_id': '76d4f0767699593fe0d5172d491fac7c'}"
      }
     },
     "ids": 0,
