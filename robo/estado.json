@@ -29,7 +29,7 @@
       "falhas": 0
     },
     "Janela Publicitária": {
-      "falhas": 117
+      "falhas": 118
     },
     "Creativosbr": {
       "url": "https://creativosbr.com.br/feed/",
@@ -52,34 +52,34 @@
       "falhas": 0
     },
     "Adlatina": {
-      "falhas": 117
+      "falhas": 118
     },
     "Merca2.0": {
       "url": "https://www.merca20.com/feed/",
       "falhas": 0
     },
     "Revista Mercado": {
-      "falhas": 117
+      "falhas": 118
     },
     "Latinspots": {
-      "falhas": 117
+      "falhas": 118
     },
     "InformaBTL": {
       "url": "https://www.informabtl.com/feed/",
       "falhas": 0
     },
     "Reason Why": {
-      "falhas": 117
+      "falhas": 118
     },
     "Marketing Directo": {
       "url": "https://www.marketingdirecto.com/feed",
       "falhas": 0
     },
     "PuroMarketing": {
-      "falhas": 117
+      "falhas": 118
     },
     "Control Publicidad": {
-      "falhas": 117
+      "falhas": 118
     },
     "El Publicista": {
       "url": "https://www.elpublicista.es/rss",
@@ -94,30 +94,30 @@
       "falhas": 0
     },
     "Ads of the World": {
-      "falhas": 117
+      "falhas": 118
     },
     "DesignRush News": {
-      "falhas": 117
+      "falhas": 118
     },
     "Ads of Brands": {
-      "falhas": 117
+      "falhas": 118
     },
     "ContentGrip": {
       "url": "https://www.contentgrip.com/feed/",
       "falhas": 0
     },
     "LBB Online": {
-      "falhas": 117
+      "falhas": 118
     },
     "Adworld.ie": {
       "url": "https://www.adworld.ie/feed/",
       "falhas": 0
     },
     "Creative Salon": {
-      "falhas": 117
+      "falhas": 118
     },
     "Creative Review": {
-      "falhas": 117
+      "falhas": 118
     },
     "Decision Marketing": {
       "url": "https://www.decisionmarketing.co.uk/feed/",
@@ -136,7 +136,7 @@
       "falhas": 0
     },
     "The Drum": {
-      "falhas": 117
+      "falhas": 118
     },
     "J'ai un pote dans la com": {
       "url": "https://www.jai-un-pote-dans-la.com/feed/",
@@ -175,17 +175,17 @@
       "falhas": 0
     },
     "Marketech APAC": {
-      "falhas": 117
+      "falhas": 118
     },
     "Marketing-Interactive": {
-      "falhas": 117
+      "falhas": 118
     },
     "MediaNews4U": {
       "url": "https://www.medianews4u.com/feed/",
       "falhas": 0
     },
     "Manifest Media": {
-      "falhas": 117
+      "falhas": 118
     },
     "afaqs": {
       "url": "https://www.afaqs.com/rss",
@@ -420,7 +420,7 @@
       "falhas": 0
     },
     "The Inspiration Room": {
-      "falhas": 93
+      "falhas": 94
     },
     "Campaign Middle East": {
       "url": "https://campaignme.com/feed/",
@@ -431,19 +431,19 @@
       "falhas": 0
     },
     "Ad Age": {
-      "falhas": 93
+      "falhas": 94
     },
     "Campaign UK": {
-      "falhas": 93
+      "falhas": 94
     },
     "AdNews": {
-      "falhas": 93
+      "falhas": 94
     },
     "W&V": {
-      "falhas": 93
+      "falhas": 94
     },
     "Stratégies": {
-      "falhas": 93
+      "falhas": 94
     },
     "fernandovasconcelos.com": {
       "url": "https://fernandovasconcelos.com/feed/",
@@ -1391,14 +1391,14 @@
     "signalcleveland.org": "sem-feed",
     "flamengo.com.br": "sem-feed",
     "gazetadopovo.com.br": "sem-feed",
-    "theobjective.com": "pendente",
-    "lefigaro.fr": "pendente",
-    "actualitte.com": "pendente",
-    "ici.radio-canada.ca": "pendente",
-    "stephanelarue.com": "pendente",
-    "rtl.be": "pendente",
-    "ladepeche.fr": "pendente",
-    "t3n.de": "pendente",
+    "theobjective.com": "sem-feed",
+    "lefigaro.fr": "sem-feed",
+    "actualitte.com": "sem-feed",
+    "ici.radio-canada.ca": "sem-feed",
+    "stephanelarue.com": "sem-feed",
+    "rtl.be": "sem-feed",
+    "ladepeche.fr": "sem-feed",
+    "t3n.de": "sem-feed",
     "ilreporter.it": "pendente",
     "firstonline.info": "pendente",
     "websim.it": "pendente",
@@ -2170,7 +2170,13 @@
     "navarra.okdiario.com": "pendente",
     "bluradio.com": "pendente",
     "20minutos.es": "pendente",
-    "elpilon.com.co": "pendente"
+    "elpilon.com.co": "pendente",
+    "lerugbynistere.fr": "pendente",
+    "ofuxico.com.br": "pendente",
+    "aqui.uai.com.br": "pendente",
+    "gazetaderiopreto.com.br": "pendente",
+    "attheraces.com": "pendente",
+    "sbcnews.co.uk": "pendente"
   },
   "bloqueados_yt": [
     "10d3e9IN9Ds",
@@ -2190,7 +2196,7 @@
       "fim": true
     },
     "Propmark": {
-      "pagina": 433,
+      "pagina": 437,
       "fim": false
     },
     "Grandes Nomes da Propaganda": {
@@ -2206,7 +2212,7 @@
       "fim": true
     },
     "Nosso Meio": {
-      "pagina": 433,
+      "pagina": 437,
       "fim": false
     },
     "ABC da Comunicação": {
@@ -2226,7 +2232,7 @@
       "fim": true
     },
     "Exame": {
-      "pagina": 433,
+      "pagina": 437,
       "fim": false
     },
     "Roastbrief": {
@@ -2254,7 +2260,7 @@
       "fim": false
     },
     "InformaBTL": {
-      "pagina": 433,
+      "pagina": 437,
       "fim": false
     },
     "Reason Why": {
@@ -2274,11 +2280,11 @@
       "fim": false
     },
     "El Publicista": {
-      "pagina": 433,
+      "pagina": 437,
       "fim": false
     },
     "Marketing Dive": {
-      "pagina": 433,
+      "pagina": 437,
       "fim": false
     },
     "Muse by Clios": {
@@ -2298,7 +2304,7 @@
       "fim": false
     },
     "ContentGrip": {
-      "pagina": 433,
+      "pagina": 437,
       "fim": false
     },
     "LBB Online": {
@@ -2330,7 +2336,7 @@
       "fim": true
     },
     "Creative Boom": {
-      "pagina": 433,
+      "pagina": 437,
       "fim": false
     },
     "The Drum": {
@@ -2338,11 +2344,11 @@
       "fim": false
     },
     "J'ai un pote dans la com": {
-      "pagina": 433,
+      "pagina": 437,
       "fim": false
     },
     "CB News": {
-      "pagina": 433,
+      "pagina": 437,
       "fim": false
     },
     "B&T": {
@@ -2350,7 +2356,7 @@
       "fim": true
     },
     "Mediaweek": {
-      "pagina": 433,
+      "pagina": 437,
       "fim": false
     },
     "Mumbrella": {
@@ -2394,11 +2400,11 @@
       "fim": true
     },
     "marketinginsiderreview.com": {
-      "pagina": 421,
+      "pagina": 425,
       "fim": false
     },
     "Adweek": {
-      "pagina": 658,
+      "pagina": 665,
       "fim": false
     },
     "Muse by Clio": {
@@ -2406,11 +2412,11 @@
       "fim": true
     },
     "Clio Awards": {
-      "pagina": 411,
+      "pagina": 415,
       "fim": false
     },
     "Horizont": {
-      "pagina": 456,
+      "pagina": 461,
       "fim": false
     },
     "BBDO": {
@@ -2446,7 +2452,7 @@
       "fim": true
     },
     "JAM": {
-      "pagina": 402,
+      "pagina": 406,
       "fim": false
     },
     "Forsman & Bodenfors": {
@@ -2454,11 +2460,11 @@
       "fim": true
     },
     "thjnk Zürich": {
-      "pagina": 409,
+      "pagina": 413,
       "fim": false
     },
     "Mito": {
-      "pagina": 402,
+      "pagina": 406,
       "fim": false
     },
     "Cohn & Jansen": {
@@ -2566,7 +2572,7 @@
       "fim": true
     },
     "Vault Communications": {
-      "pagina": 403,
+      "pagina": 407,
       "fim": false
     },
     "Luquire": {
@@ -2606,7 +2612,7 @@
       "fim": true
     },
     "Bigeye": {
-      "pagina": 401,
+      "pagina": 405,
       "fim": false
     },
     "The Firm Public Relations": {
@@ -2614,7 +2620,7 @@
       "fim": true
     },
     "KPS3": {
-      "pagina": 401,
+      "pagina": 405,
       "fim": false
     },
     "Noble Studios": {
@@ -2662,17 +2668,17 @@
       "fim": true
     },
     "maridacaterini.it": {
-      "pagina": 53,
+      "pagina": 57,
       "fim": false
     },
     "style.corriere.it": {
-      "pagina": 53,
+      "pagina": 57,
       "fim": false
     }
   },
-  "proxima_busca": 22,
-  "ultima_execucao": "2026-12-31T06:40:17.590478+00:00",
-  "ultimas_novas": 6,
+  "proxima_busca": 28,
+  "ultima_execucao": "2026-12-31T15:23:23.075572+00:00",
+  "ultimas_novas": 4,
   "sem_imagem": [
     "https://bookingagentinfo.com/news/coco-gauff-partners-with-mercedes-benz-on-new-u-s-open-campaign/",
     "https://campaignbrief.co.nz/2026/06/30/end-of-financial-year-is-today-get-a-tax-deductible-portfolio-reel-membership-with-latest-ad-agency-and-production-company-staff-lists-for-new-zealand-australia/",
@@ -7394,6 +7400,7 @@
     "https://propmark.com.br/anunciantes/nova-campanha-da-centauro-celebra-a-cultura-do-futebol-brasileiro-dentro-e-fora-de-campo/",
     "https://propmark.com.br/anunciantes/nova-campanha-da-livelo-aproxima-programa-de-pontos-da-rotina-dos-brasileiros/",
     "https://propmark.com.br/anunciantes/nova-campanha-da-trussardi-traduz-roma-em-enxovais-de-luxo/",
+    "https://propmark.com.br/anunciantes/nubank-faz-releitura-de-classico-da-legiao-urbana-em-novo-filme/",
     "https://propmark.com.br/anunciantes/olx-celebra-16-anos-no-brasil-com-campanha-da-almapbbdo/",
     "https://propmark.com.br/anunciantes/pao-de-acucar-celebra-67-anos-com-campanha-protagonizada-por-clientes-reais/",
     "https://propmark.com.br/anunciantes/pilao-lanca-linha-de-cappuccinos-e-apresenta-campanha-criada-pela-betc-havas/",
@@ -7757,6 +7764,7 @@
     "https://www.contentgrip.com/london-around-every-corner-campaign/",
     "https://www.contentgrip.com/mms-rylan-cinema-prank/",
     "https://www.contentgrip.com/pinterest-microsoft-ai-advertising/",
+    "https://www.contentgrip.com/talkspace-fine-new-year-campaign/",
     "https://www.contentgrip.com/trip-kendall-jenner-dry-january/",
     "https://www.covers.com/industry/dillon-brooks-mocks-lebron-in-new-kalshi-ad-oct-21-2026",
     "https://www.covers.com/industry/draftkings-launches-spin-your-way-campaign-aug-25-2026",
@@ -14081,6 +14089,7 @@
     "https://jai-un-pote-dans-la.com/beats-travis-scott-campagne-dare-to-dream",
     "https://jai-un-pote-dans-la.com/belle-primee-agence-de-publicite-independante-de-lannee",
     "https://jai-un-pote-dans-la.com/bestheim-campagne-affichage-alsace-maetva-chasseurs-lune",
+    "https://jai-un-pote-dans-la.com/betc-campagne-retour-vers-le-present-hce",
     "https://jai-un-pote-dans-la.com/bigard-campagne-tv-2026-plaisir-new-business",
     "https://jai-un-pote-dans-la.com/bigmat-agence-dekuple-campagne-tv",
     "https://jai-un-pote-dans-la.com/blutopia-etendard-la-campagne-de-don-qui-tombe-a-leau",
@@ -14495,14 +14504,17 @@
     "https://marketinginsiderreview.com/falabella-publica-resultados-campana-de-navidad-2023",
     "https://marketinginsiderreview.com/festival-el-ojo-de-iberoamerica-2026-lanza-campana-cierre-de-inscripciones",
     "https://marketinginsiderreview.com/finetwork-estrena-reposicionamiento-de-marca-con-campana-barato-bien",
+    "https://marketinginsiderreview.com/firma-acuerdo-acast-azerion-reforzar-presencia-en-espana",
     "https://marketinginsiderreview.com/fosters-hollywood-estrena-campana-tres-nuevas-variedades-sandwiches",
     "https://marketinginsiderreview.com/fosters-hollywood-lanza-campana-regreso-coca-cola-a-su-carta",
+    "https://marketinginsiderreview.com/fosters-hollywood-lanza-campana-tonterias-del-siglo-xxi-con-pablo-lluch",
     "https://marketinginsiderreview.com/fotocasa-lleva-camion-mudanza-barbie-el-corte-ingles-castellana",
     "https://marketinginsiderreview.com/fundacio-albert-bosch-lanza-campana-el-fichaje-que-nos-falta",
     "https://marketinginsiderreview.com/fundacion-affinity-lanza-campana-papel-animales-salud-mental-personas",
     "https://marketinginsiderreview.com/fundacion-global-nature-lanza-campana-la-naturaleza-es-sabia-aprendamos-de-ella",
     "https://marketinginsiderreview.com/fundacion-secretariado-gitano-elige-sra-rushmore-para-campana-sensibilizacion-sobre-educacion",
     "https://marketinginsiderreview.com/ginos-reposiciona-su-marca-con-la-campana-uno-de-los-tuyos",
+    "https://marketinginsiderreview.com/go-bravo-mexico-estrena-campana-cree-en-ti",
     "https://marketinginsiderreview.com/go-fit-lanza-campana-cuando-tu-cuerpo-se-mueve-tu-descansas",
     "https://marketinginsiderreview.com/google-incorpora-modelos-gemini-a-campanas-performance-max",
     "https://marketinginsiderreview.com/grafton-lanza-campana-exfingidores-para-atraer-talento",
@@ -14583,6 +14595,7 @@
     "https://marketinginsiderreview.com/mercado-libre-lanza-su-campana-de-navidad-2025-algo-que-si-llega",
     "https://marketinginsiderreview.com/mercado-libre-y-portal-inmobiliario-estrenan-campana-amor-a-primera-visita",
     "https://marketinginsiderreview.com/mercado-libre-y-samsung-lanzan-campana-smart-week-2025",
+    "https://marketinginsiderreview.com/mercado-livre-brasil-estrena-campana-veryficado-joel-santana",
     "https://marketinginsiderreview.com/merchandising-textil-cuatro-senales-para-saber-si-una-campana-ha-sido-util",
     "https://marketinginsiderreview.com/meta-presenta-nuevas-herramientas-publicitarias-basadas-en-inteligencia-artificial",
     "https://marketinginsiderreview.com/mgid-lanza-solucion-publicitaria-mgid-ads-con-inteligencia-artificial",
@@ -15342,6 +15355,7 @@
     "https://propmark.com.br/anunciantes/byd-destaca-economia-do-dolphin-mini-em-campanha-milionarios",
     "https://propmark.com.br/anunciantes/byd-se-inspira-no-viral-30-contra-1-em-campanha-do-song-pro-flex",
     "https://propmark.com.br/anunciantes/ca-chega-aos-50-anos-no-brasil-entre-moda-publicidade-e-memoria-afetiva",
+    "https://propmark.com.br/anunciantes/camila-pitanga-estrela-campanha-ria-com-alma-da-riachuelo",
     "https://propmark.com.br/anunciantes/campanha",
     "https://propmark.com.br/anunciantes/campanha-da-betc-havas-conecta-lor-e-aluf-no-spfw",
     "https://propmark.com.br/anunciantes/campanha-da-gomes-da-costa-apresenta-o-macarrao-com-atum-como-solucao",
@@ -16560,6 +16574,8 @@
     "https://www.informabtl.com/one-bad-campaign-can-erase-years-of-brand-equity-what-good-good-lost-in-just-days",
     "https://www.informabtl.com/walmart-cut-prices-on-11000-products-but-store-traffic-slowed-as-its-ad-business-surged-43",
     "https://www.maridacaterini.it/docu-film/497506-quei-due-film-trama-cast-finale-dove-girato.html",
+    "https://www.maridacaterini.it/film-commedia/398089-tramite-amicizia-film-trama-attori-cast-finale-dove-girato-location.html",
+    "https://www.maridacaterini.it/film-commedia/495896-innamorarsi-e-altre-pessime-idee-film-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-commedia/496352-ricchi-da-morire-delitti-in-famiglia-film-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-commedia/496418-nel-tepore-del-ballo-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-commedia/497507-guarding-stars-film-trama-cast-finale-dove-girato.html",
@@ -16570,6 +16586,7 @@
     "https://www.maridacaterini.it/film-commedia/498952-terapia-di-famiglia-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-drammatici/429727-eliminators-senza-regole-film-trama-attori-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-drammatici/448692-the-bikeriders-film-trama-attori-cast-finale-dove-girato-location-2.html",
+    "https://www.maridacaterini.it/film-drammatici/495950-santa-lucia-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-drammatici/496013-il-silenzio-degli-altri-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-drammatici/496401-falcon-film-trama-marco-bellocchio-vita-sergio-marchionne-cast.html",
     "https://www.maridacaterini.it/film-drammatici/496843-savage-dog-il-selvaggio-film-trama-cast-finale-dove-girato.html",
@@ -16579,11 +16596,14 @@
     "https://www.maridacaterini.it/film-drammatici/498208-il-bambino-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-drammatici/498564-secrets-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-horror/439586-abandoned-la-fattoria-maledetta-film-cast-finale-dove-girato.html",
+    "https://www.maridacaterini.it/film-horror/495787-dark-harvest-film-trama-cast-finale-dove-girato.html",
+    "https://www.maridacaterini.it/film-horror/495949-resident-evil-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-horror/498708-omen-lorigine-del-presagio-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-horror/498783-werewolves-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-horror/498954-the-front-room-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-horror/499400-late-night-with-devil-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-in-tv/475424-come-fratelli-film-trama-cast-finale-dove-girato.html",
+    "https://www.maridacaterini.it/film-in-tv/495788-wicked-parte-2-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-in-tv/496065-the-mongoose-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-in-tv/496196-flavia-de-luce-una-detective-geniale-film-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-in-tv/496306-possible-love-film-trama-cast-finale-dove-girato.html",
@@ -16641,6 +16661,9 @@
     "https://www.maridacaterini.it/film-thriller/499270-nome-altri-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/intrattenimento-televisivo-programmi-canali-tv/496045-bellama-pierluigi-diaco-intervista-alberto-ravagnani-polemiche.html",
     "https://www.maridacaterini.it/news-televisione-novita-programmi-tv-ultime-notizie-programmazione/499011-la-programmazione-tv-dei-film-cult-delle-feste-tutti-i-titoli.html",
+    "https://www.maridacaterini.it/programmazione-tv/495847-stasera-in-tv-domenica-1-novembre-2026-cosa-vedere-guida-tv.html",
+    "https://www.maridacaterini.it/programmazione-tv/495899-stasera-in-tv-lunedi-2-novembre-2026-cosa-vedere-guida-tv.html",
+    "https://www.maridacaterini.it/programmazione-tv/495952-stasera-in-tv-martedi-3-novembre-2026-cosa-vedere-guida-tv.html",
     "https://www.maridacaterini.it/programmazione-tv/496015-stasera-in-tv-mercoledi-4-novembre-2026-cosa-vedere-guida-tv.html",
     "https://www.maridacaterini.it/programmazione-tv/496066-stasera-in-tv-giovedi-5-novembre-2026-cosa-vedere-guida-tv.html",
     "https://www.maridacaterini.it/programmazione-tv/496120-stasera-in-tv-venerdi-6-novembre-2026-cosa-vedere-guida-tv.html",
