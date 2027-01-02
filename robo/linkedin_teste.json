@@ -1084,9 +1084,9 @@
    "Colony": 1
   },
   "pos": {
-   "apify_empresas": 641,
-   "apify_buscas": 883,
-   "coresignal": 641
+   "apify_empresas": 791,
+   "apify_buscas": 943,
+   "coresignal": 791
   },
   "cs_filtro": {
    "company_post": "company_name",
@@ -1130,453 +1130,6 @@
   }
  },
  "rodadas": [
-  {
-   "quando": "2026-11-26T20:06:47Z",
-   "agencias_na_lista": 1021,
-   "apify": {
-    "empresas": {
-     "http": 201,
-     "paginas": 130,
-     "posts": 236,
-     "agencias_com_post": 74
-    },
-    "amostra": [
-     {
-      "type": "post",
-      "id": "7531355317499072512",
-      "linkedinUrl": "https://www.linkedin.com/posts/stephanie-ramos-057b9764_zambezi-is-growing-weve-just-opened-up-activity-7531050785929875458-wzOu",
-      "content": "Zambezi is growing! We've just opened up another role within Scale for a Media Supervisor – come and join our team! https://lnkd.in/gY2-dhu7",
-      "contentAttributes": [
-       {
-        "start": 0,
-        "length": 7,
-        "type": "COMPANY_NAME",
-        "hyperlink": "https://www.linkedin.com/company/932253/",
-        "textLink": null,
-        "company": {
-         "id": "932253",
-         "name": "Zambezi",
-         "linkedinUrl": "https://www.linkedin.com/company/932253/"
-        }
-       },
-       {
-        "start": 116,
-        "length": 24,
-        "type": "TEXT_LINK",
-        "hyperlink": null,
-        "textLink": "https://lnkd.in/gY2-dhu7"
-       }
-      ],
-      "author": {
-       "id": "ACoAAA2zjIMBfQIR9Bj6P7N-wW-BZAPyFkcW_Ow",
-       "universalName": null,
-       "publicIdentifier": "stephanie-ramos-057b9764",
-       "type": "profile",
-       "name": "Stephanie Ramos",
-       "linkedinUrl": "https://www.linkedin.com/in/stephanie-ramos-057b9764?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA2zjIMBfQIR9Bj6P7N-wW-BZAPyFkcW_Ow",
-       "info": "Head of People and Operations, Zambezi",
-       "website": null,
-       "websiteLabel": null,
-       "avatar": {
-        "url": "https://media.licdn.com/dms/image/v2/D5635AQGzGoCsh_6Suw/profile-framedphoto-shrink_800_800/B56aGzLbllIAAY-/0/1794007481053?e=1796331600&v=beta&t=UtiDtolaM0kv83FHq4UVVeI8d0G3wvbzMCWJbYK_zuM",
-        "width": 800,
-        "height": 800
-       },
-       "urn": "229870723",
-       "profileId": "ACoAAA2zjIMBfQIR9Bj6P7N-wW-BZAPyFkcW_Ow"
-      },
-      "postedAt": {
-       "timestamp": 1795615033507,
-       "date": "2026-11-25T13:57:13.507Z",
-       "postedAgoShort": "2d",
-       "postedAgoText": "2 days ago • Visible to anyone on or off LinkedIn"
-      },
-      "postImages": [],
-      "job": {
-       "title": "Media Supervisor  ",
-       "linkedinUrl": "https://www.linkedin.com/jobs/view/4494084177/?refId=SnxhuCdL7DE%2Feebrt74kSg%3D%3D&trackingId=SnxhuCdL7DE%2Feebrt74kSg%3D%3D",
-       "location": "Los Angeles Metropolitan Area (Hybrid)",
-       "subtitle": "Job by Zambezi",
-       "logoUrl": "https://media.licdn.com/dms/image/v2/D560BAQEDfzvX7qICCQ/company-logo_400_400/B56Z.PvsvPKkAU-/0/1784823073999/zmbz_logo?e=1797465600&v=beta&t=5XLYK4D55lK-HgUQP3o6SUeECyuH_ZCqbErlhrKwhKg",
-       "buttonText": "View job",
-       "buttonTip": "View job"
-      },
-      "repostedBy": {
-       "name": "Zambezi",
-       "publicIdentifier": null,
-       "universalName": "zmbz",
-       "linkedinUrl": "https://www.linkedin.com/company/zmbz/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A932253"
-      },
-      "repostedAt": {
-       "timestamp": 1795615033507,
-       "date": "2026-11-25T13:57:13.507Z"
-      },
-      "socialContent": {
-       "hideShareAction": true,
-       "hideSendAction": true,
-       "trustInterventionBanner": null,
-       "shareUrl": "https://www.linkedin.com/posts/stephanie-ramos-057b9764_zambezi-is-growing-weve-just-opened-up-activity-7531050785929875458-wzOu?"
-      },
-      "comments": [],
-      "header": {
-       "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7531355317499072512?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7531355317499072512%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=SnxhuCdL7DE%2Feebrt74kSg%3D%3D",
-       "imageLink": "https://www.linkedin.com/company/zmbz/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A932253",
-       "text": "Zambezi reposted this"
-      },
-      "entityId": "7531355317499072512",
-      "shareUrn": "urn:li:share:7531050785208602625",
-      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7531050785208602625",
-      "engagement": {
-       "id": "7531050785929875458",
-       "likes": 17,
-       "comments": 4,
-       "shares": 3,
-       "reactions": [
-        {
-         "type": "LIKE",
-         "count": 15
-        },
-        {
-         "type": "PRAISE",
-         "count": 1
-        },
-        {
-         "type": "APPRECIATION",
-         "count": 1
-        }
-       ]
-      },
-      "reactionIds": [],
-      "commentIds": [],
-      "query": {
-       "sortBy": "date",
-       "page": "1",
-       "targetUrl": "https://www.linkedin.com/company/zmbz/",
-       "sessionId": "97ad44d7-2750-429c-bd3a-9b6a9bcb0592"
-      }
-     }
-    ],
-    "amostra_citacao": [
-     {
-      "type": "post",
-      "id": "7531419549305475072",
-      "linkedinUrl": "https://www.linkedin.com/posts/jasneekchugh_databricks-dataaisummit-genai-activity-7531419549305475072-zUfd",
-      "content": "Last week I was back at the Databricks Data + AI World Tour in NYC. It was my second year, and it was interesting to see how much the conversation has changed.\n \nLast year most of the talk was about what AI could do. This year it was about whether you can trust what it tells you.\n \nThat came through most clearly in the hands-on Genie code workshop. We built a Genie agent on Lakehouse data so business users can ask questions in plain English and get answers on their own. Getting it to answer was the easy part. Getting it to answer correctly comes down to how well you've defined your business: your metrics, your terms, what \"revenue\" or \"conversion\" actually means at your company. Once that's grounded, the answers hold up.\n \nIf you've worked in analytics, you know how many hours go into reconciling two dashboards that show different numbers for the same thing. That's the problem this goes after.\n\nThe other session I was looking forward to was on agentic advertising, with panelists from \nPublicis Groupe, FOX Advertising, Horizon Media. Since I work in marketing analytics, this one hit close to home.\n \nOne example stuck with me. Media buying, even today, still runs heavily on phone calls and spreadsheets. On stage they walked through a buyer agent and a seller agent negotiating a real linear TV deal on Databricks. That's already happening.\n \nWhat I appreciated more was how measured everyone was about it. Nobody was pitching \"let the agents run everything.\" Publicis Groupe talked about deliberately holding agents back until governance, compliance and the ability to stop a campaign quickly are solved. FOX described a trust ladder I really liked: agents start as assistants doing the boring work, become coworkers once they're reliable, and only later become advisors. They advise people. They don't replace them.\n\nMy main takeaway: models are becoming a commodity. The teams that win will be the ones with clean, governed data and shared definitions underneath their AI.\n \nI've been working on Databricks a lot more in my day-to-day lately, and this event made me even more sure that this is the direction I want to keep growing in.\n \nCurious to hear from others: if you've tried Genie or built agents on your data, what was harder, the tech or getting everyone to agree on the definitions?\n\n#Databricks #DataAISummit #GenAI #AgenticAI #DataEngineering #AnalyticsEngineering #Genie #AdTech #MarketingAnalytics #DataGovernance",
-      "contentAttributes": [
-       {
-        "start": 28,
-        "length": 10,
-        "type": "COMPANY_NAME",
-        "hyperlink": "https://www.linkedin.com/company/3477522/",
-        "textLink": null,
-        "company": {
-         "id": "3477522",
-         "name": "Databricks",
-         "linkedinUrl": "https://www.linkedin.com/company/3477522/"
-        }
-       },
-       {
-        "start": 1000,
-        "length": 15,
-        "type": "COMPANY_NAME",
-        "hyperlink": "https://www.linkedin.com/company/468160/",
-        "textLink": null,
-        "company": {
-         "id": "468160",
-         "name": "Publicis Groupe",
-         "linkedinUrl": "https://www.linkedin.com/company/468160/"
-        }
-       },
-       {
-        "start": 1017,
-        "length": 15,
-        "type": "COMPANY_NAME",
-        "hyperlink": "https://www.linkedin.com/company/42878808/",
-        "textLink": null,
-        "company": {
-         "id": "42878808",
-         "name": "FOX Advertising",
-         "linkedinUrl": "https://www.linkedin.com/company/42878808/"
-        }
-       },
-       {
-        "start": 1034,
-        "length": 13,
-        "type": "COMPANY_NAME",
-        "hyperlink": "https://www.linkedin.com/company/15637/",
-        "textLink": null,
-        "company": {
-         "id": "15637",
-         "name": "Horizon Media",
-         "linkedinUrl": "https://www.linkedin.com/company/15637/"
-        }
-       },
-       {
-        "start": 1477,
-        "length": 15,
-        "type": "COMPANY_NAME",
-        "hyperlink": "https://www.linkedin.com/company/468160/",
-        "textLink": null,
-        "company": {
-         "id": "468160",
-         "name": "Publicis Groupe",
-         "linkedinUrl": "https://www.linkedin.com/company/468160/"
-        }
-       }
-      ],
-      "author": {
-       "id": "ACoAACHKKrUBnDSGagMUJcWZbsMguB3lJUFQ-jo",
-       "universalName": null,
-       "publicIdentifier": "jasneekchugh",
-       "type": "profile",
-       "name": "Jasneek Singh Chugh",
-       "linkedinUrl": "https://www.linkedin.com/in/jasneekchugh?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACHKKrUBnDSGagMUJcWZbsMguB3lJUFQ-jo",
-       "info": "Data @ Epsilon (Publicis Groupe) | Marketing Analytics | Business Insights | Data-Driven Decision Making | Tableau and AWS certified | Databricks, SAS, Python, SQL",
-       "website": null,
-       "websiteLabel": null,
-       "avatar": {
-        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFaSZwceWRNgg/profile-displayphoto-shrink_800_800/B4EZZWI1RYGYAc-/0/1745201878517?e=1797465600&v=beta&t=N484l2BAah9sE9B67WuAabxXQ_rhSV2ZFeGj9bxALAk",
-        "width": 800,
-        "height": 800
-       },
-       "urn": "566897333",
-       "profileId": "ACoAACHKKrUBnDSGagMUJcWZbsMguB3lJUFQ-jo"
-      },
-      "postedAt": {
-       "timestamp": 1795630347563,
-       "date": "2026-11-25T18:12:27.563Z",
-       "postedAgoShort": "1d",
-       "postedAgoText": "1 day ago • Visible to anyone on or off LinkedIn"
-      },
-      "postImages": [
-       {
-        "url": "https://media.licdn.com/dms/image/v2/D5622AQGXUR0KtubdZw/feedshare-image-high-res/B56aIT6JqYG4AU-/0/1795630342221?e=1797465600&v=beta&t=Md_IsQgVLZOWpBnLlPQ9dbBmdIubrSuKdXbnQTntv8g",
-        "width": 1340,
-        "height": 1536
-       },
-       {
-        "url": "https://media.licdn.com/dms/image/v2/D5622AQEoVT7nwphuPw/feedshare-shrink_1280/B56aIT6JUQHMAI-/0/1795630339618?e=1797465600&v=beta&t=dmgLoLB1C7q0dOxP_OaPzGAModwy0icWZvLHXYPawyo",
-        "width": 1269,
-        "height": 952
-       },
-       {
-        "url": "https://media.licdn.com/dms/image/v2/D5622AQGNXwjyW_4lXg/feedshare-image-high-res/B56aIT6KIUKsAQ-/0/1795630342938?e=1797465600&v=beta&t=_g9N4BnRtwCcj_nfdm9vBtJxBWNczVmogaC1Nhcu1XU",
-        "width": 1269,
-        "height": 952
-       }
-      ],
-      "socialContent": {
-       "trustInterventionBanner": null,
-       "shareUrl": "https://www.linkedin.com/posts/jasneekchugh_databricks-dataaisummit-genai-activity-7531419549305475072-zUfd?"
-      },
-      "comments": [],
-      "header": {
-       "text": null
-      },
-      "entityId": "7531419549305475072",
-      "shareUrn": "urn:li:ugcPost:7531419546226941952",
-      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531419546226941952",
-      "engagement": {
-       "id": "7531419546226941952",
-       "likes": 23,
-       "comments": 0,
-       "shares": 0,
-       "reactions": [
-        {
-         "type": "LIKE",
-         "count": 21
-        },
-        {
-         "type": "PRAISE",
-         "count": 2
-        }
-       ]
-      },
-      "reactions": [],
-      "reactionIds": [],
-      "commentIds": [],
-      "query": {
-       "sortBy": "date",
-       "page": 1,
-       "search": "campaign",
-       "postedLimit": "week",
-       "authorsCompany": [
-        "Archer Troy",
-        "Teran\\TBWA",
-        "Elefante",
-        "360i",
-        "iCrossing",
-        "Merkle",
-        "Epsilon",
-        "Razorfish",
-        "SapientRazorfish",
-        "Critical Mass"
-       ]
-      }
-     }
-    ],
-    "citacoes": {
-     "http": 201,
-     "buscas": 60,
-     "posts": 75
-    },
-    "perfis": {
-     "http": 201,
-     "posts": 15
-    },
-    "publicacoes": {
-     "http": 201,
-     "paginas": 14,
-     "com_post": [
-      "Adweek",
-      "B9",
-      "Campaign Brief",
-      "Clube de Criação",
-      "Contagious",
-      "Meio & Mensagem",
-      "Mumbrella",
-      "Propmark",
-      "The Drum"
-     ],
-     "posts": 67
-    },
-    "status": "ok",
-    "custo_usd": 1.1,
-    "campanhas_por_tipo": {
-     "empresa": 3,
-     "funcionario": 11,
-     "curador": 10,
-     "publicacao": 4
-    },
-    "campanhas": 27,
-    "atraso_mediano_h": 35.5
-   },
-   "coresignal": {
-    "ids": 6,
-    "agencias": 150,
-    "amostra": [
-     {
-      "id": 7529417360034713600,
-      "url": "https://es.linkedin.com/posts/emprendevalor_factoring-factoringconelestado-mype-activity-7529417360034713600-tzyw",
-      "company_id": 29769823,
-      "company_source_id": 10890281,
-      "company_name": "EMPRENDE VALOR",
-      "company_url": "https://pe.linkedin.com/company/emprendevalor",
-      "company_headline": null,
-      "company_logo_url": "https://media.licdn.com/dms/image/v2/C4E0BAQGtXy3xx2k1mA/company-logo_100_100/company-logo_100_100/0/1631358330639?e=2147483647&v=beta&t=laQ8janvx9F0EJWrKplROnfXj3anIhfP32DZhMjeexo",
-      "company_posts_count": 0,
-      "follower_count": 1839,
-      "date_published": "2026-11-24",
-      "created_at": "2026-11-24 01:38:53",
-      "deleted": 0,
-      "updated_at": "2026-11-24 01:38:53",
-      "processed_at": "2026-11-25 00:49:46",
-      "received_at": "2026-11-24 01:38:58",
-      "article_body": "¡Emprende Valor en vivo!\n\n“FACTORING CON EL ESTADO”\nEl Estado peruano es uno de los principales compradores del país, pero sus plazos de pago pueden llegar a 30, 60, 90 o incluso 120 días. Frente a esta realidad, el Ministerio de la Producción viene impulsando el factoring con entidades públicas. Pero, ¿cómo va a funcionar este financiamiento?, ¿las entidades públicas pagarán a tiempo?, ¿qué dicen las empresas de factoring?\n\nInvitados\t: Maria Luisa Mori, CEO de Credigob y Fredy Garavito, Co-Founder & COO de Credigob\nEntrevista\t: Pedro Angel Torres Guzmán, Director de EMPRENDE VALOR \nDía\t\t: Lunes 23/11/26\nHora :\n•\tLima, Perú : 7pm.\n•\tCiudad de México, México : 6pm.\n\nTRANSMISION:\n• Canal Youtube\nhttps://lnkd.in/dfSV2MnM\n• Página Facebook\nhttps://lnkd.in/eHXBM45 \n• Página de Linkedin\nhttps://lnkd.in/dESN6Xe5\t\n\n#Factoring #FactoringConElEstado #MYPE #MYPESPeru #FinanciamientoEmpresarial #LiquidezEmpresarial #CapitalDeTrabajo #ProveedoresDelEstado #ComprasPublicas #FinanzasParaEmpresas #EmprendedoresPeruanos #EmpresariosPeruanos #PRODUCE #EmprendeValor #DesarrolloEmpresarial #credigob #marialuismori #empresas #empresarios #financiamientos #peru",
-      "image_url": null,
-      "hashtags": [
-       "#Factoring",
-       "#FactoringConElEstado",
-       "#MYPE",
-       "#MYPESPeru",
-       "#FinanciamientoEmpresarial",
-       "#LiquidezEmpresarial",
-       "#CapitalDeTrabajo",
-       "#ProveedoresDelEstado",
-       "#ComprasPublicas",
-       "#FinanzasParaEmpresas",
-       "#EmprendedoresPeruanos",
-       "#EmpresariosPeruanos",
-       "#PRODUCE",
-       "#EmprendeValor",
-       "#DesarrolloEmpresarial",
-       "#credigob",
-       "#marialuismori",
-       "#empresas",
-       "#empresarios",
-       "#financiamientos",
-       "#peru"
-      ],
-      "mentions": [
-       {
-        "full_name": "Maria Luisa Mori",
-        "url": "https://pe.linkedin.com/in/marialuisamori"
-       },
-       {
-        "full_name": "Credigob",
-        "url": "https://pe.linkedin.com/company/credigob"
-       },
-       {
-        "full_name": "Fredy Garavito",
-        "url": "https://pe.linkedin.com/in/fredygaravito"
-       },
-       {
-        "full_name": "Credigob",
-        "url": "https://pe.linkedin.com/company/credigob"
-       },
-       {
-        "full_name": "Pedro Angel Torres Guzmán",
-        "url": "https://pe.linkedin.com/in/pedro-a-torres-guzm%C3%A1n"
-       },
-       {
-        "full_name": "EMPRENDE VALOR",
-        "url": "https://pe.linkedin.com/company/emprendevalor"
-       }
-      ],
-      "reaction_count": 11,
-      "comment_count": 1,
-      "comments": [
-       {
-        "full_name": "Johan García Cervantes",
-        "headline": null,
-        "profile_url": "https://pe.linkedin.com/in/jgarciacervantes",
-        "body": "Estamos ayudando a muchas MIPYMES a tener inclusión financiera a través de sus licitaciones con el estado. Este es un LIVE que todo proveedor del estado debe ver🙌",
-        "reaction_count": 1,
-        "date_published": "2026-11-23",
-        "created_at": "2026-11-24 01:38:53",
-        "updated_at": "2026-11-24 01:38:53",
-        "deleted": 0
-       }
-      ],
-      "reshared_post": null
-     },
-     {
-      "id": 7530782244416786432,
-      "url": "https://www.linkedin.com/posts/sor-inc_add-continuous-level-to-your-magnetic-activity-7530782244416786432-9Ib-",
-      "company_id": 4695335,
-      "company_source_id": 130005,
-      "company_name": "SOR Controls Group",
-      "company_url": "https://www.linkedin.com/company/sor-inc",
-      "company_headline": null,
-      "company_logo_url": "https://media.licdn.com/dms/image/v2/D560BAQGxTMCp4HBM3w/company-logo_100_100/B56aDuHWTyHQAI-/0/1790701299158/sor_inc_logo?e=2147483647&v=beta&t=6cezsGdtKW7bPtajZhuELezPUhi8a645DVRRGwWXuSc",
-      "company_posts_count": 0,
-      "follower_count": 4073,
-      "date_published": "2026-11-24",
-      "created_at": "2026-11-25 01:47:42",
-      "deleted": 0,
-      "updated_at": "2026-11-25 01:47:42",
-      "processed_at": "2026-11-26 00:48:54",
-      "received_at": "2026-11-25 01:47:42",
-      "article_body": "📏 Add continuous level to your magnetic level indicator without shutting down the process.\n\nIn sugarcane processing, the steam boiler sits at the heart of the facility. It drives the cane mills, the evaporators, the clarifiers and sometimes electrical generators. Some of these mills date back 100 years or more, and level control in the boiler is critical for safety, efficiency and profitability.\n\nA sugar mill controlled water level in its steam drum with three differential pressure transmitters in two of three voting logic. The team wanted a second continuous level technology to serve as a redundancy to the DP cells, one they could integrate into the control system. The mill already had an SOR 1100 Series Magnetic Level Indicator installed as a redundant visual indicator to the sight glass required by boiler code.\n\nSOR proposed the new SOR Measurement and Control 1310 Magnetostrictive Level Transmitter. The SOR 1310 uses the magnetic field from the float already inside the MLI to determine process level and outputs a 4-20 mA signal.\n\nInstallation took two people.\n\n🔩 Mount the transmitter flush to the side of the MLI with two stainless steel hose clamps\n🧱 Add an insulation pad to protect the transmitter from the 210°F process temperature\n🔌 Make a two-wire hookup to the dual compartment housing on the transmitter head\n🚫 Close no valves and shut down no process\n\nThe SOR 1310 started reading level as soon as it was wired. The control room set up the signal for operations to display. SOR asked the mill to trend the SOR 1310 against its DP cells. Over one week, both trend lines coincided, which showed the transmitter tracked boiler level correctly.\n\nWhat the SOR 1310 brings to your level loop:\n🎯 ±0.032 inch (±0.813 mm) accuracy, with measurement ranges up to 20 feet (6.1 m)\n🔀 Top level and interface level measurement\n📡 4-20 mA analog output with HART digital output\n🔧 Quick-Cal function for simple recalibration\n🖥️ Local LCD display\n🧰 Non-ferrous mounts for easy installation or removal on an MLI, with direct insertion available for various tank applications\n🛡️ Two year warranty\n\nThink about the vessel where one level reading is not enough. A second continuous technology, installed without a shutdown, gives you a cross-check against your current loop.\n\nRead the application note:\nhttps://hubs.la/Q04G49mg0\n\nSee the 1310 specifications: https://hubs.la/Q04G49p-0\nRequest a quote for your application: https://hubs.la/Q04G49p_0",
-      "image_url": "https://media.licdn.com/dms/image/v2/D5610AQEhJ6W3TE5WeA/image-shrink_1280/B56aIK2i1TIAAY-/0/1795478400653?e=2147483647&v=beta&t=he7K5sh6yXQeaPwIpsFPQMJyCWdzFKA3jQDxG5kqwQ4",
-      "hashtags": [],
-      "mentions": [],
-      "reaction_count": 8,
-      "comment_count": 0,
-      "comments": [],
-      "reshared_post": null
-     }
-    ],
-    "status": "ok",
-    "creditos": 6,
-    "campanhas": 0,
-    "atraso_mediano_h": null
-   },
-   "so_apify": 27,
-   "so_coresignal": 0,
-   "nas_duas": 0,
-   "paginas_linkedin_achadas": 247
-  },
   {
    "quando": "2026-11-27T04:57:21Z",
    "agencias_na_lista": 1021,
@@ -8323,7 +7876,6 @@
     "campanhas": 0,
     "atraso_mediano_h": null
    },
-   "lidos": [],
    "so_apify": 0,
    "so_coresignal": 0,
    "nas_duas": 0,
@@ -8422,6 +7974,60 @@
      },
      "employee_post": {
       "company_name": "403 {'message': 'You cannot consume this service', 'request_id': '067dc633d80a6e664aae02799e25703f'}"
+     }
+    },
+    "ids": 0,
+    "agencias": 150,
+    "status": "ok",
+    "creditos": 0,
+    "campanhas": 0,
+    "atraso_mediano_h": null
+   },
+   "lidos": [],
+   "so_apify": 0,
+   "so_coresignal": 0,
+   "nas_duas": 0,
+   "paginas_linkedin_achadas": 415
+  },
+  {
+   "quando": "2027-01-02T03:22:16Z",
+   "agencias_na_lista": 1080,
+   "apify": {
+    "empresas": {
+     "http": 403,
+     "paginas": 65,
+     "erro": "{'error': {'type': 'platform-feature-disabled', 'message': 'Monthly usage hard limit exceeded'}}"
+    },
+    "citacoes_erro": "{'error': {'type': 'platform-feature-disabled', 'message': 'Monthly usage hard limit exceeded'}}",
+    "citacoes": {
+     "http": 403,
+     "buscas": 60,
+     "posts": 0
+    },
+    "perfis_erro": "{'error': {'type': 'platform-feature-disabled', 'message': 'Monthly usage hard limit exceeded'}}",
+    "perfis": {
+     "http": 403,
+     "posts": 0
+    },
+    "publicacoes_erro": "{'error': {'type': 'platform-feature-disabled', 'message': 'Monthly usage hard limit exceeded'}}",
+    "publicacoes": {
+     "http": 403,
+     "paginas": 10,
+     "com_post": [],
+     "posts": 0
+    },
+    "status": "ok",
+    "custo_usd": 0.0,
+    "campanhas": 0,
+    "atraso_mediano_h": null
+   },
+   "coresignal": {
+    "recusas": {
+     "company_post": {
+      "company_name": "403 {'message': 'You cannot consume this service', 'request_id': '4085985278b6df6beaf1856cbf3d923b'}"
+     },
+     "employee_post": {
+      "company_name": "403 {'message': 'You cannot consume this service', 'request_id': '2af64e6617a24e227103dd138616645d'}"
      }
     },
     "ids": 0,
