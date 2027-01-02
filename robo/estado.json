@@ -29,7 +29,7 @@
       "falhas": 0
     },
     "Janela Publicitária": {
-      "falhas": 122
+      "falhas": 123
     },
     "Creativosbr": {
       "url": "https://creativosbr.com.br/feed/",
@@ -52,34 +52,34 @@
       "falhas": 0
     },
     "Adlatina": {
-      "falhas": 122
+      "falhas": 123
     },
     "Merca2.0": {
       "url": "https://www.merca20.com/feed/",
       "falhas": 0
     },
     "Revista Mercado": {
-      "falhas": 122
+      "falhas": 123
     },
     "Latinspots": {
-      "falhas": 122
+      "falhas": 123
     },
     "InformaBTL": {
       "url": "https://www.informabtl.com/feed/",
       "falhas": 0
     },
     "Reason Why": {
-      "falhas": 122
+      "falhas": 123
     },
     "Marketing Directo": {
       "url": "https://www.marketingdirecto.com/feed",
       "falhas": 0
     },
     "PuroMarketing": {
-      "falhas": 122
+      "falhas": 123
     },
     "Control Publicidad": {
-      "falhas": 122
+      "falhas": 123
     },
     "El Publicista": {
       "url": "https://www.elpublicista.es/rss",
@@ -94,30 +94,30 @@
       "falhas": 0
     },
     "Ads of the World": {
-      "falhas": 122
+      "falhas": 123
     },
     "DesignRush News": {
-      "falhas": 122
+      "falhas": 123
     },
     "Ads of Brands": {
-      "falhas": 122
+      "falhas": 123
     },
     "ContentGrip": {
       "url": "https://www.contentgrip.com/feed/",
       "falhas": 0
     },
     "LBB Online": {
-      "falhas": 122
+      "falhas": 123
     },
     "Adworld.ie": {
       "url": "https://www.adworld.ie/feed/",
       "falhas": 0
     },
     "Creative Salon": {
-      "falhas": 122
+      "falhas": 123
     },
     "Creative Review": {
-      "falhas": 122
+      "falhas": 123
     },
     "Decision Marketing": {
       "url": "https://www.decisionmarketing.co.uk/feed/",
@@ -136,7 +136,7 @@
       "falhas": 0
     },
     "The Drum": {
-      "falhas": 122
+      "falhas": 123
     },
     "J'ai un pote dans la com": {
       "url": "https://www.jai-un-pote-dans-la.com/feed/",
@@ -175,17 +175,17 @@
       "falhas": 0
     },
     "Marketech APAC": {
-      "falhas": 122
+      "falhas": 123
     },
     "Marketing-Interactive": {
-      "falhas": 122
+      "falhas": 123
     },
     "MediaNews4U": {
       "url": "https://www.medianews4u.com/feed/",
       "falhas": 0
     },
     "Manifest Media": {
-      "falhas": 122
+      "falhas": 123
     },
     "afaqs": {
       "url": "https://www.afaqs.com/rss",
@@ -420,7 +420,7 @@
       "falhas": 0
     },
     "The Inspiration Room": {
-      "falhas": 98
+      "falhas": 99
     },
     "Campaign Middle East": {
       "url": "https://campaignme.com/feed/",
@@ -431,19 +431,19 @@
       "falhas": 0
     },
     "Ad Age": {
-      "falhas": 98
+      "falhas": 99
     },
     "Campaign UK": {
-      "falhas": 98
+      "falhas": 99
     },
     "AdNews": {
-      "falhas": 98
+      "falhas": 99
     },
     "W&V": {
-      "falhas": 98
+      "falhas": 99
     },
     "Stratégies": {
-      "falhas": 98
+      "falhas": 99
     },
     "fernandovasconcelos.com": {
       "url": "https://fernandovasconcelos.com/feed/",
@@ -1435,14 +1435,14 @@
     "side-line.com": "sem-feed",
     "fingerlakes1.com": "sem-feed",
     "autosport.pt": "sem-feed",
-    "tocantins.jornalopcao.com.br": "pendente",
-    "meutimao.com.br": "pendente",
-    "androidgeek.pt": "pendente",
-    "dgabc.com.br": "pendente",
-    "restauracionnews.com": "pendente",
-    "telenoche.com.uy": "pendente",
-    "esmmagazine.com": "pendente",
-    "thenote.com.au": "pendente",
+    "tocantins.jornalopcao.com.br": "sem-feed",
+    "meutimao.com.br": "sem-feed",
+    "androidgeek.pt": "sem-feed",
+    "dgabc.com.br": "sem-feed",
+    "restauracionnews.com": "sem-feed",
+    "telenoche.com.uy": "sem-feed",
+    "esmmagazine.com": "sem-feed",
+    "thenote.com.au": "sem-feed",
     "daytondailynews.com": "pendente",
     "billboard.com": "pendente",
     "nicematin.com": "pendente",
@@ -2238,7 +2238,8 @@
     "ad.nl": "pendente",
     "saibamais.jor.br": "pendente",
     "cn1.com.br": "pendente",
-    "digitaltoday.co.kr": "pendente"
+    "digitaltoday.co.kr": "pendente",
+    "totalprosports.com": "pendente"
   },
   "bloqueados_yt": [
     "10d3e9IN9Ds",
@@ -2258,7 +2259,7 @@
       "fim": true
     },
     "Propmark": {
-      "pagina": 453,
+      "pagina": 457,
       "fim": false
     },
     "Grandes Nomes da Propaganda": {
@@ -2274,7 +2275,7 @@
       "fim": true
     },
     "Nosso Meio": {
-      "pagina": 453,
+      "pagina": 457,
       "fim": false
     },
     "ABC da Comunicação": {
@@ -2294,7 +2295,7 @@
       "fim": true
     },
     "Exame": {
-      "pagina": 453,
+      "pagina": 457,
       "fim": false
     },
     "Roastbrief": {
@@ -2322,7 +2323,7 @@
       "fim": false
     },
     "InformaBTL": {
-      "pagina": 453,
+      "pagina": 457,
       "fim": false
     },
     "Reason Why": {
@@ -2342,11 +2343,11 @@
       "fim": false
     },
     "El Publicista": {
-      "pagina": 453,
+      "pagina": 457,
       "fim": false
     },
     "Marketing Dive": {
-      "pagina": 453,
+      "pagina": 457,
       "fim": false
     },
     "Muse by Clios": {
@@ -2366,7 +2367,7 @@
       "fim": false
     },
     "ContentGrip": {
-      "pagina": 453,
+      "pagina": 457,
       "fim": false
     },
     "LBB Online": {
@@ -2398,7 +2399,7 @@
       "fim": true
     },
     "Creative Boom": {
-      "pagina": 453,
+      "pagina": 457,
       "fim": false
     },
     "The Drum": {
@@ -2406,11 +2407,11 @@
       "fim": false
     },
     "J'ai un pote dans la com": {
-      "pagina": 453,
+      "pagina": 457,
       "fim": false
     },
     "CB News": {
-      "pagina": 453,
+      "pagina": 457,
       "fim": false
     },
     "B&T": {
@@ -2418,7 +2419,7 @@
       "fim": true
     },
     "Mediaweek": {
-      "pagina": 453,
+      "pagina": 457,
       "fim": false
     },
     "Mumbrella": {
@@ -2462,11 +2463,11 @@
       "fim": true
     },
     "marketinginsiderreview.com": {
-      "pagina": 441,
+      "pagina": 445,
       "fim": false
     },
     "Adweek": {
-      "pagina": 696,
+      "pagina": 703,
       "fim": false
     },
     "Muse by Clio": {
@@ -2474,11 +2475,11 @@
       "fim": true
     },
     "Clio Awards": {
-      "pagina": 431,
+      "pagina": 435,
       "fim": false
     },
     "Horizont": {
-      "pagina": 479,
+      "pagina": 483,
       "fim": false
     },
     "BBDO": {
@@ -2514,7 +2515,7 @@
       "fim": true
     },
     "JAM": {
-      "pagina": 422,
+      "pagina": 426,
       "fim": false
     },
     "Forsman & Bodenfors": {
@@ -2522,11 +2523,11 @@
       "fim": true
     },
     "thjnk Zürich": {
-      "pagina": 429,
+      "pagina": 433,
       "fim": false
     },
     "Mito": {
-      "pagina": 422,
+      "pagina": 426,
       "fim": false
     },
     "Cohn & Jansen": {
@@ -2634,7 +2635,7 @@
       "fim": true
     },
     "Vault Communications": {
-      "pagina": 423,
+      "pagina": 427,
       "fim": false
     },
     "Luquire": {
@@ -2674,7 +2675,7 @@
       "fim": true
     },
     "Bigeye": {
-      "pagina": 421,
+      "pagina": 425,
       "fim": false
     },
     "The Firm Public Relations": {
@@ -2682,7 +2683,7 @@
       "fim": true
     },
     "KPS3": {
-      "pagina": 421,
+      "pagina": 425,
       "fim": false
     },
     "Noble Studios": {
@@ -2730,21 +2731,21 @@
       "fim": true
     },
     "maridacaterini.it": {
-      "pagina": 73,
+      "pagina": 77,
       "fim": false
     },
     "style.corriere.it": {
-      "pagina": 73,
+      "pagina": 77,
       "fim": false
     },
     "media4growth.com": {
-      "pagina": 9,
+      "pagina": 13,
       "fim": false
     }
   },
-  "proxima_busca": 28,
-  "ultima_execucao": "2027-01-01T19:57:35.352356+00:00",
-  "ultimas_novas": 12,
+  "proxima_busca": 10,
+  "ultima_execucao": "2027-01-02T01:14:52.091777+00:00",
+  "ultimas_novas": 19,
   "sem_imagem": [
     "https://bookingagentinfo.com/news/coco-gauff-partners-with-mercedes-benz-on-new-u-s-open-campaign/",
     "https://campaignbrief.co.nz/2026/06/30/end-of-financial-year-is-today-get-a-tax-deductible-portfolio-reel-membership-with-latest-ad-agency-and-production-company-staff-lists-for-new-zealand-australia/",
@@ -2890,6 +2891,7 @@
     "https://marketinginsiderreview.com/amigos-for-kids-lanza-campana-the-missing-review-encontrar-ninos-desaparecidos/",
     "https://marketinginsiderreview.com/ana-guerra-protagoniza-campana-navidad-2026-de-chovi/",
     "https://marketinginsiderreview.com/asociacion-paraguaya-de-futbol-lanza-campana-hilos-de-ilusion/",
+    "https://marketinginsiderreview.com/aural-centros-auditivos-lanza-coleccion-joyas-para-mujeres-con-audifono/",
     "https://marketinginsiderreview.com/banco-santander-lanza-campana-para-iphone-18-pro/",
     "https://marketinginsiderreview.com/brugal-lanza-campana-hay-que-tirar-menos-fotos/",
     "https://marketinginsiderreview.com/central-lechera-asturiana-lanza-campana-nutricionales/",
@@ -8000,13 +8002,22 @@
     "https://www.marketingdive.com/news/why-febreze-is-taking-on-soccer-stink-via-podcasts-experiences/824307/",
     "https://www.marketingdive.com/news/why-recess-is-rethinking-dry-january-as-drinking-trends-toward-moderation/809185/",
     "https://www.mcdonalds.com/gb/en-gb/newsroom/article/secret-menu.html",
+    "https://www.media4growth.com/ooh-industry/contracts-investments/all-white-ooh-secures-25-digital-unipoles-in-haridwar-for-kumbh-mela-87688",
+    "https://www.media4growth.com/ooh-industry/tenders/bengaluru-west-city-corporation-invites-bids-for-mc-circle-skywalk-project-with-20-year-advertising-rights-87797",
     "https://www.media4growth.com/ooh-industry/tenders/chennais-mtc-invites-bids-for-advertising-rights-on-475-buses-across-two-packages-88122",
     "https://www.media4growth.com/ooh-industry/tenders/kkrtc-invites-bids-for-advertising-rights-across-1000-buses-for-five-years-88052",
+    "https://www.media4growth.com/ooh-industry/tenders/varanasi-municipal-corporation-invites-bids-for-advertising-rights-across-570-backlit-pole-kiosks-87938",
     "https://www.media4growth.com/showcase/campaigns/aperol-brings-terrace-culture-to-the-streets-with-a-vibrant-ooh-shelter-takeover-88173",
     "https://www.media4growth.com/showcase/campaigns/blinkit-returns-with-year-end-ooh-campaign-built-around-indias-ordering-habits-88100",
     "https://www.media4growth.com/showcase/campaigns/cars24-puts-road-safety-in-the-spotlight-with-for-the-animal-in-you-ooh-campaign-88184",
+    "https://www.media4growth.com/showcase/campaigns/chatgpt-images-brings-its-reimagined-campaign-to-billboards-across-the-us-87906",
+    "https://www.media4growth.com/showcase/campaigns/district-brings-its-going-out-app-campaign-to-the-streets-of-bandra-87828",
     "https://www.media4growth.com/showcase/campaigns/exo-liquid-turns-metro-commuters-into-part-of-its-ooh-campaign-with-mirror-led-creative-88167",
+    "https://www.media4growth.com/showcase/campaigns/nikoo-homes-launches-waste-more-time-ooh-campaign-87916",
     "https://www.media4growth.com/showcase/campaigns/oppo-india-launches-multi-airport-campaign-for-oppo-find-x10-series-87996",
+    "https://www.media4growth.com/showcase/campaigns/pocket-fm-puts-audio-drama-writers-in-the-spotlight-with-mumbai-ooh-campaign-87713",
+    "https://www.media4growth.com/showcase/campaigns/ranveer-singhs-him-makes-a-bold-ooh-debut-at-bandras-iconic-billboard-cluster-87679",
+    "https://www.media4growth.com/showcase/campaigns/royal-mail-puts-its-everyday-delivery-promise-at-the-heart-of-new-ooh-campaign-87771",
     "https://www.media4growth.com/showcase/campaigns/technosport-puts-its-people-in-the-spotlight-with-ooh-campaign-celebrating-100th-store-87979",
     "https://www.media4growth.com/showcase/campaigns/telstra-brings-its-together-is-for-christmas-campaign-to-life-across-ooh-88009",
     "https://www.mediainfoline.com/ooh/coinswitch-turns-bengaluru-billboard-into-a-rare-3d-experience",
@@ -11166,7 +11177,7 @@
       "sem_wp": true
     },
     "media4growth.com": {
-      "mes": "2025-03",
+      "mes": "2024-11",
       "pagina": 0
     }
   },
@@ -14272,6 +14283,7 @@
     "https://jai-un-pote-dans-la.com/fast-food-campagne-lancement",
     "https://jai-un-pote-dans-la.com/festivals-barbour-investit-we-love-green-avec-une-activation-entre-mode-et-circularite",
     "https://jai-un-pote-dans-la.com/ffr-campagne-place-aux-bleues-tournoi-six-nations-feminin-2026",
+    "https://jai-un-pote-dans-la.com/film-animation-invite-revenir-terre",
     "https://jai-un-pote-dans-la.com/film-marque-foot-francais",
     "https://jai-un-pote-dans-la.com/film-marque-westfield-rosa-paris",
     "https://jai-un-pote-dans-la.com/floa-la-chose-campagne-360",
@@ -14303,6 +14315,7 @@
     "https://jai-un-pote-dans-la.com/hors-cadre-2-affichage-a-activation-digitale-avec-mediatransports",
     "https://jai-un-pote-dans-la.com/hpv-institut-curie-campagne-prevention",
     "https://jai-un-pote-dans-la.com/ia-influence4you-campagne-influence",
+    "https://jai-un-pote-dans-la.com/ikea-noel-publicite-brutalement-honnete",
     "https://jai-un-pote-dans-la.com/ina-madelen-lance-une-campagne-haute-en-couleurs-signee-joga",
     "https://jai-un-pote-dans-la.com/indy-premiere-campagne-publicitaire",
     "https://jai-un-pote-dans-la.com/infographie-agences-de-pub",
@@ -14367,6 +14380,7 @@
     "https://jai-un-pote-dans-la.com/m6-publicite-fin-cookies-tiers",
     "https://jai-un-pote-dans-la.com/m6-publicite-integre-sous-titrage-audiodescription",
     "https://jai-un-pote-dans-la.com/maif-campagne-bbdo-paris",
+    "https://jai-un-pote-dans-la.com/mars-recycle-publicites-rse",
     "https://jai-un-pote-dans-la.com/matthieu-reinartz-elu-president-de-la-delegation-publicite-de-laacc",
     "https://jai-un-pote-dans-la.com/mbappe-messi-ronaldo-et-vinicius-jr-campagne-lego",
     "https://jai-un-pote-dans-la.com/mcdonalds-france-associe-blue-lock-episode-nagi-bbdo-paris",
@@ -14458,6 +14472,7 @@
     "https://jai-un-pote-dans-la.com/sodastream-en-mode-rap-dans-sa-nouvelle-campagne",
     "https://jai-un-pote-dans-la.com/sojasun-et-marcel-transforment-lhomme-soja-en-campagne-de-marque",
     "https://jai-un-pote-dans-la.com/stellar-tech-rudy-lauer-chief-commercial-officer",
+    "https://jai-un-pote-dans-la.com/strategie-marque-populaire-campagne-reussie-branding",
     "https://jai-un-pote-dans-la.com/super-bowl-2024-10-campagnes-qui-ont-fait-le-show",
     "https://jai-un-pote-dans-la.com/super-bowl-lix-2025",
     "https://jai-un-pote-dans-la.com/suzuki-swift-s-affiche-dans-film-production-100-francaise",
@@ -14549,6 +14564,7 @@
     "https://marketinginsiderreview.com/cabify-lanza-campana-lo-llevamos-dentro-en-sevilla-para-feria-de-abril-2024",
     "https://marketinginsiderreview.com/cabreiroa-con-gas-estrena-campana-la-chispa-se-tiene-o-no-se-tiene",
     "https://marketinginsiderreview.com/camila-cabello-nueva-imagen-de-marca-de-ron-bacardi",
+    "https://marketinginsiderreview.com/campana-sumergete-en-tu-juego-samsung-y-activision-blizzard-emea",
     "https://marketinginsiderreview.com/campana-the-palace-company-obtiene-roas-6x-con-quantcast",
     "https://marketinginsiderreview.com/canal-de-isabel-ii-lanza-campana-el-agua-de-madrid-tambien-es-patrimonio",
     "https://marketinginsiderreview.com/carlos-latre-primer-embajador-de-marca-en-espana-de-autohero",
@@ -14620,6 +14636,7 @@
     "https://marketinginsiderreview.com/go-fit-lanza-campana-cuando-tu-cuerpo-se-mueve-tu-descansas",
     "https://marketinginsiderreview.com/google-incorpora-modelos-gemini-a-campanas-performance-max",
     "https://marketinginsiderreview.com/grafton-lanza-campana-exfingidores-para-atraer-talento",
+    "https://marketinginsiderreview.com/grefusa-colabora-campana-juguete-educativo-2023-cruz-roja-juventud-alzira",
     "https://marketinginsiderreview.com/grefusa-finaliza-campana-de-branded-content-entertainment-grefusito-balboa-la-velada-del-ano-6",
     "https://marketinginsiderreview.com/halcon-viajes-presenta-web-app-trip-my-pic-viajes-personalizados",
     "https://marketinginsiderreview.com/havas-creative-desarrollara-campana-de-navidad-2026-de-el-almendro",
@@ -14722,6 +14739,7 @@
     "https://marketinginsiderreview.com/omnicom-advertising-spain-integra-tbwa-y-ddb-espana-en-la-marca-tbwa-spain",
     "https://marketinginsiderreview.com/once-estrena-campana-bien-hecho-bien-jugado",
     "https://marketinginsiderreview.com/opticalia-estrena-campana-veo-veo-coleccion-de-gafas-primavera-verano-2024",
+    "https://marketinginsiderreview.com/orange-lanza-campana-de-navidad-tu-ano-de-cartelera",
     "https://marketinginsiderreview.com/ouigo-lanza-campana-cambia-tu-destino-cambiando-tu-destino-para-romper-maldicion-de-oporto",
     "https://marketinginsiderreview.com/outbrain-y-vocento-amplian-colaboracion-estrategica-publicitaria",
     "https://marketinginsiderreview.com/paradores-estrena-campana-invierno-2024",
@@ -15524,6 +15542,7 @@
     "https://propmark.com.br/anunciantes/ifood-ads-utiliza-copa-do-mundo-para-aproximar-marcas-dos-torcedores",
     "https://propmark.com.br/anunciantes/ifood-apresenta-historias-reais-de-entregadores-em-campanha-de-atracao",
     "https://propmark.com.br/anunciantes/ifood-ativa-campanha-para-mundial-com-ativacoes-focadas-em-consumidores-restaurantes-e-entregadores",
+    "https://propmark.com.br/anunciantes/indrive-ads-chega-ao-brasil-e-amplia-atuacao-em-publicidade-no-app",
     "https://propmark.com.br/anunciantes/indrive-lanca-campanha-com-joelma-para-destacar-modelo-de-mobilidade-flexivel",
     "https://propmark.com.br/anunciantes/instituto-caramelo-e-graded-sao-paulo-promovem-campanha-de-conscientizacao-sobre-causa-animal",
     "https://propmark.com.br/anunciantes/invisalign-lanca-campanha-para-a-geracao-z-com-bia-zaneratto-malena-e-jahde-borg",
@@ -15551,6 +15570,7 @@
     "https://propmark.com.br/anunciantes/mercado-pago-coloca-empreendedores-no-centro-de-nova-campanha",
     "https://propmark.com.br/anunciantes/mineirao-e-arena-mrv-vestem-roxo-em-nova-campanha-com-a-solides",
     "https://propmark.com.br/anunciantes/monica-martelli-e-a-filha-julia-martelli-estrelam-campanha-de-dia-das-maes-da-anacapri",
+    "https://propmark.com.br/anunciantes/natura-convida-sabrina-sato-para-estrelar-filme-de-luna-nuit",
     "https://propmark.com.br/anunciantes/natura-lanca-campanha-que-debate-a-distorcao-da-autoimagem-nas-redes-sociais",
     "https://propmark.com.br/anunciantes/neoenergia-reforca-proximidade-com-clientes-em-nova-campanha",
     "https://propmark.com.br/anunciantes/nescafe-escala-sabrina-sato-para-vivencia-com-produtores-de-cafe-em-nova-campanha",
@@ -15658,6 +15678,7 @@
     "https://propmark.com.br/mercado/as-pessoas-querem-ser-movidas-diz-lisa-smith-presidente-do-dad",
     "https://propmark.com.br/mercado/aumento-da-publicidade-ilegal-preocupa-entidades-apos-proibicao-das-bets",
     "https://propmark.com.br/mercado/banco-de-alimentos-resgata-memoria-publicitaria-em-acao-contra-fome",
+    "https://propmark.com.br/mercado/brasil-tera-14-representa",
     "https://propmark.com.br/mercado/cerave-heinz-ea-e-coca-cola-possuem-as-publicidades-mais-eficazes-do-ano-diz-kantar",
     "https://propmark.com.br/mercado/conar-aprova-novas-regras-para-publicidade-de-apostas-e-reforca-protecao-a-menores",
     "https://propmark.com.br/mercado/conar-firma-acordo-com-governo-para-fiscalizacao-de-publicidade-digital",
@@ -15685,6 +15706,7 @@
     "https://propmark.com.br/mercado/naming-rights-sob-pressao-como-marcas-estao-driblando-as-restricoes-comerciais-da-fifa",
     "https://propmark.com.br/mercado/nielsen-passa-a-medir-anuncios-em-streaming-no-brasil",
     "https://propmark.com.br/mercado/pl-que-proibe-patrocinios-de-bets-no-esporte-e-publicidade-na-tv-avanca-no-senado",
+    "https://propmark.com.br/mercado/pl-sobre-publicidade-de-bets-avanca-no-senado",
     "https://propmark.com.br/mercado/ppa-2026-abre-inscricoes-com-campanha-estrelada-por-milton-cunha",
     "https://propmark.com.br/mercado/publicidade-global-deve-chegar-a-us-14-trilhao-ate-2030-diz-pwc",
     "https://propmark.com.br/mercado/publicidade-no-brasil-atinge-r-95-2-bilhoes-em-investimentos-em-2025",
@@ -15708,6 +15730,7 @@
     "https://propmark.com.br/midia/sbt-lanca-campanha-de-prevencao-ao-feminicidio-com-tres-filmes",
     "https://propmark.com.br/midia/senacon-abre-investigacao-contra-cazetv-por-publicidade-de-bets-durante-a-copa-do-mundo",
     "https://propmark.com.br/midia/sony-music-teve-papel-importante-na-conexao-da-musica-com-a-publicidade",
+    "https://propmark.com.br/midia/sportv-e-ge-tv-promovem-ativacao-interativa-no-super-bowl-lx-experience",
     "https://propmark.com.br/midia/spotify-amplia-formatos-de-anuncios-para-marcas-na-plataforma",
     "https://propmark.com.br/midia/upfront-globo-2027-empresa-aposta-em-influencia-e-novos-formatos-publicitarios",
     "https://propmark.com.br/midia/youtube-supera-us-40-bilhoes-em-publicidade-mas-desacelera-crescimento",
@@ -15735,6 +15758,7 @@
     "https://propmark.com.br/out-of-home/pinhub-e-a-unidade-da-crispin-dedicada-as-campanhas-para-a-midia-exterior",
     "https://propmark.com.br/out-of-home/propmark-61-ooh-amplifica-o-clamor-das-ruas-e-enaltece-o-senso-de-coletividade",
     "https://propmark.com.br/out-of-home/sergio-pupo-e-o-novo-cro-da-be-mediatech-ooh",
+    "https://propmark.com.br/out-of-home/times-square-paulistana-nao-deve-ter-publicidade-comercial",
     "https://propmark.com.br/produtoras/cine-assina-a-producao-de-campanha-global-de-pure-encapsulations",
     "https://propmark.com.br/produtoras/exportacao-de-obras-publicitarias-chega-a-us-84-7-milhoes-em-2025",
     "https://propmark.com.br/produtoras/filmbrazil",
@@ -16692,6 +16716,7 @@
     "https://www.maridacaterini.it/docu-film/494772-norm-la-storia-di-norm-macdonald-trama-protagonisti-storia-vera.html",
     "https://www.maridacaterini.it/docu-film/497506-quei-due-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-commedia/398089-tramite-amicizia-film-trama-attori-cast-finale-dove-girato-location.html",
+    "https://www.maridacaterini.it/film-commedia/494595-smart-working-film-trama-cast-anticipazioni-dove-girato.html",
     "https://www.maridacaterini.it/film-commedia/495648-il-regalo-di-compleanno-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-commedia/495896-innamorarsi-e-altre-pessime-idee-film-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-commedia/496352-ricchi-da-morire-delitti-in-famiglia-film-cast-finale-dove-girato.html",
@@ -16704,6 +16729,10 @@
     "https://www.maridacaterini.it/film-commedia/498952-terapia-di-famiglia-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-drammatici/429727-eliminators-senza-regole-film-trama-attori-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-drammatici/448692-the-bikeriders-film-trama-attori-cast-finale-dove-girato-location-2.html",
+    "https://www.maridacaterini.it/film-drammatici/494494-americana-film-trama-cast-finale-dove-girato.html",
+    "https://www.maridacaterini.it/film-drammatici/494522-come-closer-film-trama-cast-finale-dove-girato.html",
+    "https://www.maridacaterini.it/film-drammatici/494594-citta-dasfalto-film-trama-cast-finale-dove-girato.html",
+    "https://www.maridacaterini.it/film-drammatici/494673-full-time-al-cento-per-cento-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-drammatici/494770-the-storm-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-drammatici/494930-prisoner-of-war-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-drammatici/494987-mio-fratello-e-un-vichingo-the-last-viking-film-finale-dove-girato.html",
@@ -16721,6 +16750,7 @@
     "https://www.maridacaterini.it/film-drammatici/498208-il-bambino-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-drammatici/498564-secrets-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-horror/439586-abandoned-la-fattoria-maledetta-film-cast-finale-dove-girato.html",
+    "https://www.maridacaterini.it/film-horror/494628-the-substance-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-horror/495595-scream-7-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-horror/495787-dark-harvest-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-horror/495949-resident-evil-film-trama-cast-finale-dove-girato.html",
@@ -16728,7 +16758,10 @@
     "https://www.maridacaterini.it/film-horror/498783-werewolves-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-horror/498954-the-front-room-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-horror/499400-late-night-with-devil-film-trama-cast-finale-dove-girato.html",
+    "https://www.maridacaterini.it/film-in-tv/441146-terminator-destino-oscuro-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-in-tv/475424-come-fratelli-film-trama-cast-finale-dove-girato.html",
+    "https://www.maridacaterini.it/film-in-tv/494644-la-donna-piu-ricca-del-mondo-film-trama-cast-finale-dove-girato.html",
+    "https://www.maridacaterini.it/film-in-tv/494672-arthur-the-king-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-in-tv/495035-seriously-single-too-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-in-tv/495191-surviving-hurricane-otis-film-trama-cast-anticipazioni-dove-girato.html",
     "https://www.maridacaterini.it/film-in-tv/495385-now-you-see-me-2-film-trama-cast-finale-dove-girato.html",
@@ -16770,10 +16803,14 @@
     "https://www.maridacaterini.it/film-natalizi/498844-the-12-dates-of-christmas-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-natalizi/499138-all-i-didnt-want-for-christmas-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-natalizi/499381-indizi-natale-film-trama-cast-finale-dove-girato.html",
+    "https://www.maridacaterini.it/film-romantici/494671-strategia-damore-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-romantici/494707-cuori-in-gioco-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-romantici/495450-inga-lindstrom-il-cigno-nero-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-romantici/497971-inga-lindstrom-quattro-donne-e-lamore-film-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-romantici/498707-reminders-of-him-la-parte-migliore-di-te-film-finale-dove-girato.html",
+    "https://www.maridacaterini.it/film-sentimentali/494520-amore-a-regola-darte-film-trama-cast-finale-dove-girato.html",
+    "https://www.maridacaterini.it/film-sentimentali/494643-un-amore-da-riscrivere-film-trama-cast-finale-dove-girato.html",
+    "https://www.maridacaterini.it/film-sentimentali/494645-lamore-della-tua-vita-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-sentimentali/494929-leredita-del-cuore-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-sentimentali/494986-leclissi-del-cuore-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-sentimentali/495449-le-radici-del-cuore-film-trama-cast-finale-dove-girato.html",
@@ -16787,7 +16824,9 @@
     "https://www.maridacaterini.it/film-sentimentali/498706-il-mio-principe-segreto-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-sentimentali/499101-bad-day-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-sentimentali/499137-il-ranch-dei-miei-sogni-film-trama-cast-finale-dove-girato.html",
+    "https://www.maridacaterini.it/film-thriller/436754-sulle-tracce-dellassassino-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-thriller/456447-no-sudden-move-film-trama-attori-cast-finale-dove-girato.html",
+    "https://www.maridacaterini.it/film-thriller/494521-striking-rescue-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-thriller/494708-force-of-nature-oltre-linganno-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-thriller/494709-hounds-of-war-film-trama-cast-finale-dove-girato.html",
     "https://www.maridacaterini.it/film-thriller/494771-tuner-laccordatore-film-trama-cast-finale-dove-girato.html",
@@ -16813,6 +16852,10 @@
     "https://www.maridacaterini.it/intrattenimento-televisivo-programmi-canali-tv/496045-bellama-pierluigi-diaco-intervista-alberto-ravagnani-polemiche.html",
     "https://www.maridacaterini.it/news-televisione-novita-programmi-tv-ultime-notizie-programmazione/495558-natale-gia-arrivato-in-televisione-film-spot-fenomeno-mediatico.html",
     "https://www.maridacaterini.it/news-televisione-novita-programmi-tv-ultime-notizie-programmazione/499011-la-programmazione-tv-dei-film-cult-delle-feste-tutti-i-titoli.html",
+    "https://www.maridacaterini.it/programmazione-tv/494519-stasera-in-tv-lunedi-12-ottobre-2026-cosa-vedere-guida-tv.html",
+    "https://www.maridacaterini.it/programmazione-tv/494596-stasera-in-tv-martedi-13-ottobre-2026-cosa-vedere-guida-tv.html",
+    "https://www.maridacaterini.it/programmazione-tv/494603-stasera-in-tv-mercoledi-14-ottobre-2026-cosa-vedere-guida-tv.html",
+    "https://www.maridacaterini.it/programmazione-tv/494674-stasera-in-tv-giovedi-15-ottobre-2026-cosa-vedere-guida-tv.html",
     "https://www.maridacaterini.it/programmazione-tv/494710-stasera-in-tv-venerdi-16-ottobre-2026-cosa-vedere-guida-tv.html",
     "https://www.maridacaterini.it/programmazione-tv/494775-stasera-in-tv-sabato-17-ottobre-2026-cosa-vedere-guida-tv.html",
     "https://www.maridacaterini.it/programmazione-tv/494776-stasera-in-tv-domenica-18-ottobre-2026-cosa-vedere-guida-tv.html",
@@ -16892,19 +16935,28 @@
     "https://www.marketingdive.com/news/sams-club-rolls-out-new-ad-options-as-e-commerce-surges/886462",
     "https://www.media4growth.com/dooh/campaigns-dooh/lloyds-bank-uses-real-time-vehicle-recognition-to-personalise-its-ooh-campaign-across-uk-motorways-87877",
     "https://www.media4growth.com/dooh/ooh-adtech/talking-edge-ep-1-taking-logic-outdoors-anuj-bhandari-on-the-future-of-ooh-technology-88017",
+    "https://www.media4growth.com/ooh-industry/company-news/cash-ur-drive-secures-chandigarh-railway-station-advertising-rights-87586",
     "https://www.media4growth.com/ooh-industry/company-news/jagmag-advertising-towards-an-integrated-value-added-ooh-future-2-87758",
     "https://www.media4growth.com/ooh-industry/insights/beyond-lucknow-smaller-cities-emerge-as-the-next-ooh-opportunity-87725",
     "https://www.media4growth.com/ooh-industry/insights/beyond-the-mall-how-lulu-mall-lucknow-uses-ooh-to-expand-its-reach-87918",
+    "https://www.media4growth.com/ooh-industry/insights/gopal-namkeens-mithun-borkar-on-using-data-to-strengthen-ooh-planning-87446",
     "https://www.media4growth.com/ooh-industry/insights/the-next-big-ooh-opportunity-lies-beyond-the-major-cities-87843",
     "https://www.media4growth.com/ooh-industry/insights/the-real-value-of-ups-ooh-market-lies-in-understanding-its-audiences-87695",
     "https://www.media4growth.com/ooh-industry/insights/uttar-pradeshs-ooh-market-is-looking-beyond-conventional-roadside-media-87865",
     "https://www.media4growth.com/ooh-industry/tenders/indore-municipal-corporation-tenders-27-unipoles-for-advertising-rights-under-10-year-concession-88005",
+    "https://www.media4growth.com/ooh-industry/tenders/simca-advertising-ltd-secures-rs-41-3-crore-indian-railways-advertising-rights-in-mumbai-cst-division-87549",
+    "https://www.media4growth.com/ooh-industry/tenders/sri-garima-publicity-adds-five-railway-stations-in-kashmir-valley-to-its-advertising-portfolio-87583",
     "https://www.media4growth.com/showcase/campaigns/adidas-brings-giant-jacket-ooh-activation-to-dostyk-plaza-in-kazakhstan-87780",
     "https://www.media4growth.com/showcase/campaigns/delhi-comic-con-takes-its-invitation-to-the-metro-with-a-playful-ooh-campaign-87799",
+    "https://www.media4growth.com/showcase/campaigns/essence-paints-barcelona-pink-with-citywide-ooh-campaign-87607",
+    "https://www.media4growth.com/showcase/campaigns/greenpeace-takes-flip-off-woodside-campaign-to-parliament-house-and-woodside-hq-through-mobile-billboards-87639",
     "https://www.media4growth.com/showcase/campaigns/levista-coffee-takes-the-taste-of-coorg-campaign-across-bengaluru-and-karnataka-88041",
     "https://www.media4growth.com/showcase/campaigns/moloco-takes-its-grow-beyond-brand-campaign-to-ooh-across-global-markets-87950",
+    "https://www.media4growth.com/showcase/campaigns/nilkamal-homes-and-nilkamal-sleep-take-diwali-campaign-across-40-towns-through-mobile-ooh-87482",
+    "https://www.media4growth.com/showcase/campaigns/prana-by-nila-spaces-takes-hyrox-partnership-to-ahmedabad-streets-with-playful-ooh-campaign-87515",
     "https://www.media4growth.com/showcase/campaigns/sainsburys-takes-its-carrot-branded-delivery-van-to-the-skies-in-christmas-ooh-stunt-87988",
     "https://www.media4growth.com/showcase/campaigns/telus-takes-iphone-18-pros-lifemaxxxing-campaign-across-toronto-and-montreal-87785",
+    "https://www.media4growth.com/showcase/campaigns/tilda-takes-feel-home-campaign-to-airports-in-delhi-and-toronto-87520",
     "https://www.medianews4u.com/aaais-indie-council-to-organise-2-day-ai-bootcamp-for-advertising-professionals-in-mumbai",
     "https://www.medianews4u.com/adonmo-and-mygate-merge-to-strengthen-community-management-and-digital-advertising-network",
     "https://www.medianews4u.com/advertising-veteran-sanjeev-jasani-and-tech-expert-shubham-saurabh-launch-ai-marketing-platform-turboagents",
